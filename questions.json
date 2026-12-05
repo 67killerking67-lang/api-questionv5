@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager",
   "version": 1,
-  "publishedAt": "2026-12-05T15:01:06.539Z",
+  "publishedAt": "2026-12-05T23:22:01.864Z",
   "subjects": [
     {
       "id": "mxajgqwrt2p7kk7",
@@ -27,6 +27,26 @@
         "A hi",
         "B hey",
         "C wsp"
+      ]
+    },
+    {
+      "id": "mxb1cqud1japel2",
+      "type": "tf",
+      "question": "Hey",
+      "difficulty": "Medium",
+      "folderId": "mxajgy2hiw0wyyw",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxb1e2383gtdu9b",
+      "type": "enum",
+      "question": "Hey",
+      "difficulty": "Medium",
+      "folderId": "mxajgy2hiw0wyyw",
+      "answers": [
+        "Hello",
+        "hi",
+        "yo"
       ]
     }
   ]
