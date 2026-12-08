@@ -1,6 +1,3568 @@
 {
   "app": "Quiz Bank Manager Accepted Answers",
   "version": 1,
-  "publishedAt": "2026-12-08T04:39:13.147Z",
-  "acceptedAnswers": []
+  "publishedAt": "2026-12-08T07:04:52.713Z",
+  "acceptedAnswers": [
+    {
+      "questionId": "mxbe3cfhahiis1e",
+      "accepted": [
+        {
+          "answer": "A",
+          "aliases": [
+            "a"
+          ]
+        },
+        {
+          "answer": "An",
+          "aliases": [
+            "an"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfi5b4qga2",
+      "accepted": [
+        {
+          "answer": "For",
+          "aliases": [
+            "for"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfjt6ksyo0",
+      "accepted": [
+        {
+          "answer": "Singular",
+          "aliases": [
+            "singular"
+          ]
+        },
+        {
+          "answer": "Plural",
+          "aliases": [
+            "plural"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfjt5gxbso",
+      "accepted": [
+        {
+          "answer": "Period",
+          "aliases": [
+            "full stop",
+            "dot"
+          ]
+        },
+        {
+          "answer": "Question mark",
+          "aliases": [
+            "interrogation mark"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfjh9e2e7q",
+      "accepted": [
+        {
+          "answer": "Active",
+          "aliases": [
+            "active voice"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfk8b28wpd",
+      "accepted": [
+        {
+          "answer": "This",
+          "aliases": [
+            "this"
+          ]
+        },
+        {
+          "answer": "That",
+          "aliases": [
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfk8ib03jn",
+      "accepted": [
+        {
+          "answer": "Simple",
+          "aliases": [
+            "simple aspect"
+          ]
+        },
+        {
+          "answer": "Continuous",
+          "aliases": [
+            "progressive",
+            "continuous aspect"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfkp6xa6cr",
+      "accepted": [
+        {
+          "answer": "Did",
+          "aliases": [
+            "did"
+          ]
+        },
+        {
+          "answer": "Was",
+          "aliases": [
+            "was"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfka5fb4ma",
+      "accepted": [
+        {
+          "answer": "Be",
+          "aliases": [
+            "to be"
+          ]
+        },
+        {
+          "answer": "Have",
+          "aliases": [
+            "to have"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfl3340zbt",
+      "accepted": [
+        {
+          "answer": "My",
+          "aliases": [
+            "my"
+          ]
+        },
+        {
+          "answer": "Your",
+          "aliases": [
+            "your"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cflxad43kg",
+      "accepted": [
+        {
+          "answer": "And",
+          "aliases": [
+            "and"
+          ]
+        },
+        {
+          "answer": "But",
+          "aliases": [
+            "but"
+          ]
+        },
+        {
+          "answer": "Or",
+          "aliases": [
+            "or"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfl53x36ht",
+      "accepted": [
+        {
+          "answer": "Positive",
+          "aliases": [
+            "positive degree"
+          ]
+        },
+        {
+          "answer": "Comparative",
+          "aliases": [
+            "comparative degree"
+          ]
+        },
+        {
+          "answer": "Superlative",
+          "aliases": [
+            "superlative degree"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cflaewybt1",
+      "accepted": [
+        {
+          "answer": "Can",
+          "aliases": [
+            "can"
+          ]
+        },
+        {
+          "answer": "Could",
+          "aliases": [
+            "could"
+          ]
+        },
+        {
+          "answer": "May",
+          "aliases": [
+            "may"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cflkhtde00",
+      "accepted": [
+        {
+          "answer": "Personal",
+          "aliases": [
+            "personal pronouns"
+          ]
+        },
+        {
+          "answer": "Relative",
+          "aliases": [
+            "relative pronouns"
+          ]
+        },
+        {
+          "answer": "Demonstrative",
+          "aliases": [
+            "demonstrative pronouns"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfmrl6zvlw",
+      "accepted": [
+        {
+          "answer": "Gerund",
+          "aliases": [
+            "gerunds"
+          ]
+        },
+        {
+          "answer": "Participle",
+          "aliases": [
+            "participles"
+          ]
+        },
+        {
+          "answer": "Infinitive",
+          "aliases": [
+            "infinitives"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfmpufrnq9",
+      "accepted": [
+        {
+          "answer": "Noun",
+          "aliases": [
+            "nouns"
+          ]
+        },
+        {
+          "answer": "Verb",
+          "aliases": [
+            "verbs"
+          ]
+        },
+        {
+          "answer": "Adjective",
+          "aliases": [
+            "adjectives"
+          ]
+        },
+        {
+          "answer": "Adverb",
+          "aliases": [
+            "adverbs"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfm5peasiv",
+      "accepted": [
+        {
+          "answer": "Must",
+          "aliases": [
+            "must"
+          ]
+        },
+        {
+          "answer": "Should",
+          "aliases": [
+            "should"
+          ]
+        },
+        {
+          "answer": "Ought",
+          "aliases": [
+            "ought to"
+          ]
+        },
+        {
+          "answer": "Shall",
+          "aliases": [
+            "shall"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfmg0vqyy0",
+      "accepted": [
+        {
+          "answer": "Simple",
+          "aliases": [
+            "simple sentence"
+          ]
+        },
+        {
+          "answer": "Compound",
+          "aliases": [
+            "compound sentence"
+          ]
+        },
+        {
+          "answer": "Complex",
+          "aliases": [
+            "complex sentence"
+          ]
+        },
+        {
+          "answer": "Compound-complex",
+          "aliases": [
+            "compound complex",
+            "compound-complex sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfmkshmtja",
+      "accepted": [
+        {
+          "answer": "Anyone",
+          "aliases": [
+            "anyone"
+          ]
+        },
+        {
+          "answer": "Somebody",
+          "aliases": [
+            "somebody"
+          ]
+        },
+        {
+          "answer": "Everything",
+          "aliases": [
+            "everything"
+          ]
+        },
+        {
+          "answer": "Nobody",
+          "aliases": [
+            "nobody"
+          ]
+        },
+        {
+          "answer": "Each",
+          "aliases": [
+            "each"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3cfmi332n0s",
+      "accepted": [
+        {
+          "answer": "Because",
+          "aliases": [
+            "because"
+          ]
+        },
+        {
+          "answer": "Although",
+          "aliases": [
+            "although"
+          ]
+        },
+        {
+          "answer": "Since",
+          "aliases": [
+            "since"
+          ]
+        },
+        {
+          "answer": "Unless",
+          "aliases": [
+            "unless"
+          ]
+        },
+        {
+          "answer": "While",
+          "aliases": [
+            "while"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb69kklcep",
+      "accepted": [
+        {
+          "answer": "Be",
+          "aliases": [
+            "to be"
+          ]
+        },
+        {
+          "answer": "Do",
+          "aliases": [
+            "to do"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb6m3jsjtg",
+      "accepted": [
+        {
+          "answer": "And",
+          "aliases": [
+            "and"
+          ]
+        },
+        {
+          "answer": "But",
+          "aliases": [
+            "but"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb6z30a44t",
+      "accepted": [
+        {
+          "answer": "This",
+          "aliases": [
+            "this"
+          ]
+        },
+        {
+          "answer": "That",
+          "aliases": [
+            "that"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb79gaf9e3",
+      "accepted": [
+        {
+          "answer": "He",
+          "aliases": [
+            "he"
+          ]
+        },
+        {
+          "answer": "She",
+          "aliases": [
+            "she"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb730mex56",
+      "accepted": [
+        {
+          "answer": "A",
+          "aliases": [
+            "a"
+          ]
+        },
+        {
+          "answer": "E",
+          "aliases": [
+            "e"
+          ]
+        },
+        {
+          "answer": "I",
+          "aliases": [
+            "i"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb7kjy963l",
+      "accepted": [
+        {
+          "answer": "Period",
+          "aliases": [
+            "Full stop"
+          ]
+        },
+        {
+          "answer": "Comma",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb7n70poom",
+      "accepted": [
+        {
+          "answer": "Ran",
+          "aliases": []
+        },
+        {
+          "answer": "Went",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb84t52xue",
+      "accepted": [
+        {
+          "answer": "In",
+          "aliases": []
+        },
+        {
+          "answer": "On",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb8b6dvmvd",
+      "accepted": [
+        {
+          "answer": "Noun",
+          "aliases": []
+        },
+        {
+          "answer": "Verb",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb8dy863jk",
+      "accepted": [
+        {
+          "answer": "Positive",
+          "aliases": []
+        },
+        {
+          "answer": "Comparative",
+          "aliases": []
+        },
+        {
+          "answer": "Superlative",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb8aquj2zk",
+      "accepted": [
+        {
+          "answer": "Gerund",
+          "aliases": []
+        },
+        {
+          "answer": "Infinitive",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb81q6pq6l",
+      "accepted": [
+        {
+          "answer": "Can",
+          "aliases": []
+        },
+        {
+          "answer": "Could",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb8tmapvab",
+      "accepted": [
+        {
+          "answer": "Coordinating",
+          "aliases": []
+        },
+        {
+          "answer": "Subordinating",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb8nx7rkwd",
+      "accepted": [
+        {
+          "answer": "Active",
+          "aliases": [
+            "Active voice"
+          ]
+        },
+        {
+          "answer": "Passive",
+          "aliases": [
+            "Passive voice"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb84fpo1p7",
+      "accepted": [
+        {
+          "answer": "Declarative",
+          "aliases": []
+        },
+        {
+          "answer": "Interrogative",
+          "aliases": []
+        },
+        {
+          "answer": "Imperative",
+          "aliases": []
+        },
+        {
+          "answer": "Exclamatory",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb84biwn33",
+      "accepted": [
+        {
+          "answer": "Gerund",
+          "aliases": []
+        },
+        {
+          "answer": "Participle",
+          "aliases": []
+        },
+        {
+          "answer": "Infinitive",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb91nj0qsq",
+      "accepted": [
+        {
+          "answer": "Personal",
+          "aliases": []
+        },
+        {
+          "answer": "Relative",
+          "aliases": []
+        },
+        {
+          "answer": "Possessive",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb9bznr585",
+      "accepted": [
+        {
+          "answer": "Past",
+          "aliases": []
+        },
+        {
+          "answer": "Present",
+          "aliases": []
+        },
+        {
+          "answer": "Future",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3eb9zzv56c1",
+      "accepted": [
+        {
+          "answer": "Nominative",
+          "aliases": [
+            "Subjective"
+          ]
+        },
+        {
+          "answer": "Objective",
+          "aliases": [
+            "Accusative"
+          ]
+        },
+        {
+          "answer": "Genitive",
+          "aliases": [
+            "Possessive"
+          ]
+        },
+        {
+          "answer": "Vocative",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3gitsdolx9g",
+      "accepted": [
+        {
+          "answer": "Definite",
+          "aliases": []
+        },
+        {
+          "answer": "Indefinite",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3giuejukjv1",
+      "accepted": [
+        {
+          "answer": "And",
+          "aliases": []
+        },
+        {
+          "answer": "But",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3giu408lkdq",
+      "accepted": [
+        {
+          "answer": "Active",
+          "aliases": []
+        },
+        {
+          "answer": "Passive",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3giuu8wk5yn",
+      "accepted": [
+        {
+          "answer": "Subjective",
+          "aliases": [
+            "Nominative"
+          ]
+        },
+        {
+          "answer": "Objective",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3giuu5ls3ui",
+      "accepted": [
+        {
+          "answer": "Singular",
+          "aliases": []
+        },
+        {
+          "answer": "Plural",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3givj57pvd2",
+      "accepted": [
+        {
+          "answer": "Period",
+          "aliases": [
+            "Full stop"
+          ]
+        },
+        {
+          "answer": "Question mark",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3give7r1ze0",
+      "accepted": [
+        {
+          "answer": "Gerund",
+          "aliases": []
+        },
+        {
+          "answer": "Participle",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3giv01w3mty",
+      "accepted": [
+        {
+          "answer": "Subject",
+          "aliases": []
+        },
+        {
+          "answer": "Predicate",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3givwdaot9p",
+      "accepted": [
+        {
+          "answer": "Comparative",
+          "aliases": []
+        },
+        {
+          "answer": "Superlative",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3givt1mknkh",
+      "accepted": [
+        {
+          "answer": "Independent",
+          "aliases": [
+            "Main clause"
+          ]
+        },
+        {
+          "answer": "Dependent",
+          "aliases": [
+            "Subordinate clause"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3giwzng8ify",
+      "accepted": [
+        {
+          "answer": "Be",
+          "aliases": []
+        },
+        {
+          "answer": "Do",
+          "aliases": []
+        },
+        {
+          "answer": "Have",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3giwyqppujz",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3giwnq4s4ao",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3giwf0hubse",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3giwrtc3j88",
+      "accepted": [
+        {
+          "answer": "Dactylic",
+          "aliases": [
+            "Dactylic meter",
+            "Dactyl"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3gixyhjrneb",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3gixtxscmcj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3gix3kzt8cr",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3gixl0hhbnl",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3gixcr8sy5m",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lvxi8r1yrg",
+      "accepted": [
+        {
+          "answer": "Or",
+          "aliases": [
+            "or"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3lvxvo6vkp7",
+      "accepted": [
+        {
+          "answer": "An",
+          "aliases": [
+            "an"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3lvxqqrww8s",
+      "accepted": [
+        {
+          "answer": "These",
+          "aliases": [
+            "these"
+          ]
+        },
+        {
+          "answer": "Those",
+          "aliases": [
+            "those"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3lvx8hz07yn",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lvx4jiq3h1",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lvyryjppaq",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lvzry6gmrc",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lvz1w11lex",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lvzv6iu57c",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lvzkm7rsm1",
+      "accepted": [
+        {
+          "answer": "Will",
+          "aliases": [
+            "will"
+          ]
+        },
+        {
+          "answer": "Must",
+          "aliases": [
+            "must"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3lvz8tu6apv",
+      "accepted": [
+        {
+          "answer": "If",
+          "aliases": [
+            "if"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3lvzah7kvto",
+      "accepted": [
+        {
+          "answer": "U",
+          "aliases": [
+            "u"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3lw2jycvkc5",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lw2r6icwlw",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lw2358rhys",
+      "accepted": [
+        {
+          "answer": "Will",
+          "aliases": [
+            "will"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3lw2afepqii",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3lw2vuaxaxd",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3nsgw1c2hr8",
+      "accepted": [
+        {
+          "answer": "Or",
+          "aliases": [
+            "or"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsgmmpuyfg",
+      "accepted": [
+        {
+          "answer": "Semicolon",
+          "aliases": [
+            "semicolon"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsgbu23urz",
+      "accepted": [
+        {
+          "answer": "These",
+          "aliases": [
+            "these"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsh8ve15ba",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3nshjvi8g4t",
+      "accepted": [
+        {
+          "answer": "Since",
+          "aliases": [
+            "since"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nshqn79gp2",
+      "accepted": [
+        {
+          "answer": "Stative",
+          "aliases": [
+            "state"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nshaoujasa",
+      "accepted": [
+        {
+          "answer": "Everyone",
+          "aliases": [
+            "everyone"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsio2mb4kh",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3nsjq0zo6av",
+      "accepted": [
+        {
+          "answer": "Should",
+          "aliases": [
+            "should"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsjcbx1q41",
+      "accepted": [
+        {
+          "answer": "Anapest",
+          "aliases": [
+            "anapestic foot",
+            "anapest"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsjd3jdodn",
+      "accepted": [
+        {
+          "answer": "Adverbial",
+          "aliases": [
+            "adverbial clause"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsjua54qvp",
+      "accepted": [
+        {
+          "answer": "Analogy",
+          "aliases": [
+            "analogy"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsk4wznqth",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbe3nskjyo4tcz",
+      "accepted": [
+        {
+          "answer": "Early Modern English",
+          "aliases": [
+            "Early Modern"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsk9ocyv6d",
+      "accepted": [
+        {
+          "answer": "Participle",
+          "aliases": [
+            "participle phrase"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nsk505jxb4",
+      "accepted": [
+        {
+          "answer": "Pathos",
+          "aliases": [
+            "pathos"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbe3nskbxlpvfk",
+      "accepted": [
+        {
+          "answer": "Possessive",
+          "aliases": [
+            "possessive case"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ptuo8rcfhp",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8ptvg8qjy5l",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8ptvbaakm7l",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8ptw90out7y",
+      "accepted": [
+        {
+          "answer": "Pennsylvania",
+          "aliases": [
+            "Pennsylvania"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ptwt0v46kj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8ptxk4omoi7",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8ptxn4xe711",
+      "accepted": [
+        {
+          "answer": "Maya",
+          "aliases": [
+            "Maya"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ptye0iyy1t",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8pty3ap6672",
+      "accepted": [
+        {
+          "answer": "Akhenaten",
+          "aliases": [
+            "Amenhotep IV"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ptyoibo17o",
+      "accepted": [
+        {
+          "answer": "Marat",
+          "aliases": [
+            "Jean‑Paul Marat"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ptzdyahrd2",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8ptzchm7bah",
+      "accepted": [
+        {
+          "answer": "Hanging Gardens of Babylon",
+          "aliases": [
+            "Hanging Gardens"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ptzq4azfam",
+      "accepted": [
+        {
+          "answer": "Corinth",
+          "aliases": [
+            "Corinth (city‑state)"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu0unje5hr",
+      "accepted": [
+        {
+          "answer": "Hadrian",
+          "aliases": [
+            "Publius Aelius Hadrianus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu0csa0kbq",
+      "accepted": [
+        {
+          "answer": "Bunker Hill",
+          "aliases": [
+            "Battle of Bunker Hill"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu1wb26ypu",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8pu1h28jpfv",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8pu1zt7rfz2",
+      "accepted": [
+        {
+          "answer": "Kerensky",
+          "aliases": [
+            "Alexander Kerensky"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu48b2gzb0",
+      "accepted": [
+        {
+          "answer": "Aztec",
+          "aliases": [
+            "Aztec Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu5yfa1d9k",
+      "accepted": [
+        {
+          "answer": "Finland",
+          "aliases": [
+            "Republic of Finland"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu5t7axeaa",
+      "accepted": [
+        {
+          "answer": "Christianity",
+          "aliases": [
+            "Christian faith"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu5yds7aby",
+      "accepted": [
+        {
+          "answer": "Muromachi",
+          "aliases": [
+            "Ashikaga shogunate"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu6re8j3bj",
+      "accepted": [
+        {
+          "answer": "Theodore Roosevelt",
+          "aliases": [
+            "Roosevelt"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu683ktlb6",
+      "accepted": [
+        {
+          "answer": "Borodino",
+          "aliases": [
+            "Battle of Borodino"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu7hwfj6da",
+      "accepted": [
+        {
+          "answer": "Qin",
+          "aliases": [
+            "Qin dynasty"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu7bc7r0z7",
+      "accepted": [
+        {
+          "answer": "Zwingli",
+          "aliases": [
+            "Ulrich Zwingli"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu78indiv3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8pu8bnh5upz",
+      "accepted": [
+        {
+          "answer": "Vicksburg",
+          "aliases": [
+            "Siege of Vicksburg"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu8ilhci63",
+      "accepted": [
+        {
+          "answer": "Edward VI",
+          "aliases": [
+            "Edward VI of England"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu8qbs6nbc",
+      "accepted": [
+        {
+          "answer": "Socrates",
+          "aliases": [
+            "Socrates of Athens"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu8qf33mgu",
+      "accepted": [
+        {
+          "answer": "Gallipoli",
+          "aliases": [
+            "Battle of Gallipoli"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu97iqc5xc",
+      "accepted": [
+        {
+          "answer": "Heian",
+          "aliases": [
+            "Heian period"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pu9fzeq20l",
+      "accepted": [
+        {
+          "answer": "Mughal",
+          "aliases": [
+            "Mughal Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pum4gcqosb",
+      "accepted": [
+        {
+          "answer": "Malcolm X",
+          "aliases": [
+            "Malcolm Little"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puolvwuwey",
+      "accepted": [
+        {
+          "answer": "Battle of the Aegates Islands",
+          "aliases": [
+            "Battle of the Aegates"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puoy3lfq2j",
+      "accepted": [
+        {
+          "answer": "Columbus",
+          "aliases": [
+            "Christopher Columbus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pustwu0fby",
+      "accepted": [
+        {
+          "answer": "Antioch",
+          "aliases": [
+            "Antioch on the Orontes"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puvg17lqa3",
+      "accepted": [
+        {
+          "answer": "Raphael",
+          "aliases": [
+            "Raffaello Sanzio"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puvjuhmwim",
+      "accepted": [
+        {
+          "answer": "White Mountain",
+          "aliases": [
+            "Battle of White Mountain"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puw4jasfnc",
+      "accepted": [
+        {
+          "answer": "Vandals",
+          "aliases": [
+            "Vandalic tribe"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puw9ekxr3t",
+      "accepted": [
+        {
+          "answer": "Inca",
+          "aliases": [
+            "Inca Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puxxnezitl",
+      "accepted": [
+        {
+          "answer": "Battle of Lake Erie",
+          "aliases": [
+            "Lake Erie campaign"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puxv2gog5l",
+      "accepted": [
+        {
+          "answer": "Peru",
+          "aliases": [
+            "Republic of Peru"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puzwk2acv5",
+      "accepted": [
+        {
+          "answer": "Rousseau",
+          "aliases": [
+            "Jean‑Jacques Rousseau"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8puzxl4wj54",
+      "accepted": [
+        {
+          "answer": "Siege of Acre",
+          "aliases": [
+            "Acre (1189)"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pv0oog49ki",
+      "accepted": [
+        {
+          "answer": "Abbasid",
+          "aliases": [
+            "Abbasid Caliphate"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pv0d1v33n9",
+      "accepted": [
+        {
+          "answer": "Battle of the Ebro",
+          "aliases": [
+            "Ebro offensive"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pv1nn4xkbr",
+      "accepted": [
+        {
+          "answer": "James Hargreaves",
+          "aliases": [
+            "Inventor of the spinning jenny"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pv2uo3yub3",
+      "accepted": [
+        {
+          "answer": "Aristophanes",
+          "aliases": [
+            "Greek comic playwright"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8pv225pejv7",
+      "accepted": [
+        {
+          "answer": "Battle of Hue",
+          "aliases": [
+            "Hue–Da Nang Campaign"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssnehn5q45",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8sso6eql16h",
+      "accepted": [
+        {
+          "answer": "Mausoleum at Halicarnassus",
+          "aliases": [
+            "Mausoleum of Mausolus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8sso5mlqabn",
+      "accepted": [
+        {
+          "answer": "Massachusetts",
+          "aliases": [
+            "Colony of Massachusetts Bay"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssorg06twn",
+      "accepted": [
+        {
+          "answer": "Indus",
+          "aliases": [
+            "Indus River"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8sspwo5gixf",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8ssp7xtrd4b",
+      "accepted": [
+        {
+          "answer": "Stabiae",
+          "aliases": [
+            "Stabiae (ancient city)"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssqvrm147t",
+      "accepted": [
+        {
+          "answer": "United Kingdom",
+          "aliases": [
+            "UK"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssrch24ar1",
+      "accepted": [
+        {
+          "answer": "Qin",
+          "aliases": [
+            "Ch'in",
+            "Qin Dynasty"
+          ]
+        },
+        {
+          "answer": "Yuan",
+          "aliases": [
+            "Yuan Dynasty",
+            "Mongol Yuan"
+          ]
+        },
+        {
+          "answer": "Qing",
+          "aliases": [
+            "Qing Dynasty",
+            "Manchu Dynasty"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssrpedfq6t",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8sssua7ptq6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8sssg1xlg55",
+      "accepted": [
+        {
+          "answer": "German Empire",
+          "aliases": [
+            "Deutsches Reich",
+            "German"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssthutyvap",
+      "accepted": [
+        {
+          "answer": "Nero",
+          "aliases": [
+            "Neron",
+            "Nero Caesar"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8sstq0e6579",
+      "accepted": [
+        {
+          "answer": "Hatshepsut",
+          "aliases": [
+            "Queen Hatshepsut",
+            "Hatsheshat"
+          ]
+        },
+        {
+          "answer": "Amenhotep III",
+          "aliases": [
+            "Amenhotep the Third",
+            "Amunhotep III"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8sst6k8mpp2",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8ssu637ab15",
+      "accepted": [
+        {
+          "answer": "Uruk",
+          "aliases": [
+            "Warka",
+            "City of Uruk"
+          ]
+        },
+        {
+          "answer": "Nineveh",
+          "aliases": [
+            "Ninveh",
+            "Ancient Nineveh"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssuyp0gwqi",
+      "accepted": [
+        {
+          "answer": "John Cabot",
+          "aliases": [
+            "Giovanni Caboto",
+            "Cabot"
+          ]
+        },
+        {
+          "answer": "Bartolomeu Dias",
+          "aliases": [
+            "Bartholomew Dias",
+            "Dias"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssubepyvqi",
+      "accepted": [
+        {
+          "answer": "James Madison",
+          "aliases": [
+            "Madison",
+            "James Madison Jr."
+          ]
+        },
+        {
+          "answer": "Alexander Hamilton",
+          "aliases": [
+            "Hamilton",
+            "Founding Father Hamilton"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssuert8u64",
+      "accepted": [
+        {
+          "answer": "Nikita Khrushchev",
+          "aliases": [
+            "Khrushchev"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssvos2c3ud",
+      "accepted": [
+        {
+          "answer": "Peru",
+          "aliases": [
+            "Republic of Peru"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8sswwtbstqp",
+      "accepted": [
+        {
+          "answer": "Battle of Shiloh",
+          "aliases": [
+            "Shiloh"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8sswh5lpviw",
+      "accepted": [
+        {
+          "answer": "Belgium",
+          "aliases": [
+            "Kingdom of Belgium"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssxaf642kb",
+      "accepted": [
+        {
+          "answer": "Czechoslovakia",
+          "aliases": [
+            "Czechoslovak Socialist Republic"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssxnfib7o6",
+      "accepted": [
+        {
+          "answer": "Henry VII",
+          "aliases": [
+            "Henry Tudor"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssyqk3guyn",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8ssyhyaig6v",
+      "accepted": [
+        {
+          "answer": "Corinth",
+          "aliases": [
+            "Corinthus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8ssz84fo8tu",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8sszighkehs",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8sszbabevk2",
+      "accepted": [
+        {
+          "answer": "Ogedei Khan",
+          "aliases": [
+            "Ögedei Khan",
+            "Ogedei"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st0al8y58o",
+      "accepted": [
+        {
+          "answer": "North America",
+          "aliases": [
+            "North America continent"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st0qoau9wc",
+      "accepted": [
+        {
+          "answer": "Isis",
+          "aliases": [
+            "Goddess Isis"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st1mhomva5",
+      "accepted": [
+        {
+          "answer": "Italy",
+          "aliases": [
+            "Italian Republic"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st1r6ti6uo",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8st2ey4hjph",
+      "accepted": [
+        {
+          "answer": "Phidias",
+          "aliases": [
+            "Pheidias"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st2ip7ovgf",
+      "accepted": [
+        {
+          "answer": "Christianity",
+          "aliases": [
+            "Christian religion"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st3v72xryx",
+      "accepted": [
+        {
+          "answer": "Vietnam War",
+          "aliases": [
+            "Second Indochina War"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st390w9qnz",
+      "accepted": [
+        {
+          "answer": "Russia",
+          "aliases": [
+            "Russian Federation"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st3p8rk2i2",
+      "accepted": [
+        {
+          "answer": "Oscar Wilde",
+          "aliases": [
+            "Wilde"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st4f8n4van",
+      "accepted": [
+        {
+          "answer": "Marcus Licinius Crassus",
+          "aliases": [
+            "Crassus"
+          ]
+        },
+        {
+          "answer": "Mark Antony",
+          "aliases": [
+            "Antony",
+            "Marcus Antonius"
+          ]
+        },
+        {
+          "answer": "Octavian",
+          "aliases": [
+            "Augustus"
+          ]
+        },
+        {
+          "answer": "Marcus Aemilius Lepidus",
+          "aliases": [
+            "Lepidus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st48rn84xp",
+      "accepted": [
+        {
+          "answer": "Southern Ocean",
+          "aliases": [
+            "Antarctic Ocean"
+          ]
+        },
+        {
+          "answer": "Arctic Ocean",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st4c1sai65",
+      "accepted": [
+        {
+          "answer": "Pearl River",
+          "aliases": [
+            "Zhu Jiang"
+          ]
+        },
+        {
+          "answer": "Mekong River",
+          "aliases": [
+            "Mekong"
+          ]
+        },
+        {
+          "answer": "Huai River",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st5u7j0oak",
+      "accepted": [
+        {
+          "answer": "Guatemala",
+          "aliases": []
+        },
+        {
+          "answer": "Cuba",
+          "aliases": []
+        },
+        {
+          "answer": "Costa Rica",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st5o8tc5tu",
+      "accepted": [
+        {
+          "answer": "Canada",
+          "aliases": []
+        },
+        {
+          "answer": "New Zealand",
+          "aliases": []
+        },
+        {
+          "answer": "South Africa",
+          "aliases": []
+        },
+        {
+          "answer": "Pakistan",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st5tnwxexu",
+      "accepted": [
+        {
+          "answer": "Aristotle",
+          "aliases": []
+        },
+        {
+          "answer": "Pythagoras",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st6b2qsc7e",
+      "accepted": [
+        {
+          "answer": "Syria",
+          "aliases": []
+        },
+        {
+          "answer": "Jordan",
+          "aliases": []
+        },
+        {
+          "answer": "Israel",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st61w5q1s5",
+      "accepted": [
+        {
+          "answer": "Sparta",
+          "aliases": []
+        },
+        {
+          "answer": "Thebes",
+          "aliases": []
+        },
+        {
+          "answer": "Olympia",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st65vk1tcl",
+      "accepted": [
+        {
+          "answer": "Bolivia",
+          "aliases": []
+        },
+        {
+          "answer": "Uruguay",
+          "aliases": []
+        },
+        {
+          "answer": "Paraguay",
+          "aliases": []
+        },
+        {
+          "answer": "Venezuela",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st6ytk22te",
+      "accepted": [
+        {
+          "answer": "China",
+          "aliases": [
+            "Republic of China"
+          ]
+        },
+        {
+          "answer": "Poland",
+          "aliases": []
+        },
+        {
+          "answer": "Canada",
+          "aliases": []
+        },
+        {
+          "answer": "Australia",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8st7x56ilxt",
+      "accepted": [
+        {
+          "answer": "Ulrich Zwingli",
+          "aliases": [
+            "Zwingli",
+            "Huldrych Zwingli"
+          ]
+        },
+        {
+          "answer": "King Henry VIII",
+          "aliases": [
+            "Henry VIII",
+            "King Henry the Eighth"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuehca0avc",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8vuf0gcnggd",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8vufe3rsiq6",
+      "accepted": [
+        {
+          "answer": "Italy",
+          "aliases": [
+            "Kingdom of Italy"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vugen9d1dk",
+      "accepted": [
+        {
+          "answer": "Thomas Jefferson",
+          "aliases": [
+            "Jefferson"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vughqkumid",
+      "accepted": [
+        {
+          "answer": "Cleopatra",
+          "aliases": [
+            "Cleopatra VII"
+          ]
+        },
+        {
+          "answer": "Hatshepsut",
+          "aliases": [
+            "Maatkare Hatshepsut"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vugfvddga4",
+      "accepted": [
+        {
+          "answer": "United States",
+          "aliases": [
+            "USA",
+            "America",
+            "United States of America"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vugyavw96o",
+      "accepted": [
+        {
+          "answer": "Arctic",
+          "aliases": [
+            "Arctic Ocean"
+          ]
+        },
+        {
+          "answer": "Southern Ocean",
+          "aliases": [
+            "Antarctic Ocean"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuhbpyyr4o",
+      "accepted": [
+        {
+          "answer": "Africa",
+          "aliases": [
+            "North Africa"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuh2dxh4ok",
+      "accepted": [
+        {
+          "answer": "Corinth",
+          "aliases": [
+            "Ancient Corinth"
+          ]
+        },
+        {
+          "answer": "Thebes",
+          "aliases": [
+            "Ancient Thebes"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuh0280f8q",
+      "accepted": [
+        {
+          "answer": "Benjamin Franklin",
+          "aliases": [
+            "Ben Franklin"
+          ]
+        },
+        {
+          "answer": "John Adams",
+          "aliases": [
+            "President John Adams"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuib8wlghw",
+      "accepted": [
+        {
+          "answer": "Finland",
+          "aliases": [
+            "Republic of Finland"
+          ]
+        },
+        {
+          "answer": "Iceland",
+          "aliases": [
+            "Republic of Iceland"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vui6r299a4",
+      "accepted": [
+        {
+          "answer": "United Kingdom",
+          "aliases": [
+            "Great Britain",
+            "Britain"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuiw4u93m0",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8vuj382ub6t",
+      "accepted": [
+        {
+          "answer": "Julius Caesar",
+          "aliases": [
+            "Caesar"
+          ]
+        },
+        {
+          "answer": "Constantine the Great",
+          "aliases": [
+            "Constantine I",
+            "Constantine"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuki3plcel",
+      "accepted": [
+        {
+          "answer": "Sikhism",
+          "aliases": []
+        },
+        {
+          "answer": "Jainism",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vukcazlqyt",
+      "accepted": [
+        {
+          "answer": "Switzerland",
+          "aliases": [
+            "Swiss Confederation"
+          ]
+        },
+        {
+          "answer": "Netherlands",
+          "aliases": [
+            "The Netherlands",
+            "Holland"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vulfb3e78n",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8vul1r5l4ku",
+      "accepted": [
+        {
+          "answer": "Louis XVI",
+          "aliases": [
+            "King Louis XVI"
+          ]
+        },
+        {
+          "answer": "Marie Antoinette",
+          "aliases": [
+            "Queen Marie Antoinette"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuldc521xr",
+      "accepted": [
+        {
+          "answer": "Ottoman Empire",
+          "aliases": [
+            "Turkey",
+            "Ottoman Empire"
+          ]
+        },
+        {
+          "answer": "Bulgaria",
+          "aliases": [
+            "Kingdom of Bulgaria"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vumiqt07so",
+      "accepted": [
+        {
+          "answer": "Bremen",
+          "aliases": [
+            "Free Hanseatic City of Bremen"
+          ]
+        },
+        {
+          "answer": "Danzig",
+          "aliases": [
+            "Gdansk"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vumzu7ux25",
+      "accepted": [
+        {
+          "answer": "Montenegro",
+          "aliases": []
+        },
+        {
+          "answer": "North Macedonia",
+          "aliases": [
+            "Macedonia"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vumatjndcu",
+      "accepted": [
+        {
+          "answer": "Kazakhstan",
+          "aliases": [
+            "Kazakh Soviet Socialist Republic"
+          ]
+        },
+        {
+          "answer": "Estonia",
+          "aliases": [
+            "Estonian Soviet Socialist Republic"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vun2xw2sak",
+      "accepted": [
+        {
+          "answer": "Temple of Artemis",
+          "aliases": [
+            "Temple of Artemis at Ephesus"
+          ]
+        },
+        {
+          "answer": "Hanging Gardens of Babylon",
+          "aliases": [
+            "Hanging Gardens"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuny1jpxi4",
+      "accepted": [
+        {
+          "answer": "Muromachi",
+          "aliases": [
+            "Ashikaga shogunate"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuovawn9nz",
+      "accepted": [
+        {
+          "answer": "Ragnar Lothbrok",
+          "aliases": [
+            "Ragnar Lodbrok"
+          ]
+        },
+        {
+          "answer": "Harald Hardrada",
+          "aliases": [
+            "Harald III of Norway"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuom0o2re3",
+      "accepted": [
+        {
+          "answer": "Tang",
+          "aliases": [
+            "Tang Dynasty"
+          ]
+        },
+        {
+          "answer": "Han",
+          "aliases": [
+            "Han Dynasty"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuofbz30h1",
+      "accepted": [
+        {
+          "answer": "Germany",
+          "aliases": [
+            "German Empire"
+          ]
+        },
+        {
+          "answer": "Portugal",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vureuu338y",
+      "accepted": [
+        {
+          "answer": "Huldrych Zwingli",
+          "aliases": [
+            "Ulrich Zwingli"
+          ]
+        },
+        {
+          "answer": "Henry VIII",
+          "aliases": [
+            "King Henry VIII"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vurv94o4tr",
+      "accepted": [
+        {
+          "answer": "Pearl Harbor",
+          "aliases": [
+            "Attack on Pearl Harbor"
+          ]
+        },
+        {
+          "answer": "Coral Sea",
+          "aliases": [
+            "Battle of the Coral Sea"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vusz4mes9x",
+      "accepted": [
+        {
+          "answer": "Netherlands",
+          "aliases": [
+            "The Netherlands",
+            "Holland"
+          ]
+        },
+        {
+          "answer": "Luxembourg",
+          "aliases": [
+            "Grand Duchy of Luxembourg"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuslvhruwk",
+      "accepted": [
+        {
+          "answer": "Thessaloniki",
+          "aliases": [
+            "Soluň",
+            "Salonika"
+          ]
+        },
+        {
+          "answer": "Trebizond",
+          "aliases": [
+            "Trabzon"
+          ]
+        },
+        {
+          "answer": "Nicaea",
+          "aliases": [
+            "Iznik"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuss8ciufm",
+      "accepted": [
+        {
+          "answer": "Treaty of Trianon",
+          "aliases": [
+            "Trianon"
+          ]
+        },
+        {
+          "answer": "Treaty of Neuilly",
+          "aliases": [
+            "Neuilly-sur-Seine",
+            "Treaty of Neuilly-sur-Seine"
+          ]
+        },
+        {
+          "answer": "Treaty of Sèvres",
+          "aliases": [
+            "Sevres"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vutghzk16r",
+      "accepted": [
+        {
+          "answer": "Montesquieu",
+          "aliases": [
+            "Baron de Montesquieu",
+            "Charles-Louis de Secondat"
+          ]
+        },
+        {
+          "answer": "Immanuel Kant",
+          "aliases": [
+            "Kant"
+          ]
+        },
+        {
+          "answer": "David Hume",
+          "aliases": [
+            "Hume"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vutigi7vor",
+      "accepted": [
+        {
+          "answer": "Battle of Trafalgar",
+          "aliases": [
+            "Trafalgar"
+          ]
+        },
+        {
+          "answer": "Battle of Borodino",
+          "aliases": [
+            "Borodino"
+          ]
+        },
+        {
+          "answer": "Battle of Leipzig",
+          "aliases": [
+            "Leipzig",
+            "Battle of the Nations"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vutz33e1rx",
+      "accepted": [
+        {
+          "answer": "Joseph Stalin",
+          "aliases": [
+            "Stalin"
+          ]
+        },
+        {
+          "answer": "Alexander Kerensky",
+          "aliases": [
+            "Kerensky"
+          ]
+        },
+        {
+          "answer": "Vladimir Lenin",
+          "aliases": [
+            "Lenin"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuuo4y4opf",
+      "accepted": [
+        {
+          "answer": "Inca",
+          "aliases": [
+            "Inca Empire",
+            "Incan"
+          ]
+        },
+        {
+          "answer": "Zapotec",
+          "aliases": [
+            "Zapotec civilization"
+          ]
+        },
+        {
+          "answer": "Toltec",
+          "aliases": [
+            "Toltec civilization"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuuf973wx5",
+      "accepted": [
+        {
+          "answer": "Vasco da Gama",
+          "aliases": [
+            "Da Gama"
+          ]
+        },
+        {
+          "answer": "Hernán Cortés",
+          "aliases": [
+            "Cortes",
+            "Hernan Cortes"
+          ]
+        },
+        {
+          "answer": "Francisco Pizarro",
+          "aliases": [
+            "Pizarro"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuv5c1b8zh",
+      "accepted": [
+        {
+          "answer": "Czechoslovakia",
+          "aliases": [
+            "Czechoslovak Socialist Republic"
+          ]
+        },
+        {
+          "answer": "East Germany",
+          "aliases": [
+            "German Democratic Republic",
+            "GDR"
+          ]
+        },
+        {
+          "answer": "Soviet Union",
+          "aliases": [
+            "USSR",
+            "Union of Soviet Socialist Republics"
+          ]
+        },
+        {
+          "answer": "Albania",
+          "aliases": [
+            "People's Republic of Albania"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuvsfiefza",
+      "accepted": [
+        {
+          "answer": "Kalibangan",
+          "aliases": []
+        },
+        {
+          "answer": "Dholavira",
+          "aliases": []
+        },
+        {
+          "answer": "Chanhudaro",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuwd3iuu2c",
+      "accepted": [
+        {
+          "answer": "Copernicus",
+          "aliases": [
+            "Nicolaus Copernicus"
+          ]
+        },
+        {
+          "answer": "Descartes",
+          "aliases": [
+            "Rene Descartes"
+          ]
+        },
+        {
+          "answer": "Bacon",
+          "aliases": [
+            "Francis Bacon"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuwtpp4c25",
+      "accepted": [
+        {
+          "answer": "White Mountain",
+          "aliases": [
+            "Battle of White Mountain"
+          ]
+        },
+        {
+          "answer": "Prague",
+          "aliases": [
+            "Battle of Prague"
+          ]
+        },
+        {
+          "answer": "Nerdlingen",
+          "aliases": [
+            "Battle of Nerdlingen"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuwap0df8r",
+      "accepted": [
+        {
+          "answer": "Jerusalem",
+          "aliases": [
+            "Al-Quds"
+          ]
+        },
+        {
+          "answer": "Basra",
+          "aliases": []
+        },
+        {
+          "answer": "Kufa",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuwl25857b",
+      "accepted": [
+        {
+          "answer": "Poitiers",
+          "aliases": [
+            "Battle of Poitiers"
+          ]
+        },
+        {
+          "answer": "Orleans",
+          "aliases": [
+            "Siege of Orleans",
+            "Battle of Orleans"
+          ]
+        },
+        {
+          "answer": "Formigny",
+          "aliases": [
+            "Battle of Formigny"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuxgzze9dk",
+      "accepted": [
+        {
+          "answer": "Donatello",
+          "aliases": []
+        },
+        {
+          "answer": "Botticelli",
+          "aliases": [
+            "Sandro Botticelli"
+          ]
+        },
+        {
+          "answer": "Machiavelli",
+          "aliases": [
+            "Niccolò Machiavelli"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vux1uat6s9",
+      "accepted": [
+        {
+          "answer": "Quebec",
+          "aliases": [
+            "Battle of Quebec",
+            "Plains of Abraham"
+          ]
+        },
+        {
+          "answer": "Torgau",
+          "aliases": [
+            "Battle of Torgau"
+          ]
+        },
+        {
+          "answer": "Minden",
+          "aliases": [
+            "Battle of Minden"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8vuxo1c7yqn",
+      "accepted": [
+        {
+          "answer": "Kido Takayoshi",
+          "aliases": [
+            "Kido Koin"
+          ]
+        },
+        {
+          "answer": "Emperor Meiji",
+          "aliases": [
+            "Mutsuhito"
+          ]
+        },
+        {
+          "answer": "Ito Hirobumi",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z198vodm6f",
+      "accepted": []
+    },
+    {
+      "questionId": "mxbi8z1a708psje",
+      "accepted": [
+        {
+          "answer": "New York",
+          "aliases": [
+            "Province of New York"
+          ]
+        },
+        {
+          "answer": "Pennsylvania",
+          "aliases": [
+            "Province of Pennsylvania"
+          ]
+        },
+        {
+          "answer": "New Jersey",
+          "aliases": [
+            "Province of New Jersey"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1a4eioszt",
+      "accepted": [
+        {
+          "answer": "Indus Valley",
+          "aliases": [
+            "Indus Valley Civilization",
+            "Harappan civilization"
+          ]
+        },
+        {
+          "answer": "China",
+          "aliases": [
+            "Ancient China",
+            "Shang dynasty"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1brgk77xv",
+      "accepted": [
+        {
+          "answer": "Hungary",
+          "aliases": [
+            "Kingdom of Hungary"
+          ]
+        },
+        {
+          "answer": "Romania",
+          "aliases": [
+            "Kingdom of Romania"
+          ]
+        },
+        {
+          "answer": "Bulgaria",
+          "aliases": [
+            "Kingdom of Bulgaria"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1b3rprbuf",
+      "accepted": [
+        {
+          "answer": "Bull Run",
+          "aliases": [
+            "First Battle of Bull Run",
+            "First Manassas"
+          ]
+        },
+        {
+          "answer": "Chancellorsville",
+          "aliases": [
+            "Battle of Chancellorsville"
+          ]
+        },
+        {
+          "answer": "Shiloh",
+          "aliases": [
+            "Battle of Shiloh"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1ba3ivor4",
+      "accepted": [
+        {
+          "answer": "Hatshepsut",
+          "aliases": [
+            "Maatkare Hatshepsut"
+          ]
+        },
+        {
+          "answer": "Akhenaten",
+          "aliases": [
+            "Amenhotep IV"
+          ]
+        },
+        {
+          "answer": "Khufu",
+          "aliases": [
+            "Cheops"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1bxadq3y2",
+      "accepted": [
+        {
+          "answer": "Hernán Cortés",
+          "aliases": [
+            "Cortes",
+            "Hernan Cortes"
+          ]
+        },
+        {
+          "answer": "Francisco Pizarro",
+          "aliases": [
+            "Pizarro"
+          ]
+        },
+        {
+          "answer": "Juan Sebastián Elcano",
+          "aliases": [
+            "Elcano"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1ccpw118m",
+      "accepted": [
+        {
+          "answer": "Louis XVI",
+          "aliases": [
+            "King Louis XVI"
+          ]
+        },
+        {
+          "answer": "Marie Antoinette",
+          "aliases": [
+            "Queen Marie Antoinette"
+          ]
+        },
+        {
+          "answer": "Marquis de Lafayette",
+          "aliases": [
+            "Lafayette"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1cgy99hlj",
+      "accepted": [
+        {
+          "answer": "Assyrian",
+          "aliases": [
+            "Assyrian Empire"
+          ]
+        },
+        {
+          "answer": "Babylonian",
+          "aliases": [
+            "Babylonia",
+            "Babylonian Empire"
+          ]
+        },
+        {
+          "answer": "Persian",
+          "aliases": [
+            "Achaemenid Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1cr6w2rty",
+      "accepted": [
+        {
+          "answer": "Jainism",
+          "aliases": [
+            "Jain faith"
+          ]
+        },
+        {
+          "answer": "Sikhism",
+          "aliases": [
+            "Sikh religion"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1dzxs7p7n",
+      "accepted": [
+        {
+          "answer": "United Kingdom",
+          "aliases": [
+            "UK",
+            "Britain",
+            "Great Britain"
+          ]
+        },
+        {
+          "answer": "China",
+          "aliases": [
+            "People's Republic of China",
+            "PRC"
+          ]
+        },
+        {
+          "answer": "Cuba",
+          "aliases": [
+            "Republic of Cuba"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1dqtyrqjs",
+      "accepted": [
+        {
+          "answer": "Joseph Stalin",
+          "aliases": [
+            "Stalin"
+          ]
+        },
+        {
+          "answer": "Charles de Gaulle",
+          "aliases": [
+            "De Gaulle"
+          ]
+        },
+        {
+          "answer": "Chiang Kai-shek",
+          "aliases": [
+            "Jiang Jieshi"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1d2m8dblu",
+      "accepted": [
+        {
+          "answer": "Power loom",
+          "aliases": [
+            "Power-loom"
+          ]
+        },
+        {
+          "answer": "Cotton gin",
+          "aliases": [
+            "Eli Whitney's cotton gin"
+          ]
+        },
+        {
+          "answer": "Locomotive",
+          "aliases": [
+            "Steam locomotive",
+            "Railway engine"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1e6g03ptk",
+      "accepted": [
+        {
+          "answer": "Corinth",
+          "aliases": [
+            "Ancient Corinth"
+          ]
+        },
+        {
+          "answer": "Thebes",
+          "aliases": [
+            "Ancient Thebes"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1fw0smgua",
+      "accepted": [
+        {
+          "answer": "Minamoto",
+          "aliases": [
+            "Minamoto shogunate"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1fqzspjag",
+      "accepted": [
+        {
+          "answer": "Texcoco",
+          "aliases": [
+            "City of Texcoco"
+          ]
+        },
+        {
+          "answer": "Tlacopan",
+          "aliases": [
+            "Tacuba"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1gvz5q1sy",
+      "accepted": [
+        {
+          "answer": "Murmillo",
+          "aliases": [
+            "Myrmillo"
+          ]
+        },
+        {
+          "answer": "Dimachaerus",
+          "aliases": [
+            "Dimachaeri"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1h67d5bv4",
+      "accepted": [
+        {
+          "answer": "Portugal",
+          "aliases": [
+            "Portuguese Empire"
+          ]
+        },
+        {
+          "answer": "Belgium",
+          "aliases": [
+            "Belgian Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1ifx5g39p",
+      "accepted": [
+        {
+          "answer": "Trafalgar",
+          "aliases": [
+            "Battle of Trafalgar"
+          ]
+        },
+        {
+          "answer": "Borodino",
+          "aliases": [
+            "Battle of Borodino"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1jzf2b3de",
+      "accepted": [
+        {
+          "answer": "Qin",
+          "aliases": [
+            "Qin dynasty"
+          ]
+        },
+        {
+          "answer": "Ming",
+          "aliases": [
+            "Ming dynasty"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1j1mjfz8m",
+      "accepted": [
+        {
+          "answer": "Great Britain",
+          "aliases": [
+            "UK",
+            "United Kingdom",
+            "Britain"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1kob3gvsj",
+      "accepted": [
+        {
+          "answer": "Ollantaytambo",
+          "aliases": [
+            "Ollantaytambo ruins"
+          ]
+        },
+        {
+          "answer": "Vilcabamba",
+          "aliases": [
+            "City of Vilcabamba"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxbi8z1lo3lcipo",
+      "accepted": [
+        {
+          "answer": "Constantine I",
+          "aliases": [
+            "Constantine the Great"
+          ]
+        },
+        {
+          "answer": "Alexios I Komnenos",
+          "aliases": [
+            "Alexius I Comnenus"
+          ]
+        }
+      ]
+    }
+  ]
 }
