@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager",
   "version": 1,
-  "publishedAt": "2026-12-06T08:36:19.924Z",
+  "publishedAt": "2026-12-08T04:39:02.797Z",
   "subjects": [
     {
       "id": "mxajgqwrt2p7kk7",
@@ -74671,6 +74671,3091 @@
       "difficulty": "Normal",
       "answers": [
         "An orange"
+      ]
+    },
+    {
+      "id": "mxe62cy3sjpphqd",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Every complete sentence requires at least one verb and one adverb.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cy5g19cghd",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An adjective modifies or describes a noun or pronoun.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cy8we0sgu5",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'quickly' in 'she ran quickly' functions as an adjective.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cyavph4w11",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A pronoun replaces a noun in a sentence.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cybfln5swq",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Prepositions show spatial, temporal, or logical relationships.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyddjqn4w4",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An intransitive verb requires a direct object to complete its meaning.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cye9xgvft6",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The past participle of 'write' is 'written'.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyexbvkfzz",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Conjunctions are words that connect clauses, phrases, or words.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyg935k2fi",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An interjection expresses strong emotion and is grammatically vital.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cyj2isyhu2",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The subject of a sentence tells who or what is performing the action.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyje5xnues",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A compound sentence consists of two or more independent clauses.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cykpzi2chi",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Dependent clauses can stand alone as complete grammatical sentences.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cyljcw7g6t",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An infinitive phrase begins with the word 'to' followed by a noun.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cylbzvf348",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Syntax refers to the arrangement of words to form well-structured sentences.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cymvmck3gy",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Semantics is the study of meaning in language.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cymig0t0x4",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Morphology is the study of the internal structure of words.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cymc0s34xq",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Phonetics deals exclusively with the historical evolution of written scripts.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cynqei75tf",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A homophone is a word that sounds the same as another but differs in meaning.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyn6l0rjx7",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Homographs share the same spelling but may differ in sound and meaning.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyoloecc9y",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An acronym is always pronounced letter by letter rather than as a word.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cyows6qwhg",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Alliteration is the repetition of initial consonant sounds in nearby words.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyqdzwkpqs",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Onomatopoeia refers to words that imitate the sounds associated with objects.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyqi3g40ba",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A metaphor compares two things directly by using the words 'like' or 'as'.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cyre675i7k",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Similes explicitly compare two different things using 'like' or 'as'.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyr8m86iy4",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Personification attributes human traits to non-human things or abstract ideas.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cysnhqcf9t",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Hyperbole is an intentional understatement used for comedic effect.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cytty5otgt",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An oxymoron combines contradictory terms for rhetorical effect.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyt5jrnfvb",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Idioms have literal meanings that can be easily deduced from their words.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cyuo09wsju",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The passive voice places the receiver of the action as the sentence subject.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyvt8wp59p",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Active voice means the subject performs the action of the verb.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyw8en0l86",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A dangling modifier is correctly attached to the noun it describes.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cywk2k9bpr",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Parallel structure requires similar grammatical forms in a series.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyxe0gitgq",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A colon is used to introduce a list, quotation, or explanatory statement.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyyvqba0ls",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Semicolons are primarily used to separate items in a basic grocery list.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cyy2bv3el8",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An apostrophe is used to indicate possession and missing letters in contractions.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cyzlyk58h2",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'its' with an apostrophe is the standard possessive form.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cyzo1m6l0f",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The subjunctive mood expresses wishes, hypotheticals, or commands.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cz0cp7meie",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Indicative mood is used to express doubts, impossibilities, and wishes.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cz04r6jxfn",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An absolute phrase modifies an entire clause rather than just one word.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cz1d038zbu",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A clipping word is a shortened form of a longer word like 'phone' for telephone.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cz2yu0ydw9",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Portmanteau words combine the sounds and meanings of two distinct words.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cz2fafxetl",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Etymology is the study of the origin and historical development of words.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cz3a4qrjd8",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Lexicography is the professional practice of compiling and editing dictionaries.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cz4cgxb1yc",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Pragmatics studies how context influences the interpretation of meaning.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cz40tyq3fr",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A compound-complex sentence contains two dependent clauses and no independent ones.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cz5f8jimle",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A declarative sentence makes a statement and ends with a period.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62cz54zyusdu",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An interrogative sentence issues a direct command to the listener.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62cz6pl97uab",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An exclamatory sentence conveys strong emotion and ends with an exclamation mark.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpb6qpuqq9",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An adjective describes or modifies a noun.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpfnekimxs",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'quickly' is an adverb.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpivlhcr2g",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The English alphabet has 27 letters.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lpkk44hlfe",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Punctuation marks like periods are used to end sentences.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpm8kzo9kw",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'and' is a coordinating conjunction.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpokawtapy",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A question mark is placed at the end of an exclamatory sentence.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lpqcleqm83",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Synonyms are words that have nearly the same meaning.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lps8kgo691",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Antonyms are words that have opposite meanings.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpt3mgrc8v",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'elephant' begins with a vowel sound.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpu948nhlt",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A compound sentence contains two dependent clauses.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lpvzgbq87g",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Prepositions often show location, direction, or time.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpwb2m7xl3",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'their' indicates possession.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpxs7gpdjp",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An autobiography is written by someone about another person's life.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lpynxy1xjv",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Alliteration is the repetition of initial consonant sounds.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lpzh4hv8ur",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An imperative sentence makes a statement rather than a command.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lq0teiy1xs",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The subject of a sentence tells who or what is doing the action.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lq3uqo6wrn",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'whom' is traditionally used as the subject of a verb.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lq3xl47dxt",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An oxymoron is a figure of speech containing seemingly contradictory terms.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lq4sofnqm4",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A transitive verb requires a direct object to complete its meaning.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lq5gjvp9mo",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Passive voice always places the actor at the beginning of the sentence.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lq6qs7cb7g",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A subjunctive mood is used to express wishes or hypothetical situations.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lq6j0bv5gx",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Homophones are words that are spelled the same but sound different.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lq76fg242c",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An epic poem is a long, narrative poem detailing heroic deeds.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lq8x508buc",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'affect' is primarily used as a noun in standard grammar.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lq9qenprwe",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A portmanteau is a word blending the sounds and meanings of two others.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqbe77mbwp",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A spondee is a metrical foot consisting of two unstressed syllables.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lqcj1w6vab",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Litotes is a figure of speech featuring understatement by using double negatives.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqdrwm0xe9",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Zeugma is a figure of speech where one word modifies two distinct words.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqevxs2jgr",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Metonymy replaces the name of a thing with an attribute of it.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqfeyiiv30",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A trochee is a metrical foot consisting of an unstressed followed by a stressed syllable.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lqgwigu1p0",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Polyptoton is the stylistic repetition of words derived from the same root.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqhz8vv2cb",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A chiasmus is a rhetorical device where concepts are repeated in identical order.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lqij628kwb",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Aposiopesis is the deliberate stopping of a sentence to leave something implied.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqj1tyftmq",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Antimeria is the usage of a word in a new grammatical part of speech, such as a noun as a verb.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqk2caq2ou",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Paralipsis is a rhetorical device emphasizing a point by explicitly refusing to talk about it.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqk2qipo8n",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Meiosis is a rhetorical understatement that inflates the importance of a trivial subject.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lqlqimwyyo",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Epistrophe involves the repetition of a word at the beginning of successive clauses.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lqmddo9w34",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Hypotaxis is the subordination of clauses to one another, typical of complex sentence structures.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqne4i9zuj",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A pyrrhic foot in English accentual-syllabic verse consists of two stressed syllables.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lqozdthl1a",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Tmesis is the insertion of a word or phrase into the middle of a compound word or idiom.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqp2yhrpq9",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Catachresis is the intentional misuse of a word, often creating a mixed or strained metaphor.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe62lqq76c91t5",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An amphibrach is a metrical foot composed of a stressed syllable followed by two unstressed ones.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe62lqrd7p0ljr",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Asyndeton is the omission of conjunctions between coordinate phrases, clauses, or words.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631bharacwcv",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'quickly' functions as an adverb in standard English.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631bnhrutjug",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An adjective modifies a verb, an adjective, or another adverb.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631bp77fevkg",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Pronouns are words used in place of nouns.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631bszzotvvp",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Conjunctions are used to express sudden or strong emotion.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631bxhe1w2j6",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Punctuation marks like periods are always placed inside quotation marks.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631bzwap091w",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A simple sentence contains one independent clause and no dependent clauses.",
+      "type": "tf",
+      "difficulty": "Easy",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631c1oqp8ze2",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An indirect object receives the direct action of the verb directly.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631c4dk5rgie",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Gerunds are verb forms ending in -ing that function as nouns.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631c6ck5g9uu",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A compound sentence consists of two or more dependent clauses.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631cbh7cw7os",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Interjections are grammatically connected to the main clause of a sentence.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631cdduxn2ub",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Linking verbs connect the subject to a subject complement.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631ce9x5d7pf",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An active voice sentence has the subject receiving the action.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631cg02e9i1o",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Coordinating conjunctions can be remembered using the acronym FANBOYS.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631chxdguyjq",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A restrictive clause is typically set off by commas in a sentence.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631cjy4ey095",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The past participle of the verb 'run' is 'ran'.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631ckp97xkir",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Homophones are words that sound the same but have different meanings.",
+      "type": "tf",
+      "difficulty": "Normal",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631cmscojo0b",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A dangling modifier is attached to a word it does not logically modify.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631cow6ktvn9",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A transitive verb always requires a direct object to complete its meaning.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631crss73mno",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An appositive phrase renames or explains another noun beside it.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631csi86df7w",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Correlative conjunctions always appear as single standalone words.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631ctpxjp02h",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An infinitive phrase consists of the word 'to' plus a noun.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631cxsrxkmra",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Collective nouns always take plural verb forms in American English.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631d06rgrvqb",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A compound-complex sentence contains two or more independent clauses.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631d2d2uxlto",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "The word 'whom' functions strictly as a subjective pronoun.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631d4699acsj",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An absolute phrase modifies an independent clause as a single unit.",
+      "type": "tf",
+      "difficulty": "Medium",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631d8dhx5ux3",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Litotes is an understatement expressed by the negation of its contrary.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631dar5uxvy2",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Metonymy replaces the name of a thing with an attribute of something else.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631db00knc8y",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An anacoluthon is a sentence structure that changes mid-stream.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631ddmsvjqmi",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Zeugma involves a word applying to two others in different senses.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631df4ziusg0",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A spondee consists of two unstressed syllables in poetic meter.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631dgpdl40jd",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Polysyndeton uses multiple conjunctions in rapid succession.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631diozk9fli",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Chiasmus is a rhetorical device featuring inverted parallel structure.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631dkzkmbpqy",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A trochee is a metrical foot consisting of an unstressed then stressed syllable.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631dlw0vd3dm",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Parataxis involves subordinating clauses rather than placing them equally.",
+      "type": "tf",
+      "difficulty": "Hard",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631doyatpjuq",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Antimeria is the functional shift of one part of speech to another.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631dpo8syl83",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Tmesis involves inserting a word inside another compound word.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631dqko24r9e",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Catachresis is the intentional misuse of words for rhetorical effect.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631dsvraogc8",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A hendiadys expresses a single idea through two coordinating nouns.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631du348fed3",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Metalepsis is a figure of speech where one figurative sense is based on another.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631dv1w31b5y",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "An apodosis is the dependent clause of a conditional sentence.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631dx8u691hv",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Hypallage is a transferred epithet modifying an unexpected noun.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631dy8jk17od",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Epizeuxis is the repetition of a word with several words intervening.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "FALSE"
+    },
+    {
+      "id": "mxe631e1q35r8tw",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "Paralipsis is stating something by pretending to pass over it.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe631e3qeqahsl",
+      "folderId": "mxbar2jgbvxn2cb",
+      "question": "A pleonasm is the use of more words than necessary for clarity.",
+      "type": "tf",
+      "difficulty": "Insane",
+      "correct": "TRUE"
+    },
+    {
+      "id": "mxe64bab9nblw1j",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the past tense of run?",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "ran"
+      ]
+    },
+    {
+      "id": "mxe64bad52w24y7",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Which article is used before vowel sounds?",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "an"
+      ]
+    },
+    {
+      "id": "mxe64bagnqjavc4",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What punctuation ends a question?",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "question mark",
+        "?"
+      ]
+    },
+    {
+      "id": "mxe64baiivlbc56",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a primary color of paint.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "red",
+        "blue",
+        "yellow"
+      ]
+    },
+    {
+      "id": "mxe64bakquiolcs",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the plural of child?",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "children"
+      ]
+    },
+    {
+      "id": "mxe64bamwy6meva",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What part of speech is quickly?",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "adverb"
+      ]
+    },
+    {
+      "id": "mxe64ban2gnpazt",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Opposite of hot?",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "cold"
+      ]
+    },
+    {
+      "id": "mxe64baovtn8id3",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Synonym for big?",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "large",
+        "huge",
+        "giant",
+        "immense"
+      ]
+    },
+    {
+      "id": "mxe64baqaioydck",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the past tense of eat?",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "ate"
+      ]
+    },
+    {
+      "id": "mxe64bargwkl6bz",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the first letter of the English alphabet.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "a",
+        "A"
+      ]
+    },
+    {
+      "id": "mxe64bas20wl3bd",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What type of word describes a noun?",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "adjective"
+      ]
+    },
+    {
+      "id": "mxe64basp55l129",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a coordinating conjunction in FANBOYS.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "for",
+        "and",
+        "nor",
+        "but",
+        "or",
+        "yet",
+        "so"
+      ]
+    },
+    {
+      "id": "mxe64bat0jc28mg",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the plural of mouse?",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "mice"
+      ]
+    },
+    {
+      "id": "mxe64batld41lul",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Give a synonym for happy.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "joyful",
+        "glad",
+        "cheerful",
+        "content"
+      ]
+    },
+    {
+      "id": "mxe64baui826fo8",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What do you call a word with the opposite meaning?",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "antonym"
+      ]
+    },
+    {
+      "id": "mxe64bav1lh9com",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a punctuation mark used to show possession.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "apostrophe"
+      ]
+    },
+    {
+      "id": "mxe64bav6ff82u2",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What tense is used for actions happening now?",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "present"
+      ]
+    },
+    {
+      "id": "mxe64baw3bkvu7h",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the past participle of go?",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "gone"
+      ]
+    },
+    {
+      "id": "mxe64bawwp0g80x",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a common pronoun.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "he",
+        "she",
+        "it",
+        "they",
+        "we",
+        "you",
+        "I"
+      ]
+    },
+    {
+      "id": "mxe64bax0xqvzso",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What punctuation mark separates items in a list?",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "comma"
+      ]
+    },
+    {
+      "id": "mxe64baxd9j68w4",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a modal auxiliary verb.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "can",
+        "could",
+        "may",
+        "might",
+        "must",
+        "shall",
+        "should",
+        "will",
+        "would"
+      ]
+    },
+    {
+      "id": "mxe64bay9jzwavv",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is a word that sounds like another but differs in meaning?",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "homophone"
+      ]
+    },
+    {
+      "id": "mxe64bayrychxoa",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a type of poetic meter with ten syllables per line.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "iambic pentameter"
+      ]
+    },
+    {
+      "id": "mxe64bazmcqhedf",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What figure of speech gives human traits to non-human things?",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "personification"
+      ]
+    },
+    {
+      "id": "mxe64bazoac4z21",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a demonstrative pronoun.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "this",
+        "that",
+        "these",
+        "those"
+      ]
+    },
+    {
+      "id": "mxe64bb0l0dehfe",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the term for a word formed from the first letters of others?",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "acronym"
+      ]
+    },
+    {
+      "id": "mxe64bb09yh4sur",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name an indefinite pronoun.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "anyone",
+        "everyone",
+        "someone",
+        "nobody",
+        "anything",
+        "everything"
+      ]
+    },
+    {
+      "id": "mxe64bb1wafxvqg",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What literary device compares two things using like or as?",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "simile"
+      ]
+    },
+    {
+      "id": "mxe64bb1nb6bdgf",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the term for a verb acting as a noun ending in -ing?",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "gerund"
+      ]
+    },
+    {
+      "id": "mxe64bb2a7q2237",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a type of sentence that makes a statement.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "declarative"
+      ]
+    },
+    {
+      "id": "mxe64bb3zyjocg0",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a Shakespearean tragedy.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Hamlet",
+        "Macbeth",
+        "Othello",
+        "King Lear",
+        "Romeo and Juliet",
+        "Julius Caesar"
+      ]
+    },
+    {
+      "id": "mxe64bb3080zv4e",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the technical term for word-initial consonant sound repetition?",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "alliteration"
+      ]
+    },
+    {
+      "id": "mxe64bb4o57p02j",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a type of foot in poetry consisting of an unstressed then stressed syllable.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "iamb",
+        "iambic"
+      ]
+    },
+    {
+      "id": "mxe64bb5ov0rx00",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What do you call an exaggerated statement not meant to be taken literally?",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "hyperbole"
+      ]
+    },
+    {
+      "id": "mxe64bb5a4d5gy9",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the historical English language period before Middle English.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Old English",
+        "Anglo-Saxon"
+      ]
+    },
+    {
+      "id": "mxe64bb69v8arub",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is a word read the same forwards and backwards called?",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "palindrome"
+      ]
+    },
+    {
+      "id": "mxe64bb6by3it2w",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a reflexive pronoun.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "myself",
+        "yourself",
+        "himself",
+        "herself",
+        "itself",
+        "ourselves",
+        "themselves"
+      ]
+    },
+    {
+      "id": "mxe64bb764acrfy",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What rhetorical device repeats initial conjunctions in close succession?",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "polysyndeton"
+      ]
+    },
+    {
+      "id": "mxe64bb8g0q6nrh",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a common type of subclause introduced by words like because or although.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "subordinate clause",
+        "dependent clause"
+      ]
+    },
+    {
+      "id": "mxe64bb8lbi9o09",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What linguistic term refers to the smallest unit of meaning?",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "morpheme"
+      ]
+    },
+    {
+      "id": "mxe64bb92bg7fjm",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a Greek root meaning write.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "graph",
+        "gram"
+      ]
+    },
+    {
+      "id": "mxe64bbakk9w7jq",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the technical term for the omission of conjunctions between clauses?",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "asyndeton"
+      ]
+    },
+    {
+      "id": "mxe64bbbr9i4d1o",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a Latin root meaning to throw.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "ject"
+      ]
+    },
+    {
+      "id": "mxe64bbbbnrwt5g",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What figure of speech uses a part to represent the whole?",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "synecdoche"
+      ]
+    },
+    {
+      "id": "mxe64bbcwdf30oo",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the term for a narrative poem set to music?",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "ballad"
+      ]
+    },
+    {
+      "id": "mxe64bbd4v7pe35",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the author of the Middle English poem 'The Canterbury Tales'.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Geoffrey Chaucer",
+        "Chaucer"
+      ]
+    },
+    {
+      "id": "mxe64bbdrh1eth8",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What linguistic term describes words that imitate sounds?",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "onomatopoeia"
+      ]
+    },
+    {
+      "id": "mxe64bbeqnahoc5",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What rhetorical trope substitutes an attribute for the thing meant?",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "metonymy"
+      ]
+    },
+    {
+      "id": "mxe64bbfeudxe07",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name a Greek root meaning life.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "bio"
+      ]
+    },
+    {
+      "id": "mxe64bbffq4cxsp",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "What is the poetic term for the turning point in a sonnet?",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "volta"
+      ]
+    },
+    {
+      "id": "mxe67dtalcj0v01",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three primary articles in the English language.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "a",
+        "an",
+        "the"
+      ]
+    },
+    {
+      "id": "mxe67dtc869q9db",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the five primary vowels used in English.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "a",
+        "e",
+        "i",
+        "o",
+        "u"
+      ]
+    },
+    {
+      "id": "mxe67dteq6yegin",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name four common parts of speech.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "noun",
+        "verb",
+        "adjective",
+        "adverb"
+      ]
+    },
+    {
+      "id": "mxe67dtfwdouup1",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the two main parts that make up a complete sentence.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "subject",
+        "predicate"
+      ]
+    },
+    {
+      "id": "mxe67dtju23fjzc",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the two types of number for English nouns.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "singular",
+        "plural"
+      ]
+    },
+    {
+      "id": "mxe67dtlc01xd8f",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the two main voices of a verb.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "active",
+        "passive"
+      ]
+    },
+    {
+      "id": "mxe67dtodh9idqv",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three degrees of comparison for adjectives.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "positive",
+        "comparative",
+        "superlative"
+      ]
+    },
+    {
+      "id": "mxe67dtq6e00jnh",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the two primary types of nouns based on naming.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "common",
+        "proper"
+      ]
+    },
+    {
+      "id": "mxe67dts58m77kv",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three coordinating conjunctions from the FANBOYS acronym.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "for",
+        "and",
+        "nor"
+      ]
+    },
+    {
+      "id": "mxe67dtu7etbtme",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the four types of sentences based on purpose.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "declarative",
+        "interrogative",
+        "imperative",
+        "exclamatory"
+      ]
+    },
+    {
+      "id": "mxe67dtvli2o6ig",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name four types of pronouns.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "personal",
+        "relative",
+        "demonstrative",
+        "indefinite"
+      ]
+    },
+    {
+      "id": "mxe67dtxgdxsrl2",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three main types of conjunctions.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "coordinating",
+        "subordinating",
+        "correlative"
+      ]
+    },
+    {
+      "id": "mxe67dtye50vv7v",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the four types of sentence structures.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "simple",
+        "compound",
+        "complex",
+        "compound-complex"
+      ]
+    },
+    {
+      "id": "mxe67dtzr5y02fa",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three punctuation marks used to end a sentence.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "period",
+        "question mark",
+        "exclamation point"
+      ]
+    },
+    {
+      "id": "mxe67du1aw3arn4",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three common prepositions of place.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "in",
+        "on",
+        "at"
+      ]
+    },
+    {
+      "id": "mxe67du26sfwvqa",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three demonstrative pronouns.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "this",
+        "that",
+        "these"
+      ]
+    },
+    {
+      "id": "mxe67du32vbgr09",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three common suffixes used to form nouns.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "tion",
+        "ness",
+        "ment"
+      ]
+    },
+    {
+      "id": "mxe67du40vot47z",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three common prefixes that mean 'not'.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "un",
+        "in",
+        "non"
+      ]
+    },
+    {
+      "id": "mxe67du5budkiop",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three primary types of verbs.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "action",
+        "linking",
+        "helping"
+      ]
+    },
+    {
+      "id": "mxe67du6cqeg0xo",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three interrogative pronouns.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "who",
+        "what",
+        "which"
+      ]
+    },
+    {
+      "id": "mxe67du8dtcdpbg",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name five common figures of speech.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "simile",
+        "metaphor",
+        "personification",
+        "hyperbole",
+        "irony"
+      ]
+    },
+    {
+      "id": "mxe67du9xl5k6md",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List five basic elements of a short story.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "setting",
+        "plot",
+        "character",
+        "conflict",
+        "theme"
+      ]
+    },
+    {
+      "id": "mxe67duaot6obp7",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three types of irony found in literature.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "verbal",
+        "situational",
+        "dramatic"
+      ]
+    },
+    {
+      "id": "mxe67duccy5l105",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the four main components of a plot diagram.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "exposition",
+        "rising action",
+        "climax",
+        "resolution"
+      ]
+    },
+    {
+      "id": "mxe67dudtxgsdcg",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three primary types of point of view.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "first person",
+        "second person",
+        "third person"
+      ]
+    },
+    {
+      "id": "mxe67due5z0kicc",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three types of grammatical phrases.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "noun phrase",
+        "verb phrase",
+        "prepositional phrase"
+      ]
+    },
+    {
+      "id": "mxe67dufa3sd167",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three properties of a verb.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "tense",
+        "voice",
+        "mood"
+      ]
+    },
+    {
+      "id": "mxe67dug3pxnro6",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three modes of persuasion according to Aristotle.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "ethos",
+        "pathos",
+        "logos"
+      ]
+    },
+    {
+      "id": "mxe67duh6ry9mbm",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three types of non-finite verbs.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "gerund",
+        "infinitive",
+        "participle"
+      ]
+    },
+    {
+      "id": "mxe67dui4pp03eq",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three common literary genres.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "fiction",
+        "non-fiction",
+        "poetry"
+      ]
+    },
+    {
+      "id": "mxe67duk1wsu6dr",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name four types of metric feet in poetry.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "iamb",
+        "trochee",
+        "anapest",
+        "dactyl"
+      ]
+    },
+    {
+      "id": "mxe67dulnofy5zh",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three most common types of sonnets.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Petrarchan",
+        "Shakespearean",
+        "Spenserian"
+      ]
+    },
+    {
+      "id": "mxe67dumb903abu",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name four archaic second-person pronouns.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "thou",
+        "thee",
+        "thy",
+        "thine"
+      ]
+    },
+    {
+      "id": "mxe67dunedglxbh",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three types of internal or external literary conflict.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "man vs man",
+        "man vs self",
+        "man vs nature"
+      ]
+    },
+    {
+      "id": "mxe67duon112rpk",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three types of dependent clauses.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "noun",
+        "adjective",
+        "adverbial"
+      ]
+    },
+    {
+      "id": "mxe67duq1w20q5m",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three major periods of English literature.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Old English",
+        "Middle English",
+        "Renaissance"
+      ]
+    },
+    {
+      "id": "mxe67durofk3j89",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three types of rhyme used in verse.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "perfect",
+        "slant",
+        "eye"
+      ]
+    },
+    {
+      "id": "mxe67dus9kv4kqi",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three distinct sounds used as onomatopoeia.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "buzz",
+        "hiss",
+        "splash"
+      ]
+    },
+    {
+      "id": "mxe67dutuldhuzf",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three categories of nouns based on countability.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "countable",
+        "uncountable",
+        "collective"
+      ]
+    },
+    {
+      "id": "mxe67duugk9rbbd",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three types of compound words.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "closed",
+        "open",
+        "hyphenated"
+      ]
+    },
+    {
+      "id": "mxe67duvug3vmru",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three common logical fallacies in writing.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "ad hominem",
+        "straw man",
+        "slippery slope"
+      ]
+    },
+    {
+      "id": "mxe67duw0u1b4nd",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three types of rhetorical schemes.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "anaphora",
+        "epistrophe",
+        "antithesis"
+      ]
+    },
+    {
+      "id": "mxe67duy232m2jt",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three specific poetry meters using the 'meter' suffix.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "trimeter",
+        "tetrameter",
+        "pentameter"
+      ]
+    },
+    {
+      "id": "mxe67duzwlkomcv",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three types of morphemes.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "free",
+        "bound",
+        "inflectional"
+      ]
+    },
+    {
+      "id": "mxe67dv0hfd74kj",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three grammatical cases in English.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "nominative",
+        "objective",
+        "possessive"
+      ]
+    },
+    {
+      "id": "mxe67dv1qnqtohu",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three primary moods of a verb.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "indicative",
+        "imperative",
+        "subjunctive"
+      ]
+    },
+    {
+      "id": "mxe67dv2tgb9fyu",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three sound devices used in poetry.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "alliteration",
+        "assonance",
+        "consonance"
+      ]
+    },
+    {
+      "id": "mxe67dv43x0ipnp",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three characteristics of a classical epic poem.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "heroic hero",
+        "vast setting",
+        "divine aid"
+      ]
+    },
+    {
+      "id": "mxe67dv5jsxxitv",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three specific sub-types of irony.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "cosmic",
+        "socratic",
+        "structural"
+      ]
+    },
+    {
+      "id": "mxe67dv6i92gfqa",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three common types of sentence errors.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "comma splice",
+        "run-on",
+        "fragment"
+      ]
+    },
+    {
+      "id": "mxe68ez8zwdbmew",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the 3 articles in the English language.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "A",
+        "An",
+        "The"
+      ]
+    },
+    {
+      "id": "mxe68ezcl3answ4",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 basic parts of speech.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "Noun",
+        "Verb",
+        "Adjective"
+      ]
+    },
+    {
+      "id": "mxe68ezg8qnu4lq",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 vowels in the English alphabet.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "A",
+        "E",
+        "I"
+      ]
+    },
+    {
+      "id": "mxe68ezj2dxyhoy",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 common singular personal pronouns.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "I",
+        "He",
+        "She"
+      ]
+    },
+    {
+      "id": "mxe68ezlxgc4sa1",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 basic punctuation marks used to end sentences.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "Period",
+        "Question mark",
+        "Exclamation point"
+      ]
+    },
+    {
+      "id": "mxe68ezsnrl4ia8",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 coordinating conjunctions from the acronym FANBOYS.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "For",
+        "And",
+        "Nor"
+      ]
+    },
+    {
+      "id": "mxe68eztnhs9oge",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 types of sentences according to purpose.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "Declarative",
+        "Imperative",
+        "Exclamatory"
+      ]
+    },
+    {
+      "id": "mxe68ezub6q6kg0",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 demonstrative pronouns.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "This",
+        "That",
+        "These"
+      ]
+    },
+    {
+      "id": "mxe68ezvjlajatk",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the 3 degrees of comparison for adjectives.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "Positive",
+        "Comparative",
+        "Superlative"
+      ]
+    },
+    {
+      "id": "mxe68ezwoo7cj6w",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 common relative pronouns.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "Who",
+        "Whom",
+        "Which"
+      ]
+    },
+    {
+      "id": "mxe68ezxv64ur3n",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the 3 types of verbals.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Gerund",
+        "Participle",
+        "Infinitive"
+      ]
+    },
+    {
+      "id": "mxe68ezzcc09hga",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 major types of irony found in literature.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Situational",
+        "Verbal",
+        "Dramatic"
+      ]
+    },
+    {
+      "id": "mxe68f00znf19pl",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 common figures of speech.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Simile",
+        "Metaphor",
+        "Hyperbole"
+      ]
+    },
+    {
+      "id": "mxe68f02hddlqcu",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 types of narrative point of view.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "First person",
+        "Second person",
+        "Third person"
+      ]
+    },
+    {
+      "id": "mxe68f04attjzpg",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 specific categories of nouns.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Proper",
+        "Common",
+        "Abstract"
+      ]
+    },
+    {
+      "id": "mxe68f05t9d5ss3",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 major types of sonnets.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Petrarchan",
+        "Shakespearean",
+        "Spenserian"
+      ]
+    },
+    {
+      "id": "mxe68f06er2a76v",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 archaic English second-person pronouns.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Thou",
+        "Thee",
+        "Thine"
+      ]
+    },
+    {
+      "id": "mxe68f08ct8vai0",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 primary elements of a plot diagram.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Exposition",
+        "Climax",
+        "Resolution"
+      ]
+    },
+    {
+      "id": "mxe68f09idhxuc5",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 standard types of literary conflict.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Man vs Self",
+        "Man vs Nature",
+        "Man vs Society"
+      ]
+    },
+    {
+      "id": "mxe68f0as0wgpew",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 modal verbs used to express possibility.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Might",
+        "Could",
+        "May"
+      ]
+    },
+    {
+      "id": "mxe68f0ctry7ntj",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 distinct dialects of Middle English.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Kentish",
+        "West Midland",
+        "Northern"
+      ]
+    },
+    {
+      "id": "mxe68f0etbo4cxs",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 morphological processes used in word formation.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Affixation",
+        "Compounding",
+        "Blending"
+      ]
+    },
+    {
+      "id": "mxe68f0fszrmwxj",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 poems written in Old English.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Beowulf",
+        "The Seafarer",
+        "The Wanderer"
+      ]
+    },
+    {
+      "id": "mxe68f0gbygj25x",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List 3 types of phonological processes in linguistics.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Assimilation",
+        "Elision",
+        "Epenthesis"
+      ]
+    },
+    {
+      "id": "mxe68f0hku4mhax",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name 3 specific types of morphemes.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Free",
+        "Bound",
+        "Derivational"
+      ]
+    },
+    {
+      "id": "mxe68rjnzfzz76i",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three primary parts of speech.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "Noun",
+        "Verb",
+        "Adjective"
+      ]
+    },
+    {
+      "id": "mxe68rjre28khin",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the two main parts of a sentence.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "Subject",
+        "Predicate"
+      ]
+    },
+    {
+      "id": "mxe68rjubpb4iu6",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three articles in the English language.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "A",
+        "An",
+        "The"
+      ]
+    },
+    {
+      "id": "mxe68rjxbvrsn38",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Give three examples of coordinating conjunctions (FANBOYS).",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "For",
+        "And",
+        "Nor"
+      ]
+    },
+    {
+      "id": "mxe68rk0ayccbfh",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name two types of nouns.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "Common",
+        "Proper"
+      ]
+    },
+    {
+      "id": "mxe68rk2ooenopt",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three types of pronouns.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "Personal",
+        "Relative",
+        "Reflexive"
+      ]
+    },
+    {
+      "id": "mxe68rk5s1upwoa",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three types of sentences based on purpose.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "Declarative",
+        "Imperative",
+        "Interrogative"
+      ]
+    },
+    {
+      "id": "mxe68rk7ykx10xb",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Give three examples of common prepositions.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "In",
+        "On",
+        "At"
+      ]
+    },
+    {
+      "id": "mxe68rk8bch0aza",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three punctuation marks used to end a sentence.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "Period",
+        "Question mark",
+        "Exclamation point"
+      ]
+    },
+    {
+      "id": "mxe68rk9r8i7fiq",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three perfect tenses in English.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Present perfect",
+        "Past perfect",
+        "Future perfect"
+      ]
+    },
+    {
+      "id": "mxe68rkbshorui9",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the four basic types of sentence structures.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Simple",
+        "Compound",
+        "Complex",
+        "Compound-complex"
+      ]
+    },
+    {
+      "id": "mxe68rkc16n80wp",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three common subordinating conjunctions.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Because",
+        "Although",
+        "Since"
+      ]
+    },
+    {
+      "id": "mxe68rkdkzpd7ba",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the two types of verbs based on whether they take an object.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Transitive",
+        "Intransitive"
+      ]
+    },
+    {
+      "id": "mxe68rkedgfslju",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Give three examples of modal verbs.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Can",
+        "Must",
+        "Should"
+      ]
+    },
+    {
+      "id": "mxe68rkfg4pg7up",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three components of the rhetorical triangle.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Ethos",
+        "Pathos",
+        "Logos"
+      ]
+    },
+    {
+      "id": "mxe68rkgo3izm2j",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three types of verbals.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Gerunds",
+        "Participles",
+        "Infinitives"
+      ]
+    },
+    {
+      "id": "mxe68rkhd8goxbq",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three common figures of speech.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Simile",
+        "Metaphor",
+        "Personification"
+      ]
+    },
+    {
+      "id": "mxe68rkiccrzevl",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three literary devices used specifically for sound.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Alliteration",
+        "Assonance",
+        "Consonance"
+      ]
+    },
+    {
+      "id": "mxe68rkjl4lzz74",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three main types of irony.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Verbal",
+        "Situational",
+        "Dramatic"
+      ]
+    },
+    {
+      "id": "mxe68rkkujwam9k",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name two major works written by Geoffrey Chaucer.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "The Canterbury Tales",
+        "Troilus and Criseyde"
+      ]
+    },
+    {
+      "id": "mxe68rkm5b95puc",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three Old English poems found in the Exeter Book.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "The Wanderer",
+        "The Seafarer",
+        "Widsith"
+      ]
+    },
+    {
+      "id": "mxe68rkow9echoj",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three major historical periods of the English language.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Old English",
+        "Middle English",
+        "Modern English"
+      ]
+    },
+    {
+      "id": "mxe68rkpsa6xmsi",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name two prominent American Transcendentalist authors.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Ralph Waldo Emerson",
+        "Henry David Thoreau"
+      ]
+    },
+    {
+      "id": "mxe691ks3xsul9d",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the 5 vowels in the English alphabet.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "A",
+        "E",
+        "I",
+        "O",
+        "U"
+      ]
+    },
+    {
+      "id": "mxe691kyrhfd1sb",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three common punctuation marks used at the end of sentences.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "Period",
+        "Question mark",
+        "Exclamation point"
+      ]
+    },
+    {
+      "id": "mxe691l23w188pw",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three personal pronouns.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "I",
+        "You",
+        "He",
+        "She",
+        "It",
+        "We",
+        "They"
+      ]
+    },
+    {
+      "id": "mxe691l67kjsp5w",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the two basic categories of nouns based on capitalization.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "Common",
+        "Proper"
+      ]
+    },
+    {
+      "id": "mxe691l9unl9epi",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the two numbers used to categorize nouns and pronouns.",
+      "type": "enum",
+      "difficulty": "Easy",
+      "answers": [
+        "Singular",
+        "Plural"
+      ]
+    },
+    {
+      "id": "mxe691le3m0sgly",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the two main components that form a complete sentence.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "Subject",
+        "Predicate"
+      ]
+    },
+    {
+      "id": "mxe691lmxatijs5",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three articles in the English language.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "A",
+        "An",
+        "The"
+      ]
+    },
+    {
+      "id": "mxe691lnrpu11kr",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three primary tenses of a verb.",
+      "type": "enum",
+      "difficulty": "Normal",
+      "answers": [
+        "Past",
+        "Present",
+        "Future"
+      ]
+    },
+    {
+      "id": "mxe691lpuhzrve6",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three types of verbals.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Gerunds",
+        "Participles",
+        "Infinitives"
+      ]
+    },
+    {
+      "id": "mxe691lqcwe76el",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the four types of sentences categorized by purpose.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Declarative",
+        "Imperative",
+        "Interrogative",
+        "Exclamatory"
+      ]
+    },
+    {
+      "id": "mxe691lrwhezjl4",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three cases of personal pronouns.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Nominative",
+        "Objective",
+        "Possessive"
+      ]
+    },
+    {
+      "id": "mxe691ltve34v5f",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the two voices of a verb.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Active",
+        "Passive"
+      ]
+    },
+    {
+      "id": "mxe691luuebp19r",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three types of pronouns other than personal pronouns.",
+      "type": "enum",
+      "difficulty": "Medium",
+      "answers": [
+        "Relative",
+        "Reflexive",
+        "Demonstrative",
+        "Indefinite"
+      ]
+    },
+    {
+      "id": "mxe691m2v4ow34t",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three archaic English pronouns found in early modern literature.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Thou",
+        "Thee",
+        "Thy",
+        "Thine"
+      ]
+    },
+    {
+      "id": "mxe691m35e7pse8",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the two types of morphemes in linguistics.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Free",
+        "Bound"
+      ]
+    },
+    {
+      "id": "mxe691m4pfc1pj9",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three figures of speech that involve comparison.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Simile",
+        "Metaphor",
+        "Personification",
+        "Analogy"
+      ]
+    },
+    {
+      "id": "mxe691m529obct3",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the two types of articles.",
+      "type": "enum",
+      "difficulty": "Hard",
+      "answers": [
+        "Definite",
+        "Indefinite"
+      ]
+    },
+    {
+      "id": "mxe691m6jdn90pt",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List the three principal parts of the verb 'to lie' meaning to recline.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Lie",
+        "Lay",
+        "Lain"
+      ]
+    },
+    {
+      "id": "mxe691m7kfulpb4",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name the three branches of phonetics.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Articulatory",
+        "Acoustic",
+        "Auditory"
+      ]
+    },
+    {
+      "id": "mxe691m8ecpd085",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three types of irony used in literature.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Verbal",
+        "Situational",
+        "Dramatic"
+      ]
+    },
+    {
+      "id": "mxe691m9ckqj164",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "Name three types of metrical feet in poetry.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Iamb",
+        "Trochee",
+        "Anapest",
+        "Dactyl"
+      ]
+    },
+    {
+      "id": "mxe691mabrg6bt2",
+      "folderId": "mxbar2jgj9612nd",
+      "question": "List three types of sound devices used in poetry.",
+      "type": "enum",
+      "difficulty": "Insane",
+      "answers": [
+        "Alliteration",
+        "Assonance",
+        "Consonance",
+        "Onomatopoeia"
       ]
     }
   ]
