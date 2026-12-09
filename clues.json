@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:27:14.676Z",
+  "publishedAt": "2026-12-09T05:27:23.893Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -10808,6 +10808,150 @@
       "implicit": "Think about the arithmetic progression of integers.",
       "explicit": "The formula for the sum of integers from one to n is n multiplied by n plus one, all divided by two.",
       "updatedAt": "2026-12-09T05:27:14.372Z"
+    },
+    "mxbimd5ffotcnsw": {
+      "vague": "Consider linear algebra basics.",
+      "implicit": "Think about the scaling factor of a unit matrix.",
+      "explicit": "The product of diagonal elements in this specific matrix is unity.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5gsj954g7": {
+      "vague": "Relates to complex analysis.",
+      "implicit": "Connects circular functions to powers of a base constant.",
+      "explicit": "Involves the imaginary unit and the base of natural logarithms.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5hhymrwod": {
+      "vague": "Relates to graph theory properties.",
+      "implicit": "Consider connectivity without closed loops.",
+      "explicit": "A connected structure lacking circuits is defined by this botanical term.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5hx6e2wr0": {
+      "vague": "Relates to calculus operations.",
+      "implicit": "Consider the antiderivative of a reciprocal function.",
+      "explicit": "The result involves the natural logarithm of the independent variable.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5i0kzgshl": {
+      "vague": "A famous open problem in number theory.",
+      "implicit": "Concerns the distribution of non-trivial zeros of a specific function.",
+      "explicit": "The Clay Mathematics Institute lists this as one of the Millennium Prize Problems.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5jw28j8w8": {
+      "vague": "Consider the definition of primality.",
+      "implicit": "Think about the smallest even integer.",
+      "explicit": "The number two is a member of the set of primes.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5kcpwgnqm": {
+      "vague": "Concerns set theory and cardinality.",
+      "implicit": "Compare the size of fractions to the size of real numbers.",
+      "explicit": "Cantor's diagonal argument shows this set is countable.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5kstqbsez": {
+      "vague": "Relates to topology.",
+      "implicit": "Consider the local properties of smooth shapes.",
+      "explicit": "Near any point, the space resembles flat Euclidean space.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5lcp4rc2p": {
+      "vague": "Concerns the size of infinite sets.",
+      "implicit": "Refers to the smallest transfinite cardinal.",
+      "explicit": "This represents the cardinality of the set of all counting numbers.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5l3bcdae1": {
+      "vague": "Relates to the foundations of mathematics.",
+      "implicit": "Concerns a controversial assumption in set theory.",
+      "explicit": "It cannot be proven or disproven using standard Zermelo-Fraenkel axioms.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5m4wu0y1s": {
+      "vague": "Relates to surface topology.",
+      "implicit": "Consider the concept of a surface with only one side.",
+      "explicit": "This non-orientable surface cannot be embedded in three-dimensional space without self-intersection.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimd5no3ghuhn": {
+      "vague": "A major open question in computer science.",
+      "implicit": "Concerns the relationship between verification and computation time.",
+      "explicit": "A formal proof for this equality remains elusive despite decades of research.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimgwj71jqoa9": {
+      "vague": "Relates to polygon classification.",
+      "implicit": "Consider a polygon with three identical sides.",
+      "explicit": "The term describes a shape where all interior angles are sixty degrees.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimgwmqzna08i": {
+      "vague": "Relates to geometric symmetry.",
+      "implicit": "Consider the rotational and reflectional properties of a round shape.",
+      "explicit": "Every diameter acts as an axis of reflection for this figure.",
+      "updatedAt": "2026-12-09T05:27:23.646Z"
+    },
+    "mxbimgwos01bptg": {
+      "vague": "Relates to polygon geometry.",
+      "implicit": "Consider the sum of interior angles for a four-sided shape.",
+      "explicit": "The total is equivalent to two full rotations.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgwsnvop480": {
+      "vague": "Relates to angle measurement.",
+      "implicit": "Consider the angle formed by a single line segment.",
+      "explicit": "This angle represents exactly half of a full circular rotation.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgwt3ae7szw": {
+      "vague": "Relates to line geometry.",
+      "implicit": "Consider the definition of lines that never meet.",
+      "explicit": "By definition, these lines maintain a constant distance from each other.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgwvwtjrh7n": {
+      "vague": "Relates to polygon naming conventions.",
+      "implicit": "Consider the prefix for a shape with five vertices.",
+      "explicit": "The name is derived from the Greek word for five.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgwx2racnw2": {
+      "vague": "Relates to number conversion.",
+      "implicit": "Consider the decimal equivalent of a quarter.",
+      "explicit": "The value is one-fourth of a whole unit.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgwyaejwrxr": {
+      "vague": "Relates to quadrilateral classification.",
+      "implicit": "Consider a shape with four equal sides.",
+      "explicit": "It is a special case of a parallelogram with equal side lengths.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgwz05neevn": {
+      "vague": "Relates to geometric formulas.",
+      "implicit": "Consider the sum of all sides versus the area.",
+      "explicit": "The formula for this measure is four times the side length.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgx0b49qxub": {
+      "vague": "Relates to properties of numbers.",
+      "implicit": "Consider the smallest prime number.",
+      "explicit": "Only one even number satisfies the definition of primality.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgx1w11wmjl": {
+      "vague": "Relates to polygon nomenclature.",
+      "implicit": "Consider the prefix for a century.",
+      "explicit": "The name indicates a polygon with one hundred vertices.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgx3gzzswym": {
+      "vague": "Relates to triangle classification.",
+      "implicit": "Consider the definition of a triangle with unequal sides.",
+      "explicit": "A triangle with three different side lengths cannot have two sides equal.",
+      "updatedAt": "2026-12-09T05:27:23.647Z"
     }
   }
 }
