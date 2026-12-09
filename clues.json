@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:20:55.650Z",
+  "publishedAt": "2026-12-09T05:21:05.367Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -6386,6 +6386,156 @@
       "implicit": "The conflict involved the former colonial power and its former colony.",
       "explicit": "It was fought between the United States and Great Britain.",
       "updatedAt": "2026-12-09T05:20:55.376Z"
+    },
+    "mxbi2m2c1akyxji": {
+      "vague": "Consider the dawn of aviation.",
+      "implicit": "Think about the early twentieth century.",
+      "explicit": "Relates to the brothers who achieved powered flight at Kitty Hawk.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2c1dgbfll": {
+      "vague": "Reflect on the origins of a famous Mediterranean power.",
+      "implicit": "Involves a mythic pair raised by a wolf.",
+      "explicit": "Concerns the legendary twin founders of the Eternal City.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2ex6bh2j8": {
+      "vague": "Consider the conclusion of a major Cold War conflict.",
+      "implicit": "Look at the mid-seventies.",
+      "explicit": "Refers to the year Saigon fell.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2fk4ntja5": {
+      "vague": "Consider the legacy of a vast Mediterranean empire.",
+      "implicit": "Relates to the survival of the state after the fall of its western half.",
+      "explicit": "Concerns the entity centered in Constantinople.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2g53j5ler": {
+      "vague": "Think about ancient Greek conflicts.",
+      "implicit": "Involves the two most prominent city-states of the era.",
+      "explicit": "A multi-decade struggle between the Delian League and the Peloponnesian League.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2hy152166": {
+      "vague": "Consider medical history in the late twentieth century.",
+      "implicit": "Focus on a breakthrough in organ replacement.",
+      "explicit": "Refers to the year Christiaan Barnard performed a pioneering surgery in South Africa.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2hca22vub": {
+      "vague": "Think about the modernization of East Asia.",
+      "implicit": "Relates to the end of the shogunate system.",
+      "explicit": "The year the Emperor regained executive authority in Japan.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2hcnv70fk": {
+      "vague": "Consider ancient Mediterranean rivalries.",
+      "implicit": "A series of conflicts over control of the western sea.",
+      "explicit": "The struggle between the North African power and the Italian peninsula power.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2hm8i7kvf": {
+      "vague": "Think about medieval legal documents.",
+      "implicit": "Consider the language used by the royal court at the time.",
+      "explicit": "Refers to the linguistic origin of the 1215 charter.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2i6u021ot": {
+      "vague": "Consider the alliances preceding a global conflict.",
+      "implicit": "A pact formed in the early twentieth century.",
+      "explicit": "Includes the Central Powers alliance members.",
+      "updatedAt": "2026-12-09T05:21:05.096Z"
+    },
+    "mxbi2m2ieqn32df": {
+      "vague": "Think about Japanese history.",
+      "implicit": "Relates to the era of the last shogunate.",
+      "explicit": "Refers to the duration of the Edo period.",
+      "updatedAt": "2026-12-09T05:21:05.097Z"
+    },
+    "mxbi8ptuo8rcfhp": {
+      "vague": "Think about the structure of the US government.",
+      "implicit": "Consider the separation of powers.",
+      "explicit": "The three distinct bodies that make, enforce, and interpret law.",
+      "updatedAt": "2026-12-09T05:21:05.097Z"
+    },
+    "mxbi8ptvg8qjy5l": {
+      "vague": "Think about a major 19th-century internal conflict.",
+      "implicit": "Involves the two opposing sides of the American divide.",
+      "explicit": "The entities representing the North and the South.",
+      "updatedAt": "2026-12-09T05:21:05.097Z"
+    },
+    "mxbi8ptvbaakm7l": {
+      "vague": "Consider the Age of Exploration.",
+      "implicit": "The vessels used for a famous 1492 voyage.",
+      "explicit": "The two smaller caravels and the larger flagship.",
+      "updatedAt": "2026-12-09T05:21:05.097Z"
+    },
+    "mxbi8ptw90out7y": {
+      "vague": "Think about early American history.",
+      "implicit": "The original regional settlements on the East Coast.",
+      "explicit": "Three of the thirteen founding territories.",
+      "updatedAt": "2026-12-09T05:21:05.097Z"
+    },
+    "mxbi8ptwt0v46kj": {
+      "vague": "Consider the end of the second global war.",
+      "implicit": "The locations of the only two nuclear attacks in history.",
+      "explicit": "Two major urban centers in Japan.",
+      "updatedAt": "2026-12-09T05:21:05.097Z"
+    },
+    "mxbi8ptxk4omoi7": {
+      "vague": "Think about the major powers of the 1940s.",
+      "implicit": "The nations that fought against the Axis.",
+      "explicit": "The four primary nations leading the coalition against the Axis powers.",
+      "updatedAt": "2026-12-09T05:21:05.097Z"
+    },
+    "mxbi8ptxn4xe711": {
+      "vague": "Consider the history of the Western Hemisphere.",
+      "implicit": "Major civilizations before the arrival of Europeans.",
+      "explicit": "The dominant powers of Mexico and the Andes.",
+      "updatedAt": "2026-12-09T05:21:05.098Z"
+    },
+    "mxbi8ptye0iyy1t": {
+      "vague": "Think about the major powers of the 1940s.",
+      "implicit": "The members of the pact against the Allies.",
+      "explicit": "Two of the three main nations in the Rome-Berlin-Tokyo alliance.",
+      "updatedAt": "2026-12-09T05:21:05.098Z"
+    },
+    "mxbi8pty3ap6672": {
+      "vague": "Consider the rulers of the Nile Valley.",
+      "implicit": "The monarchs of the Old and New Kingdoms.",
+      "explicit": "Three famous rulers of ancient Egypt.",
+      "updatedAt": "2026-12-09T05:21:05.098Z"
+    },
+    "mxbi8ptyoibo17o": {
+      "vague": "Think about the political leaders of the French Revolution.",
+      "implicit": "Key figures during the Reign of Terror.",
+      "explicit": "Two prominent members of the Committee of Public Safety.",
+      "updatedAt": "2026-12-09T05:21:05.098Z"
+    },
+    "mxbi8ptzdyahrd2": {
+      "vague": "Think about the cradle of civilization.",
+      "implicit": "The two bodies of water that defined the region.",
+      "explicit": "The two major rivers flowing through modern-day Iraq.",
+      "updatedAt": "2026-12-09T05:21:05.098Z"
+    },
+    "mxbi8ptzchm7bah": {
+      "vague": "Think about the architectural marvels of the ancient world.",
+      "implicit": "Structures recognized for their scale or ingenuity.",
+      "explicit": "Three of the seven classic ancient wonders.",
+      "updatedAt": "2026-12-09T05:21:05.098Z"
+    },
+    "mxbi8ptzq4azfam": {
+      "vague": "Consider the geography of ancient Greece.",
+      "implicit": "The two most influential urban centers.",
+      "explicit": "The rivalry between the home of democracy and the home of the warriors.",
+      "updatedAt": "2026-12-09T05:21:05.098Z"
+    },
+    "mxbi8pu0unje5hr": {
+      "vague": "Think about the rulers of the Roman Empire.",
+      "implicit": "Famous individuals who held the throne.",
+      "explicit": "Three notable figures from the early or middle imperial period.",
+      "updatedAt": "2026-12-09T05:21:05.098Z"
     }
   }
 }
