@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:37:26.715Z",
+  "publishedAt": "2026-12-09T05:37:44.377Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -17036,6 +17036,150 @@
       "implicit": "These plays end in the death of the protagonist.",
       "explicit": "One is about a Danish prince, the other about a Scottish king.",
       "updatedAt": "2026-12-09T05:37:26.483Z"
+    },
+    "mxbjcgf1tckgdnl": {
+      "vague": "Think of a classic Victorian fantasy story.",
+      "implicit": "Consider the inhabitants of a surreal underground realm.",
+      "explicit": "Identify the titular protagonist and the eccentric tea-party host.",
+      "updatedAt": "2026-12-09T05:37:44.034Z"
+    },
+    "mxbjcgf3vplmfzu": {
+      "vague": "These are staples of 19th-century British social commentary.",
+      "implicit": "One deals with an orphan's journey, the other with a young man's expectations.",
+      "explicit": "Name the story of a boy in a workhouse and the tale of Pip's maturation.",
+      "updatedAt": "2026-12-09T05:37:44.034Z"
+    },
+    "mxbjcgf5i71ftax": {
+      "vague": "Think of a famous literary family from Haworth.",
+      "implicit": "They were three siblings who all achieved fame for their writing.",
+      "explicit": "Name the author of Jane Eyre and the author of Wuthering Heights.",
+      "updatedAt": "2026-12-09T05:37:44.034Z"
+    },
+    "mxbjcgf9yriwnmr": {
+      "vague": "These are foundational texts of Ancient Greek literature.",
+      "implicit": "One follows a long journey home, the other focuses on a war.",
+      "explicit": "Name the epic about a ten-year siege and the one about a ten-year voyage.",
+      "updatedAt": "2026-12-09T05:37:44.035Z"
+    },
+    "mxbjcgfb3wcxoqr": {
+      "vague": "These figures were central to a 19th-century American philosophical movement.",
+      "implicit": "They emphasized nature and self-reliance in their essays.",
+      "explicit": "Name the author of Nature and the author of Walden.",
+      "updatedAt": "2026-12-09T05:37:44.035Z"
+    },
+    "mxbjcgfcys1ss33": {
+      "vague": "Think of the 1950s counterculture literary movement.",
+      "implicit": "They were known for exploring themes of non-conformity and travel.",
+      "explicit": "Name the author of On the Road and the author of Howl.",
+      "updatedAt": "2026-12-09T05:37:44.035Z"
+    },
+    "mxbjcgfilbvyjnp": {
+      "vague": "These are famous mid-20th-century Southern American dramas.",
+      "implicit": "Both were adapted into iconic films about dysfunctional families.",
+      "explicit": "Name the play about a family gathering in Mississippi and the one featuring a fragile sister.",
+      "updatedAt": "2026-12-09T05:37:44.035Z"
+    },
+    "mxbjcgfk7sy7nhy": {
+      "vague": "These thinkers are associated with a 20th-century French philosophical movement.",
+      "implicit": "They focused on freedom, choice, and the absurdity of life.",
+      "explicit": "Name the author of Being and Nothingness and the author of The Stranger.",
+      "updatedAt": "2026-12-09T05:37:44.036Z"
+    },
+    "mxbjcgfm44jv65w": {
+      "vague": "These authors are pillars of the American Southern Gothic tradition.",
+      "implicit": "Their work often explores grotesque characters and deep-seated regional history.",
+      "explicit": "Name the author of A Good Man Is Hard to Find and the author of The Sound and the Fury.",
+      "updatedAt": "2026-12-09T05:37:44.036Z"
+    },
+    "mxbjcgfnzyx1w9l": {
+      "vague": "These are seminal works of magical realism from a Colombian author.",
+      "implicit": "One explores generations of a family, the other explores enduring romance.",
+      "explicit": "Name the book about the Buendía family and the one about Florentino and Fermina.",
+      "updatedAt": "2026-12-09T05:37:44.036Z"
+    },
+    "mxbjcgfppqtnnly": {
+      "vague": "These are two of the most influential writers from 19th-century Russia.",
+      "implicit": "They are known for massive, psychologically dense novels.",
+      "explicit": "Name the author of Crime and Punishment and the author of War and Peace.",
+      "updatedAt": "2026-12-09T05:37:44.036Z"
+    },
+    "mxbjcgfq3wxcomo": {
+      "vague": "These characters inhabit a novel about the Jazz Age.",
+      "implicit": "One is a mysterious millionaire, the other is his lost love.",
+      "explicit": "Name the man who throws lavish parties and the woman he tries to win back.",
+      "updatedAt": "2026-12-09T05:37:44.037Z"
+    },
+    "mxbjcgfsxqnzams": {
+      "vague": "These are modernist classics by a British female author.",
+      "implicit": "They are known for their stream-of-consciousness narrative style.",
+      "explicit": "Name the book about a party hostess and the one about a trip to a Scottish island.",
+      "updatedAt": "2026-12-09T05:37:44.037Z"
+    },
+    "mxbjcgftihq0exo": {
+      "vague": "These are foundational plays of modern Russian drama.",
+      "implicit": "They focus on the ennui and decline of the landed gentry.",
+      "explicit": "Name the play about a writer and an actress, and the one about a professor's estate.",
+      "updatedAt": "2026-12-09T05:37:44.037Z"
+    },
+    "mxbjcgftnvpikop": {
+      "vague": "These are controversial and acclaimed novels by a British-Indian author.",
+      "implicit": "One deals with post-independence India, the other with religious themes.",
+      "explicit": "Name the book about children born at the stroke of midnight and the one that caused a fatwa.",
+      "updatedAt": "2026-12-09T05:37:44.038Z"
+    },
+    "mxbjcgftp2ega8e": {
+      "vague": "These writers were the first from their country to win the Nobel Prize in Literature.",
+      "implicit": "They were active in the mid-20th century.",
+      "explicit": "Name the author of Snow Country and the author of A Personal Matter.",
+      "updatedAt": "2026-12-09T05:37:44.038Z"
+    },
+    "mxbjcgfulofmz0p": {
+      "vague": "These are essential modernist works by an Irish author.",
+      "implicit": "One is a complex epic, the other is a collection of short stories.",
+      "explicit": "Name the book about Leopold Bloom's day and the collection set in the Irish capital.",
+      "updatedAt": "2026-12-09T05:37:44.038Z"
+    },
+    "mxbjcgfvr81dye0": {
+      "vague": "These are award-winning novels by a prominent African-American author.",
+      "implicit": "They explore the legacy of trauma and history.",
+      "explicit": "Name the story of a mother who escapes slavery and the one about a man searching for his heritage.",
+      "updatedAt": "2026-12-09T05:37:44.038Z"
+    },
+    "mxbjcgfv7jrg90l": {
+      "vague": "These are influential 19th-century French poets.",
+      "implicit": "They are known for their dark, evocative, and experimental verse.",
+      "explicit": "Name the author of The Flowers of Evil and the author of A Season in Hell.",
+      "updatedAt": "2026-12-09T05:37:44.038Z"
+    },
+    "mxbjcgfwgoddxfk": {
+      "vague": "These are classic mystery novels by the Queen of Crime.",
+      "implicit": "Both feature the detective Hercule Poirot.",
+      "explicit": "Name the mystery set on a boat in Egypt and the one set on a train.",
+      "updatedAt": "2026-12-09T05:37:44.038Z"
+    },
+    "mxbjcgfz68za7in": {
+      "vague": "These are entries in a famous portal fantasy series.",
+      "implicit": "They involve children entering a magical land through a wardrobe.",
+      "explicit": "Name the book featuring a lion and the one featuring a prince in exile.",
+      "updatedAt": "2026-12-09T05:37:44.039Z"
+    },
+    "mxbjcgg1fxkr40k": {
+      "vague": "These are early investigations by a famous London detective.",
+      "implicit": "They involve the detective and his partner, Dr. Watson.",
+      "explicit": "Name the detective's first case and the one involving a spectral canine.",
+      "updatedAt": "2026-12-09T05:37:44.039Z"
+    },
+    "mxbjcgg2ikns4bm": {
+      "vague": "These are parts of a famous high fantasy trilogy.",
+      "implicit": "They follow a journey to destroy a powerful ring.",
+      "explicit": "Name the first book in the series and the second book.",
+      "updatedAt": "2026-12-09T05:37:44.039Z"
+    },
+    "mxbjcgg3kstzuxx": {
+      "vague": "These are dystopian and political classics by a British author.",
+      "implicit": "One is an allegory about farm animals, the other about a surveillance state.",
+      "explicit": "Name the story of Napoleon the pig and the story of Winston Smith.",
+      "updatedAt": "2026-12-09T05:37:44.039Z"
     }
   }
 }
