@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:13:58.416Z",
+  "publishedAt": "2026-12-09T05:14:08.284Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -2510,6 +2510,156 @@
       "implicit": "Consider the difference between a word that describes a noun and one that describes a verb.",
       "explicit": "Because this word modifies the manner in which an action is done, it is an adverb.",
       "updatedAt": "2026-12-09T05:13:58.191Z"
+    },
+    "mxbe49a02t2vgcz": {
+      "vague": "Consider the fundamental components of a grammatical unit.",
+      "implicit": "Think about the necessary building blocks for a thought to be expressed.",
+      "explicit": "Does a basic grammatical construction require both a performer and an action?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a0w0d1rdi": {
+      "vague": "Think about word relationships.",
+      "implicit": "Consider the terms used for words with opposing versus identical definitions.",
+      "explicit": "Is the term for a word with a shared definition the same as the term for a word with an opposite definition?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a0bs58kbc": {
+      "vague": "Reflect on irregular verb conjugations.",
+      "implicit": "Consider how the movement verb changes when shifting from present to completed action.",
+      "explicit": "Does the primary verb for rapid movement change its vowel when indicating a completed action?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a0a04gr5b": {
+      "vague": "Analyze the roles within a simple sentence structure.",
+      "implicit": "Consider who is performing the action versus who is receiving it.",
+      "explicit": "In a basic transitive sentence, is the entity being acted upon the one performing the action?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a02a2rwu6": {
+      "vague": "Think about the purpose of different sentence types.",
+      "implicit": "Consider the punctuation associated with asking a question versus making a statement.",
+      "explicit": "Does a sentence that seeks information typically conclude with a period?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a013noo34": {
+      "vague": "Consider words that sound the same.",
+      "implicit": "Think about terms that share pronunciation but differ in meaning and spelling.",
+      "explicit": "Are the words for location, possession, and the contraction of 'they are' pronounced identically?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a05h3rati": {
+      "vague": "Analyze the components of a phrase that shows relationship.",
+      "implicit": "Think about the part of speech that typically starts these phrases.",
+      "explicit": "Do phrases that indicate location or time start with an action word?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a0mdlyq0i": {
+      "vague": "Consider the complexity of sentence structures.",
+      "implicit": "Think about the requirements for combining multiple clause types.",
+      "explicit": "Does a specific complex sentence type require at least two independent units and one dependent unit?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a1a5khwvf": {
+      "vague": "Consider the usage of two commonly confused words.",
+      "implicit": "Think about whether the word is typically used to describe an action or a thing.",
+      "explicit": "Is the term often used to describe a change in state primarily functioning as a thing in standard usage?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a1yo2z2gl": {
+      "vague": "Think about poetic devices involving sound.",
+      "implicit": "Consider the repetition of specific sounds within a line of verse.",
+      "explicit": "Does the term describe the recurrence of vowel sounds in proximate words?",
+      "updatedAt": "2026-12-09T05:14:08.028Z"
+    },
+    "mxbe49a1xikxqg7": {
+      "vague": "Consider the rules of modifying phrases.",
+      "implicit": "Think about the proximity of a descriptive phrase to the noun it modifies.",
+      "explicit": "If a descriptive phrase is separated from its intended noun, is the placement considered standard?",
+      "updatedAt": "2026-12-09T05:14:08.029Z"
+    },
+    "mxbe49a1a14gmkc": {
+      "vague": "Consider the grammatical mood for hypothetical situations.",
+      "implicit": "Think about the mood used when discussing things that are not currently real.",
+      "explicit": "Is this specific mood employed when expressing desires or non-factual scenarios?",
+      "updatedAt": "2026-12-09T05:14:08.029Z"
+    },
+    "mxbe49a1jp7ro1p": {
+      "vague": "Think about the history of the English language.",
+      "implicit": "Consider the timeline of major phonetic changes.",
+      "explicit": "Did the significant transformation of long vowels happen during the earliest recorded phase of the language?",
+      "updatedAt": "2026-12-09T05:14:08.029Z"
+    },
+    "mxbe49a1l2xideg": {
+      "vague": "Think about rhetorical devices used for understatement.",
+      "implicit": "Consider the use of negation to express a positive quality.",
+      "explicit": "Does this figure of speech utilize two negative expressions to convey a modest assertion?",
+      "updatedAt": "2026-12-09T05:14:08.029Z"
+    },
+    "mxbe49a2z79r2b1": {
+      "vague": "Consider how new words are formed.",
+      "implicit": "Think about combining two existing terms into one.",
+      "explicit": "Does this specific linguistic term describe a word created by blending the components of two others?",
+      "updatedAt": "2026-12-09T05:14:08.029Z"
+    },
+    "mxbe4b0n8zny7vj": {
+      "vague": "Consider the function of words ending in -ly.",
+      "implicit": "Think about words that describe how an action is performed.",
+      "explicit": "Does a word describing the manner of an action fall under the category of words that modify verbs?",
+      "updatedAt": "2026-12-09T05:14:08.029Z"
+    },
+    "mxbe4b0ohb06tn5": {
+      "vague": "Think about how clauses are joined.",
+      "implicit": "Consider the difference between connecting equal elements and establishing dependency.",
+      "explicit": "Is a simple joining word used to link equal parts classified as a word that creates a dependent clause?",
+      "updatedAt": "2026-12-09T05:14:08.030Z"
+    },
+    "mxbe4b0ool46kl7": {
+      "vague": "Analyze the roles within a sentence.",
+      "implicit": "Think about the element that undergoes the action described by the predicate.",
+      "explicit": "Is the term for the entity impacted by the action of the verb accurate?",
+      "updatedAt": "2026-12-09T05:14:08.030Z"
+    },
+    "mxbe4b0ozvffwkq": {
+      "vague": "Consider the purpose of verb moods.",
+      "implicit": "Think about the distinction between reality and possibility.",
+      "explicit": "Is the mood reserved for hypothetical scenarios also used to state objective reality?",
+      "updatedAt": "2026-12-09T05:14:08.030Z"
+    },
+    "mxbe4b0pgiwzeu9": {
+      "vague": "Consider the definition of a basic sentence unit.",
+      "implicit": "Think about what is required for a group of words to convey a complete thought without extra help.",
+      "explicit": "Can a grammatical unit containing both a subject and a predicate exist independently?",
+      "updatedAt": "2026-12-09T05:14:08.030Z"
+    },
+    "mxbe4b0pf4w3x70": {
+      "vague": "Think about figures of speech.",
+      "implicit": "Consider the juxtaposition of contradictory terms.",
+      "explicit": "Is the term for a phrase containing opposing concepts used correctly here?",
+      "updatedAt": "2026-12-09T05:14:08.030Z"
+    },
+    "mxbe4b0pzpyrveu": {
+      "vague": "Consider the rules for descriptive phrases.",
+      "implicit": "Think about the error that occurs when a phrase is not clearly linked to its subject.",
+      "explicit": "If a descriptive phrase is correctly attached to the subject, is it still considered a problematic modifier?",
+      "updatedAt": "2026-12-09T05:14:08.030Z"
+    },
+    "mxbe4b0piawcxpu": {
+      "vague": "Think about figures of speech involving parts and wholes.",
+      "implicit": "Consider how a specific term can represent a larger entity.",
+      "explicit": "Does this term describe a rhetorical device where a portion represents the entirety?",
+      "updatedAt": "2026-12-09T05:14:08.030Z"
+    },
+    "mxbe4b0pu2dumkt": {
+      "vague": "Consider the relationship between subjects and actions.",
+      "implicit": "Think about the difference between the performer and the recipient of an action.",
+      "explicit": "In a construction where the focus is on the recipient, is the subject the one performing the action?",
+      "updatedAt": "2026-12-09T05:14:08.030Z"
+    },
+    "mxbe4b0pd0omn7i": {
+      "vague": "Think about rhetorical understatements.",
+      "implicit": "Consider how negation can be used to emphasize a point.",
+      "explicit": "Does this figure of speech use two negative words to make a subtle point?",
+      "updatedAt": "2026-12-09T05:14:08.030Z"
     }
   }
 }
