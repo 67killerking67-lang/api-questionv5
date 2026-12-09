@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:09:41.793Z",
+  "publishedAt": "2026-12-09T05:09:49.759Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -752,6 +752,150 @@
       "implicit": "It describes someone who does not speak very often.",
       "explicit": "It refers to a person who is habitually silent or uncommunicative.",
       "updatedAt": "2026-12-09T05:09:41.255Z"
+    },
+    "mxbaaeme2q4p03w": {
+      "vague": "Think about how sentences are joined.",
+      "implicit": "Focus on words that signal a shift in logic or opposing ideas.",
+      "explicit": "It is used to compare two things by highlighting their differences.",
+      "updatedAt": "2026-12-09T05:09:49.256Z"
+    },
+    "mxbaaeme3i341sx": {
+      "vague": "This relates to communication.",
+      "implicit": "It describes the act of letting information out that was meant to be kept quiet.",
+      "explicit": "It is synonymous with letting the cat out of the bag.",
+      "updatedAt": "2026-12-09T05:09:49.256Z"
+    },
+    "mxbaaemeyd2egzm": {
+      "vague": "It describes a positive personality trait.",
+      "implicit": "It refers to someone who is kind and generous toward others.",
+      "explicit": "It is a word often used to describe someone who gives to those in need.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaeme3g3w0bc": {
+      "vague": "Look for a group of words acting as a specific part of speech.",
+      "implicit": "The group of words functions as the subject or object of the main verb.",
+      "explicit": "Identify the sentence where a phrase acts as the subject of the sentence.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaeme1v036tz": {
+      "vague": "This is a comparative form of a common adjective.",
+      "implicit": "It relates to physical distance.",
+      "explicit": "It is the standard comparative form used when discussing literal distance.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaemeceb9brf": {
+      "vague": "Think about the structure of an essay.",
+      "implicit": "It is the central point that the entire writing piece supports.",
+      "explicit": "It serves as the roadmap for the reader regarding the author's primary claim.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaemejlsyjid": {
+      "vague": "Look for a dependent clause that modifies a verb.",
+      "implicit": "It explains the reason or circumstance behind the main action.",
+      "explicit": "Find the sentence that uses a subordinating conjunction to show causality.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaemedly3brv": {
+      "vague": "It describes an approach to problem-solving.",
+      "implicit": "It means focusing on what works in the real world rather than theory.",
+      "explicit": "It is synonymous with being sensible and realistic.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaemel5deo1d": {
+      "vague": "It describes something hidden.",
+      "implicit": "It refers to actions done in a way to avoid detection.",
+      "explicit": "It is a formal term for something kept private or undercover.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaeme01rw3a6": {
+      "vague": "This follows a specific pattern for words ending in 'is'.",
+      "implicit": "The ending changes from 'is' to 'es'.",
+      "explicit": "It is the plural form of a desert water source.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaemeo94thhw": {
+      "vague": "It is a literary device used for effect.",
+      "implicit": "It presents a situation that seems self-contradictory but may be true.",
+      "explicit": "It is often used to describe a statement that contradicts itself.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaemejhpwlqj": {
+      "vague": "It describes a lack of motivation.",
+      "implicit": "It is the opposite of being industrious or active.",
+      "explicit": "It describes someone who avoids work or effort.",
+      "updatedAt": "2026-12-09T05:09:49.257Z"
+    },
+    "mxbaaemeycc0jqn": {
+      "vague": "This relates to sound and language.",
+      "implicit": "It is a word that phonetically mimics the noise it describes.",
+      "explicit": "Examples include words like 'buzz', 'hiss', or 'bang'.",
+      "updatedAt": "2026-12-09T05:09:49.258Z"
+    },
+    "mxbaaemew3wf520": {
+      "vague": "It describes something that is difficult to process.",
+      "implicit": "It means the subject is beyond one's ability to grasp or understand.",
+      "explicit": "It is a long word starting with 'in' that means impossible to fathom.",
+      "updatedAt": "2026-12-09T05:09:49.258Z"
+    },
+    "mxbaaemewdcvod5": {
+      "vague": "This follows Latin pluralization rules.",
+      "implicit": "The singular form ends in 'us'.",
+      "explicit": "It is the plural form for a graduate of a school.",
+      "updatedAt": "2026-12-09T05:09:49.258Z"
+    },
+    "mxbaaeme5e3b4an": {
+      "vague": "It is a common poetic device.",
+      "implicit": "It involves the repetition of the same sound at the start of adjacent words.",
+      "explicit": "Think of tongue twisters like 'Peter Piper picked a peck'.",
+      "updatedAt": "2026-12-09T05:09:49.259Z"
+    },
+    "mxbaaemebwmdy0r": {
+      "vague": "It describes a personality trait regarding speech.",
+      "implicit": "It refers to someone who talks a great deal.",
+      "explicit": "It is a sophisticated term for someone who is very chatty.",
+      "updatedAt": "2026-12-09T05:09:49.259Z"
+    },
+    "mxbaaeme961gnfq": {
+      "vague": "It is a way of softening language.",
+      "implicit": "It replaces a blunt or offensive term with a more polite one.",
+      "explicit": "Example: saying 'passed away' instead of 'died'.",
+      "updatedAt": "2026-12-09T05:09:49.259Z"
+    },
+    "mxbaaemeu2lwszz": {
+      "vague": "It describes a specific negative attitude toward people.",
+      "implicit": "The person has a strong dislike or distrust of the human race.",
+      "explicit": "It is the opposite of a philanthropist.",
+      "updatedAt": "2026-12-09T05:09:49.259Z"
+    },
+    "mxbaaemeg0lzoc0": {
+      "vague": "This is a scientific or technical term.",
+      "implicit": "The singular ends in 'um'.",
+      "explicit": "It refers to a collection of facts or statistics.",
+      "updatedAt": "2026-12-09T05:09:49.259Z"
+    },
+    "mxbaaeme8w0ujdb": {
+      "vague": "It is a positive intellectual trait.",
+      "implicit": "It describes someone who has a keen ability to understand complex situations.",
+      "explicit": "It is synonymous with being sharp-witted and perceptive.",
+      "updatedAt": "2026-12-09T05:09:49.259Z"
+    },
+    "mxbaaemeotvu8xh": {
+      "vague": "It is a type of figurative language.",
+      "implicit": "It replaces the name of a thing with the name of something else it is closely associated with.",
+      "explicit": "Example: referring to a king as 'the crown'.",
+      "updatedAt": "2026-12-09T05:09:49.259Z"
+    },
+    "mxbaaeme6y6tt2s": {
+      "vague": "It relates to how words sound.",
+      "implicit": "These words sound identical when spoken but have different meanings and spellings.",
+      "explicit": "Examples include 'knight' and 'night'.",
+      "updatedAt": "2026-12-09T05:09:49.259Z"
+    },
+    "mxbaaement0s9ys": {
+      "vague": "It describes an action that makes communication difficult.",
+      "implicit": "It involves intentionally making something confusing or hard to interpret.",
+      "explicit": "It is the act of clouding or obscuring the truth.",
+      "updatedAt": "2026-12-09T05:09:49.259Z"
     }
   }
 }
