@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:55:27.092Z",
+  "publishedAt": "2026-12-09T05:55:43.703Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -25268,6 +25268,156 @@
       "implicit": "It is thin, sharp, and made of metal.",
       "explicit": "It is a small, slender instrument used to pull thread through fabric.",
       "updatedAt": "2026-12-09T05:55:26.808Z"
+    },
+    "mxbjwhnsxye5w2d": {
+      "vague": "Think of something found in a kitchen.",
+      "implicit": "It comes from a bird or reptile.",
+      "explicit": "It has a fragile shell that must be cracked to access the contents.",
+      "updatedAt": "2026-12-09T05:55:43.447Z"
+    },
+    "mxbjwhnvl4dvmt2": {
+      "vague": "Consider a common household item.",
+      "implicit": "It is used after a shower or bath.",
+      "explicit": "It absorbs moisture from your skin while becoming damp itself.",
+      "updatedAt": "2026-12-09T05:55:43.447Z"
+    },
+    "mxbjwhnx1d70a69": {
+      "vague": "Think of a grooming tool.",
+      "implicit": "It is used to manage hair.",
+      "explicit": "It features a long row of thin, rigid projections.",
+      "updatedAt": "2026-12-09T05:55:43.447Z"
+    },
+    "mxbjwhnzqep5w1s": {
+      "vague": "Consider something used for commerce.",
+      "implicit": "It is made of metal and is circular.",
+      "explicit": "It features two sides, often showing a profile and a symbol.",
+      "updatedAt": "2026-12-09T05:55:43.447Z"
+    },
+    "mxbjwho1k9o5c4j": {
+      "vague": "Consider the structure of a word.",
+      "implicit": "The answer is a common kitchen object.",
+      "explicit": "It is a vessel used for brewing and pouring a hot beverage.",
+      "updatedAt": "2026-12-09T05:55:43.447Z"
+    },
+    "mxbjwho2p2zbwel": {
+      "vague": "Think about the calendar.",
+      "implicit": "Consider the duration of every calendar division.",
+      "explicit": "Every single one of these periods contains at least this many days.",
+      "updatedAt": "2026-12-09T05:55:43.447Z"
+    },
+    "mxbjwho4wyqlnz5": {
+      "vague": "Think of a cleaning tool.",
+      "implicit": "It is porous and soft.",
+      "explicit": "It is highly absorbent and used to wipe surfaces.",
+      "updatedAt": "2026-12-09T05:55:43.447Z"
+    },
+    "mxbjwho5ehbraql": {
+      "vague": "Consider furniture.",
+      "implicit": "It is used for support or dining.",
+      "explicit": "It stands on four pillars but is stationary.",
+      "updatedAt": "2026-12-09T05:55:43.447Z"
+    },
+    "mxbjwho6uhsamez": {
+      "vague": "Think of a container.",
+      "implicit": "It is used for liquids.",
+      "explicit": "It has a narrow opening at the top, often sealed with a cap.",
+      "updatedAt": "2026-12-09T05:55:43.447Z"
+    },
+    "mxbjwho8hqo4ac0": {
+      "vague": "Think of an illness.",
+      "implicit": "It is a common respiratory condition.",
+      "explicit": "You pick it up from others, but you cannot toss it to them.",
+      "updatedAt": "2026-12-09T05:55:43.448Z"
+    },
+    "mxbjwho9utpc2ir": {
+      "vague": "Think about time.",
+      "implicit": "It relates to how long someone has lived.",
+      "explicit": "It is a measure of years that only increases, never decreases.",
+      "updatedAt": "2026-12-09T05:55:43.448Z"
+    },
+    "mxbjwhoazl4oln8": {
+      "vague": "Think of a source of information.",
+      "implicit": "It contains pages and ink.",
+      "explicit": "It tells stories or provides knowledge silently.",
+      "updatedAt": "2026-12-09T05:55:43.448Z"
+    },
+    "mxbjwhoc6eisiyy": {
+      "vague": "Think of clothing.",
+      "implicit": "It is worn on the hand.",
+      "explicit": "It has separate slots for each digit.",
+      "updatedAt": "2026-12-09T05:55:43.448Z"
+    },
+    "mxbjwhocmyu66zn": {
+      "vague": "Think about identity.",
+      "implicit": "It is something you are given at birth.",
+      "explicit": "It is the label by which others refer to you.",
+      "updatedAt": "2026-12-09T05:55:43.448Z"
+    },
+    "mxbjwhod4w3y4aw": {
+      "vague": "Think of something related to mail.",
+      "implicit": "It is small and adhesive.",
+      "explicit": "It is placed on an envelope to facilitate delivery.",
+      "updatedAt": "2026-12-09T05:55:43.448Z"
+    },
+    "mxbjwhodcgvuyrj": {
+      "vague": "Think of a geographical feature.",
+      "implicit": "It is a body of flowing water.",
+      "explicit": "It has a bottom surface but never rests in a bedroom.",
+      "updatedAt": "2026-12-09T05:55:43.448Z"
+    },
+    "mxbjwhodsrflgrw": {
+      "vague": "Think of a communication device.",
+      "implicit": "It makes a sound to alert you.",
+      "explicit": "It is used for long-distance conversation.",
+      "updatedAt": "2026-12-09T05:55:43.448Z"
+    },
+    "mxbjwhoe8g6ld9y": {
+      "vague": "Think of a source of light.",
+      "implicit": "It is consumed as it operates.",
+      "explicit": "It is made of wax and has a wick.",
+      "updatedAt": "2026-12-09T05:55:43.449Z"
+    },
+    "mxbjwhoe7r6uf16": {
+      "vague": "Think about the future.",
+      "implicit": "It is the day after today.",
+      "explicit": "No matter how close it gets, it remains perpetually ahead.",
+      "updatedAt": "2026-12-09T05:55:43.449Z"
+    },
+    "mxbjwhoevcor6cc": {
+      "vague": "Think of a social contract.",
+      "implicit": "It is a verbal or written commitment.",
+      "explicit": "You violate this by failing to keep your word.",
+      "updatedAt": "2026-12-09T05:55:43.449Z"
+    },
+    "mxbjwhof2fxi4x6": {
+      "vague": "Think of a visual representation.",
+      "implicit": "It shows geography and borders.",
+      "explicit": "It displays urban centers without any residential buildings.",
+      "updatedAt": "2026-12-09T05:55:43.449Z"
+    },
+    "mxbjwhofweov64w": {
+      "vague": "Think of a vegetable.",
+      "implicit": "It is a plant with a layered structure.",
+      "explicit": "It has a central core that is often called by a name associated with human anatomy.",
+      "updatedAt": "2026-12-09T05:55:43.449Z"
+    },
+    "mxbjwhofv55x7kv": {
+      "vague": "Think of an abstract concept.",
+      "implicit": "It is the absence of sound.",
+      "explicit": "Merely speaking this word destroys the state it describes.",
+      "updatedAt": "2026-12-09T05:55:43.449Z"
+    },
+    "mxbjwhogw59eibz": {
+      "vague": "Think of something in nature that moves.",
+      "implicit": "It flows from high ground to low ground.",
+      "explicit": "It has a current and a bed, yet it lacks legs.",
+      "updatedAt": "2026-12-09T05:55:43.449Z"
+    },
+    "mxbjwhogemcakc2": {
+      "vague": "Think of a visual condition.",
+      "implicit": "It occurs when light is absent.",
+      "explicit": "As this intensity increases, your ability to perceive your surroundings decreases.",
+      "updatedAt": "2026-12-09T05:55:43.449Z"
     }
   }
 }
