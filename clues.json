@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:16:33.759Z",
+  "publishedAt": "2026-12-09T05:17:21.144Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -4148,6 +4148,156 @@
       "implicit": "The birthplace of steam-powered manufacturing.",
       "explicit": "The island nation that led the shift from agrarian to mechanical production.",
       "updatedAt": "2026-12-09T05:16:33.538Z"
+    },
+    "mxbem2bvrckuzza": {
+      "vague": "Look at 19th-century European diplomacy.",
+      "implicit": "Associated with the policy of blood and iron.",
+      "explicit": "The Prussian statesman who served as the first Chancellor of the German Empire.",
+      "updatedAt": "2026-12-09T05:17:20.866Z"
+    },
+    "mxbem2bvk16iic4": {
+      "vague": "Think of ancient Mediterranean powers.",
+      "implicit": "Known for a society strictly organized around combat training.",
+      "explicit": "The rival city-state to Athens, famous for the Battle of Thermopylae.",
+      "updatedAt": "2026-12-09T05:17:20.866Z"
+    },
+    "mxbem2bvls76qsb": {
+      "vague": "Consider a major scientific breakthrough during wartime.",
+      "implicit": "A project focused on harnessing nuclear fission.",
+      "explicit": "The ultimate weapon developed at Los Alamos to end the global conflict.",
+      "updatedAt": "2026-12-09T05:17:20.866Z"
+    },
+    "mxbem2bvv3f64w4": {
+      "vague": "Think of early imperial leadership in East Asia.",
+      "implicit": "Associated with the construction of the Terracotta Army.",
+      "explicit": "The ruler who ended the Warring States period and standardized Chinese writing.",
+      "updatedAt": "2026-12-09T05:17:20.866Z"
+    },
+    "mxbem2bwo1qefvd": {
+      "vague": "Consider a major religious shift in Europe.",
+      "implicit": "Involved challenging the authority of the Catholic Church in the 16th century.",
+      "explicit": "The German monk who famously nailed his 95 Theses to a church door.",
+      "updatedAt": "2026-12-09T05:17:20.866Z"
+    },
+    "mxbem2bw2eynyvj": {
+      "vague": "Think of a large South Asian nation.",
+      "implicit": "Gained sovereignty following the end of the British Raj.",
+      "explicit": "The nation led by Jawaharlal Nehru after its partition from Pakistan.",
+      "updatedAt": "2026-12-09T05:17:20.866Z"
+    },
+    "mxbem2bwj7silsp": {
+      "vague": "Consider the dominant faith of the Middle East.",
+      "implicit": "The belief system centered on the teachings of the Prophet.",
+      "explicit": "The monotheistic faith observed by the Sultans of the Sublime Porte.",
+      "updatedAt": "2026-12-09T05:17:20.866Z"
+    },
+    "mxbem2bx78uk7ub": {
+      "vague": "Think of the French Revolution.",
+      "implicit": "An Austrian-born royal who faced the guillotine.",
+      "explicit": "The spouse of Louis XVI known for her opulent lifestyle at Versailles.",
+      "updatedAt": "2026-12-09T05:17:20.866Z"
+    },
+    "mxbem2bxvycjyzi": {
+      "vague": "Consider an island nation in the Pacific.",
+      "implicit": "A period of rapid modernization and westernization in the late 19th century.",
+      "explicit": "The nation that transformed from a feudal shogunate to a global power under the namesake emperor.",
+      "updatedAt": "2026-12-09T05:17:20.866Z"
+    },
+    "mxbem2bxbo018xg": {
+      "vague": "Think of Renaissance political philosophy.",
+      "implicit": "A treatise on how rulers should acquire and maintain power.",
+      "explicit": "The Florentine diplomat who argued that it is better to be feared than loved.",
+      "updatedAt": "2026-12-09T05:17:20.867Z"
+    },
+    "mxbem2bx28uhvwb": {
+      "vague": "Think of the spark that ignited a global conflict.",
+      "implicit": "An act of violence in Sarajevo involving an Archduke.",
+      "explicit": "The specific event involving Gavrilo Princip that triggered the alliance system.",
+      "updatedAt": "2026-12-09T05:17:20.867Z"
+    },
+    "mxbem2bx4upefdi": {
+      "vague": "Consider the earliest forms of writing.",
+      "implicit": "Used wedge-shaped marks on clay tablets.",
+      "explicit": "The civilization located between the Tigris and Euphrates rivers.",
+      "updatedAt": "2026-12-09T05:17:20.867Z"
+    },
+    "mxbem2by9wa82rg": {
+      "vague": "Think of the US executive branch in the 1930s.",
+      "implicit": "Implemented the New Deal to recover from economic collapse.",
+      "explicit": "The president who served during most of the 1930s and early 1940s.",
+      "updatedAt": "2026-12-09T05:17:20.867Z"
+    },
+    "mxbem6toev8lsvo": {
+      "vague": "Think of an ancient Mediterranean power.",
+      "implicit": "Famous for building massive amphitheaters and road networks.",
+      "explicit": "The empire that ruled from the Italian peninsula and built the Flavian Amphitheatre.",
+      "updatedAt": "2026-12-09T05:17:20.867Z"
+    },
+    "mxbem6to1bn4kaf": {
+      "vague": "Think of space exploration milestones.",
+      "implicit": "Part of the Apollo 11 mission.",
+      "explicit": "The commander who famously stated, 'That's one small step for man.'",
+      "updatedAt": "2026-12-09T05:17:20.868Z"
+    },
+    "mxbem6tohe4d0bx": {
+      "vague": "Think of a famous maritime disaster.",
+      "implicit": "An 'unsinkable' luxury liner that hit an iceberg.",
+      "explicit": "The White Star Line vessel that went down in the North Atlantic.",
+      "updatedAt": "2026-12-09T05:17:20.868Z"
+    },
+    "mxbem6totv626t5": {
+      "vague": "Consider 19th-century British history.",
+      "implicit": "A monarch who gave her name to an entire century of industrial growth.",
+      "explicit": "The long-reigning queen who succeeded William IV in 1837.",
+      "updatedAt": "2026-12-09T05:17:20.868Z"
+    },
+    "mxbem6tofc72q82": {
+      "vague": "Think of Mesoamerican civilizations.",
+      "implicit": "Built on an island in Lake Texcoco.",
+      "explicit": "The capital city that was eventually replaced by modern-day Mexico City.",
+      "updatedAt": "2026-12-09T05:17:20.868Z"
+    },
+    "mxbem6tpi997y1q": {
+      "vague": "Think of internal conflicts in the US.",
+      "implicit": "Fought between the Union and the Confederacy.",
+      "explicit": "The 1860s struggle that effectively ended slavery in the United States.",
+      "updatedAt": "2026-12-09T05:17:20.868Z"
+    },
+    "mxbem6tp614frz4": {
+      "vague": "Consider the leadership of Germany in the 1930s.",
+      "implicit": "The figurehead of the Third Reich.",
+      "explicit": "The author of Mein Kampf who led the German state during the second global war.",
+      "updatedAt": "2026-12-09T05:17:20.868Z"
+    },
+    "mxbem6tpjqge8jg": {
+      "vague": "Think of mid-20th-century social justice.",
+      "implicit": "Focused on ending racial segregation in the US.",
+      "explicit": "The orator who delivered the 'I Have a Dream' speech.",
+      "updatedAt": "2026-12-09T05:17:20.868Z"
+    },
+    "mxbem6tpgaiodiy": {
+      "vague": "Think of British political history.",
+      "implicit": "Known as the Iron Lady.",
+      "explicit": "The Conservative leader who governed the UK throughout the 1980s.",
+      "updatedAt": "2026-12-09T05:17:20.868Z"
+    },
+    "mxbem6tp49eufzf": {
+      "vague": "Consider the Age of Discovery.",
+      "implicit": "Sailed around the Cape of Good Hope to reach the spice markets.",
+      "explicit": "The Portuguese navigator who established the first maritime route to India.",
+      "updatedAt": "2026-12-09T05:17:20.868Z"
+    },
+    "mxbem6tpfyv8ue7": {
+      "vague": "Think of French military history.",
+      "implicit": "A general who rose to power after the Revolution.",
+      "explicit": "The Corsican-born leader who crowned himself emperor before his final defeat at Waterloo.",
+      "updatedAt": "2026-12-09T05:17:20.869Z"
+    },
+    "mxbem6tpb23nae4": {
+      "vague": "Think of post-WWII geopolitical tensions.",
+      "implicit": "Divided a major German city for decades.",
+      "explicit": "The physical barrier that separated the East from the West until 1989.",
+      "updatedAt": "2026-12-09T05:17:20.869Z"
     }
   }
 }
