@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:18:43.223Z",
+  "publishedAt": "2026-12-09T05:18:55.052Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -4892,6 +4892,156 @@
       "implicit": "The first controlled, powered, heavier-than-air flight.",
       "explicit": "The brothers achieved this feat at Kitty Hawk in the early 20th century.",
       "updatedAt": "2026-12-09T05:18:42.979Z"
+    },
+    "mxbi1jo4muuikcz": {
+      "vague": "Relates to a famous archaeological find in Egypt.",
+      "implicit": "Concerns the burial site of a boy pharaoh.",
+      "explicit": "Howard Carter entered this burial chamber in the early 20th century.",
+      "updatedAt": "2026-12-09T05:18:54.772Z"
+    },
+    "mxbi1jo41e4n6vx": {
+      "vague": "Refers to the end of a major historical Mediterranean power.",
+      "implicit": "The final capital city fell to the Ottomans.",
+      "explicit": "Constantinople was captured by Mehmed II in the mid-15th century.",
+      "updatedAt": "2026-12-09T05:18:54.773Z"
+    },
+    "mxbi1jo4bzsaa4c": {
+      "vague": "Concerns a French military figure from the Middle Ages.",
+      "implicit": "This person was executed during the Hundred Years' War.",
+      "explicit": "The Maid of Orléans met her end at Rouen.",
+      "updatedAt": "2026-12-09T05:18:54.773Z"
+    },
+    "mxbi1jo4zifmbh7": {
+      "vague": "Relates to a foundational legal document.",
+      "implicit": "It was drafted in the language of the medieval church.",
+      "explicit": "The document was written in the scholarly tongue of the 13th-century clergy.",
+      "updatedAt": "2026-12-09T05:18:54.773Z"
+    },
+    "mxbi1jo4z9xmid4": {
+      "vague": "Concerns the birth of a North American nation.",
+      "implicit": "The event occurred during the late 18th century.",
+      "explicit": "The Continental Congress finalized this document in Philadelphia during the year of the bicentennial minus 224.",
+      "updatedAt": "2026-12-09T05:18:54.773Z"
+    },
+    "mxbi1jo4zp61pql": {
+      "vague": "Relates to a 16th-century naval conflict.",
+      "implicit": "The clash involved England and a major European power.",
+      "explicit": "The fleet sent by Philip II was primarily challenged by the English, not the French.",
+      "updatedAt": "2026-12-09T05:18:54.773Z"
+    },
+    "mxbi1jo4xpjl3cv": {
+      "vague": "Concerns the revival of an ancient sporting tradition.",
+      "implicit": "The event took place in Greece at the end of the 19th century.",
+      "explicit": "Pierre de Coubertin organized this inaugural international competition in Athens.",
+      "updatedAt": "2026-12-09T05:18:54.774Z"
+    },
+    "mxbi1jo4pad3cab": {
+      "vague": "Relates to a major political upheaval in Eastern Europe.",
+      "implicit": "This event occurred during the First World War.",
+      "explicit": "The Romanov dynasty collapsed during this year.",
+      "updatedAt": "2026-12-09T05:18:54.774Z"
+    },
+    "mxbi1jo4vl1e2cw": {
+      "vague": "Concerns a famous French queen.",
+      "implicit": "Her origins were in the Habsburg lands.",
+      "explicit": "She was the daughter of Empress Maria Theresa, not a ruler of the Austrian state herself.",
+      "updatedAt": "2026-12-09T05:18:54.774Z"
+    },
+    "mxbi1jo5hfdh8qb": {
+      "vague": "Relates to a major Chinese imperial project.",
+      "implicit": "This structure served as the home for emperors.",
+      "explicit": "The palace complex in Beijing was commissioned by the Yongle Emperor.",
+      "updatedAt": "2026-12-09T05:18:54.774Z"
+    },
+    "mxbi1jo5hjzz63r": {
+      "vague": "Concerns an ancient trade network.",
+      "implicit": "It linked East and West.",
+      "explicit": "This route facilitated the exchange of goods between the Han Dynasty and Rome.",
+      "updatedAt": "2026-12-09T05:18:54.775Z"
+    },
+    "mxbi1jo50985u9a": {
+      "vague": "Relates to a decisive military engagement.",
+      "implicit": "It marked the final defeat of Napoleon.",
+      "explicit": "This battle took place in modern-day Belgium in the early 19th century.",
+      "updatedAt": "2026-12-09T05:18:54.775Z"
+    },
+    "mxbi1jo5szqbpxo": {
+      "vague": "Concerns a landmark English legal charter.",
+      "implicit": "It restricted the absolute authority of the monarch.",
+      "explicit": "King John was forced to agree to these terms at Runnymede.",
+      "updatedAt": "2026-12-09T05:18:54.775Z"
+    },
+    "mxbi1jo5j9740bj": {
+      "vague": "Relates to the global shift in manufacturing.",
+      "implicit": "It began in the late 18th century.",
+      "explicit": "The birthplace of this movement was the British Isles, not the German states.",
+      "updatedAt": "2026-12-09T05:18:54.775Z"
+    },
+    "mxbi1jo5bn8nesa": {
+      "vague": "Concerns a hero of the American abolitionist movement.",
+      "implicit": "She helped enslaved people escape to freedom.",
+      "explicit": "She is known for her work on the secret network leading to the North.",
+      "updatedAt": "2026-12-09T05:18:54.775Z"
+    },
+    "mxbi1jo5l42k0vv": {
+      "vague": "Relates to a famous Roman amphitheater.",
+      "implicit": "It is located in the capital of Italy.",
+      "explicit": "This structure is situated in Rome, not the capital of Greece.",
+      "updatedAt": "2026-12-09T05:18:54.775Z"
+    },
+    "mxbi1jo5avjmozm": {
+      "vague": "Concerns the longevity of a major caliphate.",
+      "implicit": "It dissolved after the First World War.",
+      "explicit": "This state, centered in Anatolia, ended its long rule in 1922.",
+      "updatedAt": "2026-12-09T05:18:54.775Z"
+    },
+    "mxbi1jo54ueyt8k": {
+      "vague": "Relates to the signing of a famous charter.",
+      "implicit": "The monarch involved was the brother of the person mentioned.",
+      "explicit": "The document was sealed by the ruler who succeeded the Crusader king.",
+      "updatedAt": "2026-12-09T05:18:54.775Z"
+    },
+    "mxbi1jo5ri1zvtb": {
+      "vague": "Concerns a major urban disaster.",
+      "implicit": "The event happened in a major English city during the 17th century.",
+      "explicit": "A bakery on Pudding Lane was the source of this massive blaze.",
+      "updatedAt": "2026-12-09T05:18:54.775Z"
+    },
+    "mxbi1jo57os99x6": {
+      "vague": "Relates to the colonization of a continent.",
+      "implicit": "European powers met to divide territory.",
+      "explicit": "The meeting in Germany established rules for the scramble for African land.",
+      "updatedAt": "2026-12-09T05:18:54.776Z"
+    },
+    "mxbi1jo501evfns": {
+      "vague": "Concerns a famous maritime disaster.",
+      "implicit": "The vessel was known for its size and luxury.",
+      "explicit": "The ship actually featured four funnels, not three.",
+      "updatedAt": "2026-12-09T05:18:54.776Z"
+    },
+    "mxbi1jo5c03hvbs": {
+      "vague": "Relates to an archaeological key to ancient history.",
+      "implicit": "It features multiple scripts used to translate a lost language.",
+      "explicit": "This artifact allowed scholars to decipher Egyptian pictographic writing.",
+      "updatedAt": "2026-12-09T05:18:54.776Z"
+    },
+    "mxbi1jo5famicj0": {
+      "vague": "Concerns the evolution of computing technology.",
+      "implicit": "The origins of this invention predate the mid-20th century.",
+      "explicit": "Mechanical and vacuum tube machines existed well before the era of the 1960s.",
+      "updatedAt": "2026-12-09T05:18:54.776Z"
+    },
+    "mxbi1jo6dsm23tm": {
+      "vague": "Relates to a series of ancient conflicts.",
+      "implicit": "The struggle was for dominance in the Western Mediterranean.",
+      "explicit": "Hannibal was a key figure in this rivalry between two major powers.",
+      "updatedAt": "2026-12-09T05:18:54.776Z"
+    },
+    "mxbi1jo6dd8ucpa": {
+      "vague": "Concerns the location of a historic document signing.",
+      "implicit": "It occurred in a meadow, not a city.",
+      "explicit": "The agreement was reached at Runnymede, which is located outside of the capital.",
+      "updatedAt": "2026-12-09T05:18:54.776Z"
     }
   }
 }
