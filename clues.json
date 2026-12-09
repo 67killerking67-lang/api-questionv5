@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:10:26.025Z",
+  "publishedAt": "2026-12-09T06:10:54.882Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -31166,6 +31166,156 @@
       "implicit": "Think about systems with time-reversal symmetry.",
       "explicit": "Refers to the requirement that energy levels are at least twofold degenerate for systems with odd-numbered fermions.",
       "updatedAt": "2026-12-09T06:10:25.739Z"
+    },
+    "mxbk8c6oy0fkt0s": {
+      "vague": "Consider the foundational approach to dynamics.",
+      "implicit": "Think about the summation of trajectories.",
+      "explicit": "Relates to the Feynman formulation of mechanics.",
+      "updatedAt": "2026-12-09T06:10:54.629Z"
+    },
+    "mxbk8c6otln4zjp": {
+      "vague": "Focus on cyclic evolution.",
+      "implicit": "Consider the influence of parameter space topology.",
+      "explicit": "Named after the physicist who identified this adiabatic phenomenon.",
+      "updatedAt": "2026-12-09T06:10:54.630Z"
+    },
+    "mxbk8c6pxj888au": {
+      "vague": "Consider the compatibility of fundamental frameworks.",
+      "implicit": "Think about the union of field theory and Lorentz invariance.",
+      "explicit": "The core of modern particle physics relies on this integration.",
+      "updatedAt": "2026-12-09T06:10:54.630Z"
+    },
+    "mxbk8c6pgaei4a3": {
+      "vague": "Consider energy levels in atoms.",
+      "implicit": "Think about the interaction between electrons and the background field.",
+      "explicit": "Associated with the shift in the hydrogen spectrum due to zero-point energy.",
+      "updatedAt": "2026-12-09T06:10:54.630Z"
+    },
+    "mxbk8c6phjepilv": {
+      "vague": "Consider symmetry in fundamental forces.",
+      "implicit": "Look at the interaction mediated by W and Z bosons.",
+      "explicit": "The Wu experiment famously demonstrated a violation of this symmetry.",
+      "updatedAt": "2026-12-09T06:10:54.630Z"
+    },
+    "mxbk8c6q90ltoaa": {
+      "vague": "Consider the calculation of physical observables.",
+      "implicit": "Think about using symmetry properties to simplify integrals.",
+      "explicit": "Relates the matrix elements to reduced matrix elements using Clebsch-Gordan coefficients.",
+      "updatedAt": "2026-12-09T06:10:54.630Z"
+    },
+    "mxbk8c6qf0qxxo7": {
+      "vague": "Consider extensions to the Standard Model.",
+      "implicit": "Think about a symmetry relating bosons and fermions.",
+      "explicit": "Proposes a doubling of the particle spectrum.",
+      "updatedAt": "2026-12-09T06:10:54.630Z"
+    },
+    "mxbk8c6r4phna20": {
+      "vague": "Consider the fundamental commutation relations.",
+      "implicit": "Think about the Heisenberg uncertainty principle.",
+      "explicit": "The commutator of these two conjugate variables is non-zero.",
+      "updatedAt": "2026-12-09T06:10:54.631Z"
+    },
+    "mxbk8c6r5srdyyv": {
+      "vague": "Consider thermodynamics in extreme gravitational environments.",
+      "implicit": "Relates to the properties of black holes.",
+      "explicit": "The value is proportional to the surface area of the boundary.",
+      "updatedAt": "2026-12-09T06:10:54.631Z"
+    },
+    "mxbk8c6sfq6k5uq": {
+      "vague": "Consider the forces binding the nucleus.",
+      "implicit": "Focus on the interaction between quarks and gluons.",
+      "explicit": "The gauge theory governing color charge.",
+      "updatedAt": "2026-12-09T06:10:54.631Z"
+    },
+    "mxbk8c6s1w5dnh5": {
+      "vague": "Consider fundamental discrete symmetries.",
+      "implicit": "Think about the combination of charge, parity, and time reversal.",
+      "explicit": "A foundational theorem in relativistic field theory.",
+      "updatedAt": "2026-12-09T06:10:54.631Z"
+    },
+    "mxbk8c6scf6pjnb": {
+      "vague": "Consider forces between neutral objects.",
+      "implicit": "Think about the pressure exerted by vacuum states.",
+      "explicit": "Observed between two uncharged conducting plates.",
+      "updatedAt": "2026-12-09T06:10:54.632Z"
+    },
+    "mxbk8c6tuyf9tab": {
+      "vague": "Consider the mathematical structure of forces.",
+      "implicit": "Think about Yang-Mills theory.",
+      "explicit": "The framework describing electroweak and strong interactions.",
+      "updatedAt": "2026-12-09T06:10:54.632Z"
+    },
+    "mxbk8c6tsrguvzh": {
+      "vague": "Consider relativistic extensions of wave equations.",
+      "implicit": "Think about the second-order equation for scalar fields.",
+      "explicit": "The equation that predated the Dirac equation for spin-0.",
+      "updatedAt": "2026-12-09T06:10:54.632Z"
+    },
+    "mxbk8c6ukw5zpms": {
+      "vague": "Consider the current state of theoretical physics.",
+      "implicit": "Think about reconciling general relativity with micro-physics.",
+      "explicit": "A major open problem involving the quantization of spacetime.",
+      "updatedAt": "2026-12-09T06:10:54.632Z"
+    },
+    "mxbk8c6ud52gm44": {
+      "vague": "Consider the origin of inertial properties.",
+      "implicit": "Think about the interaction with a pervasive field.",
+      "explicit": "Associated with the spontaneous symmetry breaking in the electroweak sector.",
+      "updatedAt": "2026-12-09T06:10:54.632Z"
+    },
+    "mxbk8c6vj4s6zp1": {
+      "vague": "Consider the behavior of systems with complex dynamics.",
+      "implicit": "Think about the correspondence principle in non-integrable systems.",
+      "explicit": "Studies the quantum signatures of classically unpredictable motion.",
+      "updatedAt": "2026-12-09T06:10:54.632Z"
+    },
+    "mxbk8c6vn7q76x3": {
+      "vague": "Consider visual representations of interactions.",
+      "implicit": "Think about series expansions in scattering processes.",
+      "explicit": "Named after the Nobel laureate who introduced these pictorial tools.",
+      "updatedAt": "2026-12-09T06:10:54.633Z"
+    },
+    "mxbk8fpyzyphlzg": {
+      "vague": "Consider the scope of quantum behavior.",
+      "implicit": "Think about whether matter particles exhibit wave properties.",
+      "explicit": "The Davisson-Germer experiment confirmed this for electrons.",
+      "updatedAt": "2026-12-09T06:10:54.633Z"
+    },
+    "mxbk8fq0fezfb2u": {
+      "vague": "Consider the limits of information transfer.",
+      "implicit": "Think about the no-communication theorem.",
+      "explicit": "Relativity prevents signals from exceeding the speed of light.",
+      "updatedAt": "2026-12-09T06:10:54.633Z"
+    },
+    "mxbk8fq2y5pcd24": {
+      "vague": "Consider the evolution of quantum systems.",
+      "implicit": "Think about the fundamental equation of motion.",
+      "explicit": "Named after the Austrian physicist who formulated this wave equation.",
+      "updatedAt": "2026-12-09T06:10:54.633Z"
+    },
+    "mxbk8fq3vo6tg9a": {
+      "vague": "Consider the basic unit of quantum information.",
+      "implicit": "Think about the two-state system.",
+      "explicit": "Refers to the quantum analogue of a classical bit.",
+      "updatedAt": "2026-12-09T06:10:54.633Z"
+    },
+    "mxbk8fq4b5n1fzt": {
+      "vague": "Consider the relationship between energy and light.",
+      "implicit": "Think about the proportionality constant in quantum theory.",
+      "explicit": "The fundamental constant denoted by the letter h.",
+      "updatedAt": "2026-12-09T06:10:54.633Z"
+    },
+    "mxbk8fq4ixw8688": {
+      "vague": "Consider the occupancy of quantum states.",
+      "implicit": "Think about the distinction between fermions and bosons.",
+      "explicit": "Only applies to particles with half-integer spin.",
+      "updatedAt": "2026-12-09T06:10:54.633Z"
+    },
+    "mxbk8fq5dcmltbz": {
+      "vague": "Consider the philosophical foundations of the field.",
+      "implicit": "Think about whether there are competing interpretations.",
+      "explicit": "There are many valid frameworks, such as Many-Worlds or De Broglie-Bohm.",
+      "updatedAt": "2026-12-09T06:10:54.634Z"
     }
   }
 }
