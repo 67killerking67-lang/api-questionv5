@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:28:03.270Z",
+  "publishedAt": "2026-12-09T05:28:15.094Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -11546,6 +11546,156 @@
       "implicit": "It is caused by the pull of a nearby satellite.",
       "explicit": "The gravitational interaction between our planet and its natural satellite causes these daily water level changes.",
       "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7mdplzzuh": {
+      "vague": "Look toward the center of our neighborhood.",
+      "implicit": "It provides the light and heat necessary for life on our planet.",
+      "explicit": "The massive celestial body at the center of our solar system.",
+      "updatedAt": "2026-12-09T05:28:14.882Z"
+    },
+    "mxbj5o7n5d0alwc": {
+      "vague": "Think about unusual planetary orientation.",
+      "implicit": "It is an ice giant located far from the center of the system.",
+      "explicit": "The seventh planet, which rolls like a ball in its orbit.",
+      "updatedAt": "2026-12-09T05:28:14.882Z"
+    },
+    "mxbj5o7n4bv30a5": {
+      "vague": "Consider the observation of the night sky.",
+      "implicit": "It is a branch of science focused on celestial objects.",
+      "explicit": "The scientific study of the universe beyond our atmosphere.",
+      "updatedAt": "2026-12-09T05:28:14.882Z"
+    },
+    "mxbj5o7okk3mpdj": {
+      "vague": "Focus on the lower limbs.",
+      "implicit": "It supports the weight of the upper body while standing.",
+      "explicit": "The long, strong bone located in the thigh.",
+      "updatedAt": "2026-12-09T05:28:14.882Z"
+    },
+    "mxbj5o7of5mvx9d": {
+      "vague": "Consider how flora sustain themselves.",
+      "implicit": "It involves converting light energy into chemical energy.",
+      "explicit": "The biological mechanism using sunlight, water, and carbon dioxide.",
+      "updatedAt": "2026-12-09T05:28:14.882Z"
+    },
+    "mxbj5o7pd31qexf": {
+      "vague": "Think about the composition of stars.",
+      "implicit": "The name of this noble gas is derived from the Greek word for the center of our system.",
+      "explicit": "The second lightest element in the periodic table, discovered in the solar spectrum.",
+      "updatedAt": "2026-12-09T05:28:14.883Z"
+    },
+    "mxbj5o7pxk072tv": {
+      "vague": "Consider the building block of organic life.",
+      "implicit": "It sits early in the periodic table, following boron.",
+      "explicit": "The number of protons found in the nucleus of this common non-metal.",
+      "updatedAt": "2026-12-09T05:28:14.883Z"
+    },
+    "mxbj5o7qy8hpavf": {
+      "vague": "Think about modern physics pioneers.",
+      "implicit": "This individual is famous for an equation involving energy and mass.",
+      "explicit": "The physicist who revolutionized our understanding of space and time in the early 20th century.",
+      "updatedAt": "2026-12-09T05:28:14.883Z"
+    },
+    "mxbj5o7qgx5dng1": {
+      "vague": "Consider mineral durability.",
+      "implicit": "It is a crystalline form of pure carbon.",
+      "explicit": "The gemstone that sits at the very top of the ten-point hardness scale.",
+      "updatedAt": "2026-12-09T05:28:14.883Z"
+    },
+    "mxbj5o7rujd7tgs": {
+      "vague": "Think about common household fuel sources.",
+      "implicit": "It is the simplest hydrocarbon structure.",
+      "explicit": "The primary flammable gas found in underground deposits.",
+      "updatedAt": "2026-12-09T05:28:14.883Z"
+    },
+    "mxbj5o7r44pgrdm": {
+      "vague": "Consider the gas giants.",
+      "implicit": "This ringed planet currently holds the record for the most identified natural satellites.",
+      "explicit": "The sixth planet from the center of our system, known for its extensive ring system.",
+      "updatedAt": "2026-12-09T05:28:14.884Z"
+    },
+    "mxbj5o7rh89d28s": {
+      "vague": "Think about the history of life on Earth.",
+      "implicit": "It involves analyzing preserved remains from millions of years ago.",
+      "explicit": "The scientific discipline focused on prehistoric life through geological records.",
+      "updatedAt": "2026-12-09T05:28:14.884Z"
+    },
+    "mxbj5o7scinpf7k": {
+      "vague": "Consider electrical circuits.",
+      "implicit": "It measures how much a material opposes current flow.",
+      "explicit": "The SI derived unit named after a German physicist who studied currents.",
+      "updatedAt": "2026-12-09T05:28:14.884Z"
+    },
+    "mxbj5o7stdwyz95": {
+      "vague": "Think about digestive system organs.",
+      "implicit": "It acts as both an exocrine and endocrine gland.",
+      "explicit": "The organ located behind the stomach that regulates blood sugar.",
+      "updatedAt": "2026-12-09T05:28:14.884Z"
+    },
+    "mxbj5o7ttdkfbep": {
+      "vague": "Consider archaeological dating methods.",
+      "implicit": "It relates to a specific radioactive isotope used to date organic materials.",
+      "explicit": "The duration it takes for half of a radioactive carbon sample to decay.",
+      "updatedAt": "2026-12-09T05:28:14.884Z"
+    },
+    "mxbj5o7twx86hec": {
+      "vague": "Think about classical mechanics.",
+      "implicit": "It describes the relationship between opposing forces.",
+      "explicit": "The principle stating that for every force, there is an equal and opposite force.",
+      "updatedAt": "2026-12-09T05:28:14.884Z"
+    },
+    "mxbj5o7ususut6w": {
+      "vague": "Consider the beginning of the periodic table.",
+      "implicit": "It is the most abundant element in the universe.",
+      "explicit": "The gas with the lowest atomic number and mass.",
+      "updatedAt": "2026-12-09T05:28:14.884Z"
+    },
+    "mxbj5o7uvbwxvqi": {
+      "vague": "Think about organisms that are not plants or animals.",
+      "implicit": "It focuses on organisms like mushrooms and molds.",
+      "explicit": "The branch of biology dedicated to the study of fungi.",
+      "updatedAt": "2026-12-09T05:28:14.884Z"
+    },
+    "mxbj5o7v8yjk2c0": {
+      "vague": "Consider volcanic activity.",
+      "implicit": "It forms the majority of the oceanic crust.",
+      "explicit": "A dark, fine-grained volcanic rock created from rapid lava cooling.",
+      "updatedAt": "2026-12-09T05:28:14.885Z"
+    },
+    "mxbj5o7vzwmu32r": {
+      "vague": "Think about acoustic waves.",
+      "implicit": "It is the velocity at which pressure waves travel through standard atmospheric conditions.",
+      "explicit": "The approximate rate in meters per second at room temperature.",
+      "updatedAt": "2026-12-09T05:28:14.885Z"
+    },
+    "mxbj5o7vs5em2th": {
+      "vague": "Consider structural components of the body.",
+      "implicit": "It is a fibrous protein found in skin and nails.",
+      "explicit": "The tough, insoluble protein that makes up the bulk of hair fibers.",
+      "updatedAt": "2026-12-09T05:28:14.885Z"
+    },
+    "mxbj5o7wr9yfcl8": {
+      "vague": "Think about noble gases.",
+      "implicit": "It is famously used for bright, colorful signage.",
+      "explicit": "The element that glows reddish-orange when electrified in a vacuum tube.",
+      "updatedAt": "2026-12-09T05:28:14.885Z"
+    },
+    "mxbj5o7yqii49p8": {
+      "vague": "Consider essential nutrients.",
+      "implicit": "It is a sugar-derived acid found in citrus fruits.",
+      "explicit": "The formal scientific name for the nutrient that prevents scurvy.",
+      "updatedAt": "2026-12-09T05:28:14.885Z"
+    },
+    "mxbj5o7zzp7crcr": {
+      "vague": "Think about the body's outer layer.",
+      "implicit": "It serves as a protective barrier for the entire organism.",
+      "explicit": "The largest external covering of the human body.",
+      "updatedAt": "2026-12-09T05:28:14.885Z"
+    },
+    "mxbj5s7w13p76a6": {
+      "vague": "Think about the circulatory system.",
+      "implicit": "It is a muscular organ that beats continuously.",
+      "explicit": "The central organ responsible for pushing oxygenated fluid through the body.",
+      "updatedAt": "2026-12-09T05:28:14.885Z"
     }
   }
 }
