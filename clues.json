@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:36:17.734Z",
+  "publishedAt": "2026-12-09T05:36:32.203Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -16586,6 +16586,156 @@
       "implicit": "The protagonist is a deluded knight-errant.",
       "explicit": "The title character is the knight, while the other person mentioned is his squire.",
       "updatedAt": "2026-12-09T05:36:17.412Z"
+    },
+    "mxbjbd2gggc1b81": {
+      "vague": "Consider the author's bibliography.",
+      "implicit": "The writer is famous for plays and essays.",
+      "explicit": "This author wrote only one long-form work of fiction in his career.",
+      "updatedAt": "2026-12-09T05:36:31.965Z"
+    },
+    "mxbjbd2hwp3sxyj": {
+      "vague": "Think of 17th-century English poetry.",
+      "implicit": "It concerns a biblical fall from grace.",
+      "explicit": "The author was a blind poet known for this epic work.",
+      "updatedAt": "2026-12-09T05:36:31.965Z"
+    },
+    "mxbjbd2j44ghqb5": {
+      "vague": "Focus on Southern Gothic literature.",
+      "implicit": "The story involves a decaying family in Mississippi.",
+      "explicit": "The author is known for his stream-of-consciousness style and Yoknapatawpha County.",
+      "updatedAt": "2026-12-09T05:36:31.966Z"
+    },
+    "mxbjbd2osa0coje": {
+      "vague": "Consider 19th-century American war literature.",
+      "implicit": "The protagonist is a young soldier experiencing combat.",
+      "explicit": "The setting is a major conflict in the 1860s United States.",
+      "updatedAt": "2026-12-09T05:36:31.966Z"
+    },
+    "mxbjbd2q1kwq8tl": {
+      "vague": "Think of French existentialism.",
+      "implicit": "The protagonist is emotionally detached from society.",
+      "explicit": "The author is a Nobel Prize winner associated with the Absurdist movement.",
+      "updatedAt": "2026-12-09T05:36:31.966Z"
+    },
+    "mxbjbd2v54xowsv": {
+      "vague": "Consider Victorian era fiction.",
+      "implicit": "The work explores provincial life and social reform.",
+      "explicit": "The author used a male pseudonym despite being a woman.",
+      "updatedAt": "2026-12-09T05:36:31.966Z"
+    },
+    "mxbjbd2xbzluab1": {
+      "vague": "Think of Gilded Age New York society.",
+      "implicit": "The narrative focuses on social conventions and high-class restrictions.",
+      "explicit": "The author was a Pulitzer Prize-winning female novelist.",
+      "updatedAt": "2026-12-09T05:36:31.966Z"
+    },
+    "mxbjbd2y68135nw": {
+      "vague": "Consider the author's final days.",
+      "implicit": "The manuscript was left incomplete at the time of death.",
+      "explicit": "The author famously requested his unfinished works be destroyed upon his passing.",
+      "updatedAt": "2026-12-09T05:36:31.967Z"
+    },
+    "mxbjbd2zsyuyiig": {
+      "vague": "Think of 20th-century Russian literature.",
+      "implicit": "The story features a visit by the devil to Moscow.",
+      "explicit": "The author wrote this while under Soviet censorship.",
+      "updatedAt": "2026-12-09T05:36:31.967Z"
+    },
+    "mxbjbd303bsifkr": {
+      "vague": "Consider early 20th-century Austrian literature.",
+      "implicit": "The title refers to a lack of defining characteristics.",
+      "explicit": "The author is a major figure in modernist literature from Vienna.",
+      "updatedAt": "2026-12-09T05:36:31.967Z"
+    },
+    "mxbjbd31lxwau7v": {
+      "vague": "Think of a complex, metafictional novel.",
+      "implicit": "The structure involves a poem and a lengthy commentary.",
+      "explicit": "The author is a Russian-American known for his intricate prose style.",
+      "updatedAt": "2026-12-09T05:36:31.968Z"
+    },
+    "mxbjbd32rywp75j": {
+      "vague": "Consider Renaissance conduct manuals.",
+      "implicit": "It details the ideal behavior for a gentleman.",
+      "explicit": "The author was an Italian diplomat writing about courtly life.",
+      "updatedAt": "2026-12-09T05:36:31.968Z"
+    },
+    "mxbjbd32jflu27p": {
+      "vague": "Think of the Beat Generation.",
+      "implicit": "The work is known for its non-linear and surreal narrative.",
+      "explicit": "The author is famous for his experimental literary techniques.",
+      "updatedAt": "2026-12-09T05:36:31.968Z"
+    },
+    "mxbjbd3321arlb6": {
+      "vague": "Consider 20th-century Italian existential fiction.",
+      "implicit": "The story follows a soldier waiting at a remote fortress.",
+      "explicit": "The author was a journalist and novelist associated with magical realism.",
+      "updatedAt": "2026-12-09T05:36:31.968Z"
+    },
+    "mxbjbd35dxg9hew": {
+      "vague": "Think of pessimistic French literature.",
+      "implicit": "The protagonist is a misanthrope working in a medical setting.",
+      "explicit": "The author is known for his unique, fragmented writing style.",
+      "updatedAt": "2026-12-09T05:36:31.968Z"
+    },
+    "mxbjbd3720im06o": {
+      "vague": "Consider a famous author's unfinished projects.",
+      "implicit": "The manuscript was published decades after the author's death.",
+      "explicit": "The author of Lolita left this work in index card format.",
+      "updatedAt": "2026-12-09T05:36:31.968Z"
+    },
+    "mxbjbd386gscaue": {
+      "vague": "Think of contemporary American literature.",
+      "implicit": "The author passed away before completing this massive manuscript.",
+      "explicit": "The book focuses on employees at an Internal Revenue Service center.",
+      "updatedAt": "2026-12-09T05:36:31.968Z"
+    },
+    "mxbjbd39yha5wni": {
+      "vague": "Consider a massive Latin American novel.",
+      "implicit": "It was published posthumously as a sprawling epic.",
+      "explicit": "The author is a Chilean writer known for this complex, multi-part work.",
+      "updatedAt": "2026-12-09T05:36:31.968Z"
+    },
+    "mxbjbgj4fbi8z26": {
+      "vague": "Think of dystopian fiction.",
+      "implicit": "The story depicts a totalitarian surveillance state.",
+      "explicit": "The author is famous for his critique of authoritarianism.",
+      "updatedAt": "2026-12-09T05:36:31.969Z"
+    },
+    "mxbjbgj80gn9hh5": {
+      "vague": "Consider 19th-century English classics.",
+      "implicit": "The story follows an orphan named Pip.",
+      "explicit": "The author is famous for his serialized novels about London life.",
+      "updatedAt": "2026-12-09T05:36:31.969Z"
+    },
+    "mxbjbgjcfz3tybm": {
+      "vague": "Think of 19th-century aestheticism.",
+      "implicit": "The protagonist remains young while his portrait ages.",
+      "explicit": "The author was an Irish playwright and wit.",
+      "updatedAt": "2026-12-09T05:36:31.969Z"
+    },
+    "mxbjbgjenysl1n7": {
+      "vague": "Consider the Lost Generation.",
+      "implicit": "The characters travel to Spain for a festival.",
+      "explicit": "The author is known for his concise, masculine prose style.",
+      "updatedAt": "2026-12-09T05:36:31.969Z"
+    },
+    "mxbjbgjkrjzojod": {
+      "vague": "Think of postmodern American literature.",
+      "implicit": "The plot involves a toxic event and a fear of death.",
+      "explicit": "The author is a key figure in the postmodern literary movement.",
+      "updatedAt": "2026-12-09T05:36:31.969Z"
+    },
+    "mxbjbgjn7zb26gs": {
+      "vague": "Consider German-language literature.",
+      "implicit": "The protagonist feels alienated from modern society.",
+      "explicit": "The author is a Nobel laureate who explored psychological depth.",
+      "updatedAt": "2026-12-09T05:36:31.969Z"
+    },
+    "mxbjbgjptxq9f31": {
+      "vague": "Think of post-war Japanese literature.",
+      "implicit": "The story deals with a father's reaction to his disabled child.",
+      "explicit": "The author is a Nobel Prize winner known for his humanistic themes.",
+      "updatedAt": "2026-12-09T05:36:31.969Z"
     }
   }
 }
