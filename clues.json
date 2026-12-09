@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:48:13.338Z",
+  "publishedAt": "2026-12-09T05:48:39.129Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -21428,6 +21428,156 @@
       "implicit": "It is a transition metal.",
       "explicit": "Its atomic number is 79 on the periodic table.",
       "updatedAt": "2026-12-09T05:48:13.082Z"
+    },
+    "mxbjj51s1t4v5r0": {
+      "vague": "Relates to the history of exploration beyond our atmosphere.",
+      "implicit": "A milestone achievement during the mid-20th century space race.",
+      "explicit": "A Soviet cosmonaut who completed a single orbit around the planet in 1961.",
+      "updatedAt": "2026-12-09T05:48:38.892Z"
+    },
+    "mxbjj51sjusr2li": {
+      "vague": "Refers to a massive historical land-based power.",
+      "implicit": "Founded by a leader who unified nomadic tribes in East Asia.",
+      "explicit": "The largest contiguous land empire in history, centered in the steppes.",
+      "updatedAt": "2026-12-09T05:48:38.893Z"
+    },
+    "mxbjj51tr0bwuas": {
+      "vague": "A nation located in Central Asia.",
+      "implicit": "The city was renamed in the late 20th century and again recently.",
+      "explicit": "The northern city that replaced a former southern administrative hub.",
+      "updatedAt": "2026-12-09T05:48:38.893Z"
+    },
+    "mxbjj51zjmyvdfm": {
+      "vague": "A branch of the biological sciences.",
+      "implicit": "Focuses on organisms that are neither plants nor animals.",
+      "explicit": "The scientific study of organisms like mushrooms and molds.",
+      "updatedAt": "2026-12-09T05:48:38.894Z"
+    },
+    "mxbjj521von0vzq": {
+      "vague": "A noble gas used for illumination.",
+      "implicit": "Often associated with vibrant, electrified signage.",
+      "explicit": "The first noble gas in the periodic table to exhibit a reddish-orange glow when electrified.",
+      "updatedAt": "2026-12-09T05:48:38.894Z"
+    },
+    "mxbjj522cpzccss": {
+      "vague": "A part of the human skeletal system.",
+      "implicit": "Located in the upper leg region.",
+      "explicit": "The strongest and longest structural support in the human frame.",
+      "updatedAt": "2026-12-09T05:48:38.894Z"
+    },
+    "mxbjj523ihc58k1": {
+      "vague": "A fundamental mathematical constant.",
+      "implicit": "Relates to the geometry of circles.",
+      "explicit": "The first three digits of the ratio of a circle's circumference to its diameter.",
+      "updatedAt": "2026-12-09T05:48:38.894Z"
+    },
+    "mxbjj523g3p1mrt": {
+      "vague": "A major global mid-20th-century conflict.",
+      "implicit": "Ended shortly after the events in Hiroshima and Nagasaki.",
+      "explicit": "The year the Axis powers officially surrendered to the Allies.",
+      "updatedAt": "2026-12-09T05:48:38.895Z"
+    },
+    "mxbjj524e8lap9a": {
+      "vague": "A northern European island nation.",
+      "implicit": "The world's northernmost capital city of a sovereign state.",
+      "explicit": "A coastal city known for its geothermal activity and proximity to the Arctic Circle.",
+      "updatedAt": "2026-12-09T05:48:38.895Z"
+    },
+    "mxbjj524kkzjsvf": {
+      "vague": "A heavy metal used in ancient times.",
+      "implicit": "Known for its density and historical use in plumbing and shielding.",
+      "explicit": "Derived from the Latin word 'plumbum'.",
+      "updatedAt": "2026-12-09T05:48:38.895Z"
+    },
+    "mxbjj5259mrf8wv": {
+      "vague": "A gas giant in our solar system.",
+      "implicit": "Its axis of rotation is tilted nearly ninety degrees.",
+      "explicit": "The seventh planet from the sun, often described as rolling on its side.",
+      "updatedAt": "2026-12-09T05:48:38.896Z"
+    },
+    "mxbjj525tudjbz0": {
+      "vague": "A naturally occurring carbon allotrope.",
+      "implicit": "Ranked highest on the Mohs scale of mineral hardness.",
+      "explicit": "A precious, transparent gemstone often used in engagement rings.",
+      "updatedAt": "2026-12-09T05:48:38.896Z"
+    },
+    "mxbjj5266g4imdq": {
+      "vague": "A foundational work of Western philosophy.",
+      "implicit": "Written by a student of Socrates.",
+      "explicit": "A Socratic dialogue concerning justice and the order of a city-state.",
+      "updatedAt": "2026-12-09T05:48:38.897Z"
+    },
+    "mxbjj526t41vsx8": {
+      "vague": "An intense fear of a specific animal group.",
+      "implicit": "The creatures involved have eight legs.",
+      "explicit": "Derived from the Greek word for the class containing spiders.",
+      "updatedAt": "2026-12-09T05:48:38.897Z"
+    },
+    "mxbjj5271jtttm5": {
+      "vague": "A metal that makes up the core of our world.",
+      "implicit": "It is the most abundant element by mass in the entire planet.",
+      "explicit": "The transition metal with the atomic number 26.",
+      "updatedAt": "2026-12-09T05:48:38.897Z"
+    },
+    "mxbjj5270wmmkqz": {
+      "vague": "A common material found in windows.",
+      "implicit": "Derived from melted sand.",
+      "explicit": "The chemical compound silicon dioxide.",
+      "updatedAt": "2026-12-09T05:48:38.897Z"
+    },
+    "mxbjjbc7ynr1adb": {
+      "vague": "A vital gas for human respiration.",
+      "implicit": "A non-metal element found in the atmosphere.",
+      "explicit": "The element with the atomic number 8.",
+      "updatedAt": "2026-12-09T05:48:38.898Z"
+    },
+    "mxbjjbc9c6kn67h": {
+      "vague": "A basic arithmetic operation.",
+      "implicit": "The result multiplied by itself equals the input.",
+      "explicit": "The positive integer that, when squared, yields the number of squares on a chessboard.",
+      "updatedAt": "2026-12-09T05:48:38.898Z"
+    },
+    "mxbjjbcafnud6gu": {
+      "vague": "A major South American nation.",
+      "implicit": "The primary language is a legacy of colonial history from a European country of the same name.",
+      "explicit": "The language spoken in Lisbon is the official tongue here.",
+      "updatedAt": "2026-12-09T05:48:38.898Z"
+    },
+    "mxbjjbcbm394xpu": {
+      "vague": "The most essential liquid for life.",
+      "implicit": "Consists of two hydrogen atoms and one oxygen atom.",
+      "explicit": "The standard scientific notation for the molecule that covers most of the Earth's surface.",
+      "updatedAt": "2026-12-09T05:48:38.898Z"
+    },
+    "mxbjjbcd9ronk0l": {
+      "vague": "A nutrient synthesized by the body.",
+      "implicit": "Often called the sunshine nutrient.",
+      "explicit": "The vitamin that the skin produces when exposed to ultraviolet light.",
+      "updatedAt": "2026-12-09T05:48:38.898Z"
+    },
+    "mxbjjbce8lwz9zz": {
+      "vague": "A major metropolis in the United States.",
+      "implicit": "It is the most populous city in the country.",
+      "explicit": "The city comprising five boroughs, including Manhattan and Brooklyn.",
+      "updatedAt": "2026-12-09T05:48:38.898Z"
+    },
+    "mxbjjbcfepwqrov": {
+      "vague": "A vast, barren region.",
+      "implicit": "The largest one of these is located at the South Pole.",
+      "explicit": "A frozen continent that qualifies as the world's largest arid zone.",
+      "updatedAt": "2026-12-09T05:48:38.899Z"
+    },
+    "mxbjjbcglphkw3a": {
+      "vague": "A fundamental physical constant.",
+      "implicit": "The speed at which electromagnetic radiation travels through a vacuum.",
+      "explicit": "Approximately three hundred thousand kilometers per second.",
+      "updatedAt": "2026-12-09T05:48:38.899Z"
+    },
+    "mxbjjbchb3m06a4": {
+      "vague": "A precious yellow metal.",
+      "implicit": "It is a transition metal highly valued for currency and jewelry.",
+      "explicit": "The number of protons in the nucleus of this noble metal.",
+      "updatedAt": "2026-12-09T05:48:38.899Z"
     }
   }
 }
