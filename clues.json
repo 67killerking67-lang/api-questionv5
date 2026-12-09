@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:29:21.322Z",
+  "publishedAt": "2026-12-09T05:29:33.196Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -12590,6 +12590,156 @@
       "implicit": "Consider the branch of biology focused on mushrooms and molds.",
       "explicit": "Name the field of study dedicated to organisms that are not plants or animals.",
       "updatedAt": "2026-12-09T05:29:21.030Z"
+    },
+    "mxbj8b6pgsgpfi0": {
+      "vague": "Consider the nature of light particles.",
+      "implicit": "Think about whether these particles have rest energy.",
+      "explicit": "Standard Model physics dictates these particles are massless.",
+      "updatedAt": "2026-12-09T05:29:32.910Z"
+    },
+    "mxbj8b6pca3xmn5": {
+      "vague": "Think about the scale of the universe.",
+      "implicit": "Consider the effect of cosmic expansion.",
+      "explicit": "Hubble's Law describes how most distant objects behave relative to each other.",
+      "updatedAt": "2026-12-09T05:29:32.910Z"
+    },
+    "mxbj8b6p7o5m7fw": {
+      "vague": "Consider the building blocks of matter.",
+      "implicit": "Think about particles that cannot be divided further.",
+      "explicit": "These are the smallest constituents of hadrons.",
+      "updatedAt": "2026-12-09T05:29:32.910Z"
+    },
+    "mxbj8b6prq0jhq6": {
+      "vague": "Think about the limitations of physical observation.",
+      "implicit": "Consider the relationship between position and momentum.",
+      "explicit": "It states that you cannot know both properties of a quantum particle simultaneously with perfect precision.",
+      "updatedAt": "2026-12-09T05:29:32.910Z"
+    },
+    "mxbj8b6qdysole7": {
+      "vague": "Consider the invisible components of the cosmos.",
+      "implicit": "Think about what exerts gravitational pull without emitting light.",
+      "explicit": "Most of the total mass-energy density of the universe is attributed to this non-baryonic substance.",
+      "updatedAt": "2026-12-09T05:29:32.910Z"
+    },
+    "mxbj8b6q1ehmahn": {
+      "vague": "Consider the boundary of a dense celestial object.",
+      "implicit": "Think about the point of no return.",
+      "explicit": "It is the spherical region surrounding a singularity where escape velocity exceeds the speed of light.",
+      "updatedAt": "2026-12-09T05:29:32.910Z"
+    },
+    "mxbj8b6qbxz5v10": {
+      "vague": "Think about particle classification.",
+      "implicit": "Consider the difference between force carriers and matter particles.",
+      "explicit": "These are leptons, not force-mediating particles.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8b6qv0l4pmm": {
+      "vague": "Consider quantum statistics.",
+      "implicit": "Think about particles with half-integer spin.",
+      "explicit": "It dictates that two identical particles cannot occupy the same quantum state simultaneously.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8b6rq7c1mhd": {
+      "vague": "Consider the conditions for zero electrical resistance.",
+      "implicit": "Think about thermal energy and its effect on electron flow.",
+      "explicit": "This phenomenon typically requires extreme cryogenics.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8b6ri52ohjb": {
+      "vague": "Consider the origins of the universe.",
+      "implicit": "Think about the thermal glow left behind by the initial expansion.",
+      "explicit": "It is the faint microwave glow detected in every direction of the sky.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8b6rwc1ncbm": {
+      "vague": "Consider advanced theoretical physics models.",
+      "implicit": "Think about the number of directions in space required for mathematical consistency.",
+      "explicit": "It proposes that the universe has more than the three spatial dimensions we perceive.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8b6rzf4qzov": {
+      "vague": "Consider the definition of an element.",
+      "implicit": "Think about what determines the identity of an atom.",
+      "explicit": "Variations in the number of neutrons define different versions of the same element.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8esfxq4ap4j": {
+      "vague": "Consider how fast photons travel.",
+      "implicit": "Think about the universal speed limit in a vacuum.",
+      "explicit": "The value is roughly 300,000 kilometers per second.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8esicpep6bl": {
+      "vague": "Consider the classification of our nearest celestial body.",
+      "implicit": "Think about objects that undergo nuclear fusion.",
+      "explicit": "It is a massive, luminous sphere of plasma held together by gravity.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8eska5k0nz1": {
+      "vague": "Consider the arrangement of the solar system.",
+      "implicit": "Think about the historical shift from geocentrism.",
+      "explicit": "The sun is at the center, not our home planet.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8esnrpiakh6": {
+      "vague": "Consider the medium required for mechanical waves.",
+      "implicit": "Think about the density of the environment.",
+      "explicit": "Waves cannot propagate through empty space.",
+      "updatedAt": "2026-12-09T05:29:32.911Z"
+    },
+    "mxbj8esocf26ot6": {
+      "vague": "Consider the metabolic traits of warm-blooded creatures.",
+      "implicit": "Think about how body temperature is regulated.",
+      "explicit": "These animals maintain a constant internal body temperature regardless of the environment.",
+      "updatedAt": "2026-12-09T05:29:32.912Z"
+    },
+    "mxbj8esqzmp6rvn": {
+      "vague": "Consider the composition of the air.",
+      "implicit": "Think about the most abundant gas in our atmosphere.",
+      "explicit": "It is the gas that makes up about 78 percent of the air we breathe.",
+      "updatedAt": "2026-12-09T05:29:32.912Z"
+    },
+    "mxbj8esrmd6b9bm": {
+      "vague": "Consider the fundamental force of attraction.",
+      "implicit": "Think about what keeps our feet on the ground.",
+      "explicit": "It is the attractive force between masses.",
+      "updatedAt": "2026-12-09T05:29:32.912Z"
+    },
+    "mxbj8estrqop1og": {
+      "vague": "Consider the structure of matter.",
+      "implicit": "Think about the subatomic components of an element.",
+      "explicit": "These three particles comprise the nucleus and its orbiting shells.",
+      "updatedAt": "2026-12-09T05:29:32.912Z"
+    },
+    "mxbj8esxlcacw03": {
+      "vague": "Consider the biological process of plants.",
+      "implicit": "Think about what plants consume versus what they release.",
+      "explicit": "The primary gaseous output is life-sustaining for humans.",
+      "updatedAt": "2026-12-09T05:29:32.912Z"
+    },
+    "mxbj8esyiamlxes": {
+      "vague": "Consider the chemical composition of gemstones.",
+      "implicit": "Think about the element that forms the basis of life.",
+      "explicit": "It is a crystalline allotrope of the element with atomic number 6.",
+      "updatedAt": "2026-12-09T05:29:32.912Z"
+    },
+    "mxbj8et1lfngxyh": {
+      "vague": "Consider the distance from our star to us.",
+      "implicit": "Think about the time light takes to cross that distance.",
+      "explicit": "It takes roughly 500 seconds for light to reach our planet.",
+      "updatedAt": "2026-12-09T05:29:32.912Z"
+    },
+    "mxbj8et2xoz5pd0": {
+      "vague": "Consider the complexity of single-celled life.",
+      "implicit": "Think about the simplest forms of biological life.",
+      "explicit": "These organisms consist of only one cell.",
+      "updatedAt": "2026-12-09T05:29:32.912Z"
+    },
+    "mxbj8et3hfs697l": {
+      "vague": "Consider the control center of the body.",
+      "implicit": "Think about the organ that processes signals.",
+      "explicit": "It is the primary organ of the system responsible for sensory processing and motor control.",
+      "updatedAt": "2026-12-09T05:29:32.912Z"
     }
   }
 }
