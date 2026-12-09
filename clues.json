@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:54:33.433Z",
+  "publishedAt": "2026-12-09T05:54:47.948Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -24818,6 +24818,156 @@
       "implicit": "It is given to you by others.",
       "explicit": "It is the specific designation you are called by, which others use to refer to you.",
       "updatedAt": "2026-12-09T05:54:33.204Z"
+    },
+    "mxbjq7rgpjnz33t": {
+      "vague": "Consider biological functions.",
+      "implicit": "It is an involuntary physical action.",
+      "explicit": "It is what you release when you exhale.",
+      "updatedAt": "2026-12-09T05:54:47.707Z"
+    },
+    "mxbjq7rhqx7t0o5": {
+      "vague": "Think about representations of space.",
+      "implicit": "It is a flat object used for navigation.",
+      "explicit": "It is a printed guide showing geographic features.",
+      "updatedAt": "2026-12-09T05:54:47.708Z"
+    },
+    "mxbjq7rim5wkhwi": {
+      "vague": "Think about nature.",
+      "implicit": "It is a tall, living organism found in forests.",
+      "explicit": "It has a trunk and leaves.",
+      "updatedAt": "2026-12-09T05:54:47.708Z"
+    },
+    "mxbjq7rj6djcbr6": {
+      "vague": "Look up at the sky.",
+      "implicit": "It is a fluffy mass of condensed water vapor.",
+      "explicit": "It produces precipitation.",
+      "updatedAt": "2026-12-09T05:54:47.708Z"
+    },
+    "mxbjq7rk6aehvab": {
+      "vague": "Think about movement.",
+      "implicit": "They are marks left by walking.",
+      "explicit": "They are the impressions left behind by feet.",
+      "updatedAt": "2026-12-09T05:54:47.708Z"
+    },
+    "mxbjq7rl05a3vwj": {
+      "vague": "Think about infrastructure.",
+      "implicit": "It is a man-made path for travel.",
+      "explicit": "It stretches across the land to connect destinations.",
+      "updatedAt": "2026-12-09T05:54:47.708Z"
+    },
+    "mxbjq7rn6hcarnz": {
+      "vague": "Consider numerical values.",
+      "implicit": "It is a prime number between six and eight.",
+      "explicit": "Removing the first letter changes the word to a synonym for balanced.",
+      "updatedAt": "2026-12-09T05:54:47.708Z"
+    },
+    "mxbjq7rozbre0zn": {
+      "vague": "Think about food.",
+      "implicit": "It is a vegetable with a layered structure.",
+      "explicit": "It is a thistle-like plant with a fleshy base.",
+      "updatedAt": "2026-12-09T05:54:47.708Z"
+    },
+    "mxbjq7rpefsjlq2": {
+      "vague": "Think about personal accessories.",
+      "implicit": "It is worn on the foot.",
+      "explicit": "It has a sole and laces.",
+      "updatedAt": "2026-12-09T05:54:47.708Z"
+    },
+    "mxbjq7rqb18p1zw": {
+      "vague": "Think about essential elements.",
+      "implicit": "It is a liquid necessary for life.",
+      "explicit": "It can be found in oceans and rivers and can drown a person.",
+      "updatedAt": "2026-12-09T05:54:47.709Z"
+    },
+    "mxbjq7rrqmplim6": {
+      "vague": "Think about chemical reactions.",
+      "implicit": "It is a source of heat and light.",
+      "explicit": "It thrives on fuel but is extinguished by liquid.",
+      "updatedAt": "2026-12-09T05:54:47.709Z"
+    },
+    "mxbjq7rsgvghv9n": {
+      "vague": "Think about navigation aids.",
+      "implicit": "It is a symbolic representation of terrain.",
+      "explicit": "It displays locations on a flat surface.",
+      "updatedAt": "2026-12-09T05:54:47.709Z"
+    },
+    "mxbjq7ru571bths": {
+      "vague": "Think about objects that store information.",
+      "implicit": "It is a collection of bound pages.",
+      "explicit": "It has a cover and is used for reading.",
+      "updatedAt": "2026-12-09T05:54:47.709Z"
+    },
+    "mxbjqcc6sagg37r": {
+      "vague": "Think about states of consciousness.",
+      "implicit": "It is a question about your current alertness.",
+      "explicit": "You cannot reply affirmatively if you are currently unconscious.",
+      "updatedAt": "2026-12-09T05:54:47.710Z"
+    },
+    "mxbjqccg2bwvn2i": {
+      "vague": "Think about public services.",
+      "implicit": "It is a place where you send mail.",
+      "explicit": "It contains many items that people write.",
+      "updatedAt": "2026-12-09T05:54:47.710Z"
+    },
+    "mxbjqccihhzxi2c": {
+      "vague": "Think about depictions of territory.",
+      "implicit": "It is a flat guide for travelers.",
+      "explicit": "It shows boundaries and locations on paper.",
+      "updatedAt": "2026-12-09T05:54:47.710Z"
+    },
+    "mxbjqcclbkp6gdz": {
+      "vague": "Think about empty spaces.",
+      "implicit": "It is an aperture created by removal.",
+      "explicit": "The more material you excavate, the larger this void becomes.",
+      "updatedAt": "2026-12-09T05:54:47.710Z"
+    },
+    "mxbjqcclwxorlot": {
+      "vague": "Think about personal identity.",
+      "implicit": "It is how you are addressed by others.",
+      "explicit": "It is a label given to you at birth.",
+      "updatedAt": "2026-12-09T05:54:47.710Z"
+    },
+    "mxbjqccpusi8o5a": {
+      "vague": "Think about computing.",
+      "implicit": "It is an input device.",
+      "explicit": "It features a layout of buttons for typing.",
+      "updatedAt": "2026-12-09T05:54:47.710Z"
+    },
+    "mxbjqccxnydeulz": {
+      "vague": "Think about sports.",
+      "implicit": "It is used in a game played with rackets.",
+      "explicit": "It is a fuzzy object hit back and forth over a net.",
+      "updatedAt": "2026-12-09T05:54:47.710Z"
+    },
+    "mxbjqcd27zcflm4": {
+      "vague": "Think about biological processes.",
+      "implicit": "It is a vital sign of life.",
+      "explicit": "It is the air you move in and out of your lungs.",
+      "updatedAt": "2026-12-09T05:54:47.710Z"
+    },
+    "mxbjqcda1aqpknu": {
+      "vague": "Think about office supplies.",
+      "implicit": "It is a container for correspondence.",
+      "explicit": "It is a folded paper sleeve for mailing letters.",
+      "updatedAt": "2026-12-09T05:54:47.711Z"
+    },
+    "mxbjv0ha05p3nri": {
+      "vague": "Consider the nature of word games.",
+      "implicit": "They rely on linguistic ambiguity.",
+      "explicit": "This statement aligns with the definition of the term.",
+      "updatedAt": "2026-12-09T05:54:47.711Z"
+    },
+    "mxbjv0hdbg1jobh": {
+      "vague": "Consider how these puzzles are solved.",
+      "implicit": "They are meant to be clever, not empirical.",
+      "explicit": "This statement contradicts the nature of the activity.",
+      "updatedAt": "2026-12-09T05:54:47.711Z"
+    },
+    "mxbjv0hfwv28t3s": {
+      "vague": "Think about ancient history.",
+      "implicit": "It is a legendary figure from Greek mythology.",
+      "explicit": "It is famous for guarding a city and challenging travelers.",
+      "updatedAt": "2026-12-09T05:54:47.711Z"
     }
   }
 }
