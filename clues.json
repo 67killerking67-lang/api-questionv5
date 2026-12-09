@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:33:37.262Z",
+  "publishedAt": "2026-12-09T06:33:45.639Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -42308,6 +42308,30 @@
       "implicit": "They are often called defective because they lack certain forms.",
       "explicit": "These six words express ability, permission, possibility, or obligation.",
       "updatedAt": "2026-12-09T06:33:36.972Z"
+    },
+    "mxetk0544m9gtf1": {
+      "vague": "Consider verbal categories that do not indicate tense or person.",
+      "implicit": "Think of verbal structures that function as nouns, adjectives, or adverbs.",
+      "explicit": "These include forms ending in -ing, base forms preceded by a specific particle, and those acting as modifiers.",
+      "updatedAt": "2026-12-09T06:33:45.248Z"
+    },
+    "mxetk05cad42wnn": {
+      "vague": "Look for symbols that signal the conclusion of a thought in writing.",
+      "implicit": "These marks indicate a full stop, a query, surprise, a trailing thought, or a combination of surprise and questioning.",
+      "explicit": "Think of the standard dot, the hook with a dot, the vertical line with a dot, the three dots, and the combined question-exclamation symbol.",
+      "updatedAt": "2026-12-09T06:33:45.249Z"
+    },
+    "mxetk05hfgj93o4": {
+      "vague": "Consider how words that replace nouns change based on their role in a sentence.",
+      "implicit": "Think about the categories that distinguish between subjects, objects, ownership, and self-referential actions.",
+      "explicit": "These four categories define the grammatical role of a pronoun based on its relationship to the verb or noun.",
+      "updatedAt": "2026-12-09T06:33:45.249Z"
+    },
+    "mxetk05mf18cvex": {
+      "vague": "Think about the ways a speaker expresses the reality or intent of a statement.",
+      "implicit": "Focus on the categories that cover facts, commands, and hypothetical or desired states.",
+      "explicit": "These three categories represent the factual, the directive, and the non-factual or conditional aspects of verbs.",
+      "updatedAt": "2026-12-09T06:33:45.249Z"
     }
   }
 }
