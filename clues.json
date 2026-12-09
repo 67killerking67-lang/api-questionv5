@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:07:52.227Z",
+  "publishedAt": "2026-12-09T06:08:11.563Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -30266,6 +30266,156 @@
       "implicit": "It challenged the completeness of quantum mechanics.",
       "explicit": "It is named after the initials of the three physicists who authored it.",
       "updatedAt": "2026-12-09T06:07:51.888Z"
+    },
+    "mxbk6xswzirbol8": {
+      "vague": "Concerns the fundamental nature of physical properties.",
+      "implicit": "Refers to the impossibility of pre-existing values for observables.",
+      "explicit": "Addresses the conflict between classical realism and quantum formalism.",
+      "updatedAt": "2026-12-09T06:08:11.293Z"
+    },
+    "mxbk6xsxbdl72fo": {
+      "vague": "Relates to particle symmetry.",
+      "implicit": "Describes a particle that is its own antiparticle.",
+      "explicit": "Involves a field operator equal to its adjoint.",
+      "updatedAt": "2026-12-09T06:08:11.293Z"
+    },
+    "mxbk6xsymrzccql": {
+      "vague": "A theoretical framework for condensed matter.",
+      "implicit": "Focuses on creating robust states for quantum information.",
+      "explicit": "Uses a one-dimensional array of sites to host edge modes.",
+      "updatedAt": "2026-12-09T06:08:11.294Z"
+    },
+    "mxbk6xsz3y9kfvo": {
+      "vague": "Involves time and observation.",
+      "implicit": "The act of looking prevents change.",
+      "explicit": "Frequent monitoring inhibits the evolution of a system.",
+      "updatedAt": "2026-12-09T06:08:11.294Z"
+    },
+    "mxbk72cs5r9q9wu": {
+      "vague": "Fundamental mathematical description.",
+      "implicit": "The primary wave equation for non-relativistic systems.",
+      "explicit": "Named after the physicist who proposed a wave-based mechanics.",
+      "updatedAt": "2026-12-09T06:08:11.294Z"
+    },
+    "mxbk72cud4n4bvh": {
+      "vague": "Demonstrates particle behavior.",
+      "implicit": "Uses physical barriers with gaps.",
+      "explicit": "Shows interference patterns from light or matter passing through two apertures.",
+      "updatedAt": "2026-12-09T06:08:11.294Z"
+    },
+    "mxbk72czpsyx19y": {
+      "vague": "Relates to non-local correlations.",
+      "implicit": "A famous thought experiment questioning quantum completeness.",
+      "explicit": "Named after three physicists who argued against the completeness of the theory.",
+      "updatedAt": "2026-12-09T06:08:11.294Z"
+    },
+    "mxbk72d3n45ide6": {
+      "vague": "A dimensionless number.",
+      "implicit": "Relates to the strength of electromagnetic interactions.",
+      "explicit": "Approximately the inverse of 137.",
+      "updatedAt": "2026-12-09T06:08:11.294Z"
+    },
+    "mxbk72d43ndps55": {
+      "vague": "A fundamental force carrier.",
+      "implicit": "Travels at the speed of light.",
+      "explicit": "The quantum of the electromagnetic field.",
+      "updatedAt": "2026-12-09T06:08:11.294Z"
+    },
+    "mxbk72d5ds54c8d": {
+      "vague": "Ensures physical validity.",
+      "implicit": "The total probability must equal one.",
+      "explicit": "The integral of the square of the absolute value must be unity.",
+      "updatedAt": "2026-12-09T06:08:11.294Z"
+    },
+    "mxbk72d6ltu0r13": {
+      "vague": "Governs particle occupancy.",
+      "implicit": "Particles with half-integer spin cannot share the same state.",
+      "explicit": "Restricts the arrangement of electrons in atoms.",
+      "updatedAt": "2026-12-09T06:08:11.295Z"
+    },
+    "mxbk72d8wz1uhgg": {
+      "vague": "Interaction between light and matter.",
+      "implicit": "Light striking metal releases electrons.",
+      "explicit": "Einstein explained this via individual light packets.",
+      "updatedAt": "2026-12-09T06:08:11.295Z"
+    },
+    "mxbk72d9omj1926": {
+      "vague": "Describes angular momentum.",
+      "implicit": "The quantum number for the total vector sum.",
+      "explicit": "Represented by the letter between i and k.",
+      "updatedAt": "2026-12-09T06:08:11.295Z"
+    },
+    "mxbk72dagacccrw": {
+      "vague": "Refers to energy levels.",
+      "implicit": "The lowest possible energy state of a system.",
+      "explicit": "The state at the bottom of the potential well.",
+      "updatedAt": "2026-12-09T06:08:11.295Z"
+    },
+    "mxbk72dbped2lsu": {
+      "vague": "Relationship between conjugate variables.",
+      "implicit": "The result of the commutation relation between position and momentum.",
+      "explicit": "Involves the imaginary unit and the reduced Planck constant.",
+      "updatedAt": "2026-12-09T06:08:11.295Z"
+    },
+    "mxbk72dcpx4ueeq": {
+      "vague": "Movement through obstacles.",
+      "implicit": "Passing through a region that is energetically forbidden.",
+      "explicit": "A wave function leaking through a potential barrier.",
+      "updatedAt": "2026-12-09T06:08:11.296Z"
+    },
+    "mxbk72ddauo3drp": {
+      "vague": "Intrinsic angular momentum.",
+      "implicit": "A vector boson property.",
+      "explicit": "The spin value of a light particle.",
+      "updatedAt": "2026-12-09T06:08:11.296Z"
+    },
+    "mxbk72ddomvobhy": {
+      "vague": "A matrix representing spin.",
+      "implicit": "The diagonal components are one and negative one.",
+      "explicit": "The third Pauli matrix in the computational basis.",
+      "updatedAt": "2026-12-09T06:08:11.296Z"
+    },
+    "mxbk72dehz91htd": {
+      "vague": "Relationship between frequency and energy.",
+      "implicit": "The product of a constant and the frequency.",
+      "explicit": "The fundamental relation for a single light packet energy.",
+      "updatedAt": "2026-12-09T06:08:11.296Z"
+    },
+    "mxbk72df3zd1rdx": {
+      "vague": "Spectral line behavior.",
+      "implicit": "The influence of magnetism on atomic spectra.",
+      "explicit": "Splitting of energy levels in an external magnetic field.",
+      "updatedAt": "2026-12-09T06:08:11.296Z"
+    },
+    "mxbk72dgnwygf1q": {
+      "vague": "Statistical distribution.",
+      "implicit": "Particles with integer spin follow this.",
+      "explicit": "Describes the behavior of particles that can occupy the same state.",
+      "updatedAt": "2026-12-09T06:08:11.296Z"
+    },
+    "mxbk72dhi5e3c8q": {
+      "vague": "Mathematical operator.",
+      "implicit": "Relates to the second spatial derivative.",
+      "explicit": "The sum of second partial derivatives with respect to coordinates.",
+      "updatedAt": "2026-12-09T06:08:11.297Z"
+    },
+    "mxbk72dm983nk5x": {
+      "vague": "Mathematical representation of spin.",
+      "implicit": "The number of complex values in the vector.",
+      "explicit": "The smallest dimension for a non-zero spin-1/2 particle.",
+      "updatedAt": "2026-12-09T06:08:11.297Z"
+    },
+    "mxbk72dn1ndg9yf": {
+      "vague": "Space size.",
+      "implicit": "The number of basis states for two bits.",
+      "explicit": "Two raised to the power of two.",
+      "updatedAt": "2026-12-09T06:08:11.297Z"
+    },
+    "mxbk72doakmn5ik": {
+      "vague": "Algebraic operation.",
+      "implicit": "Shifting the excitation level of a harmonic oscillator.",
+      "explicit": "The scaling factor involves the square root of the occupation number.",
+      "updatedAt": "2026-12-09T06:08:11.297Z"
     }
   }
 }
