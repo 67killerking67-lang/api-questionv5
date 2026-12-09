@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:37:44.377Z",
+  "publishedAt": "2026-12-09T05:38:07.832Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -17180,6 +17180,150 @@
       "implicit": "One is an allegory about farm animals, the other about a surveillance state.",
       "explicit": "Name the story of Napoleon the pig and the story of Winston Smith.",
       "updatedAt": "2026-12-09T05:37:44.039Z"
+    },
+    "mxbjcgg3eds5pu2": {
+      "vague": "Mid-20th century American drama.",
+      "implicit": "Explores the American Dream and the Salem witch trials.",
+      "explicit": "Focuses on Willy Loman and John Proctor.",
+      "updatedAt": "2026-12-09T05:38:07.490Z"
+    },
+    "mxbjcgg3sga2q4s": {
+      "vague": "Lost Generation writer.",
+      "implicit": "Works set in post-WWI Europe and the Italian front.",
+      "explicit": "Features Jake Barnes and Frederic Henry.",
+      "updatedAt": "2026-12-09T05:38:07.490Z"
+    },
+    "mxbjcgg4khy3ade": {
+      "vague": "Regency era social commentary.",
+      "implicit": "Focuses on the Bennet family and a wealthy landowner.",
+      "explicit": "The protagonist is a witty woman; the hero is a proud gentleman.",
+      "updatedAt": "2026-12-09T05:38:07.490Z"
+    },
+    "mxbjcgg449f3vvm": {
+      "vague": "19th-century Russian literature.",
+      "implicit": "One is about the Napoleonic Wars, the other about a tragic socialite.",
+      "explicit": "Features Pierre Bezukhov and a woman who throws herself under a train.",
+      "updatedAt": "2026-12-09T05:38:07.490Z"
+    },
+    "mxbjcgg5hsb4t31": {
+      "vague": "Satirical science fiction.",
+      "implicit": "One involves time-traveling soldiers, the other a fictional religion.",
+      "explicit": "Features Billy Pilgrim and the ice-nine substance.",
+      "updatedAt": "2026-12-09T05:38:07.491Z"
+    },
+    "mxbjcgg52ln2eix": {
+      "vague": "Argentine magical realism.",
+      "implicit": "Short story collections exploring infinity and labyrinths.",
+      "explicit": "Titles include a collection of short stories and a mystical point in space.",
+      "updatedAt": "2026-12-09T05:38:07.491Z"
+    },
+    "mxbjcgg6tqh9yaz": {
+      "vague": "Spanish Golden Age classic.",
+      "implicit": "An aging knight and his loyal, grounded squire.",
+      "explicit": "The protagonist tilts at windmills with his companion.",
+      "updatedAt": "2026-12-09T05:38:07.491Z"
+    },
+    "mxbjcgg6wf7t5hs": {
+      "vague": "Theatre of the Absurd.",
+      "implicit": "Minimalist sets and existential dialogue.",
+      "explicit": "Features two men waiting for a figure who never arrives, and four characters in trash cans.",
+      "updatedAt": "2026-12-09T05:38:07.491Z"
+    },
+    "mxbjcgg62fwn4ao": {
+      "vague": "Monumental French modernist cycle.",
+      "implicit": "A multi-volume exploration of memory and time.",
+      "explicit": "The narrator dips a madeleine in tea; set in the Guermantes way.",
+      "updatedAt": "2026-12-09T05:38:07.491Z"
+    },
+    "mxbjcgg75qffd4c": {
+      "vague": "Postmodern American fiction.",
+      "implicit": "Complex, paranoid, and encyclopedic narratives.",
+      "explicit": "Features Tyrone Slothrop and Oedipa Maas.",
+      "updatedAt": "2026-12-09T05:38:07.492Z"
+    },
+    "mxbjcgg7q19oqyw": {
+      "vague": "19th-century American maritime literature.",
+      "implicit": "Tales of the sea and moral conflict.",
+      "explicit": "One involves a white whale, the other a sailor on a ship called the Bellipotent.",
+      "updatedAt": "2026-12-09T05:38:07.492Z"
+    },
+    "mxbjcgg8vz2chu1": {
+      "vague": "Norwegian realism in theatre.",
+      "implicit": "Plays focusing on bourgeois domestic tension.",
+      "explicit": "One features Nora Helmer; the other features a woman who shoots herself.",
+      "updatedAt": "2026-12-09T05:38:07.492Z"
+    },
+    "mxbjcl0dqlgrvj7": {
+      "vague": "Famous 19th-century literary siblings.",
+      "implicit": "Three sisters who all wrote under pseudonyms.",
+      "explicit": "The authors of Jane Eyre and Wuthering Heights.",
+      "updatedAt": "2026-12-09T05:38:07.492Z"
+    },
+    "mxbjcl0gm1ycfyt": {
+      "vague": "The Bard of Avon.",
+      "implicit": "Two of his most famous tragedies.",
+      "explicit": "One is about a Danish prince; the other is the Scottish play.",
+      "updatedAt": "2026-12-09T05:38:07.493Z"
+    },
+    "mxbjcl0l7g5lgad": {
+      "vague": "American humorist and novelist.",
+      "implicit": "Stories set along the Mississippi River.",
+      "explicit": "Features a boy who paints a fence and a boy on a raft.",
+      "updatedAt": "2026-12-09T05:38:07.493Z"
+    },
+    "mxbjcl0n53qy9h3": {
+      "vague": "Daughters of Zeus in mythology.",
+      "implicit": "Specifically those associated with epic and love poetry.",
+      "explicit": "The muse of epic poetry and the muse of lyric poetry.",
+      "updatedAt": "2026-12-09T05:38:07.493Z"
+    },
+    "mxbjcl0rj3702qk": {
+      "vague": "Regency era romance and satire.",
+      "implicit": "Novels focused on marriage and social standing in rural England.",
+      "explicit": "One concerns the Bennet family; the other concerns a meddling matchmaker.",
+      "updatedAt": "2026-12-09T05:38:07.493Z"
+    },
+    "mxbjcl0s0zwzytr": {
+      "vague": "Ancient Greek epic poetry.",
+      "implicit": "Attributed to the blind poet of Chios.",
+      "explicit": "One about the Trojan War; the other about a hero's ten-year journey home.",
+      "updatedAt": "2026-12-09T05:38:07.493Z"
+    },
+    "mxbjcl0vkoyyteg": {
+      "vague": "Mid-century American playwright.",
+      "implicit": "Works exploring the collapse of the American dream.",
+      "explicit": "Features the downfall of a salesman and the Salem witch trials.",
+      "updatedAt": "2026-12-09T05:38:07.493Z"
+    },
+    "mxbjcl0xxgbi4yi": {
+      "vague": "19th-century British poets.",
+      "implicit": "Key figures of the second generation of Romantics.",
+      "explicit": "One wrote 'Don Juan'; the other wrote 'Ode on a Grecian Urn'.",
+      "updatedAt": "2026-12-09T05:38:07.494Z"
+    },
+    "mxbjcl0z0ks7q0k": {
+      "vague": "Master of the macabre.",
+      "implicit": "Famous for gothic poetry and short stories.",
+      "explicit": "One involves a talking bird; the other involves a beating heart under floorboards.",
+      "updatedAt": "2026-12-09T05:38:07.494Z"
+    },
+    "mxbjcl10c5zniwp": {
+      "vague": "Popular young adult fantasy series.",
+      "implicit": "The first two installments of the boy wizard's journey.",
+      "explicit": "One involves a stone; the other involves a hidden school room.",
+      "updatedAt": "2026-12-09T05:38:07.494Z"
+    },
+    "mxbjcl1014pjin7": {
+      "vague": "Giants of 19th-century Russian prose.",
+      "implicit": "Authors of massive, philosophical novels.",
+      "explicit": "The authors of War and Peace and Crime and Punishment.",
+      "updatedAt": "2026-12-09T05:38:07.494Z"
+    },
+    "mxbjcl116t2ajlf": {
+      "vague": "Colombian Nobel laureate.",
+      "implicit": "Master of magical realism.",
+      "explicit": "One is about the Buendia family; the other is about a lifelong romance.",
+      "updatedAt": "2026-12-09T05:38:07.494Z"
     }
   }
 }
