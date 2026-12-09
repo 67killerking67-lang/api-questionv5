@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:32:58.528Z",
+  "publishedAt": "2026-12-09T06:33:11.860Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -41930,6 +41930,132 @@
       "implicit": "This distinction is about whether you can count individual items.",
       "explicit": "Identify the labels for items that can be enumerated versus those that represent a mass or abstract concept.",
       "updatedAt": "2026-12-09T06:32:58.276Z"
+    },
+    "mxetht7jrveqkfl": {
+      "vague": "Focuses on sentence focus structures.",
+      "implicit": "Relates to how information is highlighted in a sentence.",
+      "explicit": "Includes structures starting with a specific interrogative word or a dummy pronoun.",
+      "updatedAt": "2026-12-09T06:33:11.590Z"
+    },
+    "mxetht7lrk54q3e": {
+      "vague": "Concerns verb forms lacking tense.",
+      "implicit": "Refers to verbals that function as nouns or adjectives.",
+      "explicit": "Includes forms with 'to', base forms, and various suffix-based verb derivatives.",
+      "updatedAt": "2026-12-09T06:33:11.590Z"
+    },
+    "mxetht7px4oufjv": {
+      "vague": "Deals with linking words in English grammar.",
+      "implicit": "Focuses on how clauses are joined based on logical relationships.",
+      "explicit": "Includes categories for adding, contrasting, choosing, and inferring.",
+      "updatedAt": "2026-12-09T06:33:11.591Z"
+    },
+    "mxetht7rj7dzctc": {
+      "vague": "Refers to the speaker's attitude toward the reality of a statement.",
+      "implicit": "Involves how verbs express facts, commands, or hypothetical situations.",
+      "explicit": "Includes the categories for stating facts, giving orders, and expressing wishes.",
+      "updatedAt": "2026-12-09T06:33:11.591Z"
+    },
+    "mxetht7vdhd7bf1": {
+      "vague": "Focuses on words that introduce or specify nouns.",
+      "implicit": "Refers to the functional class that limits a noun's reference.",
+      "explicit": "Includes categories for identifying, pointing, owning, and measuring quantity.",
+      "updatedAt": "2026-12-09T06:33:11.591Z"
+    },
+    "mxetht7xln8j57r": {
+      "vague": "Relates to the relationship between the subject and the action.",
+      "implicit": "Focuses on who performs or receives the action.",
+      "explicit": "Includes the standard subject-acting, object-receiving, and the rare reflexive-like state.",
+      "updatedAt": "2026-12-09T06:33:11.591Z"
+    },
+    "mxetht7zy5187t7": {
+      "vague": "Concerns how clauses are combined to form sentences.",
+      "implicit": "Focuses on the presence of independent and dependent clauses.",
+      "explicit": "Includes categories based on the count and type of clauses linked together.",
+      "updatedAt": "2026-12-09T06:33:11.591Z"
+    },
+    "mxetht80wk2kal6": {
+      "vague": "Relates to the internal timing of an action.",
+      "implicit": "Focuses on whether an action is ongoing, finished, or neutral.",
+      "explicit": "Includes categories for completed, ongoing, and combined temporal states.",
+      "updatedAt": "2026-12-09T06:33:11.592Z"
+    },
+    "mxetht82ia3tlh9": {
+      "vague": "Concerns clauses that act as modifiers for verbs.",
+      "implicit": "Focuses on the circumstances surrounding the main action.",
+      "explicit": "Includes categories regarding when, where, how, and why something happens.",
+      "updatedAt": "2026-12-09T06:33:11.592Z"
+    },
+    "mxetht84dqq7axa": {
+      "vague": "Relates to the grammatical role of a noun substitute.",
+      "implicit": "Focuses on how the form changes based on its position in a sentence.",
+      "explicit": "Includes categories for subjects, objects, owners, and self-referential forms.",
+      "updatedAt": "2026-12-09T06:33:11.592Z"
+    },
+    "mxetht860ou8dyx": {
+      "vague": "Relates to hypothetical or factual conditions.",
+      "implicit": "Focuses on the likelihood and temporal framing of a condition.",
+      "explicit": "Includes categories for possible, impossible, and hybrid time-frame scenarios.",
+      "updatedAt": "2026-12-09T06:33:11.592Z"
+    },
+    "mxetht88vbcxy9y": {
+      "vague": "Concerns words derived from verbs that function as nouns.",
+      "implicit": "Focuses on non-finite verb forms used in nominal positions.",
+      "explicit": "Includes the -ing form, the base form with a particle, the descriptive form, and the goal-oriented form.",
+      "updatedAt": "2026-12-09T06:33:11.592Z"
+    },
+    "mxetht8aobawhpb": {
+      "vague": "Deals with different ways to ask for information.",
+      "implicit": "Focuses on the expected response type of a question.",
+      "explicit": "Includes categories for binary, specific, choice-based, and confirmation-seeking questions.",
+      "updatedAt": "2026-12-09T06:33:11.592Z"
+    },
+    "mxethx6d0865yok": {
+      "vague": "Concerns groups of words centered around a verb.",
+      "implicit": "Refers to verb-based structures that function as a single unit.",
+      "explicit": "Includes categories for noun-like verbals, base-verbals, descriptive verbals, and relation-based verbals.",
+      "updatedAt": "2026-12-09T06:33:11.593Z"
+    },
+    "mxethx6ib9fkvfb": {
+      "vague": "Relates to words that connect parts of speech.",
+      "implicit": "Categorizes based on the relationship between the connected elements.",
+      "explicit": "Includes categories for equal, unequal, paired, and adverbial-linking connections.",
+      "updatedAt": "2026-12-09T06:33:11.593Z"
+    },
+    "mxethx6kgm0h4dz": {
+      "vague": "Concerns the semantic function of a noun in a sentence.",
+      "implicit": "Focuses on the participant's involvement in the action.",
+      "explicit": "Includes categories for the doer, the receiver, the entity affected, and the one experiencing.",
+      "updatedAt": "2026-12-09T06:33:11.593Z"
+    },
+    "mxethx6nvvhr3nz": {
+      "vague": "Concerns words that define or limit nouns.",
+      "implicit": "Focuses on the function of specifying noun reference.",
+      "explicit": "Includes categories for general/specific markers, pointing words, ownership, and amount.",
+      "updatedAt": "2026-12-09T06:33:11.593Z"
+    },
+    "mxethx6qfl4ipg3": {
+      "vague": "Concerns words that replace nouns.",
+      "implicit": "Focuses on the specific function or reference of the replacement.",
+      "explicit": "Includes categories for people, self-reference, linking, and pointing.",
+      "updatedAt": "2026-12-09T06:33:11.593Z"
+    },
+    "mxethx6sj82cl7j": {
+      "vague": "Relates to the speaker's stance on reality.",
+      "implicit": "Focuses on whether a statement is a fact, a command, or a wish.",
+      "explicit": "Includes the categories for factual, command-based, and hypothetical states.",
+      "updatedAt": "2026-12-09T06:33:11.594Z"
+    },
+    "mxethx6wwadbt4f": {
+      "vague": "Refers to the basic building blocks of language.",
+      "implicit": "Focuses on the fundamental word classes.",
+      "explicit": "Includes the categories for things, actions, descriptions, and modifiers of actions.",
+      "updatedAt": "2026-12-09T06:33:11.594Z"
+    },
+    "mxethx6ytucmqyt": {
+      "vague": "Concerns the internal temporal state of a verb.",
+      "implicit": "Focuses on how the verb describes the duration or completion of an action.",
+      "explicit": "Includes categories for completed, ongoing, and unmarked states.",
+      "updatedAt": "2026-12-09T06:33:11.594Z"
     }
   }
 }
