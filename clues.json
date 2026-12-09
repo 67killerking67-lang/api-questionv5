@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:43:55.693Z",
+  "publishedAt": "2026-12-09T05:44:12.616Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -19706,6 +19706,150 @@
       "implicit": "It is a dormant stratovolcano.",
       "explicit": "It is the highest peak on the entire continent.",
       "updatedAt": "2026-12-09T05:43:55.453Z"
+    },
+    "mxbjgdpssnlnj9o": {
+      "vague": "Consider landmasses surrounded by water.",
+      "implicit": "Think about the massive territory located north of Canada.",
+      "explicit": "It is the massive icy territory that is not a continent but exceeds all other land-based islands in size.",
+      "updatedAt": "2026-12-09T05:44:12.344Z"
+    },
+    "mxbjgdpujv2xx92": {
+      "vague": "Think about European capitals.",
+      "implicit": "Consider the Iberian Peninsula's major cities.",
+      "explicit": "The city in question is the seat of government for the nation sharing the peninsula with Portugal.",
+      "updatedAt": "2026-12-09T05:44:12.344Z"
+    },
+    "mxbjgdpvt6faktr": {
+      "vague": "Think about elevation extremes.",
+      "implicit": "Consider the region near the Jordan Rift Valley.",
+      "explicit": "This saline body of water sits at the lowest surface elevation on the planet.",
+      "updatedAt": "2026-12-09T05:44:12.345Z"
+    },
+    "mxbjgdpwkhxj7vh": {
+      "vague": "Consider large inland bodies of water.",
+      "implicit": "Think about the border between Europe and Asia.",
+      "explicit": "This massive endorheic basin holds the record for surface area among all inland water bodies.",
+      "updatedAt": "2026-12-09T05:44:12.345Z"
+    },
+    "mxbjgdpxfchi3e0": {
+      "vague": "Consider transcontinental nations.",
+      "implicit": "Think about the Caucasus region.",
+      "explicit": "This nation is located between the Black Sea and the Caspian Sea, far from the Americas.",
+      "updatedAt": "2026-12-09T05:44:12.345Z"
+    },
+    "mxbjgdpywx48ihg": {
+      "vague": "Think about major mountain chains.",
+      "implicit": "Consider the western edge of South America.",
+      "explicit": "This range runs along the entire length of a continent and holds the record for linear extent.",
+      "updatedAt": "2026-12-09T05:44:12.345Z"
+    },
+    "mxbjgdpysskdn02": {
+      "vague": "Think about Southeast Asian geography.",
+      "implicit": "Consider a nation made up of thousands of distinct land fragments.",
+      "explicit": "This country is defined by its vast collection of islands in the western Pacific.",
+      "updatedAt": "2026-12-09T05:44:12.346Z"
+    },
+    "mxbjgdpzsfr9agp": {
+      "vague": "Consider large islands in the southern hemisphere.",
+      "implicit": "Think about the body of water between Africa and Australia.",
+      "explicit": "This island is located in the Indian Ocean, specifically off the eastern coast of the African continent.",
+      "updatedAt": "2026-12-09T05:44:12.346Z"
+    },
+    "mxbjgdq0apgcqtm": {
+      "vague": "Think about famous volcanic sites.",
+      "implicit": "Consider the Mediterranean region.",
+      "explicit": "This peak is historically linked to the destruction of Pompeii within a European peninsula.",
+      "updatedAt": "2026-12-09T05:44:12.346Z"
+    },
+    "mxbjgdq27en3upf": {
+      "vague": "Think about deep oceanic features.",
+      "implicit": "Consider the western Pacific region.",
+      "explicit": "This deep-sea feature is located near the islands of the same name, nowhere near the ocean bordering India.",
+      "updatedAt": "2026-12-09T05:44:12.346Z"
+    },
+    "mxbjgdq88ibfght": {
+      "vague": "Think about narrow waterways.",
+      "implicit": "Consider the passage between Europe and Africa.",
+      "explicit": "This strait connects the Atlantic to the Mediterranean, not the waterway leading to the Indian Ocean.",
+      "updatedAt": "2026-12-09T05:44:12.347Z"
+    },
+    "mxbjgdqahwced1i": {
+      "vague": "Think about major mountain systems in Asia.",
+      "implicit": "Consider the ranges in the northern part of the Indian subcontinent.",
+      "explicit": "These mountains are geologically distinct and adjacent to, but separate from, the main Himalayan range.",
+      "updatedAt": "2026-12-09T05:44:12.347Z"
+    },
+    "mxbjgdqbr7epfun": {
+      "vague": "Think about island nations in the Pacific.",
+      "implicit": "Consider a country that crosses the Prime Meridian and the 180th meridian.",
+      "explicit": "This nation is unique for having territory in both the northern and southern, as well as eastern and western, hemispheres.",
+      "updatedAt": "2026-12-09T05:44:12.347Z"
+    },
+    "mxbjgdqcqoy1aap": {
+      "vague": "Think about South American administrative centers.",
+      "implicit": "Consider the city that houses the executive and legislative branches of the government.",
+      "explicit": "The city in question is the high-altitude seat of government, not the largest commercial hub.",
+      "updatedAt": "2026-12-09T05:44:12.347Z"
+    },
+    "mxbjgdqd0x19f30": {
+      "vague": "Think about the absolute bottom of the ocean.",
+      "implicit": "Consider the deepest part of the Mariana Trench.",
+      "explicit": "This specific depression in the Pacific floor is recognized as the lowest point in the world's oceans.",
+      "updatedAt": "2026-12-09T05:44:12.347Z"
+    },
+    "mxbjgdqd53zgsd0": {
+      "vague": "Think about African island nations.",
+      "implicit": "Consider the smallest sovereign entity located off the East African coast.",
+      "explicit": "This archipelago nation is the smallest independent country on the African continent by land area.",
+      "updatedAt": "2026-12-09T05:44:12.348Z"
+    },
+    "mxbjgdqes2v5njf": {
+      "vague": "Think about Eastern European capitals.",
+      "implicit": "Consider the city that serves as the capital of a different Baltic nation.",
+      "explicit": "The capital of Belarus is Minsk, not the city that serves as the seat of Lithuania.",
+      "updatedAt": "2026-12-09T05:44:12.348Z"
+    },
+    "mxbjgdqfw8fhxhk": {
+      "vague": "Think about North American peaks.",
+      "implicit": "Consider the highest point in the Yukon territory.",
+      "explicit": "This mountain is the tallest in Canada and is named after a prominent explorer.",
+      "updatedAt": "2026-12-09T05:44:12.348Z"
+    },
+    "mxbjgdqf7z6kyqy": {
+      "vague": "Think about arid regions.",
+      "implicit": "Consider the desert located in northern Chile.",
+      "explicit": "This region is known for receiving almost no precipitation and is located between the Andes and the Pacific.",
+      "updatedAt": "2026-12-09T05:44:12.348Z"
+    },
+    "mxbjgdqg1feh7h0": {
+      "vague": "Think about West African capitals.",
+      "implicit": "Consider the capital of Mali.",
+      "explicit": "The capital of Burkina Faso is Ouagadougou, while the city mentioned is the capital of a neighboring state.",
+      "updatedAt": "2026-12-09T05:44:12.348Z"
+    },
+    "mxbjgdqgz0okn0z": {
+      "vague": "Think about Arctic territories.",
+      "implicit": "Consider the archipelago located north of mainland Europe.",
+      "explicit": "This territory is under the sovereignty of Norway, not the Scandinavian country to its south.",
+      "updatedAt": "2026-12-09T05:44:12.348Z"
+    },
+    "mxbjgdqhabt552a": {
+      "vague": "Think about vast salt landscapes.",
+      "implicit": "Consider the high-altitude plains of Bolivia.",
+      "explicit": "This massive reflective salt crust is the largest of its kind in the world.",
+      "updatedAt": "2026-12-09T05:44:12.348Z"
+    },
+    "mxbjgq3iftr94yn": {
+      "vague": "Think about the major bodies of saltwater covering the Earth.",
+      "implicit": "Consider the five main basins that make up the global hydrosphere.",
+      "explicit": "Name the five distinct oceanic regions that cover the majority of the planet's surface.",
+      "updatedAt": "2026-12-09T05:44:12.349Z"
+    },
+    "mxbjgq3j4swpixq": {
+      "vague": "Think about the major landmasses of the world.",
+      "implicit": "Consider the seven primary divisions of land on Earth.",
+      "explicit": "List the seven major geographical regions that are recognized as the primary landmasses.",
+      "updatedAt": "2026-12-09T05:44:12.349Z"
     }
   }
 }
