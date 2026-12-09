@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:14:24.104Z",
+  "publishedAt": "2026-12-09T05:14:33.579Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -2954,6 +2954,156 @@
       "implicit": "A major trading power between the Roman and Indian worlds.",
       "explicit": "The era when this kingdom adopted Christianity as its state religion.",
       "updatedAt": "2026-12-09T05:14:23.901Z"
+    },
+    "mxbejj5eqwa4wbx": {
+      "vague": "Think of early 18th-century British governance.",
+      "implicit": "This individual held the position at 10 Downing Street during the reign of George I and II.",
+      "explicit": "Often considered the inaugural holder of the office, his surname is the same as a famous 18th-century novelist.",
+      "updatedAt": "2026-12-09T05:14:33.316Z"
+    },
+    "mxbejj5e4s8ny8o": {
+      "vague": "Consider the royal house that dominated French politics for centuries.",
+      "implicit": "This family occupied the throne during the reign of the Sun King and the final monarch before the republic.",
+      "explicit": "The name is shared with a popular brand of whiskey.",
+      "updatedAt": "2026-12-09T05:14:33.316Z"
+    },
+    "mxbejpkixqoe1z8": {
+      "vague": "Look to a civilization in Northeast Africa.",
+      "implicit": "They developed a culture centered around the Nile River.",
+      "explicit": "They are famous for their monumental stone tombs and complex hieroglyphic writing.",
+      "updatedAt": "2026-12-09T05:14:33.317Z"
+    },
+    "mxbejpki0oyr1p4": {
+      "vague": "A major barrier that divided a European city.",
+      "implicit": "It separated the eastern and western sectors of a German capital.",
+      "explicit": "Its removal marked the symbolic collapse of the Iron Curtain.",
+      "updatedAt": "2026-12-09T05:14:33.317Z"
+    },
+    "mxbejpkjfxcjctl": {
+      "vague": "A vast Mediterranean power.",
+      "implicit": "This civilization transitioned from a republic to a centralized autocratic state.",
+      "explicit": "It is named after the city founded by Romulus.",
+      "updatedAt": "2026-12-09T05:14:33.317Z"
+    },
+    "mxbejpkjp2rxcv3": {
+      "vague": "A legendary female figure in medieval warfare.",
+      "implicit": "She led troops during the Hundred Years' War.",
+      "explicit": "She was a French martyr burned at the stake who claimed divine guidance.",
+      "updatedAt": "2026-12-09T05:14:33.317Z"
+    },
+    "mxbejpkkmeiae2j": {
+      "vague": "An expansive body of water.",
+      "implicit": "It separates the Americas from Europe and Africa.",
+      "explicit": "It is the second-largest ocean on Earth.",
+      "updatedAt": "2026-12-09T05:14:33.317Z"
+    },
+    "mxbejpkkpa6vccd": {
+      "vague": "A late imperial era in Chinese history.",
+      "implicit": "This period followed the Mongol-led Yuan era.",
+      "explicit": "Famous for its blue and white porcelain and the final major construction phases of the northern fortification.",
+      "updatedAt": "2026-12-09T05:14:33.317Z"
+    },
+    "mxbejpkkkkt9tnv": {
+      "vague": "A city in the Balkans.",
+      "implicit": "The 1914 event here ignited the First World War.",
+      "explicit": "It is the capital city of modern-day Bosnia and Herzegovina.",
+      "updatedAt": "2026-12-09T05:14:33.317Z"
+    },
+    "mxbejpkl9pl61sz": {
+      "vague": "An early civilization in Mesopotamia.",
+      "implicit": "They are credited with inventing the wheel and the earliest form of writing.",
+      "explicit": "They inhabited the region between the Tigris and Euphrates rivers.",
+      "updatedAt": "2026-12-09T05:14:33.317Z"
+    },
+    "mxbejpklh93qv0v": {
+      "vague": "A British leader during the 1940s.",
+      "implicit": "Known for his defiant speeches and victory sign.",
+      "explicit": "He succeeded Neville Chamberlain as Prime Minister.",
+      "updatedAt": "2026-12-09T05:14:33.318Z"
+    },
+    "mxbejpkly39u5gw": {
+      "vague": "A vital maritime shortcut.",
+      "implicit": "It allows ships to bypass the long journey around Africa.",
+      "explicit": "Located in Egypt, it connects the Mediterranean to the Red Sea.",
+      "updatedAt": "2026-12-09T05:14:33.318Z"
+    },
+    "mxbejpklcn9zjd6": {
+      "vague": "A long-standing conflict between two Western European powers.",
+      "implicit": "It concluded in the mid-15th century.",
+      "explicit": "The nation that eventually drove the Plantagenet forces off their mainland soil.",
+      "updatedAt": "2026-12-09T05:14:33.318Z"
+    },
+    "mxbejpkm3gjcbyr": {
+      "vague": "The final ruler of the Romanov line.",
+      "implicit": "His reign ended abruptly following the 1917 revolution.",
+      "explicit": "He was the son of Alexander III and was executed with his family.",
+      "updatedAt": "2026-12-09T05:14:33.318Z"
+    },
+    "mxbejpkm2qqc4no": {
+      "vague": "The formal agreement ending the Great War.",
+      "implicit": "It was signed in a famous royal palace near Paris.",
+      "explicit": "The document imposed heavy reparations on Germany.",
+      "updatedAt": "2026-12-09T05:14:33.318Z"
+    },
+    "mxbejpkmdsxu6qv": {
+      "vague": "A Portuguese explorer.",
+      "implicit": "He was the first European to reach the subcontinent by sailing around the Cape of Good Hope.",
+      "explicit": "His voyage in the late 1490s established a direct maritime link to the spice markets.",
+      "updatedAt": "2026-12-09T05:14:33.318Z"
+    },
+    "mxbejpkmimtb5ol": {
+      "vague": "The massive Allied landing in France.",
+      "implicit": "It was the largest seaborne invasion in history.",
+      "explicit": "The code name for the D-Day landings.",
+      "updatedAt": "2026-12-09T05:14:33.318Z"
+    },
+    "mxbejpkn6gfzpxx": {
+      "vague": "A massive ancient power in the Middle East.",
+      "implicit": "It was the primary rival of the Greek city-states.",
+      "explicit": "Founded by the Achaemenid dynasty, it covered much of modern-day Iran.",
+      "updatedAt": "2026-12-09T05:14:33.318Z"
+    },
+    "mxbejpknkxswki8": {
+      "vague": "A Renaissance master.",
+      "implicit": "He was commissioned by the Pope to decorate a famous chapel.",
+      "explicit": "He is also known for sculpting the statue of David.",
+      "updatedAt": "2026-12-09T05:14:33.318Z"
+    },
+    "mxbejpkn5go3y40": {
+      "vague": "The year the Eastern Roman capital fell.",
+      "implicit": "This event marked the end of the Middle Ages.",
+      "explicit": "The year the Sultan Mehmed II conquered the city of Constantinople.",
+      "updatedAt": "2026-12-09T05:14:33.319Z"
+    },
+    "mxbejpknw8ol5rt": {
+      "vague": "A foundational legal document.",
+      "implicit": "It limited the power of the English monarchy in the 13th century.",
+      "explicit": "Its name is Latin for 'Great Charter'.",
+      "updatedAt": "2026-12-09T05:14:33.319Z"
+    },
+    "mxbejpknbr4f5lw": {
+      "vague": "The ruler who initiated the first imperial dynasty of China.",
+      "implicit": "He is famous for his massive terracotta army.",
+      "explicit": "He standardized weights, measures, and writing across the newly unified nation.",
+      "updatedAt": "2026-12-09T05:14:33.319Z"
+    },
+    "mxbejpknl00jndt": {
+      "vague": "A catastrophic health crisis in the 1300s.",
+      "implicit": "It was transmitted by fleas on rodents.",
+      "explicit": "Often referred to by the color associated with the symptoms it caused.",
+      "updatedAt": "2026-12-09T05:14:33.319Z"
+    },
+    "mxbejpkofmu8l7p": {
+      "vague": "The architect of German unification.",
+      "implicit": "Known for his 'blood and iron' policy.",
+      "explicit": "He served Kaiser Wilhelm I as the first head of government for the unified state.",
+      "updatedAt": "2026-12-09T05:14:33.319Z"
+    },
+    "mxbejpko5kctjkv": {
+      "vague": "A ruler of the 18th Dynasty.",
+      "implicit": "He abandoned traditional polytheism for the worship of the sun disk.",
+      "explicit": "He was the father of the boy king whose tomb was found intact in 1922.",
+      "updatedAt": "2026-12-09T05:14:33.319Z"
     }
   }
 }
