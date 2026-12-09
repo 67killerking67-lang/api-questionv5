@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:32:12.379Z",
+  "publishedAt": "2026-12-09T05:32:21.814Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -14498,6 +14498,156 @@
       "implicit": "They are responsible for carrying oxygen and fighting infections.",
       "explicit": "Name the cell type that transports oxygen and the cell type that is part of the immune system.",
       "updatedAt": "2026-12-09T05:32:12.057Z"
+    },
+    "mxbj9cs0h4ws90p": {
+      "vague": "Think about the building blocks of matter.",
+      "implicit": "These exist within the nucleus of an atom.",
+      "explicit": "One carries a positive charge, the other is neutral.",
+      "updatedAt": "2026-12-09T05:32:21.566Z"
+    },
+    "mxbj9cs285qr7ip": {
+      "vague": "Consider essential organic compounds for health.",
+      "implicit": "These are often identified by letters of the alphabet.",
+      "explicit": "One is found in citrus, the other is synthesized via sunlight.",
+      "updatedAt": "2026-12-09T05:32:21.566Z"
+    },
+    "mxbj9cs27n4la1i": {
+      "vague": "Look up at the sky.",
+      "implicit": "These are classified by their appearance and altitude.",
+      "explicit": "One looks like a fluffy heap, the other appears as a flat layer.",
+      "updatedAt": "2026-12-09T05:32:21.566Z"
+    },
+    "mxbj9cs5b3cihai": {
+      "vague": "Consult the periodic table for specific entries.",
+      "implicit": "Both are essential for life and industry.",
+      "explicit": "One is the basis of organic chemistry, the other is vital for bone health.",
+      "updatedAt": "2026-12-09T05:32:21.566Z"
+    },
+    "mxbj9cs8vuilh86": {
+      "vague": "Consider the structure of genetic material.",
+      "implicit": "These are nitrogenous bases that pair together.",
+      "explicit": "They are part of the four letters that make up the genetic code.",
+      "updatedAt": "2026-12-09T05:32:21.567Z"
+    },
+    "mxbj9csace9qa8w": {
+      "vague": "Think about the morphology of massive cosmic structures.",
+      "implicit": "These are categorized by their visual symmetry.",
+      "explicit": "One has sweeping arms, the other is shaped like a flattened sphere.",
+      "updatedAt": "2026-12-09T05:32:21.567Z"
+    },
+    "mxbj9csbcxb2euh": {
+      "vague": "Consider how magma cools to form solids.",
+      "implicit": "This refers to the size of the crystals within the rock.",
+      "explicit": "One type has visible grains, the other has grains too small to see.",
+      "updatedAt": "2026-12-09T05:32:21.567Z"
+    },
+    "mxbj9csbr4fp0e5": {
+      "vague": "Think about chemical bonding.",
+      "implicit": "It is formed by two hydrogen atoms and one oxygen atom.",
+      "explicit": "It is a substance made of chemically bonded elements.",
+      "updatedAt": "2026-12-09T05:32:21.567Z"
+    },
+    "mxbj9csclio2fs2": {
+      "vague": "Consider our solar system's central object.",
+      "implicit": "It is a star, not a wandering body.",
+      "explicit": "It provides the light and heat for the entire system.",
+      "updatedAt": "2026-12-09T05:32:21.567Z"
+    },
+    "mxbj9cscgks94a9": {
+      "vague": "Think about human anatomy.",
+      "implicit": "This is the standard count for an adult skeleton.",
+      "explicit": "The number matches the days in a leap year plus one.",
+      "updatedAt": "2026-12-09T05:32:21.567Z"
+    },
+    "mxbj9csdees2l0a": {
+      "vague": "Think about the speed of energy transmission.",
+      "implicit": "One is a mechanical wave, the other is electromagnetic.",
+      "explicit": "Observers see a flash before hearing a boom.",
+      "updatedAt": "2026-12-09T05:32:21.568Z"
+    },
+    "mxbj9cseui6dqvf": {
+      "vague": "Think about the periodic table.",
+      "implicit": "It is a pure substance made of one type of atom.",
+      "explicit": "It is a precious, dense yellow metal.",
+      "updatedAt": "2026-12-09T05:32:21.568Z"
+    },
+    "mxbj9cses8txor2": {
+      "vague": "Consider the environment of Earth's satellite.",
+      "implicit": "It lacks a protective layer of gases.",
+      "explicit": "The sky there is always black because there is no air to scatter light.",
+      "updatedAt": "2026-12-09T05:32:21.569Z"
+    },
+    "mxbj9csfg9oo7qm": {
+      "vague": "Think about properties of transition metals.",
+      "implicit": "It is attracted to magnets.",
+      "explicit": "It is the primary component of steel.",
+      "updatedAt": "2026-12-09T05:32:21.569Z"
+    },
+    "mxbj9cshtqucaj9": {
+      "vague": "Think about cellular metabolism.",
+      "implicit": "All living things require energy conversion.",
+      "explicit": "They consume oxygen and release carbon dioxide, especially at night.",
+      "updatedAt": "2026-12-09T05:32:21.569Z"
+    },
+    "mxbj9csjrb0oy9x": {
+      "vague": "Consider common household liquids.",
+      "implicit": "It has a sour taste and a low pH.",
+      "explicit": "It is commonly used for cooking and cleaning.",
+      "updatedAt": "2026-12-09T05:32:21.569Z"
+    },
+    "mxbj9csk017c0t4": {
+      "vague": "Think about the classification of celestial bodies.",
+      "implicit": "It was demoted in 2006.",
+      "explicit": "It is now classified as a dwarf planet.",
+      "updatedAt": "2026-12-09T05:32:21.569Z"
+    },
+    "mxbj9csk0nczxt3": {
+      "vague": "Think about the molecular structure of genetics.",
+      "implicit": "It consists of two antiparallel strands.",
+      "explicit": "The shape is famously known as a helix.",
+      "updatedAt": "2026-12-09T05:32:21.569Z"
+    },
+    "mxbj9cslp5ya2y0": {
+      "vague": "Think about biological catalysts.",
+      "implicit": "They lower the activation energy of processes.",
+      "explicit": "Without them, life-sustaining reactions would be too slow.",
+      "updatedAt": "2026-12-09T05:32:21.570Z"
+    },
+    "mxbj9csmq15qlte": {
+      "vague": "Think about the states of matter for metals.",
+      "implicit": "It is a liquid at ambient temperature.",
+      "explicit": "It was once commonly used in thermometers.",
+      "updatedAt": "2026-12-09T05:32:21.570Z"
+    },
+    "mxbj9csn6n5l9va": {
+      "vague": "Think about fundamental interactions in physics.",
+      "implicit": "It is the attraction between masses.",
+      "explicit": "It is the reason objects fall to the ground.",
+      "updatedAt": "2026-12-09T05:32:21.570Z"
+    },
+    "mxbj9csn65g8wpp": {
+      "vague": "Think about wave mechanics.",
+      "implicit": "It requires a medium to travel.",
+      "explicit": "It moves as a longitudinal pressure wave, not a transverse one.",
+      "updatedAt": "2026-12-09T05:32:21.570Z"
+    },
+    "mxbj9csogedac0e": {
+      "vague": "Consider the second law of thermodynamics.",
+      "implicit": "It relates to the disorder of a system.",
+      "explicit": "Isolated systems tend toward maximum chaos.",
+      "updatedAt": "2026-12-09T05:32:21.570Z"
+    },
+    "mxbj9csp8p27fu7": {
+      "vague": "Think about quantum mechanics.",
+      "implicit": "It exhibits dual characteristics.",
+      "explicit": "It acts like a stream of photons and a wave of energy.",
+      "updatedAt": "2026-12-09T05:32:21.570Z"
+    },
+    "mxbj9cspewd95vt": {
+      "vague": "Think about the simplest biological entities.",
+      "implicit": "They rely on host cells to function.",
+      "explicit": "They lack the machinery to synthesize their own proteins.",
+      "updatedAt": "2026-12-09T05:32:21.570Z"
     }
   }
 }
