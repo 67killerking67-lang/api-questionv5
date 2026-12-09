@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:30:24.230Z",
+  "publishedAt": "2026-12-09T05:30:40.575Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -13340,6 +13340,156 @@
       "implicit": "Compare electromagnetic waves to mechanical waves.",
       "explicit": "Electromagnetic waves travel significantly faster than mechanical vibrations.",
       "updatedAt": "2026-12-09T05:30:23.925Z"
+    },
+    "mxbj8oe4yzmnz2f": {
+      "vague": "Think about how vegetation sustains itself.",
+      "implicit": "Consider the conversion of light into chemical energy.",
+      "explicit": "This biological mechanism involves chlorophyll and sugar production.",
+      "updatedAt": "2026-12-09T05:30:40.289Z"
+    },
+    "mxbj8oe7q8mqnfl": {
+      "vague": "Consider marine biology and record-breaking size.",
+      "implicit": "Think of the largest mammal currently inhabiting the oceans.",
+      "explicit": "This massive filter-feeder is significantly larger than any known dinosaur.",
+      "updatedAt": "2026-12-09T05:30:40.289Z"
+    },
+    "mxbj8oe821m6fw5": {
+      "vague": "Consider the scale used to measure chemical solutions.",
+      "implicit": "Think about the midpoint of the standard measurement range.",
+      "explicit": "A value of seven represents a neutral state, not an acidic one.",
+      "updatedAt": "2026-12-09T05:30:40.289Z"
+    },
+    "mxbj8oe8jqicrzr": {
+      "vague": "Think about the composition of our planet's interior.",
+      "implicit": "Consider the state of matter at the very center of the globe.",
+      "explicit": "Geophysical models suggest high-density molten metals reside here.",
+      "updatedAt": "2026-12-09T05:30:40.289Z"
+    },
+    "mxbj8oe9ntgj9a9": {
+      "vague": "Look toward our neighboring planets.",
+      "implicit": "Consider the fourth planet from the sun.",
+      "explicit": "Its surface is covered in iron oxide, giving it a distinct rusty appearance.",
+      "updatedAt": "2026-12-09T05:30:40.289Z"
+    },
+    "mxbj8oe9wfrgvx8": {
+      "vague": "Consider the history of chemical classification.",
+      "implicit": "Think of the Russian chemist who organized elements by atomic weight.",
+      "explicit": "The famous grid of elements was not developed by the physicist known for gravity laws.",
+      "updatedAt": "2026-12-09T05:30:40.289Z"
+    },
+    "mxbj8oeap66z9s9": {
+      "vague": "Think about the composition of the air we breathe.",
+      "implicit": "Consider which element makes up the majority of the atmosphere.",
+      "explicit": "While essential for life, this gas is less prevalent than nitrogen.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oebgx2y742": {
+      "vague": "Consider the biological composition of human organs.",
+      "implicit": "Think about the structural components of the central nervous system.",
+      "explicit": "Lipids constitute the majority of the dry weight of this organ.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oecbwvqvb9": {
+      "vague": "Think about fundamental physical constants.",
+      "implicit": "Consider the speed at which electromagnetic radiation travels through a void.",
+      "explicit": "This velocity remains invariant regardless of the observer's motion.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oedsbjoknl": {
+      "vague": "Think about famous physics equations.",
+      "implicit": "Consider the relationship between physical substance and energy potential.",
+      "explicit": "This formula is the cornerstone of special relativity.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oef89osc89": {
+      "vague": "Consider the microscopic organisms living on and in humans.",
+      "implicit": "Think about the ratio of microbial entities to human cells.",
+      "explicit": "The human microbiome contains a vast number of non-human organisms.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oehs2515hi": {
+      "vague": "Think about the structure of an atom.",
+      "implicit": "Consider where the majority of an atom's weight resides.",
+      "explicit": "Nearly all mass is concentrated in the nucleus, not the orbiting particles.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oekjsvyzrs": {
+      "vague": "Think about the movement of the Earth's surface.",
+      "implicit": "Consider the theory describing the shifting of large crustal sections.",
+      "explicit": "This geological framework explains earthquakes and mountain formation.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oemupyf3sv": {
+      "vague": "Think about the environment of our natural satellite.",
+      "implicit": "Consider the presence of gases surrounding the lunar surface.",
+      "explicit": "Due to low gravity, it lacks a significant gaseous layer.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oenliw7a6z": {
+      "vague": "Think about modern physics phenomena.",
+      "implicit": "Consider the connection between particles over long distances.",
+      "explicit": "This phenomenon has been experimentally verified and is a core part of mechanics.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oen6rzwr53": {
+      "vague": "Think about fundamental limits in measurement.",
+      "implicit": "Consider the rule regarding position and momentum.",
+      "explicit": "This foundational concept in quantum mechanics is widely accepted as valid.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oeolpk2yb8": {
+      "vague": "Think about subatomic particles.",
+      "implicit": "Consider the tiny, neutral particles produced in nuclear reactions.",
+      "explicit": "Experimental evidence has shown these particles possess a non-zero, though tiny, mass.",
+      "updatedAt": "2026-12-09T05:30:40.290Z"
+    },
+    "mxbj8oepypvc3uc": {
+      "vague": "Think about the life cycle of stars.",
+      "implicit": "Consider the final fate of a star with the mass of our sun.",
+      "explicit": "It lacks the necessary mass to collapse into a singularity.",
+      "updatedAt": "2026-12-09T05:30:40.291Z"
+    },
+    "mxbj8oeqq1akuxh": {
+      "vague": "Think about cellular biology.",
+      "implicit": "Consider where genetic material is stored in eukaryotes.",
+      "explicit": "This process takes place within the nucleus, not the fluid surrounding it.",
+      "updatedAt": "2026-12-09T05:30:40.291Z"
+    },
+    "mxbj8oern6l9rgs": {
+      "vague": "Think about the definition of elements.",
+      "implicit": "Consider what defines an element's identity.",
+      "explicit": "Variations in these atoms are defined by the number of neutrons, not protons.",
+      "updatedAt": "2026-12-09T05:30:40.291Z"
+    },
+    "mxbj8oerqvfx8j5": {
+      "vague": "Think about quantum statistics.",
+      "implicit": "Consider the rules governing particles with half-integer spin.",
+      "explicit": "This principle prevents two identical particles from occupying the same state.",
+      "updatedAt": "2026-12-09T05:30:40.291Z"
+    },
+    "mxbj8oesirtibuy": {
+      "vague": "Think about the nature of electromagnetic radiation.",
+      "implicit": "Consider the dual behavior of photons.",
+      "explicit": "It exhibits properties of both discrete units and oscillating disturbances.",
+      "updatedAt": "2026-12-09T05:30:40.291Z"
+    },
+    "mxbj8oet9hweyfb": {
+      "vague": "Think about extreme gravitational objects.",
+      "implicit": "Consider the point of infinite density in a collapsed star.",
+      "explicit": "Theoretical models predict this point exists at the core.",
+      "updatedAt": "2026-12-09T05:30:40.291Z"
+    },
+    "mxbj8oeuy2sfb8c": {
+      "vague": "Think about space-time disturbances.",
+      "implicit": "Consider the ripples caused by massive accelerating objects.",
+      "explicit": "These were predicted by Einstein and later detected by observatories.",
+      "updatedAt": "2026-12-09T05:30:40.291Z"
+    },
+    "mxbj8oeuvvdqtzr": {
+      "vague": "Think about fundamental forces.",
+      "implicit": "Consider the strength of interactions at an atomic level.",
+      "explicit": "The force holding the nucleus together is significantly stronger than gravity.",
+      "updatedAt": "2026-12-09T05:30:40.291Z"
     }
   }
 }
