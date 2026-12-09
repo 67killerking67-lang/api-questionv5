@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:03:51.170Z",
+  "publishedAt": "2026-12-09T06:04:11.706Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -29072,6 +29072,156 @@
       "implicit": "Think about whether it grows from a flowering plant.",
       "explicit": "It is botanically a berry, despite being treated as a vegetable in cooking.",
       "updatedAt": "2026-12-09T06:03:50.892Z"
+    },
+    "mxbk2ksemfv9jy9": {
+      "vague": "Consider the foundation of many savory dishes.",
+      "implicit": "These are often used as the base for stocks and sauces.",
+      "explicit": "One is a bulbous white vegetable, the other is a pungent, multi-cloved bulb.",
+      "updatedAt": "2026-12-09T06:04:11.460Z"
+    },
+    "mxbk2ksfwgiiz7r": {
+      "vague": "Think about high-heat cooking methods.",
+      "implicit": "Refers to the temperature at which a fat begins to break down and smoke.",
+      "explicit": "The correct choice comes from a fruit with a large pit, often used in salads.",
+      "updatedAt": "2026-12-09T06:04:11.460Z"
+    },
+    "mxbk2ksgmq9vg7f": {
+      "vague": "Think about the leavening process in baking.",
+      "implicit": "Consider the difference between commercial additives and wild cultures.",
+      "explicit": "This specific bread relies on a wild, fermented starter rather than a store-bought packet.",
+      "updatedAt": "2026-12-09T06:04:11.460Z"
+    },
+    "mxbk2ksicglztfh": {
+      "vague": "Consider a staple of East Asian cuisine.",
+      "implicit": "It is a curd made from a specific type of legume.",
+      "explicit": "The primary ingredient is a high-protein bean often used to make milk alternatives.",
+      "updatedAt": "2026-12-09T06:04:11.460Z"
+    },
+    "mxbk2ksizyonikx": {
+      "vague": "Think about fungi used in cooking.",
+      "implicit": "These are often found in stir-fries or pasta dishes.",
+      "explicit": "One is a Japanese variety with a cap, the other is a smaller, brown-capped relative of the common button variety.",
+      "updatedAt": "2026-12-09T06:04:11.460Z"
+    },
+    "mxbk2ksjbdbywr3": {
+      "vague": "Consider the nutritional profile of cocoa.",
+      "implicit": "Think about antioxidants and heart-related benefits.",
+      "explicit": "Medical studies often highlight the benefits of high-percentage cocoa solids.",
+      "updatedAt": "2026-12-09T06:04:11.460Z"
+    },
+    "mxbk2kskhyhge2k": {
+      "vague": "Think about vegetables that grow underground.",
+      "implicit": "These are often used in stews or roasted.",
+      "explicit": "One is bright orange and crunchy, the other is pale and looks like a pale version of the first.",
+      "updatedAt": "2026-12-09T06:04:11.460Z"
+    },
+    "mxbk2kskaq03eld": {
+      "vague": "Think about Mediterranean flavor profiles.",
+      "implicit": "It is the defining green leaf of a popular Italian sauce.",
+      "explicit": "This herb is iconic in Italian cuisine and is paired with pine nuts and cheese.",
+      "updatedAt": "2026-12-09T06:04:11.461Z"
+    },
+    "mxbk2kslpanwva1": {
+      "vague": "Think about autumn harvest vegetables.",
+      "implicit": "These are types of winter gourds.",
+      "explicit": "One is shaped like a pear with tan skin, the other resembles a small, ribbed top.",
+      "updatedAt": "2026-12-09T06:04:11.461Z"
+    },
+    "mxbk2ksm142ids6": {
+      "vague": "Consider the origin of natural sweeteners.",
+      "implicit": "Think about the process of tapping into a plant's vascular system.",
+      "explicit": "This liquid is collected by drilling into the trunks of specific northern deciduous trees.",
+      "updatedAt": "2026-12-09T06:04:11.461Z"
+    },
+    "mxbk2ksmybv04e1": {
+      "vague": "Consider creatures from the ocean.",
+      "implicit": "These are crustaceans often served in seafood dishes.",
+      "explicit": "One is a long, slender swimmer, the other has a wide body and large claws.",
+      "updatedAt": "2026-12-09T06:04:11.462Z"
+    },
+    "mxbk2ksnu04q5ki": {
+      "vague": "Consider a staple of Japanese soup.",
+      "implicit": "It is a salty paste created through a long aging process.",
+      "explicit": "The base is a legume that has undergone a transformation via specific microbes.",
+      "updatedAt": "2026-12-09T06:04:11.462Z"
+    },
+    "mxbk2ksoztpy9ht": {
+      "vague": "Consider popular snacks harvested from gourds or flowers.",
+      "implicit": "These are often roasted and salted.",
+      "explicit": "One comes from a large orange autumn fruit, the other from a tall flower that follows the sun.",
+      "updatedAt": "2026-12-09T06:04:11.462Z"
+    },
+    "mxbk2ksoo0rm5ze": {
+      "vague": "Consider the botanical classification of nuts.",
+      "implicit": "Many items commonly called nuts do not fit the strict botanical definition.",
+      "explicit": "These are technically the edible kernels found inside the cones of a specific evergreen tree.",
+      "updatedAt": "2026-12-09T06:04:11.462Z"
+    },
+    "mxbk2ksptja6r0w": {
+      "vague": "Think about popular caffeinated beverages.",
+      "implicit": "These are categorized by the level of oxidation of the leaves.",
+      "explicit": "One is unoxidized and pale, the other is fully oxidized and dark.",
+      "updatedAt": "2026-12-09T06:04:11.462Z"
+    },
+    "mxbk2ksqcf6xvab": {
+      "vague": "Consider ancient grains.",
+      "implicit": "This grain is a pseudo-cereal originating from the Andes.",
+      "explicit": "It is a small, round grain that is a complete protein and naturally lacks gluten.",
+      "updatedAt": "2026-12-09T06:04:11.462Z"
+    },
+    "mxbk2ksrly7uyup": {
+      "vague": "Think about spicy ingredients.",
+      "implicit": "These are members of the Capsicum genus.",
+      "explicit": "One is a popular green chili used in Mexican food, the other is known for extreme heat.",
+      "updatedAt": "2026-12-09T06:04:11.462Z"
+    },
+    "mxbk2ksr84s73fp": {
+      "vague": "Consider the labor-intensive nature of harvesting.",
+      "implicit": "Think about the number of flowers required for a small amount of product.",
+      "explicit": "This spice comes from the dried stigmas of a specific crocus flower.",
+      "updatedAt": "2026-12-09T06:04:11.463Z"
+    },
+    "mxbk2kst60b3wge": {
+      "vague": "Think about microscopic organisms used in food production.",
+      "implicit": "These are essential for turning milk into yogurt or wine into vinegar.",
+      "explicit": "One is commonly found in probiotic cultures, the other is responsible for creating acetic acid.",
+      "updatedAt": "2026-12-09T06:04:11.463Z"
+    },
+    "mxbk2ksu2hrmji0": {
+      "vague": "Consider the sour taste in citrus.",
+      "implicit": "It is the primary organic acid found in fruits of the citrus genus.",
+      "explicit": "The name of this acid is derived from the fruit itself.",
+      "updatedAt": "2026-12-09T06:04:11.463Z"
+    },
+    "mxbk2ksvfbmj5a3": {
+      "vague": "Think about plants harvested from the ocean.",
+      "implicit": "These are common in Japanese cuisine.",
+      "explicit": "One is used to wrap sushi rolls, the other is a thick, dark brown variety used in dashi.",
+      "updatedAt": "2026-12-09T06:04:11.463Z"
+    },
+    "mxbk2kswykciq1e": {
+      "vague": "Consider the botanical source of a popular flavoring.",
+      "implicit": "Think about the plant family that produces the most diverse flower shapes.",
+      "explicit": "This flavoring comes from the seed pod of a climbing vine in the Orchidaceae family.",
+      "updatedAt": "2026-12-09T06:04:11.463Z"
+    },
+    "mxbk2ksxetq2s5t": {
+      "vague": "Think about the chemical structure of carbohydrates.",
+      "implicit": "It is a linear polysaccharide composed of glucose units.",
+      "explicit": "It is one of the two main components of starch, the other being amylopectin.",
+      "updatedAt": "2026-12-09T06:04:11.463Z"
+    },
+    "mxbk2kszbsd2xn6": {
+      "vague": "Consider the chemical compound responsible for spiciness.",
+      "implicit": "Think about how the body reacts to certain irritants in food.",
+      "explicit": "This compound is the active component of chili peppers that triggers heat receptors.",
+      "updatedAt": "2026-12-09T06:04:11.463Z"
+    },
+    "mxbk2nkfykeo3mb": {
+      "vague": "Think about the common hues found in a vegetable garden.",
+      "implicit": "These are the standard colors of a popular sweet vegetable often used in salads.",
+      "explicit": "The colors are the same as those found on a standard traffic light.",
+      "updatedAt": "2026-12-09T06:04:11.463Z"
     }
   }
 }
