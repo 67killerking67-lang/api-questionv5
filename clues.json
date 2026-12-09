@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:32:27.684Z",
+  "publishedAt": "2026-12-09T06:32:37.816Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -41546,6 +41546,138 @@
       "implicit": "These are used to refer to people and things.",
       "explicit": "Think of the words for a person as subject, a person as object, and a choice between things.",
       "updatedAt": "2026-12-09T06:32:27.358Z"
+    },
+    "mxe68ezxv64ur3n": {
+      "vague": "Words derived from actions.",
+      "implicit": "Forms that function as other parts of speech.",
+      "explicit": "Includes forms ending in -ing or starting with 'to'.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68ezzcc09hga": {
+      "vague": "Discrepancies between expectation and reality.",
+      "implicit": "Concepts involving contrast in meaning, events, or audience knowledge.",
+      "explicit": "Includes the gap between what is said, what happens, and what the viewer knows.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f00znf19pl": {
+      "vague": "Non-literal language.",
+      "implicit": "Techniques used to make comparisons or emphasize points.",
+      "explicit": "Includes comparisons using 'like' or 'as', direct equations, and extreme exaggeration.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f02hddlqcu": {
+      "vague": "The perspective of the storyteller.",
+      "implicit": "Categorized by the pronoun used to narrate.",
+      "explicit": "Involves the narrator's relationship to the characters, ranging from 'I' to 'you' to 'he/she'.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f04attjzpg": {
+      "vague": "Ways to classify naming words.",
+      "implicit": "Distinctions based on specificity and tangibility.",
+      "explicit": "Includes names for unique entities, general labels, and intangible concepts.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f05t9d5ss3": {
+      "vague": "Specific structures of 14-line poetry.",
+      "implicit": "Named after historical figures or literary eras.",
+      "explicit": "Includes the Italian style, the English style, and the one named after the author of The Faerie Queene.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f06er2a76v": {
+      "vague": "Old ways of addressing someone directly.",
+      "implicit": "Used in early modern texts like Shakespeare.",
+      "explicit": "Includes the nominative, objective, and possessive forms of the singular 'you'.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f09idhxuc5": {
+      "vague": "Types of struggle in a narrative.",
+      "implicit": "Forces that oppose the protagonist.",
+      "explicit": "Includes conflict against oneself, the physical world, and human society.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f0etbo4cxs": {
+      "vague": "Ways of creating new vocabulary.",
+      "implicit": "Methods of altering or combining word parts.",
+      "explicit": "Includes adding prefixes/suffixes, joining two words, and merging parts of words.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f0fszrmwxj": {
+      "vague": "Literature from the early medieval period.",
+      "implicit": "Works written before the Norman Conquest.",
+      "explicit": "Includes the epic about a hero fighting a monster and two elegies from the Exeter Book.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f0gbygj25x": {
+      "vague": "Changes in sound patterns.",
+      "implicit": "How sounds are modified in connected speech.",
+      "explicit": "Includes adding a sound, removing a sound, or making sounds more similar.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68f0hku4mhax": {
+      "vague": "The smallest units of meaning.",
+      "implicit": "Classified by their ability to stand alone.",
+      "explicit": "Includes units that function independently versus those that must be attached to others.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rjnzfzz76i": {
+      "vague": "Fundamental categories of words.",
+      "implicit": "The building blocks of grammar.",
+      "explicit": "Includes labels for things, actions, and descriptors.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rjre28khin": {
+      "vague": "The two primary components of a clause.",
+      "implicit": "The actor and the action.",
+      "explicit": "One part identifies who or what, the other describes the action or state.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rjubpb4iu6": {
+      "vague": "Small words used to introduce nouns.",
+      "implicit": "Definite and indefinite determiners.",
+      "explicit": "Includes the two indefinite forms and the one definite form.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rjxbvrsn38": {
+      "vague": "Words that connect equal parts of a sentence.",
+      "implicit": "Acronym-based group of seven conjunctions.",
+      "explicit": "Includes the terms for 'additionally', 'because of', and 'neither'.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rk0ayccbfh": {
+      "vague": "Classifications for naming words.",
+      "implicit": "Distinction between specific and general.",
+      "explicit": "One refers to unique entities, the other to generic items.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rk2ooenopt": {
+      "vague": "Words that replace nouns.",
+      "implicit": "Subcategories based on function and reference.",
+      "explicit": "Includes words referring to people, those relating back to a clause, and those ending in -self.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rk5s1upwoa": {
+      "vague": "Sentence types based on intent.",
+      "implicit": "Categorized by whether they state, command, or ask.",
+      "explicit": "Includes the statement type, the command type, and the question type.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rk7ykx10xb": {
+      "vague": "Words indicating position or time.",
+      "implicit": "Small words linking nouns to the rest of the sentence.",
+      "explicit": "Includes the common terms for inside, on top of, and at a specific location.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rk8bch0aza": {
+      "vague": "Symbols used to finish a complete thought.",
+      "implicit": "Marks placed at the end of written sentences.",
+      "explicit": "Includes the dot, the hook-and-dot, and the vertical line-and-dot.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rk9r8i7fiq": {
+      "vague": "Verb forms indicating completed action.",
+      "implicit": "Tenses using 'have' as an auxiliary.",
+      "explicit": "Includes the versions for current, past, and future timeframes.",
+      "updatedAt": "2026-12-09T06:32:37.580Z"
     }
   }
 }
