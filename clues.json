@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:31:19.677Z",
+  "publishedAt": "2026-12-09T05:31:29.656Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -13928,6 +13928,150 @@
       "implicit": "These are common forms of atmospheric moisture.",
       "explicit": "One is liquid water, the other is frozen crystals.",
       "updatedAt": "2026-12-09T05:31:19.416Z"
+    },
+    "mxbj92iph3walmn": {
+      "vague": "Think about botanical structures.",
+      "implicit": "Consider reproductive or decorative components.",
+      "explicit": "One is for attraction, the other is the male reproductive organ.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92iqcnve2x6": {
+      "vague": "Think about warm-blooded vertebrates.",
+      "implicit": "Consider animals that nurse their young.",
+      "explicit": "One is a common household pet, the other is a member of the primate family.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92iric7vun1": {
+      "vague": "Think about how we perceive the world.",
+      "implicit": "Consider the five standard human perceptions.",
+      "explicit": "One involves using eyes, the other involves using ears.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92irkk55p0j": {
+      "vague": "Think about how electricity flows.",
+      "implicit": "Consider the arrangement of components in a path.",
+      "explicit": "One has a single path, the other has multiple branches.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92is3h155r3": {
+      "vague": "Think about what illuminates a room.",
+      "implicit": "Consider natural versus artificial sources.",
+      "explicit": "One is a celestial body, the other is a man-made glass device.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92isk2e89yy": {
+      "vague": "Think about energy moving through a medium.",
+      "implicit": "Consider the direction of particle displacement versus propagation.",
+      "explicit": "One moves perpendicular to the direction of energy, the other moves parallel.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92ith91kdlh": {
+      "vague": "Think about environmental degradation.",
+      "implicit": "Consider the medium that is being contaminated.",
+      "explicit": "One involves the atmosphere, the other involves bodies of liquid.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92iu9l0b9v0": {
+      "vague": "Think about the anatomy of vision.",
+      "implicit": "Consider the back and the colored portion of the organ.",
+      "explicit": "One is the light-sensitive layer, the other is the muscular diaphragm.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92iutl6qwca": {
+      "vague": "Think about large-scale biological communities.",
+      "implicit": "Consider distinct climate-driven environments.",
+      "explicit": "One is dense with trees, the other is defined by extreme aridity.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92iu3ah70pl": {
+      "vague": "Think about stellar classification.",
+      "implicit": "Consider size and temperature variations.",
+      "explicit": "One is small and cool, the other is massive and hot.",
+      "updatedAt": "2026-12-09T05:31:29.442Z"
+    },
+    "mxbj92ivo7ic74o": {
+      "vague": "Think about chemical substances with a low pH.",
+      "implicit": "Consider common household or industrial substances.",
+      "explicit": "One is found in lemons, the other is a strong industrial chemical.",
+      "updatedAt": "2026-12-09T05:31:29.443Z"
+    },
+    "mxbj92iviot6w3a": {
+      "vague": "Think about conductive elements.",
+      "implicit": "Consider precious and structural materials.",
+      "explicit": "One is a yellow precious element, the other is a common magnetic element.",
+      "updatedAt": "2026-12-09T05:31:29.443Z"
+    },
+    "mxbj92iweojl7t3": {
+      "vague": "Think about the building blocks of an atom.",
+      "implicit": "Consider the components found in the nucleus and orbiting it.",
+      "explicit": "Two are found in the center, one carries a negative charge and orbits.",
+      "updatedAt": "2026-12-09T05:31:29.443Z"
+    },
+    "mxbj92ixg917svj": {
+      "vague": "Think about reflective surfaces.",
+      "implicit": "Consider the curvature of the glass.",
+      "explicit": "One curves inward, the other curves outward.",
+      "updatedAt": "2026-12-09T05:31:29.443Z"
+    },
+    "mxbj92ixin30b06": {
+      "vague": "Think about how materials respond to magnetic fields.",
+      "implicit": "Consider attraction versus repulsion properties.",
+      "explicit": "One is strongly attracted, the other is weakly repelled.",
+      "updatedAt": "2026-12-09T05:31:29.443Z"
+    },
+    "mxbj92iysq0ri5o": {
+      "vague": "Think about global climate zones.",
+      "implicit": "Consider cold, northern environments.",
+      "explicit": "One is a treeless plain, the other is a vast coniferous forest.",
+      "updatedAt": "2026-12-09T05:31:29.443Z"
+    },
+    "mxbj92izoh2bqj7": {
+      "vague": "Think about biological energy sources.",
+      "implicit": "Consider simple sugars and complex storage chains.",
+      "explicit": "One is a simple monosaccharide, the other is a complex polysaccharide.",
+      "updatedAt": "2026-12-09T05:31:29.443Z"
+    },
+    "mxbj92iz3qkxrxj": {
+      "vague": "Think about instruments used in astronomy.",
+      "implicit": "Consider the method of capturing light.",
+      "explicit": "One uses lenses to bend light, the other uses mirrors to focus it.",
+      "updatedAt": "2026-12-09T05:31:29.443Z"
+    },
+    "mxbj92j03evegv6": {
+      "vague": "Think about the human control center.",
+      "implicit": "Consider the main body versus the extremities.",
+      "explicit": "One consists of the brain and spine, the other consists of nerves throughout the body.",
+      "updatedAt": "2026-12-09T05:31:29.444Z"
+    },
+    "mxbj95urp5xd3ph": {
+      "vague": "Think about the fundamental forms of matter.",
+      "implicit": "Consider how atoms are packed together.",
+      "explicit": "One is rigid, one flows, one expands to fill space.",
+      "updatedAt": "2026-12-09T05:31:29.444Z"
+    },
+    "mxbj95utwvl2ypn": {
+      "vague": "Think about the additive color model.",
+      "implicit": "Consider the colors that make white light.",
+      "explicit": "The colors of a standard television screen.",
+      "updatedAt": "2026-12-09T05:31:29.444Z"
+    },
+    "mxbj95uv3rjiieh": {
+      "vague": "Think about objects orbiting our sun.",
+      "implicit": "Consider the inner rocky worlds.",
+      "explicit": "One is the fourth from the sun, the other is the second.",
+      "updatedAt": "2026-12-09T05:31:29.444Z"
+    },
+    "mxbj95uyttgcmlb": {
+      "vague": "Think about structures within a plant cell.",
+      "implicit": "Consider the control center and the outer boundary.",
+      "explicit": "One houses genetic material, the other provides structural support.",
+      "updatedAt": "2026-12-09T05:31:29.444Z"
+    },
+    "mxbj95v0f60fpkp": {
+      "vague": "Think about physical phases of H2O.",
+      "implicit": "Consider temperature-dependent states.",
+      "explicit": "One is frozen solid, the other is a gaseous vapor.",
+      "updatedAt": "2026-12-09T05:31:29.444Z"
     }
   }
 }
