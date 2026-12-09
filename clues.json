@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:45:22.503Z",
+  "publishedAt": "2026-12-09T05:45:40.906Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -20432,6 +20432,126 @@
       "implicit": "This country has the most land neighbors in the European Union.",
       "explicit": "Name the eight distinct sovereign entities that share a land border with this nation.",
       "updatedAt": "2026-12-09T05:45:22.207Z"
+    },
+    "mxbjgyeowyget6l": {
+      "vague": "Look toward Northern Europe.",
+      "implicit": "Focus on the nations sharing a common linguistic and historical heritage in the North.",
+      "explicit": "Think of the monarchies located on the peninsula east of the North Sea.",
+      "updatedAt": "2026-12-09T05:45:40.316Z"
+    },
+    "mxbjgyeq81sna0g": {
+      "vague": "These are located in Western Europe.",
+      "implicit": "They form a regional intergovernmental economic union.",
+      "explicit": "The name is a portmanteau of three neighboring sovereign states.",
+      "updatedAt": "2026-12-09T05:45:40.316Z"
+    },
+    "mxbjgyerregh0co": {
+      "vague": "These are the major landmasses of Earth.",
+      "implicit": "There are seven distinct large-scale geographical divisions.",
+      "explicit": "Think of the major tectonic plates or regions separated by vast oceans.",
+      "updatedAt": "2026-12-09T05:45:40.316Z"
+    },
+    "mxbjgyetn3cyorv": {
+      "vague": "This is the world's largest inland body of water.",
+      "implicit": "It is bordered by nations in Central Asia and the Caucasus.",
+      "explicit": "Think of the countries surrounding the basin between Europe and Asia.",
+      "updatedAt": "2026-12-09T05:45:40.316Z"
+    },
+    "mxbjgyeu7tkugld": {
+      "vague": "These are the most powerful nations in a global organization.",
+      "implicit": "They hold veto power in a specific international council.",
+      "explicit": "These are the five victors of the Second World War.",
+      "updatedAt": "2026-12-09T05:45:40.316Z"
+    },
+    "mxbjgyevoxna7hi": {
+      "vague": "These are highly industrialized nations.",
+      "implicit": "They meet annually to discuss global economic policy.",
+      "explicit": "This group consists of seven major advanced economies.",
+      "updatedAt": "2026-12-09T05:45:40.316Z"
+    },
+    "mxbjgyewmq24npn": {
+      "vague": "These are neighbors in the heart of Europe.",
+      "implicit": "The country in question is famous for its mountainous terrain and neutrality.",
+      "explicit": "Consider the nations surrounding the Alpine state.",
+      "updatedAt": "2026-12-09T05:45:40.317Z"
+    },
+    "mxbjgyeyr77060m": {
+      "vague": "This is a peninsula in East Africa.",
+      "implicit": "The region is shaped like a specific animal body part.",
+      "explicit": "Think of the nations located on the easternmost projection of the African continent.",
+      "updatedAt": "2026-12-09T05:45:40.317Z"
+    },
+    "mxbjgyez4psxo39": {
+      "vague": "These are nations without an ocean coastline.",
+      "implicit": "They are located within the South American continent.",
+      "explicit": "Think of the two states in the interior of the continent.",
+      "updatedAt": "2026-12-09T05:45:40.317Z"
+    },
+    "mxbjgyf0mjl5rdn": {
+      "vague": "This is the largest nation in South America.",
+      "implicit": "It shares a border with almost every other country on its continent.",
+      "explicit": "Consider all South American nations except two.",
+      "updatedAt": "2026-12-09T05:45:40.318Z"
+    },
+    "mxbjgyf0xtjxmbn": {
+      "vague": "This is a vast nation in East Asia.",
+      "implicit": "It has one of the highest numbers of land neighbors in the world.",
+      "explicit": "Think of the nations surrounding the country with the second-largest economy.",
+      "updatedAt": "2026-12-09T05:45:40.318Z"
+    },
+    "mxbjgyf1zn4ugah": {
+      "vague": "These are countries touching a major sea between three continents.",
+      "implicit": "The region spans from the Strait of Gibraltar to the Levant.",
+      "explicit": "Consider every nation with a shoreline on the sea south of Europe.",
+      "updatedAt": "2026-12-09T05:45:40.318Z"
+    },
+    "mxbjgyf3m0tvreb": {
+      "vague": "These are nations forming a bridge between two larger landmasses.",
+      "implicit": "They are located south of Mexico and north of South America.",
+      "explicit": "Think of the countries situated on the narrow isthmus.",
+      "updatedAt": "2026-12-09T05:45:40.318Z"
+    },
+    "mxbjgyf4ztatcwf": {
+      "vague": "These are countries on a major peninsula in Southwestern Europe.",
+      "implicit": "The region is separated from the rest of Europe by the Pyrenees.",
+      "explicit": "Think of the two main nations and the microstate located there.",
+      "updatedAt": "2026-12-09T05:45:40.319Z"
+    },
+    "mxbjgyfaipzm9ke": {
+      "vague": "These are countries in Northwest Africa.",
+      "implicit": "They share a distinct cultural and geographic identity.",
+      "explicit": "Think of the nations along the coast west of Egypt.",
+      "updatedAt": "2026-12-09T05:45:40.319Z"
+    },
+    "mxbjgyfbsskmxmt": {
+      "vague": "This is a central European nation with many neighbors.",
+      "implicit": "It is located in the heart of the continent.",
+      "explicit": "Consider all the countries sharing a land border with the nation of Berlin.",
+      "updatedAt": "2026-12-09T05:45:40.319Z"
+    },
+    "mxbjgyfc20679a5": {
+      "vague": "These are parts of a sovereign state in Northwestern Europe.",
+      "implicit": "They are not the primary, largest constituent country.",
+      "explicit": "Think of the three home nations that are not the one containing London.",
+      "updatedAt": "2026-12-09T05:45:40.319Z"
+    },
+    "mxbjgyfeye6ln5e": {
+      "vague": "These are countries through which a massive South American river flows.",
+      "implicit": "The river is the largest by discharge volume.",
+      "explicit": "Think of the three nations that the river traverses before reaching the Atlantic.",
+      "updatedAt": "2026-12-09T05:45:40.320Z"
+    },
+    "mxbjgyfes724itu": {
+      "vague": "These are neighbors of a boot-shaped European nation.",
+      "implicit": "The country is located in the Mediterranean.",
+      "explicit": "Think of the four countries sharing a border with the nation of Rome.",
+      "updatedAt": "2026-12-09T05:45:40.320Z"
+    },
+    "mxbjgyfgsko0b10": {
+      "vague": "These are countries in a mountainous region between two seas.",
+      "implicit": "The region lies between the Black Sea and the Caspian Sea.",
+      "explicit": "Think of the three sovereign states located in this specific mountain range.",
+      "updatedAt": "2026-12-09T05:45:40.320Z"
     }
   }
 }
