@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:31:56.800Z",
+  "publishedAt": "2026-12-09T05:32:12.379Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -14366,6 +14366,138 @@
       "implicit": "Consider waves ranging from very low frequency to very high frequency.",
       "explicit": "One is used for communication, one for medical imaging, one has the highest energy.",
       "updatedAt": "2026-12-09T05:31:56.481Z"
+    },
+    "mxbj99hbs1ifneq": {
+      "vague": "Consider the reproductive anatomy of a flowering plant.",
+      "implicit": "Think about the structures involved in pollination and the colorful display.",
+      "explicit": "Identify the male reproductive organ, the female reproductive organ, and the showy, colorful leaf-like structure.",
+      "updatedAt": "2026-12-09T05:32:12.053Z"
+    },
+    "mxbj99hbockhzr7": {
+      "vague": "Think about the variety of life on Earth.",
+      "implicit": "Consider the different levels at which life varies, from internal codes to large-scale environments.",
+      "explicit": "List the variety within populations, the variety of different life forms, and the variety of environmental communities.",
+      "updatedAt": "2026-12-09T05:32:12.053Z"
+    },
+    "mxbj99hc6alvkc3": {
+      "vague": "Look toward the outer reaches of our solar system.",
+      "implicit": "These celestial bodies are all gas or ice giants orbiting the Sun.",
+      "explicit": "Name the four largest planets in our solar system, all of which possess orbital debris systems.",
+      "updatedAt": "2026-12-09T05:32:12.053Z"
+    },
+    "mxbj99hcxpgsybf": {
+      "vague": "These are the building blocks of genetic information.",
+      "implicit": "They are categorized into purines and pyrimidines within the double helix.",
+      "explicit": "Identify the four chemical units represented by the letters A, T, G, and C.",
+      "updatedAt": "2026-12-09T05:32:12.054Z"
+    },
+    "mxbj99hd4nijyhx": {
+      "vague": "This describes how a single cell divides.",
+      "implicit": "These are the sequential stages of nuclear division in somatic cells.",
+      "explicit": "Name the four stages starting from the initial preparation, alignment, separation, and final formation of two nuclei.",
+      "updatedAt": "2026-12-09T05:32:12.054Z"
+    },
+    "mxbj99hdymjfjny": {
+      "vague": "Think about distinct global environments.",
+      "implicit": "These are categorized by their climate, vegetation, and soil conditions.",
+      "explicit": "Name four major biomes, including those defined by high heat, low precipitation, tree density, or cold temperatures.",
+      "updatedAt": "2026-12-09T05:32:12.054Z"
+    },
+    "mxbj99heeyk7cew": {
+      "vague": "These govern all interactions in the physical universe.",
+      "implicit": "They dictate how matter and energy behave at all scales.",
+      "explicit": "Name the forces responsible for attraction between masses, charged particles, and nuclear stability.",
+      "updatedAt": "2026-12-09T05:32:12.054Z"
+    },
+    "mxbj99hecxliz2h": {
+      "vague": "Consider the physical states of matter.",
+      "implicit": "These are defined by how molecules are packed and their energy levels.",
+      "explicit": "Name the four most common phases, ranging from highly ordered structures to high-energy ionized gas.",
+      "updatedAt": "2026-12-09T05:32:12.055Z"
+    },
+    "mxbj99hfdd3koew": {
+      "vague": "These are the most abundant chemical components in living organisms.",
+      "implicit": "They are essential for building proteins, DNA, and water.",
+      "explicit": "Name the four elements that make up the vast majority of human body mass, including the two most common gases in the atmosphere.",
+      "updatedAt": "2026-12-09T05:32:12.055Z"
+    },
+    "mxbj99hg1dku0py": {
+      "vague": "These are non-renewable energy sources derived from ancient organic matter.",
+      "implicit": "They are extracted from the ground and burned to produce power.",
+      "explicit": "Name the solid, liquid, gaseous, and partially decomposed organic materials used as fuel.",
+      "updatedAt": "2026-12-09T05:32:12.055Z"
+    },
+    "mxbj99hgd7riby8": {
+      "vague": "Look up to identify these atmospheric formations.",
+      "implicit": "They are categorized by their height in the sky.",
+      "explicit": "Name the four main categories of formations based on their vertical level, including wispy high-altitude and low-level layers.",
+      "updatedAt": "2026-12-09T05:32:12.055Z"
+    },
+    "mxbj99hj2et5z63": {
+      "vague": "These are geological structures formed by molten rock.",
+      "implicit": "They are classified by their shape and eruptive style.",
+      "explicit": "Name the four primary structural shapes of these geological formations, including broad, steep-sided, and layered types.",
+      "updatedAt": "2026-12-09T05:32:12.056Z"
+    },
+    "mxbj99hkaj4kx1m": {
+      "vague": "These are elements found in the second-to-last column of the periodic table.",
+      "implicit": "They are highly reactive non-metals.",
+      "explicit": "Name five elements from the group that includes the most reactive non-metal and a radioactive one.",
+      "updatedAt": "2026-12-09T05:32:12.056Z"
+    },
+    "mxbj99hkndgpyrp": {
+      "vague": "These are the ways humans perceive the world.",
+      "implicit": "They involve specialized organs that collect external stimuli.",
+      "explicit": "Name the five traditional ways humans interact with their environment, such as vision and hearing.",
+      "updatedAt": "2026-12-09T05:32:12.056Z"
+    },
+    "mxbj99hlh8evn50": {
+      "vague": "These are the distinct regions of the air surrounding the planet.",
+      "implicit": "They are defined by temperature changes as you move away from the surface.",
+      "explicit": "Name the five layers starting from the surface and moving into outer space.",
+      "updatedAt": "2026-12-09T05:32:12.056Z"
+    },
+    "mxbj99hmzcwnvof": {
+      "vague": "These are elements that are chemically inert.",
+      "implicit": "They are found in the final column of the periodic table.",
+      "explicit": "Name five gases that are colorless, odorless, and rarely react with other elements.",
+      "updatedAt": "2026-12-09T05:32:12.056Z"
+    },
+    "mxbj99hnnxafq5d": {
+      "vague": "These are mechanical devices used to make work easier.",
+      "implicit": "They change the direction or magnitude of a force.",
+      "explicit": "Name five basic tools, including a rotating disc, a pivoting beam, and an inclined plane.",
+      "updatedAt": "2026-12-09T05:32:12.057Z"
+    },
+    "mxbj99hnlw1u3ls": {
+      "vague": "This is the hierarchy used to organize life.",
+      "implicit": "It is the system used to group organisms from broad to specific.",
+      "explicit": "Name five of the standard ranks in biological taxonomy, starting from the broadest level.",
+      "updatedAt": "2026-12-09T05:32:12.057Z"
+    },
+    "mxbj99homyago78": {
+      "vague": "These are the ways a predatory fish detects its surroundings.",
+      "implicit": "They use specialized organs to sense movement and chemical changes in water.",
+      "explicit": "Name five methods, including vision, scent, and the ability to detect water pressure and electrical fields.",
+      "updatedAt": "2026-12-09T05:32:12.057Z"
+    },
+    "mxbj9crt4xcfs56": {
+      "vague": "Think about the internal structures of a plant cell.",
+      "implicit": "These are the primary components that define the cell's function and shape.",
+      "explicit": "Name the control center of the cell and the rigid outer layer that provides structural support.",
+      "updatedAt": "2026-12-09T05:32:12.057Z"
+    },
+    "mxbj9cry65dfypq": {
+      "vague": "These are the fundamental standards for measurement.",
+      "implicit": "They are part of the international system used by scientists.",
+      "explicit": "Name the standard unit for length and the standard unit for mass.",
+      "updatedAt": "2026-12-09T05:32:12.057Z"
+    },
+    "mxbj9crzs33cmhh": {
+      "vague": "These are the primary components circulating in the human circulatory system.",
+      "implicit": "They are responsible for carrying oxygen and fighting infections.",
+      "explicit": "Name the cell type that transports oxygen and the cell type that is part of the immune system.",
+      "updatedAt": "2026-12-09T05:32:12.057Z"
     }
   }
 }
