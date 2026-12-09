@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:22:52.672Z",
+  "publishedAt": "2026-12-09T06:23:03.048Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -35744,6 +35744,156 @@
       "implicit": "Think about how content is classified for different ages.",
       "explicit": "The platform implements a system to categorize experiences based on age-appropriateness.",
       "updatedAt": "2026-12-09T06:22:52.384Z"
+    },
+    "mxbkkkw0a6l26uu": {
+      "vague": "Think about the financial side of the platform.",
+      "implicit": "Consider if creators can convert their virtual earnings into real-world currency.",
+      "explicit": "The program for converting virtual currency into fiat is a well-known feature for top creators.",
+      "updatedAt": "2026-12-09T06:23:02.795Z"
+    },
+    "mxbkkkw1ikre1l8": {
+      "vague": "Consider the variety of experiences available.",
+      "implicit": "Think about whether the platform restricts developers to a single visual dimension.",
+      "explicit": "Many experiences on the platform utilize 2D or flat top-down perspectives.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkw3jr15nhq": {
+      "vague": "Consider the platform's internal communication features.",
+      "implicit": "Think about whether the company maintains a dedicated external site for social networking.",
+      "explicit": "The platform relies on external third-party networks for social media presence rather than hosting its own.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkw3ii70l2f": {
+      "vague": "Think about community recognition events.",
+      "implicit": "Consider if there is a recurring ceremony for honoring top creators.",
+      "explicit": "These annual events celebrate the best experiences and contributors on the platform.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkw5f99o3zt": {
+      "vague": "Think about the economy between users.",
+      "implicit": "Consider if virtual goods are locked to a single account forever.",
+      "explicit": "The system allows users to exchange specific virtual assets with one another.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkw5u6zsqkz": {
+      "vague": "Think about the rarity of certain digital goods.",
+      "implicit": "Consider what happens when an item is no longer sold in the primary store.",
+      "explicit": "Once an item is marked with this specific status, it is removed from the official catalog permanently.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkw6q0ow7yo": {
+      "vague": "Think about account security settings.",
+      "implicit": "Consider the relationship between a single account and contact information.",
+      "explicit": "The system architecture allows for only one primary verified contact method per account.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkw75hlec7o": {
+      "vague": "Think about cross-platform availability.",
+      "implicit": "Consider if the platform supports various tablet devices.",
+      "explicit": "The application is compatible with the operating system used by Amazon's tablet line.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkw8ivgfg2l": {
+      "vague": "Think about the company's corporate origins.",
+      "implicit": "Consider the location of the main office in the United States.",
+      "explicit": "The headquarters is located in a major tech hub within the Bay Area.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkwauxpxj0e": {
+      "vague": "Think about how software is accessed on a computer.",
+      "implicit": "Consider if a browser alone is sufficient to launch experiences.",
+      "explicit": "An installed executable is required to launch and run the engine on desktop systems.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkwbjcekyih": {
+      "vague": "Think about the company as a business entity.",
+      "implicit": "Consider if the company is publicly traded on a major exchange.",
+      "explicit": "The company ticker symbol is listed on the major New York exchange.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkwc19cje58": {
+      "vague": "Think about character anatomy.",
+      "implicit": "Consider the different ways a character model can be structured.",
+      "explicit": "Users can choose between models with different joint counts and movement capabilities.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkwfinup88v": {
+      "vague": "Think about social organization.",
+      "implicit": "Consider if users can congregate under a shared banner.",
+      "explicit": "This feature allows users to join and manage specific communities with shared interests.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkwg0hn2cf8": {
+      "vague": "Think about social limitations.",
+      "implicit": "Consider if there is a cap on connections.",
+      "explicit": "There is a strict numerical limit on the number of other users one can add to their list.",
+      "updatedAt": "2026-12-09T06:23:02.796Z"
+    },
+    "mxbkkkwhsw0ynrz": {
+      "vague": "Think about historical safety measures.",
+      "implicit": "Consider how communication was restricted for younger users in the past.",
+      "explicit": "A restrictive communication mode was once the default requirement for accounts under a certain age.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkkkwil3u5jpx": {
+      "vague": "Think about the timeline of the company's inception.",
+      "implicit": "Consider if the platform existed in the early 2000s.",
+      "explicit": "The platform was established a couple of years after the date mentioned.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko2pwdap3cn": {
+      "vague": "Think about the mid-2000s.",
+      "implicit": "Consider the year the platform first became available to the public.",
+      "explicit": "The platform launched to the public in the middle of the first decade of the 2000s.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko30j6yk7x5": {
+      "vague": "Think about personal expression.",
+      "implicit": "Consider if a user's digital persona is static.",
+      "explicit": "The platform provides tools to modify the look and clothing of a digital character.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko38zhm5lay": {
+      "vague": "Think about game physics.",
+      "implicit": "Consider if developers have control over basic movement.",
+      "explicit": "Properties related to movement and physics can be adjusted within the studio environment.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko3abpfo5m2": {
+      "vague": "Think about the cost of entry.",
+      "implicit": "Consider if the platform is free to join and play.",
+      "explicit": "Accessing the vast majority of experiences on the platform requires no recurring payment.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko3cns5xrl6": {
+      "vague": "Think about the coding language used.",
+      "implicit": "Consider if the language is a common lightweight scripting language.",
+      "explicit": "The platform utilizes a popular, embeddable scripting language often used in game development.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko3d8twpxrn": {
+      "vague": "Think about iconic audio.",
+      "implicit": "Consider the sound associated with a character being defeated.",
+      "explicit": "A famous, short vocalization was the standard sound for character elimination for many years.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko3e5oovq1y": {
+      "vague": "Think about premium features.",
+      "implicit": "Consider if full economic access is granted to all users.",
+      "explicit": "Membership is required to participate in the trading economy.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko3fn3yllkp": {
+      "vague": "Think about official accounts.",
+      "implicit": "Consider if this account is a real person or a system entity.",
+      "explicit": "This account represents a foundational figure of the platform's history, not an automated program.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko3g3oudf2x": {
+      "vague": "Think about server capacity.",
+      "implicit": "Consider if the limit is strictly capped at a low number.",
+      "explicit": "Many experiences support significantly higher player counts than the number mentioned.",
+      "updatedAt": "2026-12-09T06:23:02.797Z"
     }
   }
 }
