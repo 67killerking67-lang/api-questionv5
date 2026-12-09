@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:17:21.144Z",
+  "publishedAt": "2026-12-09T05:17:31.733Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -4298,6 +4298,156 @@
       "implicit": "Divided a major German city for decades.",
       "explicit": "The physical barrier that separated the East from the West until 1989.",
       "updatedAt": "2026-12-09T05:17:20.869Z"
+    },
+    "mxbem6tqrddo6l0": {
+      "vague": "Think of a period of stability in East Asia.",
+      "implicit": "Associated with the creation of the Forbidden City.",
+      "explicit": "Followed the collapse of the Mongol-led era.",
+      "updatedAt": "2026-12-09T05:17:31.532Z"
+    },
+    "mxbem6tqb3tcwoj": {
+      "vague": "A major mid-20th-century geopolitical conflict.",
+      "implicit": "Involved a divided peninsula in East Asia.",
+      "explicit": "The boundary line separating the North and South remains a flashpoint today.",
+      "updatedAt": "2026-12-09T05:17:31.532Z"
+    },
+    "mxbem6tqfgo08e1": {
+      "vague": "A legendary nomadic leader.",
+      "implicit": "United the tribes of the steppes.",
+      "explicit": "His descendants founded the Yuan dynasty.",
+      "updatedAt": "2026-12-09T05:17:31.532Z"
+    },
+    "mxbem6tqoaho98t": {
+      "vague": "A series of religious military campaigns.",
+      "implicit": "Focused on reclaiming a holy city in the Levant.",
+      "explicit": "The primary objective was the site of the Temple Mount.",
+      "updatedAt": "2026-12-09T05:17:31.532Z"
+    },
+    "mxbem6tq21n18e2": {
+      "vague": "A leader during a time of global crisis.",
+      "implicit": "Held office through the Great Depression and a world war.",
+      "explicit": "The only person to win four consecutive presidential elections.",
+      "updatedAt": "2026-12-09T05:17:31.532Z"
+    },
+    "mxbem6trc0gh4s9": {
+      "vague": "A royal figure involved in a famous Tudor scandal.",
+      "implicit": "Her daughter became a legendary English monarch.",
+      "explicit": "Her execution led to a major religious break from Rome.",
+      "updatedAt": "2026-12-09T05:17:31.533Z"
+    },
+    "mxbem6tscec355y": {
+      "vague": "An ancient Mesopotamian legal legacy.",
+      "implicit": "Inscribed on a large diorite stele.",
+      "explicit": "Known for the principle of lex talionis, or eye for an eye.",
+      "updatedAt": "2026-12-09T05:17:31.533Z"
+    },
+    "mxbem6tsymlmdfe": {
+      "vague": "A master builder of Classical Greece.",
+      "implicit": "Worked closely with the sculptor Phidias.",
+      "explicit": "Collaborated with Callicrates on the temple atop the Acropolis.",
+      "updatedAt": "2026-12-09T05:17:31.533Z"
+    },
+    "mxbem6tsy1mzrg9": {
+      "vague": "The final defeat of a French emperor.",
+      "implicit": "Occurred in present-day Belgium.",
+      "explicit": "Marked the end of the Hundred Days campaign.",
+      "updatedAt": "2026-12-09T05:17:31.533Z"
+    },
+    "mxbem6ts0lmii9v": {
+      "vague": "A deity central to Mesoamerican mythology.",
+      "implicit": "Associated with war and sacrifice.",
+      "explicit": "The patron god of the city of Tenochtitlan.",
+      "updatedAt": "2026-12-09T05:17:31.534Z"
+    },
+    "mxbem6tsvxmn08x": {
+      "vague": "An early Roman imperial successor.",
+      "implicit": "The stepson of the first emperor.",
+      "explicit": "He was the second ruler of the Julio-Claudian line.",
+      "updatedAt": "2026-12-09T05:17:31.534Z"
+    },
+    "mxbem6tsdtr98vi": {
+      "vague": "A period of foreign rule in China.",
+      "implicit": "Established by the descendants of a famous conqueror.",
+      "explicit": "The era immediately preceding the rise of the native Han-led dynasty.",
+      "updatedAt": "2026-12-09T05:17:31.534Z"
+    },
+    "mxbem6tspnd1i50": {
+      "vague": "A medieval English monarch.",
+      "implicit": "Forced to sign a document at Runnymede.",
+      "explicit": "His seal on the Great Charter limited royal power.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6tsmrkpbxg": {
+      "vague": "A powerful Japanese military leader.",
+      "implicit": "Unified the country after the Battle of Sekigahara.",
+      "explicit": "Established a government based in Edo.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6ttx7wwvy6": {
+      "vague": "The final fight in a dynastic civil war.",
+      "implicit": "Took place in Leicestershire.",
+      "explicit": "The death of Richard III occurred here.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6ttv4m8m86": {
+      "vague": "A Celtic warrior queen.",
+      "implicit": "Led a revolt against Roman Britain.",
+      "explicit": "Ruled over the tribe in the region of East Anglia.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6ttvw1d3vg": {
+      "vague": "A large southern state with a distinct history.",
+      "implicit": "Gained independence before joining the Union.",
+      "explicit": "Once known as the Lone Star state.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6ttvr3t8y0": {
+      "vague": "The final ruler of a long-standing Egyptian dynasty.",
+      "implicit": "Famous for her political alliances with Rome.",
+      "explicit": "The seventh monarch to bear this name in the Ptolemaic line.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6ttt65eaak": {
+      "vague": "A French maritime explorer.",
+      "implicit": "Claimed territory for France in North America.",
+      "explicit": "Navigated the waterway that leads to the Great Lakes.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6ttlrxnyp1": {
+      "vague": "A leader during a major 19th-century colonial war.",
+      "implicit": "Fought against the British Empire in Southern Africa.",
+      "explicit": "His forces famously defeated the British at Isandlwana.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6ttk3h1mef": {
+      "vague": "A massive land-based empire.",
+      "implicit": "Facilitated trade across Eurasia.",
+      "explicit": "Created the largest contiguous empire in history.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6tui4940wd": {
+      "vague": "A powerful European monarch of the 16th century.",
+      "implicit": "A staunch defender of Catholicism.",
+      "explicit": "Sent a massive naval fleet to invade England.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6tufz6t1om": {
+      "vague": "The seat of a Persian imperial power.",
+      "implicit": "Located near the Tigris River.",
+      "explicit": "Served as the royal residence for the Sassanid dynasty.",
+      "updatedAt": "2026-12-09T05:17:31.535Z"
+    },
+    "mxbem6tuwzxli81": {
+      "vague": "A semi-mythical founder of a nation.",
+      "implicit": "Considered a descendant of the sun goddess.",
+      "explicit": "The legendary first sovereign of the Chrysanthemum Throne.",
+      "updatedAt": "2026-12-09T05:17:31.536Z"
+    },
+    "mxbem6tv3t52eqo": {
+      "vague": "The location of the first modern international games.",
+      "implicit": "A city with deep ancient roots.",
+      "explicit": "The capital of the country where the games originated.",
+      "updatedAt": "2026-12-09T05:17:31.536Z"
     }
   }
 }
