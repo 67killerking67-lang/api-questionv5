@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:39:39.352Z",
+  "publishedAt": "2026-12-09T05:39:57.530Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -17912,6 +17912,150 @@
       "implicit": "Works by a prolific master of the genre.",
       "explicit": "One involves a haunted hotel, the other features a malevolent entity appearing as a clown.",
       "updatedAt": "2026-12-09T05:39:39.145Z"
+    },
+    "mxbjcwflz485pij": {
+      "vague": "American poet known for rural themes.",
+      "implicit": "Often associated with New England landscapes.",
+      "explicit": "Wrote about a fork in the woods and a winter evening walk.",
+      "updatedAt": "2026-12-09T05:39:57.259Z"
+    },
+    "mxbjcwfnf4d18aq": {
+      "vague": "British author of the Victorian era.",
+      "implicit": "Famous for creating a legendary consulting detective.",
+      "explicit": "Also wrote about a professor who discovers prehistoric creatures on a plateau.",
+      "updatedAt": "2026-12-09T05:39:57.260Z"
+    },
+    "mxbjcwfoq5oelb3": {
+      "vague": "Renowned 19th-century French novelist.",
+      "implicit": "Wrote epic stories focused on social injustice and historical settings.",
+      "explicit": "His works include a story about a bell-ringer and an epic about Jean Valjean.",
+      "updatedAt": "2026-12-09T05:39:57.260Z"
+    },
+    "mxbjenwzyt37zqr": {
+      "vague": "A major European nation.",
+      "implicit": "Famous for its iconic iron tower landmark.",
+      "explicit": "The city is known for the Louvre and the Seine river.",
+      "updatedAt": "2026-12-09T05:39:57.261Z"
+    },
+    "mxbjenx10sqna2o": {
+      "vague": "A vast body of water.",
+      "implicit": "It covers more surface area than all land masses combined.",
+      "explicit": "It lies between the Americas and Asia.",
+      "updatedAt": "2026-12-09T05:39:57.261Z"
+    },
+    "mxbjenx1ggko57d": {
+      "vague": "A large landmass.",
+      "implicit": "Contains the Nile river and the Great Pyramids.",
+      "explicit": "The world's largest hot desert spans across the northern part of this continent.",
+      "updatedAt": "2026-12-09T05:39:57.261Z"
+    },
+    "mxbjenx28ifot2r": {
+      "vague": "A major waterway.",
+      "implicit": "Flows through northeastern Africa.",
+      "explicit": "It is historically associated with ancient Egyptian civilization.",
+      "updatedAt": "2026-12-09T05:39:57.262Z"
+    },
+    "mxbjenx2gr82eny": {
+      "vague": "A transcontinental nation.",
+      "implicit": "It spans across Eastern Europe and Northern Asia.",
+      "explicit": "It is the largest country by surface area on the planet.",
+      "updatedAt": "2026-12-09T05:39:57.262Z"
+    },
+    "mxbjenx3rlnwger": {
+      "vague": "A high-altitude region.",
+      "implicit": "Located in South Asia.",
+      "explicit": "Contains the tallest peak on the planet.",
+      "updatedAt": "2026-12-09T05:39:57.262Z"
+    },
+    "mxbjenx33wxi0av": {
+      "vague": "An island nation in East Asia.",
+      "implicit": "Known for a unique flag featuring a red circle.",
+      "explicit": "Often referred to as the home of the emperor and cherry blossoms.",
+      "updatedAt": "2026-12-09T05:39:57.262Z"
+    },
+    "mxbjenx44pnq1cj": {
+      "vague": "A sovereign state in Europe.",
+      "implicit": "It is an enclave within a major city.",
+      "explicit": "It serves as the headquarters of the Roman Catholic Church.",
+      "updatedAt": "2026-12-09T05:39:57.263Z"
+    },
+    "mxbjenx5zqddyc5": {
+      "vague": "A historic metropolis.",
+      "implicit": "Spans across the Bosphorus Strait.",
+      "explicit": "It is the only major city situated on two continents.",
+      "updatedAt": "2026-12-09T05:39:57.263Z"
+    },
+    "mxbjenx6o1fnxm4": {
+      "vague": "A major city in the Southern Hemisphere.",
+      "implicit": "It is not the most populous city in its country.",
+      "explicit": "It was specifically built to serve as the nation's inland administrative center.",
+      "updatedAt": "2026-12-09T05:39:57.263Z"
+    },
+    "mxbjenx6aoscvr7": {
+      "vague": "A region with extremely low precipitation.",
+      "implicit": "Located in South America.",
+      "explicit": "It is a high-altitude plateau west of the Andes mountains.",
+      "updatedAt": "2026-12-09T05:39:57.263Z"
+    },
+    "mxbjenx746cq2jg": {
+      "vague": "A river in the Middle East.",
+      "implicit": "It flows through Mesopotamia alongside the Euphrates.",
+      "explicit": "It runs through the center of the capital of Iraq.",
+      "updatedAt": "2026-12-09T05:39:57.263Z"
+    },
+    "mxbjenx7y7ku0pa": {
+      "vague": "A South American capital.",
+      "implicit": "It was built to replace a coastal city as the seat of government.",
+      "explicit": "It was designed in the shape of an airplane from an aerial view.",
+      "updatedAt": "2026-12-09T05:39:57.263Z"
+    },
+    "mxbjenx7aqjhdwm": {
+      "vague": "A large body of water.",
+      "implicit": "Connected to the Atlantic Ocean.",
+      "explicit": "It lies between the southern coast of Europe and the northern coast of Africa.",
+      "updatedAt": "2026-12-09T05:39:57.264Z"
+    },
+    "mxbjenx89ftej2g": {
+      "vague": "A massive landmass.",
+      "implicit": "Located in the far north.",
+      "explicit": "It is the largest non-continental island in the world.",
+      "updatedAt": "2026-12-09T05:39:57.264Z"
+    },
+    "mxbjenx8stcgic5": {
+      "vague": "A North American city.",
+      "implicit": "It is the seat of the federal government.",
+      "explicit": "It is located in Ontario, not far from the border with the USA.",
+      "updatedAt": "2026-12-09T05:39:57.264Z"
+    },
+    "mxbjenx9l7ys3ll": {
+      "vague": "A vast northern nation.",
+      "implicit": "Known for cold winters and maple trees.",
+      "explicit": "It holds more surface freshwater lakes than any other country.",
+      "updatedAt": "2026-12-09T05:39:57.264Z"
+    },
+    "mxbjenx9qwqo6v9": {
+      "vague": "A prominent peak.",
+      "implicit": "Located near the equator in East Africa.",
+      "explicit": "It is a dormant volcano and the highest point on the continent.",
+      "updatedAt": "2026-12-09T05:39:57.264Z"
+    },
+    "mxbjenx987osowl": {
+      "vague": "A major East Asian metropolis.",
+      "implicit": "It is the heart of a massive urban area.",
+      "explicit": "It serves as the seat of the Japanese government.",
+      "updatedAt": "2026-12-09T05:39:57.264Z"
+    },
+    "mxbjenxa81w8vce": {
+      "vague": "A large East Asian nation.",
+      "implicit": "It shares land borders with fourteen different countries.",
+      "explicit": "It is the most populous country in the world alongside India.",
+      "updatedAt": "2026-12-09T05:39:57.264Z"
+    },
+    "mxbjenxa4e6y3k7": {
+      "vague": "A historic North African city.",
+      "implicit": "Located near the delta of a famous river.",
+      "explicit": "It is the largest city in the Arab world.",
+      "updatedAt": "2026-12-09T05:39:57.264Z"
     }
   }
 }
