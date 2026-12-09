@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:28:37.815Z",
+  "publishedAt": "2026-12-09T06:28:48.677Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -39980,6 +39980,150 @@
       "implicit": "Consider the definition of the word used in the inquiry.",
       "explicit": "You do not bury individuals who are still alive.",
       "updatedAt": "2026-12-09T06:28:37.506Z"
+    },
+    "mxbkvgzz3p7z9sj": {
+      "vague": "Consider the definition of mass.",
+      "implicit": "Think about how units of measurement relate to different materials.",
+      "explicit": "Both items share an identical unit of measurement.",
+      "updatedAt": "2026-12-09T06:28:48.406Z"
+    },
+    "mxbkvh04x0e45hm": {
+      "vague": "It is something personal to you.",
+      "implicit": "You do not typically say it yourself during conversation.",
+      "explicit": "It is the primary label used to identify an individual.",
+      "updatedAt": "2026-12-09T06:28:48.406Z"
+    },
+    "mxbkvh05ipxy97i": {
+      "vague": "Consider a place where information is stored.",
+      "implicit": "Think about the double meaning of the word used for levels in a building.",
+      "explicit": "This location houses thousands of volumes of written works.",
+      "updatedAt": "2026-12-09T06:28:48.407Z"
+    },
+    "mxbkvh09e8fsdmo": {
+      "vague": "Look at the components of the words provided.",
+      "implicit": "Focus on the orthography of the time-based terms.",
+      "explicit": "Identify the specific character that appears once in the first term and twice in the second.",
+      "updatedAt": "2026-12-09T06:28:48.407Z"
+    },
+    "mxbkvh0ahdfvux1": {
+      "vague": "Look at the final character of the phrase.",
+      "implicit": "Analyze the spelling of the word representing all things.",
+      "explicit": "The final character of the word used in the inquiry.",
+      "updatedAt": "2026-12-09T06:28:48.407Z"
+    },
+    "mxbkvh0eii1cb76": {
+      "vague": "It is a porous object.",
+      "implicit": "Often found in a kitchen or bathroom.",
+      "explicit": "Used for cleaning surfaces by absorbing liquids.",
+      "updatedAt": "2026-12-09T06:28:48.407Z"
+    },
+    "mxbkvh0fvx6erhr": {
+      "vague": "It is a musical object.",
+      "implicit": "It features a series of black and white levers.",
+      "explicit": "A large instrument played by pressing down on a board of levers.",
+      "updatedAt": "2026-12-09T06:28:48.407Z"
+    },
+    "mxbkvh0hx2ptjwj": {
+      "vague": "It is a small tool.",
+      "implicit": "It is sharp and used for stitching.",
+      "explicit": "It has a tiny hole at the top for thread.",
+      "updatedAt": "2026-12-09T06:28:48.408Z"
+    },
+    "mxbkvh0j68v9v1s": {
+      "vague": "It is something produced by your body.",
+      "implicit": "It is auditory rather than visual.",
+      "explicit": "You generate this by speaking or vibrating the air.",
+      "updatedAt": "2026-12-09T06:28:48.408Z"
+    },
+    "mxbkvh0khg23nvz": {
+      "vague": "It is a common household item.",
+      "implicit": "It tracks the passage of time.",
+      "explicit": "It features hands that rotate around a numbered circular surface.",
+      "updatedAt": "2026-12-09T06:28:48.408Z"
+    },
+    "mxbkvh0mis2k3r1": {
+      "vague": "Look at the spelling of the concept.",
+      "implicit": "Focus on the middle character of the word provided in the inquiry.",
+      "explicit": "The middle character of the term used to describe the force pulling objects down.",
+      "updatedAt": "2026-12-09T06:28:48.409Z"
+    },
+    "mxbkvkp3z14hqq0": {
+      "vague": "It is a linguistic observation.",
+      "implicit": "Consider the literal spelling of the term.",
+      "explicit": "The word itself is a descriptor for an error.",
+      "updatedAt": "2026-12-09T06:28:48.409Z"
+    },
+    "mxbkvkp83agucio": {
+      "vague": "Consider the biology of the animal mentioned.",
+      "implicit": "Think about the gender of the bird that typically produces offspring.",
+      "explicit": "The animal mentioned is male and biologically incapable of the action described.",
+      "updatedAt": "2026-12-09T06:28:48.409Z"
+    },
+    "mxbkvkpf9mpduh4": {
+      "vague": "Consider the calendar.",
+      "implicit": "Think about rare birth dates.",
+      "explicit": "The person was born on a date that only occurs every four years.",
+      "updatedAt": "2026-12-09T06:28:48.409Z"
+    },
+    "mxbkvkpk9ybvrsm": {
+      "vague": "It is a musical device.",
+      "implicit": "It has many levers but is not used for security.",
+      "explicit": "A large instrument with many black and white levers for playing music.",
+      "updatedAt": "2026-12-09T06:28:48.410Z"
+    },
+    "mxbkvkprxplt4eb": {
+      "vague": "Focus on the action of taking.",
+      "implicit": "If you possess an amount and remove a portion, the amount you possess is the portion you took.",
+      "explicit": "The quantity you physically removed is the amount you now have.",
+      "updatedAt": "2026-12-09T06:28:48.410Z"
+    },
+    "mxbkvkpulz6j30z": {
+      "vague": "It is an identifier for a person.",
+      "implicit": "You rarely use it yourself, but others use it to address you.",
+      "explicit": "The specific designation given to you at birth.",
+      "updatedAt": "2026-12-09T06:28:48.410Z"
+    },
+    "mxbkvkpxw9wswut": {
+      "vague": "It is a meta-linguistic observation.",
+      "implicit": "The answer describes the action of getting a word wrong.",
+      "explicit": "The term used to describe the error of incorrect orthography.",
+      "updatedAt": "2026-12-09T06:28:48.410Z"
+    },
+    "mxbkvkq0370ku8k": {
+      "vague": "It is a living organism.",
+      "implicit": "It is a type of fungus.",
+      "explicit": "It has a cap and a stalk but no structural openings.",
+      "updatedAt": "2026-12-09T06:28:48.410Z"
+    },
+    "mxbkvkq4qw4ppi2": {
+      "vague": "Think about geography.",
+      "implicit": "Consider the phonetic sound of a letter.",
+      "explicit": "The letter that sounds exactly like the vast body of salt water.",
+      "updatedAt": "2026-12-09T06:28:48.410Z"
+    },
+    "mxbkvkq6klbs4wa": {
+      "vague": "It is an intangible commitment.",
+      "implicit": "You can give it away while still retaining it.",
+      "explicit": "A verbal pledge or promise.",
+      "updatedAt": "2026-12-09T06:28:48.410Z"
+    },
+    "mxbkvkqbvrs3rml": {
+      "vague": "It is not a piece of clothing.",
+      "implicit": "It is applied to surfaces.",
+      "explicit": "A liquid substance used to cover walls or objects.",
+      "updatedAt": "2026-12-09T06:28:48.410Z"
+    },
+    "mxbkvkqc0fnhz65": {
+      "vague": "It is a personal attribute.",
+      "implicit": "It is produced by your vocal cords.",
+      "explicit": "The sound you make when you speak.",
+      "updatedAt": "2026-12-09T06:28:48.411Z"
+    },
+    "mxbkvkqfa2anu7w": {
+      "vague": "Consider family roles.",
+      "implicit": "The doctor is a parent.",
+      "explicit": "The parent is the female progenitor.",
+      "updatedAt": "2026-12-09T06:28:48.411Z"
     }
   }
 }
