@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:06:10.120Z",
+  "publishedAt": "2026-12-09T06:06:39.211Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -29822,6 +29822,156 @@
       "implicit": "It acts on the wavefunction to yield momentum values.",
       "explicit": "It involves the imaginary unit, the reduced constant, and the gradient operator.",
       "updatedAt": "2026-12-09T06:06:09.863Z"
+    },
+    "mxbk6tqjobjt5i6": {
+      "vague": "Relates to the fundamental unit of information.",
+      "implicit": "Specific to the field of computing that uses superposition.",
+      "explicit": "A portmanteau combining 'quantum' and the standard binary unit.",
+      "updatedAt": "2026-12-09T06:06:38.960Z"
+    },
+    "mxbk6tqj9ljghr4": {
+      "vague": "A classic demonstration of particle behavior.",
+      "implicit": "Involves passing matter through small openings to create an interference pattern.",
+      "explicit": "Named after the number of apertures used to observe diffraction.",
+      "updatedAt": "2026-12-09T06:06:38.960Z"
+    },
+    "mxbk6tqki9usqc2": {
+      "vague": "Relates to the energy of light particles.",
+      "implicit": "Depends on the proportionality constant of action.",
+      "explicit": "The product of Planck's constant and the frequency.",
+      "updatedAt": "2026-12-09T06:06:38.960Z"
+    },
+    "mxbk6tqka6f3xoh": {
+      "vague": "Concerns the arrangement of particles.",
+      "implicit": "Restricts how identical particles occupy the same quantum state.",
+      "explicit": "Applies specifically to particles with half-integer spin.",
+      "updatedAt": "2026-12-09T06:06:38.960Z"
+    },
+    "mxbk6tql57olaow": {
+      "vague": "A fundamental mathematical relation in non-commutative algebra.",
+      "implicit": "Describes the relationship between position and momentum operators.",
+      "explicit": "Results in the imaginary unit multiplied by the reduced Planck constant.",
+      "updatedAt": "2026-12-09T06:06:38.961Z"
+    },
+    "mxbk6tqlfnok38q": {
+      "vague": "Describes the symmetry of a spatial wavefunction.",
+      "implicit": "Relates to the behavior of the orbital under spatial inversion.",
+      "explicit": "The sign of the wavefunction changes upon reflection through the origin.",
+      "updatedAt": "2026-12-09T06:06:38.961Z"
+    },
+    "mxbk6tqmj9pq0rr": {
+      "vague": "A property of operators in linear algebra.",
+      "implicit": "Ensures physical observables yield measurable values.",
+      "explicit": "The mathematical requirement for physically significant outcomes.",
+      "updatedAt": "2026-12-09T06:06:38.961Z"
+    },
+    "mxbk6tqma7zsywt": {
+      "vague": "A phenomenon where particles pass through obstacles.",
+      "implicit": "The particle lacks the classical energy to overcome the potential.",
+      "explicit": "The act of traversing a region that is energetically forbidden.",
+      "updatedAt": "2026-12-09T06:06:38.961Z"
+    },
+    "mxbk6tqnp8zhuai": {
+      "vague": "A universal physical constant.",
+      "implicit": "The speed at which electromagnetic radiation travels.",
+      "explicit": "Approximately three hundred million meters per second.",
+      "updatedAt": "2026-12-09T06:06:38.962Z"
+    },
+    "mxbk6tqnlidvede": {
+      "vague": "Refers to a specific electron cloud shape.",
+      "implicit": "The lowest energy orbital type.",
+      "explicit": "Characterized by a spherical symmetry and zero orbital angular momentum.",
+      "updatedAt": "2026-12-09T06:06:38.962Z"
+    },
+    "mxbk6tqonel75ua": {
+      "vague": "A property of light particles.",
+      "implicit": "Why they can travel at the maximum speed allowed by physics.",
+      "explicit": "The rest value of this particle is non-existent.",
+      "updatedAt": "2026-12-09T06:06:38.963Z"
+    },
+    "mxbk6tqogw050vx": {
+      "vague": "The interaction of a system with its environment.",
+      "implicit": "Results in the disappearance of quantum interference.",
+      "explicit": "The process by which a system loses its coherent wave properties.",
+      "updatedAt": "2026-12-09T06:06:38.963Z"
+    },
+    "mxbk6tqp00nd70h": {
+      "vague": "A fundamental constant of nature.",
+      "implicit": "Used to describe the quantization of action.",
+      "explicit": "The reduced version of Planck's constant.",
+      "updatedAt": "2026-12-09T06:06:38.963Z"
+    },
+    "mxbk6tqp39y7ski": {
+      "vague": "Describes an atomic sub-particle property.",
+      "implicit": "The net electrical state of this nucleon.",
+      "explicit": "It is electrically neutral.",
+      "updatedAt": "2026-12-09T06:06:38.963Z"
+    },
+    "mxbk6tqqtkwn1wp": {
+      "vague": "A configuration of multiple particles.",
+      "implicit": "Describes a pair of particles with total angular momentum.",
+      "explicit": "The total spin value is zero.",
+      "updatedAt": "2026-12-09T06:06:38.963Z"
+    },
+    "mxbk6tqql3qaujw": {
+      "vague": "A historical experiment with magnets.",
+      "implicit": "Demonstrated the quantization of a specific intrinsic property.",
+      "explicit": "Used an inhomogeneous magnetic field to deflect particles based on their internal angular momentum.",
+      "updatedAt": "2026-12-09T06:06:38.963Z"
+    },
+    "mxbk6tqris2mz3x": {
+      "vague": "Relates matter to wave properties.",
+      "implicit": "Hypothesized that all moving particles have a characteristic frequency.",
+      "explicit": "Named after the French physicist who proposed wave-particle duality.",
+      "updatedAt": "2026-12-09T06:06:38.963Z"
+    },
+    "mxbk6tqr3fvdxyx": {
+      "vague": "The lowest energy configuration of an atom.",
+      "implicit": "The primary shell and orbital shape for the simplest element.",
+      "explicit": "The single electron occupies the lowest spherical orbital.",
+      "updatedAt": "2026-12-09T06:06:38.963Z"
+    },
+    "mxbk6tqsdnbfxkl": {
+      "vague": "Relates to particle statistics.",
+      "implicit": "Distinguishes between particles that obey the exclusion principle and those that do not.",
+      "explicit": "These particles follow Bose-Einstein statistics, not Fermi-Dirac.",
+      "updatedAt": "2026-12-09T06:06:38.964Z"
+    },
+    "mxbk6tqsmvhelu8": {
+      "vague": "A confined system model.",
+      "implicit": "Energy levels depend on the dimensions of the container.",
+      "explicit": "Inversely proportional to the square of the length of the confinement.",
+      "updatedAt": "2026-12-09T06:06:38.964Z"
+    },
+    "mxbk6tqtxdrvddh": {
+      "vague": "Interaction with external fields.",
+      "implicit": "Causes spectral lines to divide.",
+      "explicit": "The influence of a magnetic field on atomic energy levels.",
+      "updatedAt": "2026-12-09T06:06:38.964Z"
+    },
+    "mxbk6tqtt3sop2j": {
+      "vague": "A process involving quantum states.",
+      "implicit": "Information is moved without moving the physical carrier.",
+      "explicit": "Replicating the exact state of a particle at a distant location.",
+      "updatedAt": "2026-12-09T06:06:38.964Z"
+    },
+    "mxbk6tqugnfwzul": {
+      "vague": "A force-carrying particle.",
+      "implicit": "Mediates the interaction between charged objects.",
+      "explicit": "The massless carrier of the electromagnetic force.",
+      "updatedAt": "2026-12-09T06:06:38.964Z"
+    },
+    "mxbk6tqvybfbmst": {
+      "vague": "A constant related to electric fields.",
+      "implicit": "Describes how much a vacuum resists the formation of electric fields.",
+      "explicit": "Approximately 8.85 times 10 to the power of negative 12.",
+      "updatedAt": "2026-12-09T06:06:38.964Z"
+    },
+    "mxbk6tqxmb4vard": {
+      "vague": "A physical measurement unit.",
+      "implicit": "The product of energy and time.",
+      "explicit": "Joules multiplied by seconds.",
+      "updatedAt": "2026-12-09T06:06:38.964Z"
     }
   }
 }
