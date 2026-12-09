@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:24:52.763Z",
+  "publishedAt": "2026-12-09T06:25:06.274Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -37154,6 +37154,156 @@
       "implicit": "These are physical actions a character can perform.",
       "explicit": "One involves moving upward, the other involves moving through liquid.",
       "updatedAt": "2026-12-09T06:24:52.499Z"
+    },
+    "mxbklxk4xp2wg2v": {
+      "vague": "Consider the rendering component of the interface.",
+      "implicit": "Look at the object that displays 3D content within a 2D screen space.",
+      "explicit": "One property defines the perspective source, the other defines the physical simulation container.",
+      "updatedAt": "2026-12-09T06:25:05.988Z"
+    },
+    "mxbklxk51r48fbh": {
+      "vague": "Think about group organization in a game.",
+      "implicit": "These settings define how players are assigned and identified by their group.",
+      "explicit": "One involves the hue associated with the group, the other determines if joining is automatic.",
+      "updatedAt": "2026-12-09T06:25:05.988Z"
+    },
+    "mxbkm0ldr97vvu2": {
+      "vague": "Think about items players equip from the shop.",
+      "implicit": "These are classic items used for combat or traversal.",
+      "explicit": "One is a sharp melee weapon, the other is a tool that modifies player physics.",
+      "updatedAt": "2026-12-09T06:25:05.988Z"
+    },
+    "mxbkm0lgdbp58zs": {
+      "vague": "Think about the platform's internal economy.",
+      "implicit": "This is the primary medium of exchange used to buy items and services.",
+      "explicit": "It is a portmanteau of the platform name and a unit of money.",
+      "updatedAt": "2026-12-09T06:25:05.988Z"
+    },
+    "mxbkm0ljtt4puks": {
+      "vague": "Think about popular ways to play on the platform.",
+      "implicit": "One involves navigating complex obstacle courses, the other involves managing a business.",
+      "explicit": "The first is a common abbreviation for obstacle courses, the second is a management simulation.",
+      "updatedAt": "2026-12-09T06:25:05.988Z"
+    },
+    "mxbkm0lmj0bv71y": {
+      "vague": "Consider the capacity of a standard session.",
+      "implicit": "Think of a round number that represents a full lobby.",
+      "explicit": "It is the square of ten.",
+      "updatedAt": "2026-12-09T06:25:05.988Z"
+    },
+    "mxbkm0lpkgb3d1t": {
+      "vague": "Think about iconic accessories from the early days.",
+      "implicit": "These items are often associated with high status or classic style.",
+      "explicit": "One is a legendary, rare headpiece; the other is a classic brimmed hat.",
+      "updatedAt": "2026-12-09T06:25:05.989Z"
+    },
+    "mxbkm0ltgemy0ct": {
+      "vague": "Think about the development environment.",
+      "implicit": "This is the primary application used to create and publish experiences.",
+      "explicit": "It shares the name of the platform followed by the word for a workspace.",
+      "updatedAt": "2026-12-09T06:25:05.989Z"
+    },
+    "mxbkm0lwjxwkcl1": {
+      "vague": "Consider administrative actions taken against accounts.",
+      "implicit": "These are consequences for violating community guidelines.",
+      "explicit": "One is a formal notice, the other is a total loss of access.",
+      "updatedAt": "2026-12-09T06:25:05.989Z"
+    },
+    "mxbkm0lzn21ldbk": {
+      "vague": "Think about the structure of the player avatar.",
+      "implicit": "These refer to the number of body parts or joints in the rig.",
+      "explicit": "One is a very low number, the other is more than double that amount.",
+      "updatedAt": "2026-12-09T06:25:05.989Z"
+    },
+    "mxbkm0m5xml7hih": {
+      "vague": "Think about the visual elements of an interface.",
+      "implicit": "It describes how a user interacts with a screen.",
+      "explicit": "The acronym stands for a visual way for a person to interact with software.",
+      "updatedAt": "2026-12-09T06:25:05.990Z"
+    },
+    "mxbkm0m9xz1w0nl": {
+      "vague": "Think about physics-based connections.",
+      "implicit": "These are used to link parts together with specific motion rules.",
+      "explicit": "One allows rotation around a point, the other provides a restorative force.",
+      "updatedAt": "2026-12-09T06:25:05.990Z"
+    },
+    "mxbkm0mc7qe91n7": {
+      "vague": "Think about the classic look of a character.",
+      "implicit": "It is the primary color of the skin on a standard character.",
+      "explicit": "It is the color of the sun or a lemon.",
+      "updatedAt": "2026-12-09T06:25:05.990Z"
+    },
+    "mxbkm0mfic7ncx3": {
+      "vague": "Think about how users access the platform.",
+      "implicit": "These are the two most common ways to play, one stationary and one portable.",
+      "explicit": "The first is a desktop computer, the second is a handheld device.",
+      "updatedAt": "2026-12-09T06:25:05.990Z"
+    },
+    "mxbkm0mlryceu54": {
+      "vague": "Think about how light is rendered in the engine.",
+      "implicit": "These are different modes for calculating light and shadow.",
+      "explicit": "One is grid-based, the other is the most advanced, high-fidelity option.",
+      "updatedAt": "2026-12-09T06:25:05.990Z"
+    },
+    "mxbkm0moqr93964": {
+      "vague": "Think about the file format for a project.",
+      "implicit": "It is a four-letter extension specific to this engine.",
+      "explicit": "It starts with the initials of the platform followed by 'xl'.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0mtw1t74zw": {
+      "vague": "Think about the history of the platform's economy.",
+      "implicit": "This was the original currency before the current one existed.",
+      "explicit": "It is a three-letter word that was discontinued years ago.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0mu874o67k": {
+      "vague": "Think about ways to monetize a game.",
+      "implicit": "These provide players with specific perks or abilities.",
+      "explicit": "One increases movement, the other grants exclusive status.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0mxzdjc6il": {
+      "vague": "Think about the company's financial identity.",
+      "implicit": "This is the code used to identify the company on the stock exchange.",
+      "explicit": "It is the platform name shortened to four letters.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0mzus4tg0i": {
+      "vague": "Think about audio file formats.",
+      "implicit": "This is an open-source container format for audio.",
+      "explicit": "It is a three-letter extension often used for high-quality audio.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0n3tp1go8p": {
+      "vague": "Think about how to communicate with the developer console.",
+      "implicit": "This is the most fundamental command for displaying text.",
+      "explicit": "It is the standard English word for creating a hard copy of a document.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0nbqdo4h7l": {
+      "vague": "Think about access levels for a game session.",
+      "implicit": "These determine who can join a specific experience.",
+      "explicit": "One is open to everyone, the other is restricted to invited users.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0ndrv7k04v": {
+      "vague": "Consider the capacity of a text field.",
+      "implicit": "Think about the length allowed for a group's description.",
+      "explicit": "It is exactly one thousand units of text.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0neia8vo93": {
+      "vague": "Think about subscription services.",
+      "implicit": "This is the current recurring payment model.",
+      "explicit": "It is the name of the top-tier subscription status.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0nhw7szl2n": {
+      "vague": "Think about tracking player performance.",
+      "implicit": "These are common metrics displayed in a list.",
+      "explicit": "One tracks combat success, the other tracks match victories.",
+      "updatedAt": "2026-12-09T06:25:05.991Z"
     }
   }
 }
