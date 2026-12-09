@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:00:27.020Z",
+  "publishedAt": "2026-12-09T06:00:45.908Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -27758,6 +27758,156 @@
       "implicit": "This creamy dip is made from a specific type of legume.",
       "explicit": "The main base is a paste made from mashed garbanzo beans.",
       "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzzrrr00mbnq": {
+      "vague": "Consider the biological classification of legumes.",
+      "implicit": "These grow underground in pods.",
+      "explicit": "They are botanically classified as legumes, not tree-grown hard-shelled kernels.",
+      "updatedAt": "2026-12-09T06:00:45.628Z"
+    },
+    "mxbjzzrv66ra8sb": {
+      "vague": "Think about cocoa percentage and composition.",
+      "implicit": "The darker the bar, the higher the concentration of the bean's natural stimulants.",
+      "explicit": "The stimulant content correlates with the concentration of cocoa solids versus milk solids.",
+      "updatedAt": "2026-12-09T06:00:45.628Z"
+    },
+    "mxbjzzrxwaommpn": {
+      "vague": "Consider the botanical definition of plant parts.",
+      "implicit": "They develop from the ovary of a flowering plant.",
+      "explicit": "They contain seeds and develop from the flower, fitting the botanical definition of a specific category.",
+      "updatedAt": "2026-12-09T06:00:45.628Z"
+    },
+    "mxbjzzrze8ivzt4": {
+      "vague": "Think about the labor required for harvesting.",
+      "implicit": "It comes from a specific crocus flower.",
+      "explicit": "Thousands of purple flowers are needed to produce a small amount of these hand-picked crimson threads.",
+      "updatedAt": "2026-12-09T06:00:45.628Z"
+    },
+    "mxbjzzs00en2tnq": {
+      "vague": "Think about the composition of common garden produce.",
+      "implicit": "Most of this garden staple is composed of a clear, essential liquid.",
+      "explicit": "The vast majority of this crisp, green garden item is simply H2O.",
+      "updatedAt": "2026-12-09T06:00:45.628Z"
+    },
+    "mxbjzzs2hk4nf6v": {
+      "vague": "Consider the authenticity of common condiments.",
+      "implicit": "The real version of this plant is difficult and expensive to cultivate.",
+      "explicit": "The green paste served in most dining establishments is a dyed mixture of a root related to the cabbage family.",
+      "updatedAt": "2026-12-09T06:00:45.629Z"
+    },
+    "mxbjzzs3d310gj9": {
+      "vague": "Think about safety and foraging.",
+      "implicit": "Some varieties can be toxic or fatal if consumed.",
+      "explicit": "Many species in this kingdom can cause severe illness or death if ingested.",
+      "updatedAt": "2026-12-09T06:00:45.629Z"
+    },
+    "mxbjzzs4zd98qvv": {
+      "vague": "Consider botanical relationships in the kitchen.",
+      "implicit": "It shares a genus with leeks and chives.",
+      "explicit": "It is part of the Allium genus, which includes bulbs used for flavoring.",
+      "updatedAt": "2026-12-09T06:00:45.629Z"
+    },
+    "mxbjzzs4u8kcw9w": {
+      "vague": "Think about the origins of your morning beverage.",
+      "implicit": "The plant produces a cherry-like fruit.",
+      "explicit": "The roasted item you grind is actually the pit found inside a red berry-like fruit.",
+      "updatedAt": "2026-12-09T06:00:45.629Z"
+    },
+    "mxbjzzs5u71uz9a": {
+      "vague": "Consider common fruit preparation methods.",
+      "implicit": "Many people peel it, but the exterior is edible.",
+      "explicit": "The fuzzy exterior is perfectly safe to consume if washed properly.",
+      "updatedAt": "2026-12-09T06:00:45.629Z"
+    },
+    "mxbjzzs6krtll8d": {
+      "vague": "Think about how tropical crops grow.",
+      "implicit": "The nut hangs below a fleshy structure.",
+      "explicit": "The edible portion develops outside the main fruit, attached to the bottom of an apple-like growth.",
+      "updatedAt": "2026-12-09T06:00:45.630Z"
+    },
+    "mxbjzzs7u5uzl0l": {
+      "vague": "Consider botanical definitions versus culinary usage.",
+      "implicit": "It fits the scientific criteria for a fleshy fruit produced from a single ovary.",
+      "explicit": "Despite being used in savory dishes, it is classified as a single-seeded berry.",
+      "updatedAt": "2026-12-09T06:00:45.630Z"
+    },
+    "mxbjzzs7n4h28dl": {
+      "vague": "Think about the history of famous dishes.",
+      "implicit": "It was created in North America by an immigrant.",
+      "explicit": "The dish was named after a restaurateur in Tijuana, Mexico.",
+      "updatedAt": "2026-12-09T06:00:45.630Z"
+    },
+    "mxbjzzs81xob2w4": {
+      "vague": "Consider the chemical properties of tropical fruits.",
+      "implicit": "It can break down proteins, which is why it makes meat tender.",
+      "explicit": "It contains bromelain, a compound that breaks down amino acid chains.",
+      "updatedAt": "2026-12-09T06:00:45.630Z"
+    },
+    "mxbjzzs8dmy27s3": {
+      "vague": "Think about the botanical classification of gourds.",
+      "implicit": "It develops from a flower and contains seeds.",
+      "explicit": "Because it develops from an ovary and contains seeds, it is a fruit, not a vegetable.",
+      "updatedAt": "2026-12-09T06:00:45.630Z"
+    },
+    "mxbjzzs94g2r813": {
+      "vague": "Consider the anatomy of this red fruit.",
+      "implicit": "The interior is filled with many small, edible, juice-filled sacs.",
+      "explicit": "The edible, juicy parts surrounding the seeds are technically called arils.",
+      "updatedAt": "2026-12-09T06:00:45.630Z"
+    },
+    "mxbjzzs9suad9hs": {
+      "vague": "Think about the source of the shell color.",
+      "implicit": "The color depends on the breed of the bird.",
+      "explicit": "The hue of the shell is determined by the genetics of the hen, not the nutritional value.",
+      "updatedAt": "2026-12-09T06:00:45.630Z"
+    },
+    "mxbjzzsausm94f7": {
+      "vague": "Consider the botanical classification of nuts.",
+      "implicit": "It is the pit of a fruit related to peaches and plums.",
+      "explicit": "It is the kernel of a drupe, which is a type of fruit with a hard shell surrounding the seed.",
+      "updatedAt": "2026-12-09T06:00:45.630Z"
+    },
+    "mxbjzzsbwcgwgmf": {
+      "vague": "Think about what peppers contain.",
+      "implicit": "It measures the concentration of capsaicin.",
+      "explicit": "It is used to quantify the heat or pungency of chili peppers.",
+      "updatedAt": "2026-12-09T06:00:45.631Z"
+    },
+    "mxbjzzsgxr4fqn9": {
+      "vague": "Think about traditional preservation methods.",
+      "implicit": "It is a staple of Korean cuisine.",
+      "explicit": "This dish involves salted and seasoned vegetables undergoing a lactic acid fermentation process.",
+      "updatedAt": "2026-12-09T06:00:45.631Z"
+    },
+    "mxbjzzsif7zuedx": {
+      "vague": "Consider the botanical family of tree nuts.",
+      "implicit": "It shares a genus with the nut that grows on an apple-like fruit.",
+      "explicit": "It belongs to the Anacardiaceae family, the same as the nut that grows on a tropical drupe.",
+      "updatedAt": "2026-12-09T06:00:45.631Z"
+    },
+    "mxbjzzsl5m16idf": {
+      "vague": "Think about the geographic origin of the coffee plant.",
+      "implicit": "Legend says a goat herder discovered it in the Horn of Africa.",
+      "explicit": "The plant originated in the Kaffa region of this East African nation.",
+      "updatedAt": "2026-12-09T06:00:45.631Z"
+    },
+    "mxbjzzsm5ewkczq": {
+      "vague": "Think about global dietary staples.",
+      "implicit": "It is a grain that forms the basis of many cultures' diets.",
+      "explicit": "This cereal grain is the primary calorie source for more than half the world's population.",
+      "updatedAt": "2026-12-09T06:00:45.631Z"
+    },
+    "mxbjzzsn34f5uwu": {
+      "vague": "Consider protected designations of origin.",
+      "implicit": "It must come from a specific region in a European country.",
+      "explicit": "Only sparkling wine from a specific northeastern region of France can carry this name.",
+      "updatedAt": "2026-12-09T06:00:45.631Z"
+    },
+    "mxbjzzsnhjjw7na": {
+      "vague": "Think about the botanical vs. culinary classification.",
+      "implicit": "It contains seeds and develops from a flower.",
+      "explicit": "Botanically, it is classified as a fruit because it develops from the ovary of a flowering plant.",
+      "updatedAt": "2026-12-09T06:00:45.631Z"
     }
   }
 }
