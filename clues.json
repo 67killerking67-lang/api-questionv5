@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:10:54.882Z",
+  "publishedAt": "2026-12-09T06:11:18.309Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -31316,6 +31316,156 @@
       "implicit": "Think about whether there are competing interpretations.",
       "explicit": "There are many valid frameworks, such as Many-Worlds or De Broglie-Bohm.",
       "updatedAt": "2026-12-09T06:10:54.634Z"
+    },
+    "mxbk8fq7y6218s1": {
+      "vague": "Consider the mathematical requirement for statistical validity.",
+      "implicit": "Think about the sum of all possible outcomes in a probability distribution.",
+      "explicit": "Must the integral of the squared magnitude of the state function be unity?",
+      "updatedAt": "2026-12-09T06:11:18.068Z"
+    },
+    "mxbk8fq8ayggscg": {
+      "vague": "Think about early 20th-century experiments regarding atomic properties.",
+      "implicit": "Consider the deflection of silver atoms in a non-uniform magnetic field.",
+      "explicit": "Did this setup reveal discrete orientation values for angular momentum?",
+      "updatedAt": "2026-12-09T06:11:18.068Z"
+    },
+    "mxbk8fq9iuh64id": {
+      "vague": "Consider the fundamental properties of light particles.",
+      "implicit": "Think about the speed at which these particles travel through a vacuum.",
+      "explicit": "Are these particles required to be massless to travel at the universal speed limit?",
+      "updatedAt": "2026-12-09T06:11:18.068Z"
+    },
+    "mxbk8fqa75sjeva": {
+      "vague": "Consider the transition between small-scale and large-scale physics.",
+      "implicit": "Think about how environmental interaction affects quantum systems.",
+      "explicit": "Does the loss of phase coherence explain the emergence of classical behavior?",
+      "updatedAt": "2026-12-09T06:11:18.068Z"
+    },
+    "mxbk8fqbtqrlxkt": {
+      "vague": "Consider the mathematical foundations of observable quantities.",
+      "implicit": "Think about the properties of operators used to represent physical measurements.",
+      "explicit": "Are the outputs of these specific linear operators restricted to the real number line?",
+      "updatedAt": "2026-12-09T06:11:18.068Z"
+    },
+    "mxbk8fqbkv093fp": {
+      "vague": "Consider the dual nature of light.",
+      "implicit": "Think about the interaction between light and electrons on a metal surface.",
+      "explicit": "Does this phenomenon demonstrate that light must possess particle-like characteristics?",
+      "updatedAt": "2026-12-09T06:11:18.069Z"
+    },
+    "mxbk8fqc2aypqhn": {
+      "vague": "Consider the debate over the completeness of quantum theory.",
+      "implicit": "Think about correlations between distant entangled particles.",
+      "explicit": "Does this mathematical inequality rule out theories based on pre-determined local information?",
+      "updatedAt": "2026-12-09T06:11:18.069Z"
+    },
+    "mxbk8fqd3awcxvs": {
+      "vague": "Consider the structure of atomic energy levels.",
+      "implicit": "Think about whether energy in bound systems is continuous or discrete.",
+      "explicit": "Are electrons restricted to specific, quantized energy orbits?",
+      "updatedAt": "2026-12-09T06:11:18.069Z"
+    },
+    "mxbk8fqdp8okezu": {
+      "vague": "Consider a fundamental property of subatomic particles.",
+      "implicit": "Think about a particle's inherent rotation-like characteristic.",
+      "explicit": "Is this property an internal form of motion that does not depend on spatial movement?",
+      "updatedAt": "2026-12-09T06:11:18.069Z"
+    },
+    "mxbk8fqebvzo9p2": {
+      "vague": "Consider the unification of major physical frameworks.",
+      "implicit": "Think about merging the principles of the very small with high-velocity physics.",
+      "explicit": "Does this framework integrate quantum principles into a relativistic spacetime context?",
+      "updatedAt": "2026-12-09T06:11:18.069Z"
+    },
+    "mxbk8fqgym519ep": {
+      "vague": "Consider the limitations on simultaneous measurements.",
+      "implicit": "Think about the relationship between position and momentum.",
+      "explicit": "Does the wave-like spread of a particle prevent precise definition of both variables?",
+      "updatedAt": "2026-12-09T06:11:18.069Z"
+    },
+    "mxbk8fqhbry44ye": {
+      "vague": "Consider the classification of particles by their statistical behavior.",
+      "implicit": "Think about the rules governing how identical particles occupy states.",
+      "explicit": "Do particles with integer spin allow multiple occupants in the same state?",
+      "updatedAt": "2026-12-09T06:11:18.069Z"
+    },
+    "mxbk8fqi0sep4uk": {
+      "vague": "Consider the act of observation in a quantum system.",
+      "implicit": "Think about the transition from a superposition to a definite state.",
+      "explicit": "Does the act of looking force the system into one of its possible outcome states?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fqjinougho": {
+      "vague": "Consider the limits of information transfer.",
+      "implicit": "Think about the distinction between sending data and moving physical objects.",
+      "explicit": "Does this process move the state of a particle rather than the particle itself?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fqjharrast": {
+      "vague": "Consider the lowest energy state of a confined system.",
+      "implicit": "Think about whether a system can ever be perfectly still.",
+      "explicit": "Does the ground state possess a non-zero vibrational energy?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fqkvky45qc": {
+      "vague": "Consider the classification of matter particles.",
+      "implicit": "Think about the spin statistics theorem.",
+      "explicit": "Do particles that obey the exclusion principle possess fractional spin?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fqkr3q92oq": {
+      "vague": "Consider the difference between traditional and modern computing units.",
+      "implicit": "Think about the advantage of using superposition and entanglement.",
+      "explicit": "Do these machines rely on units that exist in multiple states simultaneously?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fql47oklh4": {
+      "vague": "Consider the relativistic description of the electron.",
+      "implicit": "Think about the symmetry between matter and its mirror image.",
+      "explicit": "Did this equation reveal negative energy states interpreted as oppositely charged particles?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fql0fqrrps": {
+      "vague": "Consider the energy of a system at absolute zero.",
+      "implicit": "Think about the minimum energy allowed by quantum mechanics.",
+      "explicit": "Is the vacuum state of a system characterized by a non-zero energy value?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fqnig0b75k": {
+      "vague": "Consider the mathematical space used to describe quantum states.",
+      "implicit": "Think about a vector space equipped with an inner product.",
+      "explicit": "Are quantum states defined as vectors within this specific type of infinite-dimensional space?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fqps0g744k": {
+      "vague": "Consider how probability is derived from the wavefunction.",
+      "implicit": "Think about the connection between the amplitude and the likelihood of detection.",
+      "explicit": "Is the probability of finding a particle determined by the square of the wavefunction's magnitude?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fqr9up7c7j": {
+      "vague": "Consider the structure of matter.",
+      "implicit": "Think about whether protons and neutrons are fundamental.",
+      "explicit": "Are composite particles built from smaller, fundamental constituents?",
+      "updatedAt": "2026-12-09T06:11:18.070Z"
+    },
+    "mxbk8fqssg092og": {
+      "vague": "Consider the ability of a system to exist in multiple configurations.",
+      "implicit": "Think about the linear combination of basis states.",
+      "explicit": "Does a system simultaneously inhabit a combination of all possible outcomes until observed?",
+      "updatedAt": "2026-12-09T06:11:18.071Z"
+    },
+    "mxbk8fqspn5wywm": {
+      "vague": "Consider the energy state in a stationary system.",
+      "implicit": "Think about the version of the equation where energy does not change over time.",
+      "explicit": "Does this equation describe systems where the energy is a constant value?",
+      "updatedAt": "2026-12-09T06:11:18.071Z"
+    },
+    "mxbk8fqt74a9jhl": {
+      "vague": "Consider the nature of quantum predictions.",
+      "implicit": "Think about whether outcomes are fixed or probabilistic.",
+      "explicit": "Does the inherent randomness of quantum events preclude absolute predictability?",
+      "updatedAt": "2026-12-09T06:11:18.071Z"
     }
   }
 }
