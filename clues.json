@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:27:23.893Z",
+  "publishedAt": "2026-12-09T05:27:33.792Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -10952,6 +10952,150 @@
       "implicit": "Consider the definition of a triangle with unequal sides.",
       "explicit": "A triangle with three different side lengths cannot have two sides equal.",
       "updatedAt": "2026-12-09T05:27:23.647Z"
+    },
+    "mxbimgx4pjjjjcx": {
+      "vague": "Consider the steepness of a flat surface.",
+      "implicit": "Think about the rate of change for a constant function.",
+      "explicit": "A line parallel to the x-axis has no vertical change.",
+      "updatedAt": "2026-12-09T05:27:33.512Z"
+    },
+    "mxbimgx4jvsgn4o": {
+      "vague": "Consider exponential relationships.",
+      "implicit": "Think about the power to which a base must be raised.",
+      "explicit": "Ten multiplied by itself equals the value in question.",
+      "updatedAt": "2026-12-09T05:27:33.512Z"
+    },
+    "mxbimgx7vtob3e2": {
+      "vague": "Think about fundamental mathematical constants.",
+      "implicit": "Consider the base of the natural logarithm.",
+      "explicit": "This irrational number begins with two point seven one eight.",
+      "updatedAt": "2026-12-09T05:27:33.512Z"
+    },
+    "mxbimgx8kk0eo15": {
+      "vague": "Consider linear algebra structures.",
+      "implicit": "Think about an array with a single horizontal dimension.",
+      "explicit": "An ordered list of numbers arranged in one horizontal line.",
+      "updatedAt": "2026-12-09T05:27:33.512Z"
+    },
+    "mxbimgxak9pbalu": {
+      "vague": "Consider set theory operations.",
+      "implicit": "Think about what happens when two collections share no common elements.",
+      "explicit": "The overlap of sets that have nothing in common is null.",
+      "updatedAt": "2026-12-09T05:27:33.512Z"
+    },
+    "mxbimgxa3pjeuve": {
+      "vague": "Consider polygon naming conventions.",
+      "implicit": "Think about the prefix related to the number ten.",
+      "explicit": "The name refers to a shape with twelve sides, not ten.",
+      "updatedAt": "2026-12-09T05:27:33.512Z"
+    },
+    "mxbimgxbx5cfwwe": {
+      "vague": "Consider infinite sequences.",
+      "implicit": "Think about the common ratio in a series.",
+      "explicit": "Convergence occurs if the absolute value of the ratio is less than unity.",
+      "updatedAt": "2026-12-09T05:27:33.512Z"
+    },
+    "mxbimgxbm519qgp": {
+      "vague": "Consider calculus operations.",
+      "implicit": "Think about the antiderivative of a reciprocal function.",
+      "explicit": "The area under the curve of one over x involves a natural logarithm.",
+      "updatedAt": "2026-12-09T05:27:33.513Z"
+    },
+    "mxbimgxcuogv9i2": {
+      "vague": "Consider abstract algebra definitions.",
+      "implicit": "Think about the definition of commutativity.",
+      "explicit": "A group where elements do not necessarily commute is defined by a prefix meaning 'not'.",
+      "updatedAt": "2026-12-09T05:27:33.513Z"
+    },
+    "mxbimgxdjiol2uu": {
+      "vague": "Consider mapping properties.",
+      "implicit": "Think about the coverage of the target set.",
+      "explicit": "Every element in the output set must have at least one corresponding input.",
+      "updatedAt": "2026-12-09T05:27:33.513Z"
+    },
+    "mxbimgxeuj72axf": {
+      "vague": "Consider conic sections.",
+      "implicit": "Think about the shape formed by a quadratic function.",
+      "explicit": "The plot of this equation creates a parabola, not a hyperbola.",
+      "updatedAt": "2026-12-09T05:27:33.514Z"
+    },
+    "mxbimgxe1lygg05": {
+      "vague": "Consider complex number systems.",
+      "implicit": "Think about the fundamental definition of the imaginary unit.",
+      "explicit": "Squaring this unit results in the negative of the multiplicative identity.",
+      "updatedAt": "2026-12-09T05:27:33.514Z"
+    },
+    "mxbimgxfbbce8zl": {
+      "vague": "Consider separation axioms.",
+      "implicit": "Think about the ability to isolate points.",
+      "explicit": "A space where distinct points can be surrounded by non-overlapping open sets.",
+      "updatedAt": "2026-12-09T05:27:33.514Z"
+    },
+    "mxbimgxg4ypuzbe": {
+      "vague": "Consider algebraic structures.",
+      "implicit": "Think about the minimum requirements for a field.",
+      "explicit": "A field must distinguish between an additive identity and a multiplicative identity.",
+      "updatedAt": "2026-12-09T05:27:33.514Z"
+    },
+    "mxbimgxgfurcucc": {
+      "vague": "Consider famous number theory conjectures.",
+      "implicit": "Think about the exponent constraints in a classic equation.",
+      "explicit": "The theorem addresses the impossibility of finding integer solutions for powers greater than two.",
+      "updatedAt": "2026-12-09T05:27:33.514Z"
+    },
+    "mxbimgxhl89oyyo": {
+      "vague": "Consider complex analysis.",
+      "implicit": "Think about the distribution of values for a specific function.",
+      "explicit": "The conjecture relates to the location of roots for a specific infinite series.",
+      "updatedAt": "2026-12-09T05:27:33.514Z"
+    },
+    "mxbimgxjvtd8hgh": {
+      "vague": "Consider group theory properties.",
+      "implicit": "Think about the commutativity of small groups.",
+      "explicit": "Every group with a prime-squared order is known to be commutative.",
+      "updatedAt": "2026-12-09T05:27:33.514Z"
+    },
+    "mxbimgxj82gm4uk": {
+      "vague": "Consider foundational set theory.",
+      "implicit": "Think about the equivalence of logical principles.",
+      "explicit": "The statement that every set can be well-ordered is logically tied to the ability to make arbitrary selections.",
+      "updatedAt": "2026-12-09T05:27:33.515Z"
+    },
+    "mxbimgxkk6330jy": {
+      "vague": "Consider geometric shapes in higher dimensions.",
+      "implicit": "Think about local properties of spaces.",
+      "explicit": "A space that looks like flat space when you zoom in close enough.",
+      "updatedAt": "2026-12-09T05:27:33.515Z"
+    },
+    "mxbimgxljdba9pz": {
+      "vague": "Consider fractal sets.",
+      "implicit": "Think about the size of a specific dust-like set on the interval.",
+      "explicit": "This set is constructed by repeatedly removing middle segments and has no length.",
+      "updatedAt": "2026-12-09T05:27:33.515Z"
+    },
+    "mxbimgxmv0jk4q6": {
+      "vague": "Consider infinite series.",
+      "implicit": "Think about the Basel problem solution.",
+      "explicit": "The sum of the reciprocals of square integers converges to a value involving a circle's constant.",
+      "updatedAt": "2026-12-09T05:27:33.515Z"
+    },
+    "mxbimjtw0i7lqdl": {
+      "vague": "Consider number classifications.",
+      "implicit": "Think about the starting point of counting numbers.",
+      "explicit": "Natural numbers traditionally begin with one, not zero.",
+      "updatedAt": "2026-12-09T05:27:33.515Z"
+    },
+    "mxbimju6acnyobc": {
+      "vague": "Consider arithmetic operations.",
+      "implicit": "Think about the inverse of squaring.",
+      "explicit": "The number that, when multiplied by itself, yields eighty-one.",
+      "updatedAt": "2026-12-09T05:27:33.515Z"
+    },
+    "mxbimju8pz868xs": {
+      "vague": "Consider polygon terminology.",
+      "implicit": "Think about the prefix related to the number ten.",
+      "explicit": "A shape with ten sides is a decagon, not one with twelve.",
+      "updatedAt": "2026-12-09T05:27:33.515Z"
     }
   }
 }
