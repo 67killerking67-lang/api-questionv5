@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:11:18.309Z",
+  "publishedAt": "2026-12-09T06:11:38.532Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -31466,6 +31466,156 @@
       "implicit": "Think about whether outcomes are fixed or probabilistic.",
       "explicit": "Does the inherent randomness of quantum events preclude absolute predictability?",
       "updatedAt": "2026-12-09T06:11:18.071Z"
+    },
+    "mxbk8fqu85pphp5": {
+      "vague": "Consider a famous thought experiment involving a pet.",
+      "implicit": "It explores the paradox of a system existing in multiple states until observed.",
+      "explicit": "The scenario posits a feline in a box that is both breathing and not breathing.",
+      "updatedAt": "2026-12-09T06:11:38.270Z"
+    },
+    "mxbk8fqvhvpqj7n": {
+      "vague": "Think about fundamental physical constants.",
+      "implicit": "This value characterizes the strength of electromagnetic interactions.",
+      "explicit": "It is a pure number, approximately 1/137, independent of units.",
+      "updatedAt": "2026-12-09T06:11:38.271Z"
+    },
+    "mxbk8fqwge6u9my": {
+      "vague": "Consider the connection between distant particles.",
+      "implicit": "The phenomenon implies an instantaneous link regardless of space.",
+      "explicit": "Einstein famously referred to this as spooky action at a distance.",
+      "updatedAt": "2026-12-09T06:11:38.271Z"
+    },
+    "mxbk8fqxyvfw6r3": {
+      "vague": "Consider the unification of fundamental forces.",
+      "implicit": "General relativity and the subatomic realm remain mathematically incompatible.",
+      "explicit": "A singular, universally accepted framework merging gravity with the standard model is still missing.",
+      "updatedAt": "2026-12-09T06:11:38.271Z"
+    },
+    "mxbk8fqyulugvtt": {
+      "vague": "Consider the relationship between conjugate variables.",
+      "implicit": "Heisenberg's principle dictates the product of their uncertainties.",
+      "explicit": "The order of operations for these two specific observables matters greatly.",
+      "updatedAt": "2026-12-09T06:11:38.271Z"
+    },
+    "mxbk8fqz7gskedu": {
+      "vague": "Think about the nature of energy levels.",
+      "implicit": "It refers to the transition from continuous to restricted values.",
+      "explicit": "It describes how certain physical quantities are limited to specific, distinct steps.",
+      "updatedAt": "2026-12-09T06:11:38.271Z"
+    },
+    "mxbk8fr0ruc7oa9": {
+      "vague": "Consider spatial transformations in symmetry.",
+      "implicit": "This operation involves a spatial reflection through the origin.",
+      "explicit": "It changes the sign of the vector (x, y, z) to (-x, -y, -z).",
+      "updatedAt": "2026-12-09T06:11:38.271Z"
+    },
+    "mxbk8fr15tucu8i": {
+      "vague": "Consider the transient nature of subatomic interactions.",
+      "implicit": "They appear briefly in calculations for force mediation.",
+      "explicit": "Their existence is inferred through measurable effects like the Casimir force.",
+      "updatedAt": "2026-12-09T06:11:38.272Z"
+    },
+    "mxbk8fr30r1va4a": {
+      "vague": "Consider the fundamental speed limit of the universe.",
+      "implicit": "This value is invariant across all inertial reference frames.",
+      "explicit": "The universal velocity c remains unchanged regardless of the observer's motion.",
+      "updatedAt": "2026-12-09T06:11:38.272Z"
+    },
+    "mxbk8fr3brjeqz6": {
+      "vague": "Consider the total angular momentum of a particle pair.",
+      "implicit": "It describes a specific configuration where individual spins cancel out.",
+      "explicit": "The sum of the spin vectors for this state results in a null value.",
+      "updatedAt": "2026-12-09T06:11:38.272Z"
+    },
+    "mxbk8fr4zlkljeg": {
+      "vague": "Think about the operator associated with time evolution.",
+      "implicit": "It is the primary operator used in the fundamental equation of motion.",
+      "explicit": "Its eigenvalues correspond to the total energy of the system.",
+      "updatedAt": "2026-12-09T06:11:38.274Z"
+    },
+    "mxbk8fr5euuplug": {
+      "vague": "Consider the fundamental principles of thermodynamics.",
+      "implicit": "Quantum systems must still obey basic accounting of energy.",
+      "explicit": "Energy is conserved in quantum processes just as it is in classical physics.",
+      "updatedAt": "2026-12-09T06:11:38.274Z"
+    },
+    "mxbk8fr54p5w1fc": {
+      "vague": "Consider the historical debate on completeness.",
+      "implicit": "Some physicists argued that the theory was missing underlying information.",
+      "explicit": "These hypothetical parameters were proposed to restore determinism to the model.",
+      "updatedAt": "2026-12-09T06:11:38.274Z"
+    },
+    "mxbk8fr7pa3paie": {
+      "vague": "Consider the dual nature of matter.",
+      "implicit": "This relationship links a particle's physical movement to its wave properties.",
+      "explicit": "The ratio involves Planck's constant divided by the quantity of motion.",
+      "updatedAt": "2026-12-09T06:11:38.275Z"
+    },
+    "mxbk8fr8e1epkio": {
+      "vague": "Consider the behavior of waves.",
+      "implicit": "This phenomenon is not restricted to objects with mass.",
+      "explicit": "Light and other massless entities also exhibit wave-like superposition effects.",
+      "updatedAt": "2026-12-09T06:11:38.275Z"
+    },
+    "mxbk8kdyen1j3b8": {
+      "vague": "Consider the state of subatomic entities.",
+      "implicit": "They can inhabit multiple configurations simultaneously.",
+      "explicit": "This principle allows a particle to occupy several locations or states at once.",
+      "updatedAt": "2026-12-09T06:11:38.275Z"
+    },
+    "mxbk8ke00k5zpmy": {
+      "vague": "Consider the act of observation.",
+      "implicit": "The transition from a range of possibilities to a single outcome.",
+      "explicit": "The mathematical description of the state changes abruptly upon detection.",
+      "updatedAt": "2026-12-09T06:11:38.275Z"
+    },
+    "mxbk8ke32z2c2qs": {
+      "vague": "Consider the particles of light.",
+      "implicit": "They travel at the universal speed limit.",
+      "explicit": "Anything with non-zero mass would require infinite energy to reach this speed.",
+      "updatedAt": "2026-12-09T06:11:38.275Z"
+    },
+    "mxbk8ke657h3rlp": {
+      "vague": "Consider the intrinsic angular momentum of an electron.",
+      "implicit": "It is a binary property in many basic models.",
+      "explicit": "The projection of this vector onto an axis is restricted to two specific orientations.",
+      "updatedAt": "2026-12-09T06:11:38.275Z"
+    },
+    "mxbk8ke6q61bvvg": {
+      "vague": "Consider the fundamental constant of the quantum world.",
+      "implicit": "It relates energy to frequency.",
+      "explicit": "This constant is the namesake of the German physicist who pioneered quantum theory.",
+      "updatedAt": "2026-12-09T06:11:38.275Z"
+    },
+    "mxbk8ke7uef8bcl": {
+      "vague": "Consider the predictability of subatomic events.",
+      "implicit": "The theory relies on probability distributions.",
+      "explicit": "Individual outcomes are inherently probabilistic rather than fixed.",
+      "updatedAt": "2026-12-09T06:11:38.275Z"
+    },
+    "mxbk8ke7vzfutut": {
+      "vague": "Consider the interaction of light with metal.",
+      "implicit": "The emission of electrons depends on the frequency of incoming light.",
+      "explicit": "This phenomenon demonstrates that light consists of discrete energy packets.",
+      "updatedAt": "2026-12-09T06:11:38.276Z"
+    },
+    "mxbk8ke9dgtm168": {
+      "vague": "Consider the limits of correlation between particles.",
+      "implicit": "This theorem provides a mathematical test for local realism.",
+      "explicit": "The results of experiments consistently violate the inequalities derived from local hidden variable assumptions.",
+      "updatedAt": "2026-12-09T06:11:38.276Z"
+    },
+    "mxbk8ke921v96bt": {
+      "vague": "Consider the wave-particle duality.",
+      "implicit": "The relationship connects motion to spatial periodicity.",
+      "explicit": "The value is obtained by dividing Planck's constant by the momentum.",
+      "updatedAt": "2026-12-09T06:11:38.276Z"
+    },
+    "mxbk8keatyrmqaj": {
+      "vague": "Consider the transition from quantum to classical behavior.",
+      "implicit": "It involves the loss of coherence due to environmental interaction.",
+      "explicit": "This process explains why large-scale objects do not exhibit superposition.",
+      "updatedAt": "2026-12-09T06:11:38.276Z"
     }
   }
 }
