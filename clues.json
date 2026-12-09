@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:15:46.658Z",
+  "publishedAt": "2026-12-09T05:15:56.752Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -3404,6 +3404,156 @@
       "implicit": "The line that preceded the Tudor dynasty.",
       "explicit": "The family that included Henry II and Richard the Lionheart.",
       "updatedAt": "2026-12-09T05:15:46.430Z"
+    },
+    "mxbejw8mpk0z484": {
+      "vague": "Think of ancient Greek military figures.",
+      "implicit": "He is famous for his last stand at a narrow pass.",
+      "explicit": "He was the king of the city-state renowned for its warrior culture.",
+      "updatedAt": "2026-12-09T05:15:56.464Z"
+    },
+    "mxbek26bx2392b2": {
+      "vague": "Consider the age of exploration.",
+      "implicit": "He sailed for the Spanish crown across the Atlantic.",
+      "explicit": "He is famously credited with reaching the Caribbean islands in the late 15th century.",
+      "updatedAt": "2026-12-09T05:15:56.464Z"
+    },
+    "mxbek26cn7en7w0": {
+      "vague": "Think of early American political figures.",
+      "implicit": "He was a Virginian and the primary draftsman of this foundational document.",
+      "explicit": "He later served as the third president of the United States.",
+      "updatedAt": "2026-12-09T05:15:56.464Z"
+    },
+    "mxbek26clmjn3cs": {
+      "vague": "Consider South American history.",
+      "implicit": "This civilization thrived in the Andes mountains.",
+      "explicit": "They established a vast empire centered in modern-day Peru before the Spanish arrival.",
+      "updatedAt": "2026-12-09T05:15:56.464Z"
+    },
+    "mxbek26dv1kd34a": {
+      "vague": "Think of the earliest forms of writing.",
+      "implicit": "This system used wedge-shaped marks on clay tablets.",
+      "explicit": "It originated in Mesopotamia between the Tigris and Euphrates rivers.",
+      "updatedAt": "2026-12-09T05:15:56.464Z"
+    },
+    "mxbek26doh9kx01": {
+      "vague": "Think of the mid-19th century in the United States.",
+      "implicit": "The conflict began shortly after the election of Abraham Lincoln.",
+      "explicit": "It is the year the bombardment of Fort Sumter occurred.",
+      "updatedAt": "2026-12-09T05:15:56.465Z"
+    },
+    "mxbek26eea6fuva": {
+      "vague": "Think of 20th-century non-violent resistance.",
+      "implicit": "He led a protest against a tax on a common kitchen staple.",
+      "explicit": "He is the iconic leader of the Indian independence movement.",
+      "updatedAt": "2026-12-09T05:15:56.465Z"
+    },
+    "mxbek26eergyjky": {
+      "vague": "Consider the resolution of a major global conflict.",
+      "implicit": "It was signed in a famous palace near Paris.",
+      "explicit": "It was finalized in 1919 to formally conclude the Great War.",
+      "updatedAt": "2026-12-09T05:15:56.465Z"
+    },
+    "mxbek26fo1959z3": {
+      "vague": "Think of ancient Egyptian royalty.",
+      "implicit": "She was the last active ruler of the Ptolemaic Kingdom.",
+      "explicit": "She famously formed political and romantic bonds with two prominent Roman generals.",
+      "updatedAt": "2026-12-09T05:15:56.465Z"
+    },
+    "mxbek26fpp2idov": {
+      "vague": "Consider 19th-century political philosophy.",
+      "implicit": "He was a German philosopher who analyzed class struggle.",
+      "explicit": "He co-authored a famous pamphlet with Friedrich Engels regarding the working class.",
+      "updatedAt": "2026-12-09T05:15:56.465Z"
+    },
+    "mxbek26gclxprjh": {
+      "vague": "Think of medieval English history.",
+      "implicit": "It involved a struggle for the English throne between Harold Godwinson and William the Conqueror.",
+      "explicit": "It is named after the town where the decisive clash took place.",
+      "updatedAt": "2026-12-09T05:15:56.466Z"
+    },
+    "mxbek26g1su01aw": {
+      "vague": "Think of the transition from the Roman Republic to the Empire.",
+      "implicit": "He was the grand-nephew and adopted heir of a famous dictator.",
+      "explicit": "He was originally known as Octavian before taking his imperial title.",
+      "updatedAt": "2026-12-09T05:15:56.466Z"
+    },
+    "mxbek26ii7ahik1": {
+      "vague": "Consider major Allied military maneuvers in Europe.",
+      "implicit": "It involved the largest seaborne invasion in history.",
+      "explicit": "The name suggests a supreme authority or command over the theater of war.",
+      "updatedAt": "2026-12-09T05:15:56.466Z"
+    },
+    "mxbek26i3pdmut2": {
+      "vague": "Think of ancient Greek chroniclers.",
+      "implicit": "He wrote about the conflict between Athens and Sparta.",
+      "explicit": "He is known for his analytical approach to historical events, focusing on political and military causes.",
+      "updatedAt": "2026-12-09T05:15:56.466Z"
+    },
+    "mxbek26j34i3o25": {
+      "vague": "Think of secret scientific research during the 1940s.",
+      "implicit": "It was headquartered in a major US city and involved top physicists.",
+      "explicit": "The project was named after the location where its administrative offices were initially based.",
+      "updatedAt": "2026-12-09T05:15:56.466Z"
+    },
+    "mxbek26jgk04qjm": {
+      "vague": "Think of 19th-century British royalty.",
+      "implicit": "She gave her name to an entire era of industrial and social change.",
+      "explicit": "She sat on the throne for over 63 years during the 1800s.",
+      "updatedAt": "2026-12-09T05:15:56.466Z"
+    },
+    "mxbek26jismuh41": {
+      "vague": "Consider the major powers of ancient Greece.",
+      "implicit": "This city-state was known for its militaristic society and land-based army.",
+      "explicit": "It eventually defeated its rival, the Delian League leader, in the late 5th century BCE.",
+      "updatedAt": "2026-12-09T05:15:56.466Z"
+    },
+    "mxbek26jeber729": {
+      "vague": "Think of the catalyst for a global conflict.",
+      "implicit": "He was the heir to the Austro-Hungarian throne.",
+      "explicit": "His death in a Balkan city triggered a chain reaction of alliances leading to war.",
+      "updatedAt": "2026-12-09T05:15:56.466Z"
+    },
+    "mxbek26j1iy21t0": {
+      "vague": "Consider the Tudor dynasty.",
+      "implicit": "He is famous for his multiple marriages and breaking with the Roman Catholic Church.",
+      "explicit": "He was the father of Mary I and Elizabeth I.",
+      "updatedAt": "2026-12-09T05:15:56.467Z"
+    },
+    "mxbek26jogi31q1": {
+      "vague": "Think of the end of religious wars in Europe.",
+      "implicit": "It established the principle of state sovereignty.",
+      "explicit": "The name refers to the region in Germany where the negotiations took place.",
+      "updatedAt": "2026-12-09T05:15:56.467Z"
+    },
+    "mxbek26kqxyvanh": {
+      "vague": "Think of the Elizabethan era.",
+      "implicit": "It was a massive naval force sent to invade England.",
+      "explicit": "The failed invasion attempt occurred in the late 16th century.",
+      "updatedAt": "2026-12-09T05:15:56.467Z"
+    },
+    "mxbek26k3ylf2ts": {
+      "vague": "Think of Russian royalty.",
+      "implicit": "He was the tsar who modernized his country in the late 17th and early 18th centuries.",
+      "explicit": "His name is the Russian equivalent of Peter.",
+      "updatedAt": "2026-12-09T05:15:56.467Z"
+    },
+    "mxbek26kter4iag": {
+      "vague": "Consider the foundations of English law.",
+      "implicit": "It was a charter forced upon King John by his barons.",
+      "explicit": "It was sealed at Runnymede in the early 13th century.",
+      "updatedAt": "2026-12-09T05:15:56.467Z"
+    },
+    "mxbek26kv5rke1r": {
+      "vague": "Think of imperial China.",
+      "implicit": "This dynasty unified the country after a long period of division.",
+      "explicit": "It is known for initiating the massive engineering project connecting the Yellow and Yangtze rivers.",
+      "updatedAt": "2026-12-09T05:15:56.467Z"
+    },
+    "mxbek26ljz9kgva": {
+      "vague": "Think of the Amarna period in Egypt.",
+      "implicit": "He moved the capital and changed the state religion.",
+      "explicit": "He changed his birth name to reflect his devotion to the sun disk deity.",
+      "updatedAt": "2026-12-09T05:15:56.467Z"
     }
   }
 }
