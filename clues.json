@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:32:37.816Z",
+  "publishedAt": "2026-12-09T06:32:47.689Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -41678,6 +41678,150 @@
       "implicit": "Tenses using 'have' as an auxiliary.",
       "explicit": "Includes the versions for current, past, and future timeframes.",
       "updatedAt": "2026-12-09T06:32:37.580Z"
+    },
+    "mxe68rkbshorui9": {
+      "vague": "Consider how clauses are combined.",
+      "implicit": "Think about independent and dependent clause combinations.",
+      "explicit": "Categorize by the number and type of clauses present.",
+      "updatedAt": "2026-12-09T06:32:47.413Z"
+    },
+    "mxe68rkc16n80wp": {
+      "vague": "Think about connecting words.",
+      "implicit": "These words introduce dependent clauses.",
+      "explicit": "They show time, cause, or condition relationships between clauses.",
+      "updatedAt": "2026-12-09T06:32:47.413Z"
+    },
+    "mxe68rkdkzpd7ba": {
+      "vague": "Relates to action verbs.",
+      "implicit": "Focus on whether the action requires a receiver.",
+      "explicit": "One type requires a direct object, the other does not.",
+      "updatedAt": "2026-12-09T06:32:47.413Z"
+    },
+    "mxe68rkedgfslju": {
+      "vague": "Think about auxiliary verbs.",
+      "implicit": "These express necessity, possibility, or ability.",
+      "explicit": "They do not change form for person or number.",
+      "updatedAt": "2026-12-09T06:32:47.414Z"
+    },
+    "mxe68rkfg4pg7up": {
+      "vague": "Think about persuasive techniques.",
+      "implicit": "Aristotle defined these methods of persuasion.",
+      "explicit": "The balance of speaker, audience, and message.",
+      "updatedAt": "2026-12-09T06:32:47.414Z"
+    },
+    "mxe68rkgo3izm2j": {
+      "vague": "Words derived from verbs.",
+      "implicit": "These function as other parts of speech.",
+      "explicit": "They include -ing forms, verb-based adjectives, and 'to' plus base form.",
+      "updatedAt": "2026-12-09T06:32:47.414Z"
+    },
+    "mxe68rkhd8goxbq": {
+      "vague": "Non-literal language usage.",
+      "implicit": "Used to add depth or imagery to writing.",
+      "explicit": "Common methods include comparing things or giving human traits to objects.",
+      "updatedAt": "2026-12-09T06:32:47.414Z"
+    },
+    "mxe68rkiccrzevl": {
+      "vague": "Acoustic elements in poetry.",
+      "implicit": "How words sound when read aloud.",
+      "explicit": "Focus on repetition of initial sounds, vowel sounds, or consonant sounds.",
+      "updatedAt": "2026-12-09T06:32:47.414Z"
+    },
+    "mxe68rkjl4lzz74": {
+      "vague": "A discrepancy in expectations.",
+      "implicit": "The difference between what is said or done and what is reality.",
+      "explicit": "Think about words vs. meaning, events vs. outcome, and audience awareness.",
+      "updatedAt": "2026-12-09T06:32:47.414Z"
+    },
+    "mxe68rkkujwam9k": {
+      "vague": "Middle English literature.",
+      "implicit": "The author is the 'father' of the English language.",
+      "explicit": "One title involves a pilgrimage; the other is a tragic romance.",
+      "updatedAt": "2026-12-09T06:32:47.414Z"
+    },
+    "mxe68rkm5b95puc": {
+      "vague": "Early medieval English verse.",
+      "implicit": "Found in a specific 10th-century anthology.",
+      "explicit": "Themes often involve exile, the sea, or wisdom.",
+      "updatedAt": "2026-12-09T06:32:47.416Z"
+    },
+    "mxe68rkow9echoj": {
+      "vague": "Chronological evolution of the language.",
+      "implicit": "Divided by major linguistic shifts.",
+      "explicit": "From Beowulf to Chaucer to Shakespeare.",
+      "updatedAt": "2026-12-09T06:32:47.416Z"
+    },
+    "mxe68rkpsa6xmsi": {
+      "vague": "19th-century American intellectual movement.",
+      "implicit": "Focused on nature and individual intuition.",
+      "explicit": "One lived at Walden Pond; the other was a famous lecturer from Concord.",
+      "updatedAt": "2026-12-09T06:32:47.416Z"
+    },
+    "mxe691ks3xsul9d": {
+      "vague": "Essential letters in the alphabet.",
+      "implicit": "These are not consonants.",
+      "explicit": "The letters that represent open sounds.",
+      "updatedAt": "2026-12-09T06:32:47.417Z"
+    },
+    "mxe691kyrhfd1sb": {
+      "vague": "Ending a written thought.",
+      "implicit": "Marks that signal a full stop.",
+      "explicit": "Includes the standard dot, the inquiry mark, and the strong emotion mark.",
+      "updatedAt": "2026-12-09T06:32:47.417Z"
+    },
+    "mxe691l67kjsp5w": {
+      "vague": "Naming words.",
+      "implicit": "Distinguished by whether they are specific or general.",
+      "explicit": "One type is always capitalized, the other is not.",
+      "updatedAt": "2026-12-09T06:32:47.417Z"
+    },
+    "mxe691l9unl9epi": {
+      "vague": "Quantifying nouns.",
+      "implicit": "How many items are being discussed.",
+      "explicit": "The distinction between one and more than one.",
+      "updatedAt": "2026-12-09T06:32:47.417Z"
+    },
+    "mxe691le3m0sgly": {
+      "vague": "The building blocks of a clause.",
+      "implicit": "One part is the 'who' or 'what', the other is the 'what about it'.",
+      "explicit": "The actor and the action.",
+      "updatedAt": "2026-12-09T06:32:47.417Z"
+    },
+    "mxe691lmxatijs5": {
+      "vague": "Small words preceding nouns.",
+      "implicit": "Used to specify or generalize.",
+      "explicit": "Two are indefinite, one is definite.",
+      "updatedAt": "2026-12-09T06:32:47.417Z"
+    },
+    "mxe691lnrpu11kr": {
+      "vague": "When an action occurs.",
+      "implicit": "The temporal state of a verb.",
+      "explicit": "The three points on the timeline of existence.",
+      "updatedAt": "2026-12-09T06:32:47.418Z"
+    },
+    "mxe691lpuhzrve6": {
+      "vague": "Verb-derived words.",
+      "implicit": "They function as nouns or adjectives.",
+      "explicit": "Includes the -ing form, the past/present participle, and the 'to' form.",
+      "updatedAt": "2026-12-09T06:32:47.418Z"
+    },
+    "mxe691lqcwe76el": {
+      "vague": "The goal of the utterance.",
+      "implicit": "How the speaker intends the sentence to be received.",
+      "explicit": "Includes stating, commanding, asking, and exclaiming.",
+      "updatedAt": "2026-12-09T06:32:47.418Z"
+    },
+    "mxe691lrwhezjl4": {
+      "vague": "Grammatical roles of pronouns.",
+      "implicit": "Determined by the pronoun's function in the sentence.",
+      "explicit": "Focus on the subject, the object, and the owner.",
+      "updatedAt": "2026-12-09T06:32:47.418Z"
+    },
+    "mxe691ltve34v5f": {
+      "vague": "The relationship between subject and action.",
+      "implicit": "Is the subject doing the action or receiving it?",
+      "explicit": "The two ways to frame the grammatical focus of an action.",
+      "updatedAt": "2026-12-09T06:32:47.418Z"
     }
   }
 }
