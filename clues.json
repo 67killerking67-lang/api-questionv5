@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:57:33.678Z",
+  "publishedAt": "2026-12-09T05:57:48.212Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -26432,6 +26432,156 @@
       "implicit": "It is a fermented grain beverage.",
       "explicit": "It is brewed using a specific cereal grain.",
       "updatedAt": "2026-12-09T05:57:33.427Z"
+    },
+    "mxbjz6dibcdoubq": {
+      "vague": "A leafy green herb.",
+      "implicit": "Common in Italian sauces.",
+      "explicit": "Often paired with pine nuts and parmesan.",
+      "updatedAt": "2026-12-09T05:57:47.968Z"
+    },
+    "mxbjz6di1krojwz": {
+      "vague": "A common garden vegetable.",
+      "implicit": "Known for its dense, tree-like appearance.",
+      "explicit": "Part of the Brassicaceae family.",
+      "updatedAt": "2026-12-09T05:57:47.968Z"
+    },
+    "mxbjz6dj81v8c8f": {
+      "vague": "A culinary chemical change.",
+      "implicit": "Involves amino acids and reducing sugars.",
+      "explicit": "Responsible for the flavor and color of seared proteins.",
+      "updatedAt": "2026-12-09T05:57:47.969Z"
+    },
+    "mxbjz6djanp5x2m": {
+      "vague": "A popular seafood item.",
+      "implicit": "Often cured or smoked for breakfast.",
+      "explicit": "Known for its distinct pink-orange flesh.",
+      "updatedAt": "2026-12-09T05:57:47.969Z"
+    },
+    "mxbjz6dka3f22l3": {
+      "vague": "A classic French emulsion.",
+      "implicit": "Requires steady heat and constant whisking.",
+      "explicit": "A rich, yellow sauce often served over eggs Benedict.",
+      "updatedAt": "2026-12-09T05:57:47.970Z"
+    },
+    "mxbjz6dl7n49jdy": {
+      "vague": "A subterranean organism.",
+      "implicit": "Highly sought after by trained pigs or dogs.",
+      "explicit": "A rare, aromatic fungus found near tree roots.",
+      "updatedAt": "2026-12-09T05:57:47.970Z"
+    },
+    "mxbjz6dl63ufpkg": {
+      "vague": "A fermented staple.",
+      "implicit": "Used to make a savory Japanese soup.",
+      "explicit": "Made from a legume paste and koji.",
+      "updatedAt": "2026-12-09T05:57:47.970Z"
+    },
+    "mxbjz6dmwo1zsyl": {
+      "vague": "A tropical produce.",
+      "implicit": "Contains bromelain enzyme.",
+      "explicit": "Often used in marinades to break down proteins.",
+      "updatedAt": "2026-12-09T05:57:47.970Z"
+    },
+    "mxbjz6dn0rmkf3m": {
+      "vague": "A pastry component.",
+      "implicit": "Requires many thin, paper-like layers.",
+      "explicit": "Used in Mediterranean desserts with nuts and syrup.",
+      "updatedAt": "2026-12-09T05:57:47.971Z"
+    },
+    "mxbjz6dngp4lxzl": {
+      "vague": "A chemical compound.",
+      "implicit": "The primary component of a common condiment.",
+      "explicit": "Gives a sharp, pungent taste to fermented liquids.",
+      "updatedAt": "2026-12-09T05:57:47.971Z"
+    },
+    "mxbjz6dok3wjnkz": {
+      "vague": "A botanical term.",
+      "implicit": "Refers to a specific unit of growth.",
+      "explicit": "The technical name for the cluster harvested from the plant.",
+      "updatedAt": "2026-12-09T05:57:47.972Z"
+    },
+    "mxbjz6dovqxhrya": {
+      "vague": "A European pastry.",
+      "implicit": "Its origins predate its modern popularity in France.",
+      "explicit": "Inspired by the kipferl.",
+      "updatedAt": "2026-12-09T05:57:47.972Z"
+    },
+    "mxbjz6dpthj0m7l": {
+      "vague": "A plant-based protein.",
+      "implicit": "Processed from a bean liquid.",
+      "explicit": "Coagulated and pressed into white blocks.",
+      "updatedAt": "2026-12-09T05:57:47.972Z"
+    },
+    "mxbjz6dpl820hqz": {
+      "vague": "A pungent root.",
+      "implicit": "Commonly served with sushi.",
+      "explicit": "Often substituted with dyed root vegetables due to rarity.",
+      "updatedAt": "2026-12-09T05:57:47.972Z"
+    },
+    "mxbjz6dq0u9a3p1": {
+      "vague": "A Mediterranean meal.",
+      "implicit": "Cooked in a wide, shallow pan.",
+      "explicit": "Features saffron-infused grains and seafood.",
+      "updatedAt": "2026-12-09T05:57:47.972Z"
+    },
+    "mxbjz6dr714xlkc": {
+      "vague": "A global kitchen staple.",
+      "implicit": "Often paired with salt on tables.",
+      "explicit": "Derived from dried berries of a flowering vine.",
+      "updatedAt": "2026-12-09T05:57:47.972Z"
+    },
+    "mxbjz6dsjviyw31": {
+      "vague": "A coating for frying.",
+      "implicit": "Requires a specific grain-based powder.",
+      "explicit": "Creates a light, airy crust on seafood and vegetables.",
+      "updatedAt": "2026-12-09T05:57:47.972Z"
+    },
+    "mxbjz6dsg9594h6": {
+      "vague": "A high-protein plant.",
+      "implicit": "A staple in East Asian cuisine.",
+      "explicit": "Used to produce fermented pastes and curds.",
+      "updatedAt": "2026-12-09T05:57:47.972Z"
+    },
+    "mxbjz6dty83xj8i": {
+      "vague": "A thin, flat pancake.",
+      "implicit": "Made from a simple batter.",
+      "explicit": "A staple of French street food.",
+      "updatedAt": "2026-12-09T05:57:47.972Z"
+    },
+    "mxbjz6dthy1uwxv": {
+      "vague": "A culinary herb.",
+      "implicit": "Part of a traditional aromatic bundle.",
+      "explicit": "A woody, fragrant herb often used in stews.",
+      "updatedAt": "2026-12-09T05:57:47.973Z"
+    },
+    "mxbjz6duxccexyu": {
+      "vague": "A sweet confection.",
+      "implicit": "Used for molding shapes and decorating.",
+      "explicit": "Ground nuts mixed with sugar and binding agents.",
+      "updatedAt": "2026-12-09T05:57:47.973Z"
+    },
+    "mxbjz6dvv3g15zn": {
+      "vague": "A botanical classification.",
+      "implicit": "A type of berry with a hard rind.",
+      "explicit": "A large, fleshy fruit with a high water content.",
+      "updatedAt": "2026-12-09T05:57:47.973Z"
+    },
+    "mxbjz6dvid1ozz6": {
+      "vague": "A starchy dumpling.",
+      "implicit": "Common in Italian cuisine.",
+      "explicit": "Often made with a tuber base and flour.",
+      "updatedAt": "2026-12-09T05:57:47.973Z"
+    },
+    "mxbjz6dwflfg41x": {
+      "vague": "A processed grain product.",
+      "implicit": "Common in North African cooking.",
+      "explicit": "Made from durum wheat middlings.",
+      "updatedAt": "2026-12-09T05:57:47.973Z"
+    },
+    "mxbjz6dwena2i4u": {
+      "vague": "A fermented vegetable dish.",
+      "implicit": "A staple of Korean cuisine.",
+      "explicit": "Usually made with a specific type of leafy green and chili.",
+      "updatedAt": "2026-12-09T05:57:47.973Z"
     }
   }
 }
