@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:30:51.535Z",
+  "publishedAt": "2026-12-09T06:31:12.699Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -41144,6 +41144,144 @@
       "implicit": "The earliest form of the English language.",
       "explicit": "Spoken by Germanic tribes before the Norman Conquest.",
       "updatedAt": "2026-12-09T06:30:51.288Z"
+    },
+    "mxe64bb69v8arub": {
+      "vague": "This relates to word structure and symmetry.",
+      "implicit": "It describes a sequence that remains identical when reversed.",
+      "explicit": "Think of words like 'racecar' or 'level'.",
+      "updatedAt": "2026-12-09T06:31:12.387Z"
+    },
+    "mxe64bb6by3it2w": {
+      "vague": "This is a specific category of personal pronouns.",
+      "implicit": "These pronouns reflect the action back onto the subject of the sentence.",
+      "explicit": "They often end in the suffix -self or -selves.",
+      "updatedAt": "2026-12-09T06:31:12.387Z"
+    },
+    "mxe64bb764acrfy": {
+      "vague": "This is a stylistic choice in sentence construction.",
+      "implicit": "It involves the deliberate repetition of joining words to create a rhythmic effect.",
+      "explicit": "It is the opposite of asyndeton, often using 'and' or 'or' repeatedly.",
+      "updatedAt": "2026-12-09T06:31:12.387Z"
+    },
+    "mxe64bb8g0q6nrh": {
+      "vague": "This is a structural component of complex sentences.",
+      "implicit": "It cannot stand alone as a complete thought.",
+      "explicit": "It relies on a main clause to function and begins with a conjunction.",
+      "updatedAt": "2026-12-09T06:31:12.387Z"
+    },
+    "mxe64bb8lbi9o09": {
+      "vague": "This is a fundamental concept in linguistics.",
+      "implicit": "It is the smallest segment of a word that carries a specific functional or semantic purpose.",
+      "explicit": "It is distinct from a phoneme, which is a unit of sound.",
+      "updatedAt": "2026-12-09T06:31:12.388Z"
+    },
+    "mxe64bbakk9w7jq": {
+      "vague": "This is a stylistic technique used in literature.",
+      "implicit": "It involves leaving out connecting words between phrases or clauses.",
+      "explicit": "It creates a rapid, punchy rhythm by omitting conjunctions.",
+      "updatedAt": "2026-12-09T06:31:12.388Z"
+    },
+    "mxe64bbbbnrwt5g": {
+      "vague": "This is a type of figurative language.",
+      "implicit": "It uses a specific subset to refer to the entirety of an object or concept.",
+      "explicit": "Calling a car 'new wheels' is a classic example.",
+      "updatedAt": "2026-12-09T06:31:12.388Z"
+    },
+    "mxe64bbcwdf30oo": {
+      "vague": "This is a traditional form of storytelling.",
+      "implicit": "It is a song or poem that tells a dramatic or emotional story.",
+      "explicit": "These were historically passed down through oral tradition and often have a rhythmic structure.",
+      "updatedAt": "2026-12-09T06:31:12.388Z"
+    },
+    "mxe64bbd4v7pe35": {
+      "vague": "This is a foundational figure in English literature.",
+      "implicit": "He is known as the father of English poetry.",
+      "explicit": "He wrote a famous collection of stories about pilgrims traveling to a cathedral.",
+      "updatedAt": "2026-12-09T06:31:12.389Z"
+    },
+    "mxe64bbdrh1eth8": {
+      "vague": "This relates to the relationship between language and sound.",
+      "implicit": "It is a word that sounds like the noise it describes.",
+      "explicit": "Examples include words like 'buzz', 'hiss', or 'bang'.",
+      "updatedAt": "2026-12-09T06:31:12.389Z"
+    },
+    "mxe64bbeqnahoc5": {
+      "vague": "This is a rhetorical device involving word association.",
+      "implicit": "It replaces the name of a thing with the name of something else with which it is closely associated.",
+      "explicit": "For example, referring to the monarchy as 'the crown'.",
+      "updatedAt": "2026-12-09T06:31:12.390Z"
+    },
+    "mxe64bbfeudxe07": {
+      "vague": "This is a common prefix derived from ancient languages.",
+      "implicit": "It is used to denote matters concerning living organisms.",
+      "explicit": "It is the root of words like 'biology' or 'biography'.",
+      "updatedAt": "2026-12-09T06:31:12.390Z"
+    },
+    "mxe64bbffq4cxsp": {
+      "vague": "This is a structural element in poetry.",
+      "implicit": "It marks a shift in thought, argument, or tone within a specific 14-line form.",
+      "explicit": "It is the Italian word for 'turn'.",
+      "updatedAt": "2026-12-09T06:31:12.390Z"
+    },
+    "mxe67dtalcj0v01": {
+      "vague": "These are the most common determiners in English.",
+      "implicit": "They precede nouns to specify or generalize them.",
+      "explicit": "There are only three of these, including the definite and indefinite types.",
+      "updatedAt": "2026-12-09T06:31:12.390Z"
+    },
+    "mxe67dtc869q9db": {
+      "vague": "These are the primary building blocks of syllables.",
+      "implicit": "They are the letters that are not consonants.",
+      "explicit": "There are five of these, and they are essential for forming words.",
+      "updatedAt": "2026-12-09T06:31:12.390Z"
+    },
+    "mxe67dteq6yegin": {
+      "vague": "These are the building blocks of language.",
+      "implicit": "They categorize words based on their function in a sentence.",
+      "explicit": "Common examples include labels for actions, things, and descriptions.",
+      "updatedAt": "2026-12-09T06:31:12.391Z"
+    },
+    "mxe67dtfwdouup1": {
+      "vague": "These are the two fundamental components of a standard sentence.",
+      "implicit": "One part identifies who or what the sentence is about, while the other describes the action or state.",
+      "explicit": "The first is the actor, and the second contains the verb.",
+      "updatedAt": "2026-12-09T06:31:12.391Z"
+    },
+    "mxe67dtju23fjzc": {
+      "vague": "This category relates to the quantity of a noun.",
+      "implicit": "It distinguishes between one item and more than one.",
+      "explicit": "The two options are 'one' and 'many'.",
+      "updatedAt": "2026-12-09T06:31:12.391Z"
+    },
+    "mxe67dtlc01xd8f": {
+      "vague": "This describes the relationship between the subject and the verb.",
+      "implicit": "It indicates whether the subject performs the action or receives it.",
+      "explicit": "One is direct, and the other is indirect.",
+      "updatedAt": "2026-12-09T06:31:12.391Z"
+    },
+    "mxe67dtodh9idqv": {
+      "vague": "These are used to modify nouns in different intensities.",
+      "implicit": "They show how one thing compares to others.",
+      "explicit": "Think of the progression from 'good' to 'better' to 'best'.",
+      "updatedAt": "2026-12-09T06:31:12.391Z"
+    },
+    "mxe67dtq6e00jnh": {
+      "vague": "This is a way to classify nouns based on specificity.",
+      "implicit": "One type refers to general items, while the other refers to unique entities.",
+      "explicit": "One type is always capitalized, while the other is not.",
+      "updatedAt": "2026-12-09T06:31:12.391Z"
+    },
+    "mxe67dts58m77kv": {
+      "vague": "These words join clauses of equal importance.",
+      "implicit": "They are easily remembered by a famous mnemonic acronym.",
+      "explicit": "Examples include words used to connect independent thoughts like 'and', 'or', or 'but'.",
+      "updatedAt": "2026-12-09T06:31:12.391Z"
+    },
+    "mxe67dtu7etbtme": {
+      "vague": "This is how we categorize sentences by their intent.",
+      "implicit": "They range from making statements to asking questions or giving commands.",
+      "explicit": "There are four types, including the one that ends with an exclamation point.",
+      "updatedAt": "2026-12-09T06:31:12.392Z"
     }
   }
 }
