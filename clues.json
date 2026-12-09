@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:37:15.578Z",
+  "publishedAt": "2026-12-09T05:37:26.715Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -16886,6 +16886,156 @@
       "implicit": "His works delve deeply into morality, religion, and psychology.",
       "explicit": "One title involves a murder and guilt, the other involves a family conflict.",
       "updatedAt": "2026-12-09T05:37:15.263Z"
+    },
+    "mxbjcd141tdlpaj": {
+      "vague": "Think of a Russian playwright.",
+      "implicit": "Known for his focus on realism and subtext.",
+      "explicit": "One title features a bird, the other an orchard.",
+      "updatedAt": "2026-12-09T05:37:26.480Z"
+    },
+    "mxbjcd15b6sbnvh": {
+      "vague": "Consider a classic French adventure novel.",
+      "implicit": "The group actually consists of four men.",
+      "explicit": "Names include a man starting with A and another starting with P.",
+      "updatedAt": "2026-12-09T05:37:26.480Z"
+    },
+    "mxbjcd15y7fn5bs": {
+      "vague": "Think of an author known for existential absurdity.",
+      "implicit": "His stories often feature bureaucratic nightmares.",
+      "explicit": "One title involves a transformation into an insect, the other a legal process.",
+      "updatedAt": "2026-12-09T05:37:26.480Z"
+    },
+    "mxbjcd155bk0w9b": {
+      "vague": "Think of an American Nobel laureate.",
+      "implicit": "Her writing often explores the African American experience.",
+      "explicit": "One title is a term of endearment, the other is a musical reference.",
+      "updatedAt": "2026-12-09T05:37:26.480Z"
+    },
+    "mxbjcd15tmuaqen": {
+      "vague": "Think of a Brontë classic.",
+      "implicit": "Set on the Yorkshire moors.",
+      "explicit": "The protagonists are a brooding man and the woman he loves.",
+      "updatedAt": "2026-12-09T05:37:26.480Z"
+    },
+    "mxbjcd15uvf8lei": {
+      "vague": "Think of an Irish playwright associated with the Theatre of the Absurd.",
+      "implicit": "His works often feature characters waiting for something or someone.",
+      "explicit": "One title involves a character who never arrives, the other implies a conclusion.",
+      "updatedAt": "2026-12-09T05:37:26.480Z"
+    },
+    "mxbjcd16je2llpd": {
+      "vague": "Consider English writers from the early 19th century.",
+      "implicit": "They were known for their focus on nature and emotion.",
+      "explicit": "One surname starts with B, another with K, and a third with S.",
+      "updatedAt": "2026-12-09T05:37:26.481Z"
+    },
+    "mxbjcd16pbjtuz1": {
+      "vague": "Think of a British-Indian novelist.",
+      "implicit": "His work often deals with post-colonial identity.",
+      "explicit": "One title refers to the birth of a nation, the other caused a major religious controversy.",
+      "updatedAt": "2026-12-09T05:37:26.481Z"
+    },
+    "mxbjcd168g5y58d": {
+      "vague": "Think of a Greek epic poem.",
+      "implicit": "It follows a hero's long journey home.",
+      "explicit": "Includes the hero, his faithful wife, and their son.",
+      "updatedAt": "2026-12-09T05:37:26.481Z"
+    },
+    "mxbjcd17isdvhzn": {
+      "vague": "Think of an Argentine writer of short stories.",
+      "implicit": "His work is famous for its philosophical and metaphysical themes.",
+      "explicit": "One title is a collection of stories, the other refers to a single point in space.",
+      "updatedAt": "2026-12-09T05:37:26.481Z"
+    },
+    "mxbjcd17m0yq4ei": {
+      "vague": "Think of a postmodern American novelist.",
+      "implicit": "Known for complex, dense, and encyclopedic narratives.",
+      "explicit": "One title involves a physics phenomenon, the other involves a specific postal lot.",
+      "updatedAt": "2026-12-09T05:37:26.482Z"
+    },
+    "mxbjcd1757pzxfl": {
+      "vague": "Think of a modernist novel set in Dublin.",
+      "implicit": "The narrative follows a single day.",
+      "explicit": "Includes the protagonist and the younger man he encounters.",
+      "updatedAt": "2026-12-09T05:37:26.482Z"
+    },
+    "mxbjcd17nyxcfdi": {
+      "vague": "Think of an influential Irish modernist.",
+      "implicit": "He is famous for his experimental stream-of-consciousness technique.",
+      "explicit": "One title is a collection of stories about a city, the other is his epic masterpiece.",
+      "updatedAt": "2026-12-09T05:37:26.482Z"
+    },
+    "mxbjcd1862bw0tq": {
+      "vague": "Think of a French literary movement.",
+      "implicit": "They used constrained writing techniques.",
+      "explicit": "One surname starts with Q, the other with P.",
+      "updatedAt": "2026-12-09T05:37:26.482Z"
+    },
+    "mxbjcd18thg7u1y": {
+      "vague": "Think of a Russian philosophical novel.",
+      "implicit": "It revolves around a family conflict and a murder.",
+      "explicit": "The names of the three brothers.",
+      "updatedAt": "2026-12-09T05:37:26.482Z"
+    },
+    "mxbjcd18t5dgjru": {
+      "vague": "Think of a British modernist author.",
+      "implicit": "She is known for her stream-of-consciousness style.",
+      "explicit": "One title features a woman hosting a party, the other involves a trip to a landmark.",
+      "updatedAt": "2026-12-09T05:37:26.482Z"
+    },
+    "mxbjcd187giizrb": {
+      "vague": "Think of a Norwegian playwright.",
+      "implicit": "Known as the father of realism.",
+      "explicit": "One title involves a home decoration, the other is the name of a woman.",
+      "updatedAt": "2026-12-09T05:37:26.482Z"
+    },
+    "mxbjcd19n2tw878": {
+      "vague": "Think of a medieval collection of stories.",
+      "implicit": "Pilgrims travel to a religious site.",
+      "explicit": "Includes a noble warrior and a woman from a specific English city.",
+      "updatedAt": "2026-12-09T05:37:26.483Z"
+    },
+    "mxbjcd19z2ixdpf": {
+      "vague": "Think of a 19th-century American author.",
+      "implicit": "His work often deals with the sea and obsession.",
+      "explicit": "One title is about a white whale, the other is about a clerk.",
+      "updatedAt": "2026-12-09T05:37:26.483Z"
+    },
+    "mxbjcd19hcqq3pv": {
+      "vague": "Think of a French-Algerian existentialist.",
+      "implicit": "His work explores the absurdity of life.",
+      "explicit": "One title involves a man who is detached, the other involves an epidemic.",
+      "updatedAt": "2026-12-09T05:37:26.483Z"
+    },
+    "mxbjcd1ax6iybsy": {
+      "vague": "Think of a Southern Gothic writer.",
+      "implicit": "He uses multiple narrators and non-linear timelines.",
+      "explicit": "One title refers to a Shakespearean phrase, the other to a funeral journey.",
+      "updatedAt": "2026-12-09T05:37:26.483Z"
+    },
+    "mxbjcd1awrxbl7o": {
+      "vague": "Think of a classic Italian epic poem.",
+      "implicit": "It describes a journey through the afterlife.",
+      "explicit": "Includes the poet himself, his guide, and his muse.",
+      "updatedAt": "2026-12-09T05:37:26.483Z"
+    },
+    "mxbjcgeurf8ovzm": {
+      "vague": "Think of a magical school.",
+      "implicit": "Each student is sorted into a group.",
+      "explicit": "One is associated with lions, the other with snakes.",
+      "updatedAt": "2026-12-09T05:37:26.483Z"
+    },
+    "mxbjcgex2ylaq6t": {
+      "vague": "Think of a classic Regency-era novelist.",
+      "implicit": "Her works focus on courtship and social standing.",
+      "explicit": "One title is a woman's name, the other is a social concept.",
+      "updatedAt": "2026-12-09T05:37:26.483Z"
+    },
+    "mxbjcgezawjuj3a": {
+      "vague": "Think of a famous Elizabethan playwright.",
+      "implicit": "These plays end in the death of the protagonist.",
+      "explicit": "One is about a Danish prince, the other about a Scottish king.",
+      "updatedAt": "2026-12-09T05:37:26.483Z"
     }
   }
 }
