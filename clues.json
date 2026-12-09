@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:39:57.530Z",
+  "publishedAt": "2026-12-09T05:40:18.510Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -18056,6 +18056,156 @@
       "implicit": "Located near the delta of a famous river.",
       "explicit": "It is the largest city in the Arab world.",
       "updatedAt": "2026-12-09T05:39:57.264Z"
+    },
+    "mxbjenxajf1v5f4": {
+      "vague": "Consider the underwater topography of the Pacific.",
+      "implicit": "It is located near the western edge of the Pacific plate.",
+      "explicit": "Named after the nearby island chain, it is the site of the Challenger Deep.",
+      "updatedAt": "2026-12-09T05:40:18.185Z"
+    },
+    "mxbjenxb3kju74c": {
+      "vague": "Look toward Southeast Asia.",
+      "implicit": "It is an archipelago consisting of thousands of islands.",
+      "explicit": "It is the world's largest sovereign state comprised entirely of islands.",
+      "updatedAt": "2026-12-09T05:40:18.185Z"
+    },
+    "mxbjenxbxy4ilux": {
+      "vague": "Think of a major European cultural hub.",
+      "implicit": "It is centrally located within the Mediterranean peninsula.",
+      "explicit": "Known as the Eternal City, it houses the Vatican.",
+      "updatedAt": "2026-12-09T05:40:18.186Z"
+    },
+    "mxbjenxbdao16u8": {
+      "vague": "Think about the internal structure of the planet.",
+      "implicit": "It sits between the mantle and the center point.",
+      "explicit": "This metallic region generates the planetary magnetic field.",
+      "updatedAt": "2026-12-09T05:40:18.186Z"
+    },
+    "mxbjenxcg50yc2n": {
+      "vague": "Consider North American nations.",
+      "implicit": "It shares a long border with the United States.",
+      "explicit": "It is the most populous Spanish-speaking country in the world.",
+      "updatedAt": "2026-12-09T05:40:18.186Z"
+    },
+    "mxbjenxcma2kcle": {
+      "vague": "Consider a major city in Southeast Asia.",
+      "implicit": "It is the primary hub for a kingdom formerly known as Siam.",
+      "explicit": "It is famous for its ornate shrines and vibrant street life.",
+      "updatedAt": "2026-12-09T05:40:18.186Z"
+    },
+    "mxbjenxeqm6i2xe": {
+      "vague": "Think about the African continent.",
+      "implicit": "It covers a vast majority of the northern part of the continent.",
+      "explicit": "It is the largest non-polar arid region on the planet.",
+      "updatedAt": "2026-12-09T05:40:18.186Z"
+    },
+    "mxbjenxex5dclng": {
+      "vague": "Consider Central Europe.",
+      "implicit": "It was once divided by a famous wall.",
+      "explicit": "It is the largest city in the nation that hosts the Oktoberfest.",
+      "updatedAt": "2026-12-09T05:40:18.187Z"
+    },
+    "mxbjenxfrodi6ou": {
+      "vague": "Think about a Mediterranean peninsula.",
+      "implicit": "It is famous for its history, cuisine, and distinct geographic outline.",
+      "explicit": "The geography is famously compared to a piece of footwear.",
+      "updatedAt": "2026-12-09T05:40:18.187Z"
+    },
+    "mxbjenxfxo7dblk": {
+      "vague": "Consider South American geography.",
+      "implicit": "It runs along the western edge of the continent.",
+      "explicit": "It is the longest continental mountain chain on Earth.",
+      "updatedAt": "2026-12-09T05:40:18.187Z"
+    },
+    "mxbjenxgdtrjpza": {
+      "vague": "Consider East Asian capitals.",
+      "implicit": "It is the heart of a peninsula divided by a demilitarized zone.",
+      "explicit": "It hosted the 1988 Summer Olympics.",
+      "updatedAt": "2026-12-09T05:40:18.188Z"
+    },
+    "mxbjenxgerg90as": {
+      "vague": "Consider the Caribbean region.",
+      "implicit": "It is the largest island in the West Indies.",
+      "explicit": "It is known for its vintage cars and political history since the mid-20th century.",
+      "updatedAt": "2026-12-09T05:40:18.188Z"
+    },
+    "mxbjenxg51c44lz": {
+      "vague": "Consider East African nations.",
+      "implicit": "It is a major center for wildlife safaris.",
+      "explicit": "It is the largest city in the country famous for the Maasai Mara.",
+      "updatedAt": "2026-12-09T05:40:18.188Z"
+    },
+    "mxbjenxgmk3k8vq": {
+      "vague": "Consider northern hemisphere nations.",
+      "implicit": "It has three different ocean borders.",
+      "explicit": "It is the second-largest country by area but has the longest shoreline.",
+      "updatedAt": "2026-12-09T05:40:18.188Z"
+    },
+    "mxbjenxhwu9jt4b": {
+      "vague": "Consider a landlocked European nation.",
+      "implicit": "It is not the largest or most famous financial city in the country.",
+      "explicit": "It serves as the federal city of the country known for neutrality.",
+      "updatedAt": "2026-12-09T05:40:18.188Z"
+    },
+    "mxbjenxh6ozxbla": {
+      "vague": "Think about the southern hemisphere.",
+      "implicit": "It borders the southern coast of Asia.",
+      "explicit": "It is named after the large subcontinent that sits at its northern edge.",
+      "updatedAt": "2026-12-09T05:40:18.189Z"
+    },
+    "mxbjenxhh81ul77": {
+      "vague": "Consider South American capitals.",
+      "implicit": "It is a major port city on the Rio de la Plata.",
+      "explicit": "It is the birthplace of the tango dance.",
+      "updatedAt": "2026-12-09T05:40:18.189Z"
+    },
+    "mxbjenxi192ozxd": {
+      "vague": "Consider the northern coast of South America.",
+      "implicit": "It was formerly a Dutch colony.",
+      "explicit": "It is the sovereign state with the smallest land area on the continent.",
+      "updatedAt": "2026-12-09T05:40:18.189Z"
+    },
+    "mxbjenxia6negoo": {
+      "vague": "Consider Southeast Asian capitals.",
+      "implicit": "It is located in the northern part of the country.",
+      "explicit": "It has been the capital since the reunification of the country.",
+      "updatedAt": "2026-12-09T05:40:18.189Z"
+    },
+    "mxbjenxjtfr3m9h": {
+      "vague": "Consider a major waterway in the UK.",
+      "implicit": "It flows directly through the center of the capital city.",
+      "explicit": "It passes by the Houses of Parliament and the London Eye.",
+      "updatedAt": "2026-12-09T05:40:18.190Z"
+    },
+    "mxbjenxj63p24m8": {
+      "vague": "Consider a country spanning two continents.",
+      "implicit": "It is not the largest city in the country.",
+      "explicit": "It became the capital following the collapse of the Ottoman Empire.",
+      "updatedAt": "2026-12-09T05:40:18.190Z"
+    },
+    "mxbjenxklt5hun3": {
+      "vague": "Consider European nations with overseas territories.",
+      "implicit": "It maintains territories across the Atlantic, Pacific, and Indian Oceans.",
+      "explicit": "Due to its various overseas departments, it spans twelve different time zones.",
+      "updatedAt": "2026-12-09T05:40:18.190Z"
+    },
+    "mxbjenxkeiym3mw": {
+      "vague": "Consider the cradle of Western civilization.",
+      "implicit": "It is famous for ancient structures on a high hill.",
+      "explicit": "It is the home of the Parthenon.",
+      "updatedAt": "2026-12-09T05:40:18.190Z"
+    },
+    "mxbjenxk6svb7ro": {
+      "vague": "Consider the southern polar region.",
+      "implicit": "It is a landmass covered almost entirely by ice.",
+      "explicit": "It is the only continent with no permanent human population.",
+      "updatedAt": "2026-12-09T05:40:18.190Z"
+    },
+    "mxbjenxlx3ybwkx": {
+      "vague": "Consider Scandinavian capitals.",
+      "implicit": "It is situated at the head of a large fjord.",
+      "explicit": "It is the host city of the Nobel Peace Prize ceremony.",
+      "updatedAt": "2026-12-09T05:40:18.190Z"
     }
   }
 }
