@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:28:15.094Z",
+  "publishedAt": "2026-12-09T05:28:25.387Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -11696,6 +11696,156 @@
       "implicit": "It is a muscular organ that beats continuously.",
       "explicit": "The central organ responsible for pushing oxygenated fluid through the body.",
       "updatedAt": "2026-12-09T05:28:14.885Z"
+    },
+    "mxbj5s7x7rt28wk": {
+      "vague": "Consider the physical forms of matter.",
+      "implicit": "Think beyond the basic trio taught in school.",
+      "explicit": "Includes solids, liquids, gases, and the high-energy plasma state.",
+      "updatedAt": "2026-12-09T05:28:25.122Z"
+    },
+    "mxbj5s7xwku9ol1": {
+      "vague": "Relates to why things fall down.",
+      "implicit": "It is the invisible pull exerted by massive celestial bodies.",
+      "explicit": "Sir Isaac Newton famously studied this force after observing a falling fruit.",
+      "updatedAt": "2026-12-09T05:28:25.123Z"
+    },
+    "mxbj5s7ygnd1zza": {
+      "vague": "Look toward the sky during the day.",
+      "implicit": "It is the massive celestial body at the center of our planetary system.",
+      "explicit": "This giant ball of burning gas provides the heat and light necessary for life.",
+      "updatedAt": "2026-12-09T05:28:25.123Z"
+    },
+    "mxbj5s7zudkoibr": {
+      "vague": "Consider the outer planets.",
+      "implicit": "It is the second-largest planet in our solar system.",
+      "explicit": "Famous for its extensive and bright icy debris field orbiting its equator.",
+      "updatedAt": "2026-12-09T05:28:25.123Z"
+    },
+    "mxbj5s80ujurcs8": {
+      "vague": "Think about the most essential liquid for life.",
+      "implicit": "It consists of two atoms of the first element and one of the eighth.",
+      "explicit": "Represented by a combination of hydrogen and oxygen symbols.",
+      "updatedAt": "2026-12-09T05:28:25.123Z"
+    },
+    "mxbj5s8109ubdt4": {
+      "vague": "Think about cellular biology.",
+      "implicit": "This organelle is responsible for cellular respiration and energy production.",
+      "explicit": "Often described as the site where ATP is generated within the cell.",
+      "updatedAt": "2026-12-09T05:28:25.123Z"
+    },
+    "mxbj5s82qv079ce": {
+      "vague": "Look up at the night sky.",
+      "implicit": "Our home system is a spiral structure containing billions of stars.",
+      "explicit": "Named for its appearance as a faint, glowing band across the night sky.",
+      "updatedAt": "2026-12-09T05:28:25.123Z"
+    },
+    "mxbj5s82r464wdb": {
+      "vague": "Think about the composition of the air we breathe.",
+      "implicit": "It makes up the vast majority of the atmosphere, far more than oxygen.",
+      "explicit": "A diatomic element that is inert and essential for plant growth.",
+      "updatedAt": "2026-12-09T05:28:25.123Z"
+    },
+    "mxbj5s83pgzhgq0": {
+      "vague": "Consider the beginning of the periodic table.",
+      "implicit": "It is the lightest and simplest element in the universe.",
+      "explicit": "Consists of a single proton and a single electron.",
+      "updatedAt": "2026-12-09T05:28:25.123Z"
+    },
+    "mxbj5s84yxbf9ht": {
+      "vague": "Relates to the acidity scale.",
+      "implicit": "This number represents a perfectly neutral substance.",
+      "explicit": "The midpoint of the scale ranging from zero to fourteen.",
+      "updatedAt": "2026-12-09T05:28:25.123Z"
+    },
+    "mxbj5s85vtazgnt": {
+      "vague": "Think about the study of the Earth.",
+      "implicit": "It focuses on the physical structure and substance of our planet.",
+      "explicit": "Derived from the Greek word for Earth, this field examines crustal materials.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s86vlmslao": {
+      "vague": "Think about the inner solar system.",
+      "implicit": "It is the smallest planet and orbits closest to the central star.",
+      "explicit": "Named after the Roman messenger god due to its rapid orbital speed.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s87t0r25vn": {
+      "vague": "Think about human anatomy.",
+      "implicit": "It is located within the middle ear.",
+      "explicit": "A stirrup-shaped structure that transmits sound vibrations.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s89ei7gkiz": {
+      "vague": "Think about sour-tasting fruits.",
+      "implicit": "This weak organic compound is abundant in citrus produce.",
+      "explicit": "Commonly used as a natural preservative and flavoring agent in food.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s8aq8eco2z": {
+      "vague": "Think about common kitchen chemicals.",
+      "implicit": "It is a white powder used for leavening in baking.",
+      "explicit": "A chemical compound with the formula NaHCO3.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s8ajua2oat": {
+      "vague": "Consider the hardest natural material.",
+      "implicit": "It is a crystalline form of carbon.",
+      "explicit": "It sits at the top of the Mohs hardness scale with a rating of 10.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s8bhw9gb7t": {
+      "vague": "Think about subatomic particles.",
+      "implicit": "It resides in the nucleus alongside positively charged particles.",
+      "explicit": "It has no electric charge and contributes to the mass of the atom.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s8bzddthx4": {
+      "vague": "Think about biological studies.",
+      "implicit": "This field focuses on organisms that are neither plants nor animals.",
+      "explicit": "The study of mushrooms, molds, and yeasts.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s8cuvoogve": {
+      "vague": "Think about common metallic elements.",
+      "implicit": "Its symbol is derived from the Latin word 'ferrum'.",
+      "explicit": "The primary component of steel and found in hemoglobin.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s8coibk09r": {
+      "vague": "Think about the speed of sound.",
+      "implicit": "It is approximately one-third of a kilometer per second.",
+      "explicit": "The standard value at 20 degrees Celsius is near this three-digit number.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s8cdoa02hf": {
+      "vague": "Think about digestive processes.",
+      "implicit": "This protein is found in saliva and the pancreas.",
+      "explicit": "Specifically targets complex carbohydrates to break them down into sugars.",
+      "updatedAt": "2026-12-09T05:28:25.124Z"
+    },
+    "mxbj5s8d89f9syo": {
+      "vague": "Think about the Space Age.",
+      "implicit": "It was launched by the Soviet Union in 1957.",
+      "explicit": "The name translates to 'fellow traveler' and marked the start of the space race.",
+      "updatedAt": "2026-12-09T05:28:25.125Z"
+    },
+    "mxbj5s8ddv3wvpk": {
+      "vague": "Think about noble gases.",
+      "implicit": "It is used in incandescent bulbs to prevent the filament from burning.",
+      "explicit": "It is the third most abundant gas in the Earth's atmosphere.",
+      "updatedAt": "2026-12-09T05:28:25.125Z"
+    },
+    "mxbj5s8d1q2puqm": {
+      "vague": "Look to the nearest stellar neighbor.",
+      "implicit": "It is a red dwarf system located in the Centaurus constellation.",
+      "explicit": "The distance is roughly four and a quarter times the distance light travels in a year.",
+      "updatedAt": "2026-12-09T05:28:25.125Z"
+    },
+    "mxbj5s8e0b7yd8w": {
+      "vague": "Think about chemical interactions.",
+      "implicit": "This type of bond occurs when atoms share pairs of electrons.",
+      "explicit": "Common in organic molecules like water and methane.",
+      "updatedAt": "2026-12-09T05:28:25.125Z"
     }
   }
 }
