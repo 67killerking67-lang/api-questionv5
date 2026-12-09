@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:50:11.973Z",
+  "publishedAt": "2026-12-09T05:50:27.963Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -22328,6 +22328,156 @@
       "implicit": "Think about muscle strength versus endurance.",
       "explicit": "Is the organ used for taste the most powerful muscle in the body?",
       "updatedAt": "2026-12-09T05:50:11.672Z"
+    },
+    "mxbjk2xadgp60s3": {
+      "vague": "Consider the set of chemical symbols.",
+      "implicit": "Look at the alphabet used in scientific nomenclature.",
+      "explicit": "Check if every single letter of the English alphabet appears in the standard table of elements.",
+      "updatedAt": "2026-12-09T05:50:27.628Z"
+    },
+    "mxbjk2xbn9tn0wq": {
+      "vague": "Think about communication history.",
+      "implicit": "Consider the late 19th-century patent holder for voice transmission.",
+      "explicit": "The individual credited with the first successful voice transmission patent is often referred to by his surname.",
+      "updatedAt": "2026-12-09T05:50:27.628Z"
+    },
+    "mxbjk2xbw26e6mv": {
+      "vague": "Think about wave propagation through different densities.",
+      "implicit": "Consider how molecules are packed in liquid versus gas.",
+      "explicit": "Molecules are more tightly packed in liquids, which affects how quickly vibrations transfer.",
+      "updatedAt": "2026-12-09T05:50:27.629Z"
+    },
+    "mxbjk2xbyv5j6wa": {
+      "vague": "Consider parts of written characters.",
+      "implicit": "Focus on the tiny mark above specific lowercase letters.",
+      "explicit": "This specific term refers to the small diacritic mark found on lowercase characters that extend above the baseline.",
+      "updatedAt": "2026-12-09T05:50:27.629Z"
+    },
+    "mxbjk2xcoxpqzsy": {
+      "vague": "Consider the survival mechanisms of gastropods.",
+      "implicit": "Think about long-term dormancy in mollusks.",
+      "explicit": "Some land-dwelling shelled creatures can enter a state of suspended animation for years to survive harsh conditions.",
+      "updatedAt": "2026-12-09T05:50:27.629Z"
+    },
+    "mxbjk2xc8u8nyyq": {
+      "vague": "Think about human anatomy and organ size.",
+      "implicit": "Consider the largest internal organ versus the largest external one.",
+      "explicit": "The skin is the largest organ, while the one mentioned in the statement is the largest internal gland.",
+      "updatedAt": "2026-12-09T05:50:27.629Z"
+    },
+    "mxbjk2xdftglop6": {
+      "vague": "Think about European geography.",
+      "implicit": "Consider the administrative center versus the most populous city in the nation.",
+      "explicit": "The actual administrative center is not the city known for international diplomacy and organizations.",
+      "updatedAt": "2026-12-09T05:50:27.629Z"
+    },
+    "mxbjk6jx8sja1hv": {
+      "vague": "Think about celestial classifications.",
+      "implicit": "Consider the difference between a satellite and a primary body orbiting a star.",
+      "explicit": "A natural satellite is not a body that orbits a star directly.",
+      "updatedAt": "2026-12-09T05:50:27.629Z"
+    },
+    "mxbjk6k2dgmj2pb": {
+      "vague": "Think about geography and climate zones.",
+      "implicit": "Consider the vast arid region in Northern Africa.",
+      "explicit": "This region is widely recognized as the most expansive hot, dry environment on the planet.",
+      "updatedAt": "2026-12-09T05:50:27.629Z"
+    },
+    "mxbjk6k7v7hwaoi": {
+      "vague": "Think about biological requirements for respiration.",
+      "implicit": "Consider the gas essential for cellular metabolism in humans.",
+      "explicit": "This atmospheric gas is the primary element humans need to inhale to sustain life.",
+      "updatedAt": "2026-12-09T05:50:27.630Z"
+    },
+    "mxbjk6k9u55wp0p": {
+      "vague": "Think about human-made structures and visibility.",
+      "implicit": "Consider the limitations of human vision from space.",
+      "explicit": "Despite its massive length, the structure is too narrow to be seen from such a distance without aid.",
+      "updatedAt": "2026-12-09T05:50:27.630Z"
+    },
+    "mxbjk6kd62ldoqe": {
+      "vague": "Think about the distribution of water on Earth.",
+      "implicit": "Consider the largest body of saltwater.",
+      "explicit": "This vast basin covers more surface area than all landmasses combined.",
+      "updatedAt": "2026-12-09T05:50:27.630Z"
+    },
+    "mxbjk6kfyhcg2y0": {
+      "vague": "Think about the highest points on Earth.",
+      "implicit": "Consider the Himalayan range.",
+      "explicit": "This specific peak reaches the highest elevation above sea level on the planet.",
+      "updatedAt": "2026-12-09T05:50:27.630Z"
+    },
+    "mxbjk6khz30jcc8": {
+      "vague": "Think about animal senses.",
+      "implicit": "Consider how nocturnal mammals navigate in the dark.",
+      "explicit": "These creatures use echolocation rather than relying solely on vision.",
+      "updatedAt": "2026-12-09T05:50:27.630Z"
+    },
+    "mxbjk6kk4gwa3cl": {
+      "vague": "Think about international relations and monuments.",
+      "implicit": "Consider the origin of the famous copper statue in New York harbor.",
+      "explicit": "The monument was a diplomatic gesture from a European nation to celebrate a centennial.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6kmuqid8on": {
+      "vague": "Think about botanical classifications.",
+      "implicit": "Consider the difference between culinary and scientific definitions.",
+      "explicit": "Because it develops from a flower and contains seeds, it meets the biological definition of a fruit.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6kq73dw35q": {
+      "vague": "Think about human physiology and organ function.",
+      "implicit": "Consider the metabolic demands of the central nervous system.",
+      "explicit": "The organ responsible for cognition consumes a significant portion of the body's daily caloric intake.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6kt7n3fuul": {
+      "vague": "Think about food preservation.",
+      "implicit": "Consider the chemical properties that prevent bacterial growth.",
+      "explicit": "Due to its high sugar content and low moisture, this substance remains edible indefinitely.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6kvjdatqk6": {
+      "vague": "Think about geological formation.",
+      "implicit": "Consider the carbon-based origins of gemstones.",
+      "explicit": "These crystals form deep under extreme pressure and heat, not from ancient plant matter.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6kx0t4bvhu": {
+      "vague": "Think about major rivers of the world.",
+      "implicit": "Consider the river with the greatest volume versus the one with the greatest length.",
+      "explicit": "The river known for the greatest length is located in Africa, not South America.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6kyun1gqek": {
+      "vague": "Think about atmospheric phenomena.",
+      "implicit": "Consider the probability of electrical discharges hitting the same point.",
+      "explicit": "High-altitude objects and tall structures are frequently hit multiple times during a single storm.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6kzbcbzjrr": {
+      "vague": "Think about marine biology and size.",
+      "implicit": "Consider the largest creature to ever exist in the oceans.",
+      "explicit": "This massive marine mammal is significantly larger than any known dinosaur.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6l1eg1yavx": {
+      "vague": "Think about astronomical units.",
+      "implicit": "Consider what a distance measurement based on electromagnetic waves actually represents.",
+      "explicit": "Despite the name, this unit is used to describe vast spatial gaps, not duration.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6l1nq5cuzt": {
+      "vague": "Think about South American linguistics.",
+      "implicit": "Consider the colonial history of the largest nation in the region.",
+      "explicit": "The official language of this country is derived from the nation that colonized it, which is not Spain.",
+      "updatedAt": "2026-12-09T05:50:27.631Z"
+    },
+    "mxbjk6l2vy3j11p": {
+      "vague": "Think about communication history.",
+      "implicit": "Consider the late 19th-century patent holder for voice transmission.",
+      "explicit": "The individual credited with the first successful voice transmission patent is often referred to by his full three-part name.",
+      "updatedAt": "2026-12-09T05:50:27.632Z"
     }
   }
 }
