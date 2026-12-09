@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:21:16.620Z",
+  "publishedAt": "2026-12-09T06:21:36.412Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -35000,6 +35000,156 @@
       "implicit": "Think about the old restricted communication system.",
       "explicit": "Does the platform still utilize the legacy system that restricted chat to a pre-selected list of words?",
       "updatedAt": "2026-12-09T06:21:16.302Z"
+    },
+    "mxbkk87utg6a785": {
+      "vague": "Consider account accessibility settings.",
+      "implicit": "Think about who can see your activity.",
+      "explicit": "Check the settings menu for visibility controls regarding your account presence.",
+      "updatedAt": "2026-12-09T06:21:36.115Z"
+    },
+    "mxbkk87vb0zaucw": {
+      "vague": "Think about sound design in modern games.",
+      "implicit": "Consider spatial sound effects within the engine.",
+      "explicit": "Does the platform support sound that changes based on your character's position relative to the source?",
+      "updatedAt": "2026-12-09T06:21:36.115Z"
+    },
+    "mxbkk888kawz24s": {
+      "vague": "Think about the platform's visual history.",
+      "implicit": "Consider the evolution of the site's interface style.",
+      "explicit": "Is the original visual layout still an selectable option in the current settings?",
+      "updatedAt": "2026-12-09T06:21:36.115Z"
+    },
+    "mxbkk88b1y8pi3s": {
+      "vague": "Think about creator programs.",
+      "implicit": "Consider partnerships with influential content creators.",
+      "explicit": "Is there a specific program for popular video makers on the platform?",
+      "updatedAt": "2026-12-09T06:21:36.115Z"
+    },
+    "mxbkk88cuoccalf": {
+      "vague": "Think about the platform's economy.",
+      "implicit": "Consider how currency is transferred between users.",
+      "explicit": "Is there a feature that allows direct peer-to-peer exchange of the primary site currency?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkk88df40gn29": {
+      "vague": "Think about platform safety.",
+      "implicit": "Consider how content is categorized for different audiences.",
+      "explicit": "Does the platform use a system to suggest appropriate content for different age groups?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkk88e5zxhfmq": {
+      "vague": "Think about communication safety.",
+      "implicit": "Consider how the platform handles user-generated text.",
+      "explicit": "Is there an automated system that scrubs inappropriate words from chat?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkk88fv07a6em": {
+      "vague": "Think about asset creation.",
+      "implicit": "Consider personalizing your environment or character.",
+      "explicit": "Can users upload their own image files to be used as textures or stickers?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkk88gpkxkuck": {
+      "vague": "Think about corporate ownership.",
+      "implicit": "Consider the independence of the platform's parent company.",
+      "explicit": "Was the company ever bought by the tech giant behind Windows?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkk88gtdpcsox": {
+      "vague": "Think about social features.",
+      "implicit": "Consider how you keep track of other users.",
+      "explicit": "Is there a mechanism to subscribe to another user's activity?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkk88hjw99oez": {
+      "vague": "Think about user moderation.",
+      "implicit": "Consider dealing with unwanted interactions.",
+      "explicit": "Can you restrict specific users from contacting or interacting with you?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkk88id3u7tl1": {
+      "vague": "Think about the platform's origin.",
+      "implicit": "Consider the very first project developed by the founders.",
+      "explicit": "Was the initial prototype a physics-based combat game?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkkcnc9simm9w": {
+      "vague": "Think about character customization.",
+      "implicit": "Consider where you acquire new clothing or accessories.",
+      "explicit": "Does the store interface allow you to modify your character's look?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkkcnhsrhd6dt": {
+      "vague": "Think about server capacity.",
+      "implicit": "Consider if all games have the same player limit.",
+      "explicit": "Does the platform enforce a universal player cap for every single experience?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkkcnjbkzbj0c": {
+      "vague": "Think about account security.",
+      "implicit": "Consider who has authority over your account status.",
+      "explicit": "Can a regular user force the removal of another user's account?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkkcnlgxinz1x": {
+      "vague": "Think about past subscription tiers.",
+      "implicit": "Consider the name of the legacy membership system.",
+      "explicit": "Was the precursor to the current premium membership known by a name involving 'Builders'?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkkcnm57xk5td": {
+      "vague": "Think about platform availability.",
+      "implicit": "Consider console support.",
+      "explicit": "Can you play the platform's games on Microsoft's gaming console?",
+      "updatedAt": "2026-12-09T06:21:36.116Z"
+    },
+    "mxbkkcnob2re5yj": {
+      "vague": "Think about iconic sound effects.",
+      "implicit": "Consider the sound played when a character is defeated.",
+      "explicit": "Is the classic sound associated with character elimination a short, three-letter exclamation?",
+      "updatedAt": "2026-12-09T06:21:36.117Z"
+    },
+    "mxbkkcnpbdd8twa": {
+      "vague": "Think about development tools.",
+      "implicit": "Consider the scripting language used in the editor.",
+      "explicit": "Is the primary language used for game logic a lightweight, embeddable scripting language?",
+      "updatedAt": "2026-12-09T06:21:36.117Z"
+    },
+    "mxbkkcnqyzsiw5g": {
+      "vague": "Think about social limitations.",
+      "implicit": "Consider if there is a cap on connections.",
+      "explicit": "Is the friend list size restricted to a specific number?",
+      "updatedAt": "2026-12-09T06:21:36.117Z"
+    },
+    "mxbkkcntf3x72kq": {
+      "vague": "Think about the platform's history.",
+      "implicit": "Consider the name used during the development phase.",
+      "explicit": "Was the original working title a combination of two words related to building?",
+      "updatedAt": "2026-12-09T06:21:36.117Z"
+    },
+    "mxbkkcnujhrjma5": {
+      "vague": "Think about branding evolution.",
+      "implicit": "Consider the visual identity of the company over time.",
+      "explicit": "Has the company's graphical emblem remained identical since its inception?",
+      "updatedAt": "2026-12-09T06:21:36.117Z"
+    },
+    "mxbkkcnw5af1qzz": {
+      "vague": "Think about the economy and membership.",
+      "implicit": "Consider the requirements for trading rare items.",
+      "explicit": "Does having a paid subscription grant access to the trading system?",
+      "updatedAt": "2026-12-09T06:21:36.117Z"
+    },
+    "mxbkkcnxqfo80la": {
+      "vague": "Think about the platform's nature.",
+      "implicit": "Consider who creates the content.",
+      "explicit": "Are all experiences on the platform created by a single central team?",
+      "updatedAt": "2026-12-09T06:21:36.117Z"
+    },
+    "mxbkkcnzmm4k520": {
+      "vague": "Think about game discovery.",
+      "implicit": "Consider how you find specific types of games.",
+      "explicit": "Does the site allow you to browse experiences categorized by themes like horror or roleplay?",
+      "updatedAt": "2026-12-09T06:21:36.117Z"
     }
   }
 }
