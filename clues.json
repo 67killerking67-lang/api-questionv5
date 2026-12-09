@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:15:37.889Z",
+  "publishedAt": "2026-12-09T05:15:46.658Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -3254,6 +3254,156 @@
       "implicit": "The capital city of the Eastern Roman Empire was captured by the Sultan.",
       "explicit": "The date is exactly 40 years after the death of Joan of Arc.",
       "updatedAt": "2026-12-09T05:15:37.638Z"
+    },
+    "mxbejw8apjn246g": {
+      "vague": "Consider 20th-century British political leadership.",
+      "implicit": "A figure associated with the Cold War era and conservative policies.",
+      "explicit": "Often referred to as the Iron Lady.",
+      "updatedAt": "2026-12-09T05:15:46.427Z"
+    },
+    "mxbejw8ax4phmft": {
+      "vague": "Relates to medieval English legal history.",
+      "implicit": "A document signed at Runnymede to limit monarchical power.",
+      "explicit": "The monarch who faced a rebellion of barons in the early 13th century.",
+      "updatedAt": "2026-12-09T05:15:46.428Z"
+    },
+    "mxbejw8b1nngljb": {
+      "vague": "The conclusion of a major global conflict.",
+      "implicit": "Signed in a famous palace near Paris.",
+      "explicit": "The 1919 agreement that reshaped borders after the Great War.",
+      "updatedAt": "2026-12-09T05:15:46.428Z"
+    },
+    "mxbejw8b6ii5cza": {
+      "vague": "A legendary ruler of a North African civilization.",
+      "implicit": "Her reign ended the Ptolemaic Kingdom.",
+      "explicit": "Known for her romantic and political ties to Julius Caesar and Mark Antony.",
+      "updatedAt": "2026-12-09T05:15:46.428Z"
+    },
+    "mxbejw8b338aqbw": {
+      "vague": "A period of significant architectural expansion in East Asia.",
+      "implicit": "Followed the Mongol-led Yuan era.",
+      "explicit": "The era responsible for the iconic stone and brick fortifications seen today.",
+      "updatedAt": "2026-12-09T05:15:46.428Z"
+    },
+    "mxbejw8bb1s9jh2": {
+      "vague": "A leader of a major anti-colonial movement in the Caribbean.",
+      "implicit": "A former enslaved person who became a general.",
+      "explicit": "The primary military strategist of the 1791 uprising against French rule.",
+      "updatedAt": "2026-12-09T05:15:46.428Z"
+    },
+    "mxbejw8cvnz4t8t": {
+      "vague": "A mechanical advancement in information dissemination.",
+      "implicit": "Allowed for the mass production of written texts.",
+      "explicit": "Utilized movable metal type to replace hand-copying manuscripts.",
+      "updatedAt": "2026-12-09T05:15:46.428Z"
+    },
+    "mxbejw8cvxqlgjb": {
+      "vague": "A pivotal shift in European political structure.",
+      "implicit": "Occurred in the late 18th century.",
+      "explicit": "The year the Bastille was stormed, marking the end of the absolute monarchy.",
+      "updatedAt": "2026-12-09T05:15:46.428Z"
+    },
+    "mxbejw8ce8bctx7": {
+      "vague": "A clash in a dense forest region.",
+      "implicit": "Involved Germanic tribes led by Arminius against Roman legions.",
+      "explicit": "The disaster in the Teutoburg Forest that halted imperial expansion.",
+      "updatedAt": "2026-12-09T05:15:46.428Z"
+    },
+    "mxbejw8crscktt3": {
+      "vague": "An amateur archaeologist obsessed with epic poetry.",
+      "implicit": "Used Homeric texts to locate a legendary city.",
+      "explicit": "A German businessman who excavated Hisarlik.",
+      "updatedAt": "2026-12-09T05:15:46.428Z"
+    },
+    "mxbejw8c32amkya": {
+      "vague": "A linguistic blend resulting from conquest.",
+      "implicit": "A mix of Old French and local Germanic roots.",
+      "explicit": "The official language of the legal system following the 1066 invasion.",
+      "updatedAt": "2026-12-09T05:15:46.429Z"
+    },
+    "mxbejw8c99u1s29": {
+      "vague": "A major diplomatic settlement ending a long religious war.",
+      "implicit": "Established the principle of state sovereignty.",
+      "explicit": "The 1648 agreement named after the region where it was signed.",
+      "updatedAt": "2026-12-09T05:15:46.429Z"
+    },
+    "mxbejw8dvpe7ugd": {
+      "vague": "A top-secret wartime scientific endeavor.",
+      "implicit": "Led by J. Robert Oppenheimer.",
+      "explicit": "The research initiative conducted at Los Alamos to build a new weapon.",
+      "updatedAt": "2026-12-09T05:15:46.429Z"
+    },
+    "mxbejw8dmas3ro7": {
+      "vague": "A military commander who rose to power after a regicide.",
+      "implicit": "Ruled during the interregnum period.",
+      "explicit": "The Puritan leader who headed the Commonwealth of England.",
+      "updatedAt": "2026-12-09T05:15:46.429Z"
+    },
+    "mxbejw8djjw0az3": {
+      "vague": "A maritime voyage that opened a direct route to Asia.",
+      "implicit": "A Portuguese explorer who rounded the Cape of Good Hope.",
+      "explicit": "The first European to reach India by sea.",
+      "updatedAt": "2026-12-09T05:15:46.429Z"
+    },
+    "mxbejw8d9zch2gd": {
+      "vague": "A major urban center in Mesoamerica.",
+      "implicit": "Built on an island in Lake Texcoco.",
+      "explicit": "The site where the Templo Mayor was constructed by the Mexica.",
+      "updatedAt": "2026-12-09T05:15:46.429Z"
+    },
+    "mxbejw8ds9g12iv": {
+      "vague": "A powerful consort in the Eastern Roman Empire.",
+      "implicit": "Co-ruler with a famous law-reforming emperor.",
+      "explicit": "An actress who rose to become one of the most influential women in history.",
+      "updatedAt": "2026-12-09T05:15:46.429Z"
+    },
+    "mxbejw8kicnl8xl": {
+      "vague": "A turning point for a major world religion.",
+      "implicit": "Issued by Constantine the Great.",
+      "explicit": "The year that granted legal status to followers of the faith.",
+      "updatedAt": "2026-12-09T05:15:46.430Z"
+    },
+    "mxbejw8khs1e89u": {
+      "vague": "A statesman and diplomat who unified a peninsula.",
+      "implicit": "Prime Minister of the Kingdom of Sardinia.",
+      "explicit": "The architect of the Risorgimento who used diplomacy to integrate states.",
+      "updatedAt": "2026-12-09T05:15:46.430Z"
+    },
+    "mxbejw8k8dxvua3": {
+      "vague": "A political division of a vast European empire.",
+      "implicit": "Signed by the grandsons of the first Holy Roman Emperor.",
+      "explicit": "The 843 agreement that split the Frankish realm into three parts.",
+      "updatedAt": "2026-12-09T05:15:46.430Z"
+    },
+    "mxbejw8lxiyi605": {
+      "vague": "A founder of a massive ancient empire in the Near East.",
+      "implicit": "Known for a policy of religious tolerance.",
+      "explicit": "The monarch who conquered Babylon and released the Jewish captives.",
+      "updatedAt": "2026-12-09T05:15:46.430Z"
+    },
+    "mxbejw8la2s72eg": {
+      "vague": "A major reform program in the late Soviet Union.",
+      "implicit": "Focused on economic and political restructuring.",
+      "explicit": "The term for the 1980s policy of economic liberalization.",
+      "updatedAt": "2026-12-09T05:15:46.430Z"
+    },
+    "mxbejw8lxhwoadz": {
+      "vague": "A decisive military engagement in medieval history.",
+      "implicit": "Stopped the northward expansion of the Umayyad Caliphate.",
+      "explicit": "Fought between Charles Martel and the forces of Al-Andalus.",
+      "updatedAt": "2026-12-09T05:15:46.430Z"
+    },
+    "mxbejw8mrpjwks6": {
+      "vague": "An ancient Greek author and soldier.",
+      "implicit": "Wrote about a famous mercenary retreat.",
+      "explicit": "A student of Socrates who documented the journey of the ten thousand.",
+      "updatedAt": "2026-12-09T05:15:46.430Z"
+    },
+    "mxbejw8mcvwvszm": {
+      "vague": "A royal house that ruled England for centuries.",
+      "implicit": "The line that preceded the Tudor dynasty.",
+      "explicit": "The family that included Henry II and Richard the Lionheart.",
+      "updatedAt": "2026-12-09T05:15:46.430Z"
     }
   }
 }
