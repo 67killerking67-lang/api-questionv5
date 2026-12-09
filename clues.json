@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:35:19.979Z",
+  "publishedAt": "2026-12-09T05:35:35.660Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -15986,6 +15986,156 @@
       "implicit": "Firemen burn books instead of putting out fires.",
       "explicit": "The title refers to the temperature at which paper ignites.",
       "updatedAt": "2026-12-09T05:35:19.745Z"
+    },
+    "mxbjb3jcfr37796": {
+      "vague": "This involves a Pulitzer Prize-winning American author.",
+      "implicit": "The work explores the haunting legacy of slavery in the American South.",
+      "explicit": "The author is known for a novel featuring a character named Sethe.",
+      "updatedAt": "2026-12-09T05:35:35.420Z"
+    },
+    "mxbjb3jda94pkrb": {
+      "vague": "A classic 20th-century novella about a struggle at sea.",
+      "implicit": "It features an aging fisherman battling a giant marlin.",
+      "explicit": "The author is famous for his sparse prose and a Nobel Prize in Literature.",
+      "updatedAt": "2026-12-09T05:35:35.420Z"
+    },
+    "mxbjb3jf8irn8wa": {
+      "vague": "Consider the geographic origins of this 19th-century poet.",
+      "implicit": "This poet lived their entire life in Amherst, Massachusetts.",
+      "explicit": "The poet was an American recluse known for unique punctuation and capitalization.",
+      "updatedAt": "2026-12-09T05:35:35.421Z"
+    },
+    "mxbjb3jgun6xy40": {
+      "vague": "A landmark work of post-colonial magical realism.",
+      "implicit": "The story centers on children born at the exact moment of India's independence.",
+      "explicit": "The author is a British-Indian novelist who faced significant controversy for his later works.",
+      "updatedAt": "2026-12-09T05:35:35.421Z"
+    },
+    "mxbjb3jho4gabj9": {
+      "vague": "A controversial 1955 novel about an older man and a young girl.",
+      "implicit": "The narrative is written by a professor with a dark obsession.",
+      "explicit": "The author is a Russian-American writer known for his intricate, lyrical prose style.",
+      "updatedAt": "2026-12-09T05:35:35.421Z"
+    },
+    "mxbjb3jiggp3vjq": {
+      "vague": "A foundational 19th-century Russian psychological novel.",
+      "implicit": "The plot follows an impoverished student who commits a murder to test a theory.",
+      "explicit": "The author is a Russian giant of literature who explored themes of guilt and redemption.",
+      "updatedAt": "2026-12-09T05:35:35.421Z"
+    },
+    "mxbjb3jjfjcjr5y": {
+      "vague": "A monumental multi-volume French literary work.",
+      "implicit": "It is famous for a scene involving a pastry dipped in tea that triggers memories.",
+      "explicit": "The author is a French modernist known for his lengthy, stream-of-consciousness sentences.",
+      "updatedAt": "2026-12-09T05:35:35.422Z"
+    },
+    "mxbjb3jkf19i82u": {
+      "vague": "A seminal work regarding the impact of colonialism in Africa.",
+      "implicit": "The story depicts the life of Okonkwo and the clash of cultures in Nigeria.",
+      "explicit": "The author is a Nigerian novelist often considered the father of modern African literature.",
+      "updatedAt": "2026-12-09T05:35:35.422Z"
+    },
+    "mxbjb3jl24xj5e5": {
+      "vague": "A significant 20th-century novel exploring racial identity in America.",
+      "implicit": "The protagonist lives in a basement and remains nameless throughout the story.",
+      "explicit": "The author uses the concept of social blindness to highlight the protagonist's struggle.",
+      "updatedAt": "2026-12-09T05:35:35.422Z"
+    },
+    "mxbjb3jlxamp4fl": {
+      "vague": "A 1963 novel detailing a descent into mental illness.",
+      "implicit": "The protagonist is a young woman interning at a magazine in New York City.",
+      "explicit": "The author was a celebrated American poet who died by suicide shortly after its publication.",
+      "updatedAt": "2026-12-09T05:35:35.422Z"
+    },
+    "mxbjb3jmdhlyo3y": {
+      "vague": "A complex Southern Gothic novel featuring the Compson family.",
+      "implicit": "The narrative structure is notoriously difficult, utilizing multiple shifting perspectives.",
+      "explicit": "The author is a Nobel laureate from Mississippi known for his stream-of-consciousness technique.",
+      "updatedAt": "2026-12-09T05:35:35.423Z"
+    },
+    "mxbjb3jmp1ke5o2": {
+      "vague": "A classic work of the Absurdist movement.",
+      "implicit": "The story begins with the death of the protagonist's mother and a shooting on a beach.",
+      "explicit": "The author was a French-Algerian philosopher associated with existentialism.",
+      "updatedAt": "2026-12-09T05:35:35.423Z"
+    },
+    "mxbjb3jmzcyqsoj": {
+      "vague": "A defining play of the Theatre of the Absurd.",
+      "implicit": "Two characters wait indefinitely for someone who never arrives.",
+      "explicit": "The author is an Irish playwright who wrote in both French and English.",
+      "updatedAt": "2026-12-09T05:35:35.423Z"
+    },
+    "mxbjb3jnqevvh20": {
+      "vague": "Often cited as the first modern Western novel.",
+      "implicit": "The protagonist is an aging nobleman who imagines himself a knight-errant.",
+      "explicit": "The author is the most celebrated figure in Spanish literature.",
+      "updatedAt": "2026-12-09T05:35:35.423Z"
+    },
+    "mxbjb3jnf002fns": {
+      "vague": "A novel about duty, loyalty, and repressed emotions in post-war England.",
+      "implicit": "The protagonist is a dedicated butler reflecting on his career at Darlington Hall.",
+      "explicit": "The author is a Nobel laureate born in Japan and raised in the UK.",
+      "updatedAt": "2026-12-09T05:35:35.423Z"
+    },
+    "mxbjb3jn8uqv5fn": {
+      "vague": "A postmodern novel that addresses the reader directly.",
+      "implicit": "The plot involves a search for a missing book and various nested narratives.",
+      "explicit": "The author is an Italian writer known for his playful, experimental structural style.",
+      "updatedAt": "2026-12-09T05:35:35.424Z"
+    },
+    "mxbjb3jnbq5pso2": {
+      "vague": "A novel based on the real-life burning of a historic structure in Kyoto.",
+      "implicit": "The narrator is a stuttering acolyte who becomes obsessed with the beauty of a building.",
+      "explicit": "The author was a controversial Japanese nationalist who committed ritual suicide.",
+      "updatedAt": "2026-12-09T05:35:35.424Z"
+    },
+    "mxbjb3jospbu3u8": {
+      "vague": "A collection of short stories that challenge reality and infinity.",
+      "implicit": "The stories often feature labyrinths, mirrors, and infinite libraries.",
+      "explicit": "The author is an Argentine master of magical realism and philosophical puzzles.",
+      "updatedAt": "2026-12-09T05:35:35.424Z"
+    },
+    "mxbjb3jojxinpj2": {
+      "vague": "A massive, dense, and encyclopedic work of postmodern fiction.",
+      "implicit": "The plot revolves around the search for a mysterious rocket component during WWII.",
+      "explicit": "The author is a notoriously reclusive American writer known for paranoid themes.",
+      "updatedAt": "2026-12-09T05:35:35.424Z"
+    },
+    "mxbjb3joz0qc8pv": {
+      "vague": "A historical mystery set in a medieval monastery.",
+      "implicit": "The protagonist is a friar investigating a series of bizarre deaths involving a library.",
+      "explicit": "The author was an Italian semiotician and philosopher.",
+      "updatedAt": "2026-12-09T05:35:35.424Z"
+    },
+    "mxbjb3jpyfu3vk1": {
+      "vague": "A novel set during the Prague Spring.",
+      "implicit": "It explores the philosophical tension between weight and lightness in human life.",
+      "explicit": "The author is a Czech-born writer who lived in exile in France.",
+      "updatedAt": "2026-12-09T05:35:35.424Z"
+    },
+    "mxbjb3jpycvxzrf": {
+      "vague": "A nostalgic novel about love and loss in 1960s Tokyo.",
+      "implicit": "The title refers to a famous song by The Beatles.",
+      "explicit": "The author is a contemporary Japanese novelist known for surrealist elements.",
+      "updatedAt": "2026-12-09T05:35:35.424Z"
+    },
+    "mxbjb3jp3wd57tf": {
+      "vague": "A speculative fiction novel set in a patriarchal near-future.",
+      "implicit": "Women are forced into reproductive servitude in the Republic of Gilead.",
+      "explicit": "The author is a prominent Canadian writer and poet.",
+      "updatedAt": "2026-12-09T05:35:35.425Z"
+    },
+    "mxbjb6fd5j3he22": {
+      "vague": "A famous tragedy about a Danish prince.",
+      "implicit": "The protagonist contemplates life and death while holding a skull.",
+      "explicit": "The author is the Bard of Avon, the most famous playwright in history.",
+      "updatedAt": "2026-12-09T05:35:35.425Z"
+    },
+    "mxbjb6fhugslzfs": {
+      "vague": "A cautionary tale about a totalitarian regime.",
+      "implicit": "The story features a character named Winston Smith and a figurehead named Big Brother.",
+      "explicit": "The author is the British writer who also penned Animal Farm.",
+      "updatedAt": "2026-12-09T05:35:35.425Z"
     }
   }
 }
