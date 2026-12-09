@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:04:11.706Z",
+  "publishedAt": "2026-12-09T06:04:37.760Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -29222,6 +29222,156 @@
       "implicit": "These are the standard colors of a popular sweet vegetable often used in salads.",
       "explicit": "The colors are the same as those found on a standard traffic light.",
       "updatedAt": "2026-12-09T06:04:11.463Z"
+    },
+    "mxbk2nkjgog18wf": {
+      "vague": "Think of a popular Mexican dip.",
+      "implicit": "It requires a green, creamy base and something acidic to balance the flavor.",
+      "explicit": "One is a fatty green fruit, the other is a small, sour, round citrus.",
+      "updatedAt": "2026-12-09T06:04:37.480Z"
+    },
+    "mxbk2nkpzyo1lkv": {
+      "vague": "Consider products derived from mammals.",
+      "implicit": "These are staples found in the refrigerated section of a grocery store.",
+      "explicit": "One is a white liquid beverage, the other is a solid block or spread made from curds.",
+      "updatedAt": "2026-12-09T06:04:37.480Z"
+    },
+    "mxbk2nksqk1ha1z": {
+      "vague": "Think of Italian cuisine staples.",
+      "implicit": "These are dry, boiled dough shapes.",
+      "explicit": "One is a hollow cylinder, the other is long, thin, and string-like.",
+      "updatedAt": "2026-12-09T06:04:37.480Z"
+    },
+    "mxbk2nkvgzml4uz": {
+      "vague": "Think of small, colorful garden fruits.",
+      "implicit": "These are often used in desserts or breakfast bowls.",
+      "explicit": "One is red with tiny seeds on the outside, the other is small and indigo-colored.",
+      "updatedAt": "2026-12-09T06:04:37.480Z"
+    },
+    "mxbk2nkwroazj12": {
+      "vague": "Think of popular items added to a flat dough base.",
+      "implicit": "These are common savory additions found on menus worldwide.",
+      "explicit": "One is a spicy cured meat, the other is a common edible forest fungus.",
+      "updatedAt": "2026-12-09T06:04:37.481Z"
+    },
+    "mxbk2nkzsbcv3t0": {
+      "vague": "Think of vegetables that grow underground.",
+      "implicit": "These are starchy staples of many diets.",
+      "explicit": "One is orange and crunchy, the other is brown-skinned and often baked or fried.",
+      "updatedAt": "2026-12-09T06:04:37.481Z"
+    },
+    "mxbk2nl0138nfm2": {
+      "vague": "Think of large, sweet, fleshy fruits.",
+      "implicit": "These are popular during the summer months.",
+      "explicit": "One has a thick green rind and red flesh, the other has a netted skin and orange interior.",
+      "updatedAt": "2026-12-09T06:04:37.481Z"
+    },
+    "mxbk2nl2w5xa7vy": {
+      "vague": "Think of the components of a basic lunch.",
+      "implicit": "These are the essential layers between two slices of grain-based food.",
+      "explicit": "You need a starch base, a protein source, and a dairy slice.",
+      "updatedAt": "2026-12-09T06:04:37.481Z"
+    },
+    "mxbk2nl3ql2iobp": {
+      "vague": "Think of plant-based protein sources.",
+      "implicit": "These grow in pods and are often used in soups or stews.",
+      "explicit": "One is a small, flat, round seed; the other is a round, beige, nutty-flavored bean.",
+      "updatedAt": "2026-12-09T06:04:37.481Z"
+    },
+    "mxbk2nl42ygms0p": {
+      "vague": "Think of autumn harvest vegetables.",
+      "implicit": "These belong to the gourd family.",
+      "explicit": "One is a long green summer variety, the other is tan-skinned with a bulbous bottom.",
+      "updatedAt": "2026-12-09T06:04:37.481Z"
+    },
+    "mxbk2nl6vw6v9di": {
+      "vague": "Think of healthy, nutrient-dense green vegetables.",
+      "implicit": "These are part of the cabbage family.",
+      "explicit": "One looks like a miniature tree, the other is its pale, tightly clustered counterpart.",
+      "updatedAt": "2026-12-09T06:04:37.482Z"
+    },
+    "mxbk2nl7jl4cbi8": {
+      "vague": "Think of edible fungi found in culinary dishes.",
+      "implicit": "These add an earthy flavor to savory recipes.",
+      "explicit": "One is a staple in Asian cuisine, the other is large and often used as a meat substitute.",
+      "updatedAt": "2026-12-09T06:04:37.483Z"
+    },
+    "mxbk2nl9ztcaoa1": {
+      "vague": "Think of the most common hot beverages.",
+      "implicit": "These are categorized by the level of oxidation of the leaves.",
+      "explicit": "One is unoxidized and light, the other is fully oxidized and bold.",
+      "updatedAt": "2026-12-09T06:04:37.483Z"
+    },
+    "mxbk2nlabowsbfb": {
+      "vague": "Think of snacks made from dehydrated produce.",
+      "implicit": "These are often preserved to last longer.",
+      "explicit": "One is a shriveled grape, the other is an orange stone fruit.",
+      "updatedAt": "2026-12-09T06:04:37.483Z"
+    },
+    "mxbk2nlbcw7par6": {
+      "vague": "Think of aged dairy products.",
+      "implicit": "These have a firm texture and are often grated.",
+      "explicit": "One is an Italian classic aged for a long time, the other is an English favorite.",
+      "updatedAt": "2026-12-09T06:04:37.483Z"
+    },
+    "mxbk2nldg97nj6l": {
+      "vague": "Think of agents used to trigger biological transformation.",
+      "implicit": "These are essential for bread, beer, or soy production.",
+      "explicit": "One is a single-celled fungus, the other is a mold used in Japanese brewing.",
+      "updatedAt": "2026-12-09T06:04:37.483Z"
+    },
+    "mxbk2nlet7o75hr": {
+      "vague": "Think of acidic cooking liquids.",
+      "implicit": "These are produced through the fermentation of sugars.",
+      "explicit": "One is dark and made from grapes, the other is made from orchard fruit.",
+      "updatedAt": "2026-12-09T06:04:37.484Z"
+    },
+    "mxbk2nlfwxjs9um": {
+      "vague": "Think of grains that have been cultivated for thousands of years.",
+      "implicit": "These are often considered superfoods due to their nutritional profile.",
+      "explicit": "One is a South American seed, the other is a colorful, tiny grain.",
+      "updatedAt": "2026-12-09T06:04:37.484Z"
+    },
+    "mxbk2nlf2oxp1u8": {
+      "vague": "Think of spicy vegetables.",
+      "implicit": "These are measured by their heat levels.",
+      "explicit": "One is a common green pepper, the other is known for being extremely hot.",
+      "updatedAt": "2026-12-09T06:04:37.484Z"
+    },
+    "mxbk2nlgpfbnlc9": {
+      "vague": "Think of plants used to flavor food.",
+      "implicit": "These are often grown in small garden pots.",
+      "explicit": "One is essential for pesto, the other is a woody-stemmed herb.",
+      "updatedAt": "2026-12-09T06:04:37.484Z"
+    },
+    "mxbk2nlhurny8ql": {
+      "vague": "Think of preserved meat products.",
+      "implicit": "These are often served on charcuterie boards.",
+      "explicit": "One is thinly sliced dry-cured ham, the other is a seasoned, fermented sausage.",
+      "updatedAt": "2026-12-09T06:04:37.484Z"
+    },
+    "mxbk2nliha4zyvz": {
+      "vague": "Think of ocean-grown vegetation.",
+      "implicit": "These are commonly used in sushi preparation.",
+      "explicit": "One is the dark, thin sheet used for rolls, the other is a thick, dark brown kelp.",
+      "updatedAt": "2026-12-09T06:04:37.484Z"
+    },
+    "mxbk2nljxiib7ot": {
+      "vague": "Think of fermented soy pastes.",
+      "implicit": "These are categorized by their color and fermentation time.",
+      "explicit": "One is the red/dark variety, the other is the white/light variety.",
+      "updatedAt": "2026-12-09T06:04:37.484Z"
+    },
+    "mxbk2nlku5iz73g": {
+      "vague": "Think of the foundations of French cooking.",
+      "implicit": "These are the primary sauces from which others are derived.",
+      "explicit": "One is a white sauce made with milk, the other is a light stock-based sauce.",
+      "updatedAt": "2026-12-09T06:04:37.484Z"
+    },
+    "mxbk2nlmtvc4e8s": {
+      "vague": "Think of rare, expensive, or wild-harvested fungi.",
+      "implicit": "These are highly prized by chefs for their unique flavor.",
+      "explicit": "One is an underground tuber found by dogs or pigs, the other is a honeycomb-looking spring mushroom.",
+      "updatedAt": "2026-12-09T06:04:37.485Z"
     }
   }
 }
