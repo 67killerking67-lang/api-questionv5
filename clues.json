@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:24:03.126Z",
+  "publishedAt": "2026-12-09T05:24:17.317Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -8438,6 +8438,156 @@
       "implicit": "Factor the expression into two binomials.",
       "explicit": "Identify the two values that make the expression equal to zero.",
       "updatedAt": "2026-12-09T05:24:02.839Z"
+    },
+    "mxbie3q1m1lgct5": {
+      "vague": "Consider complex number fundamentals.",
+      "implicit": "The square of the imaginary unit.",
+      "explicit": "It is the additive inverse of the multiplicative identity.",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie3q1jsjbamk": {
+      "vague": "Linear algebra operation on a matrix.",
+      "implicit": "Calculate ad minus bc for a two-by-two grid.",
+      "explicit": "Perform (1*4) minus (2*3).",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie3q2ijhzutc": {
+      "vague": "Arithmetic series calculation.",
+      "implicit": "Summing the sequence from one to ten.",
+      "explicit": "Follow the formula n(n+1)/2 where n is ten.",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie3q29c2lnme": {
+      "vague": "Trigonometric function at a specific angle.",
+      "implicit": "The horizontal coordinate on the unit circle at the start.",
+      "explicit": "The value of the function at zero radians.",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie3q3gtvjnfh": {
+      "vague": "Calculus concept involving growth.",
+      "implicit": "The behavior of a fraction with an increasing denominator.",
+      "explicit": "As the denominator grows without bound, the ratio approaches this value.",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie3q485eud35": {
+      "vague": "Geometry of a regular hexahedron.",
+      "implicit": "Count the flat surfaces of a standard gaming die.",
+      "explicit": "It is the number of sides on a square-based prism where all edges are equal.",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie8o6onrlxd9": {
+      "vague": "Basic arithmetic operation.",
+      "implicit": "Splitting a double-digit number into two equal parts.",
+      "explicit": "The result of halving ten.",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie8ocl6tblw4": {
+      "vague": "Basic multiplication.",
+      "implicit": "The product of a single-digit integer with itself.",
+      "explicit": "The result of five squared.",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie8od5bq0tz7": {
+      "vague": "Basic subtraction.",
+      "implicit": "Removing three tens from a century.",
+      "explicit": "The difference between one hundred and thirty.",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie8ojhgrjifn": {
+      "vague": "Division involving zero.",
+      "implicit": "What happens when you distribute nothing among several people?",
+      "explicit": "The quotient of zero divided by any non-zero integer.",
+      "updatedAt": "2026-12-09T05:24:17.006Z"
+    },
+    "mxbie8ol8wzctz9": {
+      "vague": "Percentage calculation.",
+      "implicit": "A fraction of two hundred.",
+      "explicit": "Three times ten.",
+      "updatedAt": "2026-12-09T05:24:17.007Z"
+    },
+    "mxbie8oo4g1zbbg": {
+      "vague": "Exponentiation.",
+      "implicit": "Multiply two by itself four times.",
+      "explicit": "The square of four.",
+      "updatedAt": "2026-12-09T05:24:17.007Z"
+    },
+    "mxbie8oonlaxekr": {
+      "vague": "Division by a fraction.",
+      "implicit": "Dividing by one-half is equivalent to doubling.",
+      "explicit": "Double the value of fifty.",
+      "updatedAt": "2026-12-09T05:24:17.007Z"
+    },
+    "mxbie8oqok2mm7z": {
+      "vague": "Geometric property of polygons.",
+      "implicit": "The total degrees inside a three-sided figure.",
+      "explicit": "Two right angles combined.",
+      "updatedAt": "2026-12-09T05:24:17.007Z"
+    },
+    "mxbie8orwazmuyp": {
+      "vague": "Multiplication of a two-digit number.",
+      "implicit": "The square of the number after ten.",
+      "explicit": "The result of eleven squared.",
+      "updatedAt": "2026-12-09T05:24:17.007Z"
+    },
+    "mxbie8orhpw873n": {
+      "vague": "Order of operations.",
+      "implicit": "Perform multiplication before addition.",
+      "explicit": "Add three to the product of two and four.",
+      "updatedAt": "2026-12-09T05:24:17.007Z"
+    },
+    "mxbie8os1322jft": {
+      "vague": "Percentage calculation.",
+      "implicit": "One-fifth of fifty.",
+      "explicit": "Ten percent of one hundred.",
+      "updatedAt": "2026-12-09T05:24:17.007Z"
+    },
+    "mxbie8osrempxy9": {
+      "vague": "Decimal multiplication.",
+      "implicit": "Half of a half.",
+      "explicit": "A quarter expressed as a decimal.",
+      "updatedAt": "2026-12-09T05:24:17.008Z"
+    },
+    "mxbie8ou3kb4ve3": {
+      "vague": "Exponentiation of ten.",
+      "implicit": "Ten multiplied by itself three times.",
+      "explicit": "A one followed by three zeros.",
+      "updatedAt": "2026-12-09T05:24:17.008Z"
+    },
+    "mxbie8ovmazmfse": {
+      "vague": "Percentage calculation.",
+      "implicit": "One-fourth of eighty.",
+      "explicit": "Divide eighty by four.",
+      "updatedAt": "2026-12-09T05:24:17.008Z"
+    },
+    "mxbie8ov456ih8c": {
+      "vague": "Order of operations.",
+      "implicit": "Evaluate from left to right.",
+      "explicit": "Divide sixteen by four, then multiply by two.",
+      "updatedAt": "2026-12-09T05:24:17.008Z"
+    },
+    "mxbie8ow6bdob3e": {
+      "vague": "Arithmetic series.",
+      "implicit": "Summing integers from one to ten.",
+      "explicit": "The total of the first ten positive integers.",
+      "updatedAt": "2026-12-09T05:24:17.008Z"
+    },
+    "mxbie8oxrl0k7t9": {
+      "vague": "Algebraic equation.",
+      "implicit": "Isolate the variable term.",
+      "explicit": "Add ten to fifteen, then divide by five.",
+      "updatedAt": "2026-12-09T05:24:17.008Z"
+    },
+    "mxbie8oxf1xse6s": {
+      "vague": "Mathematical function of a positive integer.",
+      "implicit": "The product of all positive integers up to seven.",
+      "explicit": "Multiply 7*6*5*4*3*2*1.",
+      "updatedAt": "2026-12-09T05:24:17.008Z"
+    },
+    "mxbie8oy5nltah0": {
+      "vague": "Division by a decimal.",
+      "implicit": "Dividing by one-quarter is the same as multiplying by four.",
+      "explicit": "Four times one hundred.",
+      "updatedAt": "2026-12-09T05:24:17.008Z"
     }
   }
 }
