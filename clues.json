@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:39:22.830Z",
+  "publishedAt": "2026-12-09T05:39:39.352Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -17762,6 +17762,156 @@
       "implicit": "The story follows a journey to destroy a powerful ring.",
       "explicit": "The middle and final parts of the trilogy that concludes the quest.",
       "updatedAt": "2026-12-09T05:39:22.550Z"
+    },
+    "mxbjcweortfxv1o": {
+      "vague": "Ancient Greek theater.",
+      "implicit": "The playwright focused on the Theban cycle.",
+      "explicit": "One title involves a king who marries his mother, the other a woman who defies a king to bury her brother.",
+      "updatedAt": "2026-12-09T05:39:39.139Z"
+    },
+    "mxbjcweqva3ucpt": {
+      "vague": "19th-century American classics.",
+      "implicit": "Features a boy growing up along the Mississippi River.",
+      "explicit": "One follows a mischievous lad in a small town, the other follows a runaway and his companion on a raft.",
+      "updatedAt": "2026-12-09T05:39:39.140Z"
+    },
+    "mxbjcweu7z3g8l6": {
+      "vague": "20th-century modernist literature.",
+      "implicit": "Works by a central figure of the Bloomsbury Group.",
+      "explicit": "One title features a woman preparing for a party, the other involves a family trip to a Scottish island.",
+      "updatedAt": "2026-12-09T05:39:39.140Z"
+    },
+    "mxbjcweyw67ysk0": {
+      "vague": "Children's fantasy series.",
+      "implicit": "Set in a magical land accessed through a wardrobe.",
+      "explicit": "One involves four siblings encountering a snowy forest ruler, the other involves a prince reclaiming his throne.",
+      "updatedAt": "2026-12-09T05:39:39.140Z"
+    },
+    "mxbjcwezl6p5kwu": {
+      "vague": "Latin American magical realism.",
+      "implicit": "Works by a Colombian Nobel laureate.",
+      "explicit": "One covers generations of a family in Macondo, the other depicts a romance during a plague.",
+      "updatedAt": "2026-12-09T05:39:39.141Z"
+    },
+    "mxbjcwf0qupf2ox": {
+      "vague": "Mid-20th-century American fiction.",
+      "implicit": "Author known for a reclusive lifestyle and a famous teenage protagonist.",
+      "explicit": "One features a cynical prep school student, the other involves a family of child prodigies.",
+      "updatedAt": "2026-12-09T05:39:39.141Z"
+    },
+    "mxbjcwf1jmlzskg": {
+      "vague": "Ancient epic poetry.",
+      "implicit": "Foundational works of Western literature attributed to a legendary bard.",
+      "explicit": "One covers the Trojan War, the other follows a hero's ten-year journey home.",
+      "updatedAt": "2026-12-09T05:39:39.141Z"
+    },
+    "mxbjcwf3m3aiaqx": {
+      "vague": "Irish modernist literature.",
+      "implicit": "Known for stream-of-consciousness and complex linguistic experiments.",
+      "explicit": "One follows a day in Dublin, the other is a dream-like, circular narrative.",
+      "updatedAt": "2026-12-09T05:39:39.141Z"
+    },
+    "mxbjcwf6pu0owca": {
+      "vague": "Existentialist fiction.",
+      "implicit": "Works by a German-speaking author known for themes of alienation.",
+      "explicit": "One involves a man turning into an insect, the other depicts a man arrested for an unspecified crime.",
+      "updatedAt": "2026-12-09T05:39:39.142Z"
+    },
+    "mxbjcwf727zp8ld": {
+      "vague": "19th-century American maritime and psychological fiction.",
+      "implicit": "Author famous for tales of the sea.",
+      "explicit": "One features a captain obsessed with a white whale, the other a sailor falsely accused of mutiny.",
+      "updatedAt": "2026-12-09T05:39:39.142Z"
+    },
+    "mxbjcwf8no600fl": {
+      "vague": "19th-century American poetry.",
+      "implicit": "Works by a reclusive poet known for unconventional punctuation.",
+      "explicit": "One begins with a refusal to pause for death, the other defines a bird that perches in the soul.",
+      "updatedAt": "2026-12-09T05:39:39.143Z"
+    },
+    "mxbjcwf8epbrom2": {
+      "vague": "Satirical American literature.",
+      "implicit": "Works by an author known for dark humor and sci-fi elements.",
+      "explicit": "One involves a fire-bombing survivor in war, the other explores a new religion in the Caribbean.",
+      "updatedAt": "2026-12-09T05:39:39.143Z"
+    },
+    "mxbjcwfavo2akqy": {
+      "vague": "Confessional poetry and prose.",
+      "implicit": "Works by a prominent 20th-century American female writer.",
+      "explicit": "One is a semi-autobiographical novel about mental illness, the other is a posthumous poetry collection.",
+      "updatedAt": "2026-12-09T05:39:39.143Z"
+    },
+    "mxbjcwfb899ul8e": {
+      "vague": "19th-century British literature.",
+      "implicit": "Works by one of the famous sister novelists.",
+      "explicit": "One follows a governess at Thornfield Hall, the other is set at a boarding school in Belgium.",
+      "updatedAt": "2026-12-09T05:39:39.143Z"
+    },
+    "mxbjcwfcwrx6p8d": {
+      "vague": "Dystopian and philosophical fiction.",
+      "implicit": "Works by a British author concerned with future societies.",
+      "explicit": "One depicts a genetically engineered society, the other describes a utopian community on a remote land.",
+      "updatedAt": "2026-12-09T05:39:39.143Z"
+    },
+    "mxbjcwfdyl836l8": {
+      "vague": "Victorian literature set in rural England.",
+      "implicit": "Works by a novelist known for the Wessex setting.",
+      "explicit": "One follows a woman's tragic life in the countryside, the other involves a woman choosing between three suitors.",
+      "updatedAt": "2026-12-09T05:39:39.143Z"
+    },
+    "mxbjcwfe6sbfvz6": {
+      "vague": "Harlem Renaissance literature.",
+      "implicit": "Works by a central poet and social activist.",
+      "explicit": "One is a collection of poems influenced by jazz, the other is a novel about a young boy's life.",
+      "updatedAt": "2026-12-09T05:39:39.144Z"
+    },
+    "mxbjcwffl211jvc": {
+      "vague": "Post-colonial literature.",
+      "implicit": "Works by an author known for magical realism and controversial themes.",
+      "explicit": "One concerns children born at the moment of independence, the other caused a global religious outcry.",
+      "updatedAt": "2026-12-09T05:39:39.144Z"
+    },
+    "mxbjcwff7jnchow": {
+      "vague": "Medieval Italian literature.",
+      "implicit": "Works by a poet who guided readers through the afterlife.",
+      "explicit": "One is an epic journey through three realms, the other is a collection of poems about his love for Beatrice.",
+      "updatedAt": "2026-12-09T05:39:39.144Z"
+    },
+    "mxbjcwfgf18ptah": {
+      "vague": "Southern Gothic literature.",
+      "implicit": "Works by an author known for complex narratives and Yoknapatawpha County.",
+      "explicit": "One follows a family burying their mother, the other explores the fall of the Compson family.",
+      "updatedAt": "2026-12-09T05:39:39.144Z"
+    },
+    "mxbjcwfh2978elc": {
+      "vague": "Gothic literature.",
+      "implicit": "Works by the creator of a famous artificial man.",
+      "explicit": "One features a scientist creating life, the other describes the end of humanity via plague.",
+      "updatedAt": "2026-12-09T05:39:39.144Z"
+    },
+    "mxbjcwfhy31nnly": {
+      "vague": "Contemporary spiritual and philosophical fiction.",
+      "implicit": "Works by a popular Brazilian author.",
+      "explicit": "One follows a shepherd boy on a quest for treasure, the other is a story about a young woman's mystical journey.",
+      "updatedAt": "2026-12-09T05:39:39.145Z"
+    },
+    "mxbjcwfj78am90y": {
+      "vague": "Contemporary Japanese fiction.",
+      "implicit": "Works by an author known for blending surrealism with pop culture.",
+      "explicit": "One is a nostalgic romance set in the 60s, the other features a boy running away to a library.",
+      "updatedAt": "2026-12-09T05:39:39.145Z"
+    },
+    "mxbjcwfkhror8md": {
+      "vague": "Modernist Irish poetry.",
+      "implicit": "Works by a Nobel Prize-winning poet of the Irish Literary Revival.",
+      "explicit": "One features a widening gyre and a rough beast, the other describes a journey to an ancient city of art.",
+      "updatedAt": "2026-12-09T05:39:39.145Z"
+    },
+    "mxbjcwflfc94d1o": {
+      "vague": "Modern American horror fiction.",
+      "implicit": "Works by a prolific master of the genre.",
+      "explicit": "One involves a haunted hotel, the other features a malevolent entity appearing as a clown.",
+      "updatedAt": "2026-12-09T05:39:39.145Z"
     }
   }
 }
