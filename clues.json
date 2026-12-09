@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:53:02.606Z",
+  "publishedAt": "2026-12-09T05:53:16.789Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -23924,6 +23924,156 @@
       "implicit": "These are categorized by the direction of particle displacement.",
       "explicit": "One moves perpendicular to the direction of travel, while the other moves parallel.",
       "updatedAt": "2026-12-09T05:53:02.371Z"
+    },
+    "mxbjl3dzpkq2iji": {
+      "vague": "Biological building blocks.",
+      "implicit": "The genetic code of living organisms.",
+      "explicit": "The specific chemical units that pair up to form a double helix.",
+      "updatedAt": "2026-12-09T05:53:16.502Z"
+    },
+    "mxbjl3e06xpuj2x": {
+      "vague": "Opposing ends.",
+      "implicit": "Points of attraction or repulsion in physics.",
+      "explicit": "The two directional points on a compass or a bar object.",
+      "updatedAt": "2026-12-09T05:53:16.503Z"
+    },
+    "mxbjl3e15yweb3e": {
+      "vague": "Large cosmic structures.",
+      "implicit": "Systems of stars, gas, and dust held together by gravity.",
+      "explicit": "The three main shapes used to classify these massive stellar collections.",
+      "updatedAt": "2026-12-09T05:53:16.503Z"
+    },
+    "mxbjl3e4fhajv05": {
+      "vague": "Academic disciplines.",
+      "implicit": "Fields studying the natural world and its laws.",
+      "explicit": "The three foundational pillars of natural inquiry.",
+      "updatedAt": "2026-12-09T05:53:16.503Z"
+    },
+    "mxbjl3e76efql2z": {
+      "vague": "Electromagnetic energy.",
+      "implicit": "Ranges of radiation categorized by frequency.",
+      "explicit": "The three distinct bands of radiation that include what we see and what we cannot.",
+      "updatedAt": "2026-12-09T05:53:16.503Z"
+    },
+    "mxbjl77ehxmfyfa": {
+      "vague": "Physical forms.",
+      "implicit": "How matter presents itself in our environment.",
+      "explicit": "The three most common phases found in everyday life.",
+      "updatedAt": "2026-12-09T05:53:16.504Z"
+    },
+    "mxbjl77hkuz2aa2": {
+      "vague": "Global water bodies.",
+      "implicit": "Massive salt-water expanses covering the planet.",
+      "explicit": "The five distinct basins that make up the world's interconnected saltwater.",
+      "updatedAt": "2026-12-09T05:53:16.504Z"
+    },
+    "mxbjl77j8wn0t52": {
+      "vague": "Celestial bodies.",
+      "implicit": "Objects orbiting our local star.",
+      "explicit": "Three of the major spherical worlds in our immediate neighborhood.",
+      "updatedAt": "2026-12-09T05:53:16.504Z"
+    },
+    "mxbjl77nb3ezb3c": {
+      "vague": "Civic organization.",
+      "implicit": "The structure of a national governing system.",
+      "explicit": "The three separate divisions that handle law-making, enforcement, and interpretation.",
+      "updatedAt": "2026-12-09T05:53:16.504Z"
+    },
+    "mxbjl77po7otv67": {
+      "vague": "Human perception.",
+      "implicit": "How we interact with our environment.",
+      "explicit": "The five standard ways the body gathers information from the surroundings.",
+      "updatedAt": "2026-12-09T05:53:16.505Z"
+    },
+    "mxbjl77rzdwwu5b": {
+      "vague": "Optical phenomena.",
+      "implicit": "A spectrum of light appearing after rain.",
+      "explicit": "The sequence of hues seen in a meteorological arc.",
+      "updatedAt": "2026-12-09T05:53:16.506Z"
+    },
+    "mxbjl77sulmq0ev": {
+      "vague": "Literary characters.",
+      "implicit": "A famous trio from a classic French novel.",
+      "explicit": "The names of the three iconic swordsmen serving the King.",
+      "updatedAt": "2026-12-09T05:53:16.506Z"
+    },
+    "mxbjl77tbff0rg7": {
+      "vague": "Atmospheric formations.",
+      "implicit": "Visible masses of water droplets in the sky.",
+      "explicit": "The three primary classifications based on shape and altitude.",
+      "updatedAt": "2026-12-09T05:53:16.506Z"
+    },
+    "mxbjl77t3nd3pkp": {
+      "vague": "Molecular components.",
+      "implicit": "The chemical alphabet of life.",
+      "explicit": "The four specific nitrogenous bases that make up the genetic code.",
+      "updatedAt": "2026-12-09T05:53:16.506Z"
+    },
+    "mxbjl77up8cc08u": {
+      "vague": "Northern European nations.",
+      "implicit": "A group of countries sharing a region and cultural history.",
+      "explicit": "The three main countries that form the core of the Nordic region.",
+      "updatedAt": "2026-12-09T05:53:16.507Z"
+    },
+    "mxbjl77v131nrzv": {
+      "vague": "Atomic components.",
+      "implicit": "The building blocks of an atom.",
+      "explicit": "The three fundamental particles that comprise the structure of an atom.",
+      "updatedAt": "2026-12-09T05:53:16.507Z"
+    },
+    "mxbjl77xm1aiugr": {
+      "vague": "Northeastern European countries.",
+      "implicit": "Nations bordering a specific northern sea.",
+      "explicit": "The three independent countries located along the eastern shore of the Baltic.",
+      "updatedAt": "2026-12-09T05:53:16.507Z"
+    },
+    "mxbjl77z1ihw1e8": {
+      "vague": "Light theory.",
+      "implicit": "The basis for digital displays and color mixing.",
+      "explicit": "The three hues that, when combined, create white light.",
+      "updatedAt": "2026-12-09T05:53:16.507Z"
+    },
+    "mxbjl780yt6qqng": {
+      "vague": "Biological classification.",
+      "implicit": "Systems used for medical transfusion.",
+      "explicit": "The four main categories used to label human circulatory fluid.",
+      "updatedAt": "2026-12-09T05:53:16.507Z"
+    },
+    "mxbjl7812h9dgoc": {
+      "vague": "Academic fields.",
+      "implicit": "Core subjects studied in school.",
+      "explicit": "The three fundamental branches of natural science.",
+      "updatedAt": "2026-12-09T05:53:16.507Z"
+    },
+    "mxbjl783puxfpx1": {
+      "vague": "Global belief systems.",
+      "implicit": "Faiths that worship a single deity.",
+      "explicit": "The three major world religions originating from the Middle East.",
+      "updatedAt": "2026-12-09T05:53:16.507Z"
+    },
+    "mxbjl785kv25f0q": {
+      "vague": "Moral standards.",
+      "implicit": "Ancient philosophical ideals of character.",
+      "explicit": "The four primary ethical pillars recognized in classical philosophy.",
+      "updatedAt": "2026-12-09T05:53:16.507Z"
+    },
+    "mxbjl78b490xxjm": {
+      "vague": "Circulatory pathways.",
+      "implicit": "Pipes of the body.",
+      "explicit": "The four main types of conduits that transport fluid throughout the body.",
+      "updatedAt": "2026-12-09T05:53:16.508Z"
+    },
+    "mxbjl78cxfzwd25": {
+      "vague": "Geometric shapes.",
+      "implicit": "Three-sided polygons.",
+      "explicit": "The three categories based on the lengths of their sides.",
+      "updatedAt": "2026-12-09T05:53:16.508Z"
+    },
+    "mxbjl78d1pok778": {
+      "vague": "National symbol.",
+      "implicit": "A European tricolor flag.",
+      "explicit": "The three colors found in the vertical stripes of the French national emblem.",
+      "updatedAt": "2026-12-09T05:53:16.508Z"
     }
   }
 }
