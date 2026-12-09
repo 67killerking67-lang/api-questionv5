@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:19:26.410Z",
+  "publishedAt": "2026-12-09T05:19:35.435Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -5486,6 +5486,156 @@
       "implicit": "Consider the 18th-century uprising in France.",
       "explicit": "The event occurred in Paris and represents the start of the revolutionary era.",
       "updatedAt": "2026-12-09T05:19:26.196Z"
+    },
+    "mxbi1ux703w2dr0": {
+      "vague": "Consider the geography of ancient civilizations.",
+      "implicit": "Think about the region between the Tigris and Euphrates rivers.",
+      "explicit": "This civilization emerged in Mesopotamia, not South Asia.",
+      "updatedAt": "2026-12-09T05:19:35.198Z"
+    },
+    "mxbi1ux7i1qwcrg": {
+      "vague": "Think about the timeline of international diplomacy.",
+      "implicit": "This organization was a response to the First Global Conflict.",
+      "explicit": "It predates the formation of the United Nations.",
+      "updatedAt": "2026-12-09T05:19:35.199Z"
+    },
+    "mxbi1ux70y01emd": {
+      "vague": "Consider the sequence of imperial rule in East Asia.",
+      "implicit": "One of these dynasties is famous for its porcelain and wall construction.",
+      "explicit": "The era of the Forbidden City came before the final imperial era.",
+      "updatedAt": "2026-12-09T05:19:35.199Z"
+    },
+    "mxbi1ux8izlk3q9": {
+      "vague": "Think about the history of constitutional documents.",
+      "implicit": "This 13th-century event limited the power of a monarch.",
+      "explicit": "The document was sealed at Runnymede by a Plantagenet ruler.",
+      "updatedAt": "2026-12-09T05:19:35.199Z"
+    },
+    "mxbi1yfa13aoxgz": {
+      "vague": "Consider the history of maritime exploration.",
+      "implicit": "Think about Norse expeditions centuries earlier.",
+      "explicit": "Leif Erikson reached the continent long before the 1492 voyage.",
+      "updatedAt": "2026-12-09T05:19:35.199Z"
+    },
+    "mxbi1yfb7qh5ojs": {
+      "vague": "Think about the end of a famous Mediterranean dynasty.",
+      "implicit": "She was the final ruler before Egypt became a Roman province.",
+      "explicit": "She was the last monarch of the line established by a general of Alexander the Great.",
+      "updatedAt": "2026-12-09T05:19:35.199Z"
+    },
+    "mxbi1yfbczqmpj2": {
+      "vague": "Consider the duration of medieval conflicts.",
+      "implicit": "The conflict between England and France spanned several generations.",
+      "explicit": "It actually lasted 116 years, not the duration implied by its name.",
+      "updatedAt": "2026-12-09T05:19:35.199Z"
+    },
+    "mxbi1yfc9sv4amq": {
+      "vague": "Think about the dawn of aviation.",
+      "implicit": "This event occurred in the Outer Banks of North Carolina.",
+      "explicit": "Orville and Wilbur achieved sustained flight at the turn of the 20th century.",
+      "updatedAt": "2026-12-09T05:19:35.199Z"
+    },
+    "mxbi1yfcwneh4in": {
+      "vague": "Consider the American Civil Rights movement.",
+      "implicit": "This iconic address took place during the March on Washington.",
+      "explicit": "The event happened in front of the Lincoln Memorial in the early 60s.",
+      "updatedAt": "2026-12-09T05:19:35.199Z"
+    },
+    "mxbi1yfc4bxjdts": {
+      "vague": "Think about the impact of the 14th-century pandemic.",
+      "implicit": "The mortality rate was devastating but not that high.",
+      "explicit": "Estimates suggest a loss of roughly one-third to one-half of the population.",
+      "updatedAt": "2026-12-09T05:19:35.199Z"
+    },
+    "mxbi1yfc6xqghl7": {
+      "vague": "Consider the origins of pharaonic rule.",
+      "implicit": "This ruler is often credited with merging Upper and Lower regions.",
+      "explicit": "He is traditionally recognized as the first king of the First Dynasty.",
+      "updatedAt": "2026-12-09T05:19:35.200Z"
+    },
+    "mxbi1yfdauqm0nk": {
+      "vague": "Think about the end of classical antiquity in Europe.",
+      "implicit": "The Western portion of the empire collapsed in the 5th century.",
+      "explicit": "Odoacer deposed the last emperor in this specific year.",
+      "updatedAt": "2026-12-09T05:19:35.200Z"
+    },
+    "mxbi1yfetukh9ne": {
+      "vague": "Consider the history of the Russian Empire.",
+      "implicit": "She expanded the borders significantly during the Enlightenment.",
+      "explicit": "She was a German-born princess who ascended to the throne in the 18th century.",
+      "updatedAt": "2026-12-09T05:19:35.200Z"
+    },
+    "mxbi1yffv64ju1j": {
+      "vague": "Think about the military record of a famous Macedonian leader.",
+      "implicit": "He created one of the largest empires in history through rapid conquest.",
+      "explicit": "His tactical genius remained undefeated from Greece to India.",
+      "updatedAt": "2026-12-09T05:19:35.200Z"
+    },
+    "mxbi1yff8uajra0": {
+      "vague": "Consider the political shifts in 19th-century Japan.",
+      "implicit": "This event moved power away from the military dictator.",
+      "explicit": "It restored executive authority to the Emperor.",
+      "updatedAt": "2026-12-09T05:19:35.200Z"
+    },
+    "mxbi1yfgbtzqbm5": {
+      "vague": "Think about the conclusion of the geopolitical rivalry between superpowers.",
+      "implicit": "This occurred with the dissolution of the Soviet Union.",
+      "explicit": "The era of the Iron Curtain ended in the final decade of the 20th century.",
+      "updatedAt": "2026-12-09T05:19:35.200Z"
+    },
+    "mxbi1yfgl179xd0": {
+      "vague": "Consider the Norman conquest of England.",
+      "implicit": "William the Conqueror defeated King Harold on this date.",
+      "explicit": "This pivotal battle occurred in the mid-11th century.",
+      "updatedAt": "2026-12-09T05:19:35.200Z"
+    },
+    "mxbi1yfgbmarfpc": {
+      "vague": "Think about early transatlantic voyages.",
+      "implicit": "Norse settlers established a site at L'Anse aux Meadows.",
+      "explicit": "Explorers from Scandinavia arrived centuries before the Italian navigator.",
+      "updatedAt": "2026-12-09T05:19:35.200Z"
+    },
+    "mxbi1yfh8z8df4g": {
+      "vague": "Consider the history of ancient legal systems.",
+      "implicit": "This set of rules originated in Mesopotamia.",
+      "explicit": "It is famous for the principle of lex talionis, or eye for an eye.",
+      "updatedAt": "2026-12-09T05:19:35.200Z"
+    },
+    "mxbi1yfhxwjcbg8": {
+      "vague": "Think about the expansion of the Macedonian Empire.",
+      "implicit": "The ruler of the Achaemenid Empire was defeated by this leader.",
+      "explicit": "The fall of Persepolis marked the end of this ancient Iranian power.",
+      "updatedAt": "2026-12-09T05:19:35.201Z"
+    },
+    "mxbi1yfiu7v67hi": {
+      "vague": "Consider the chronological order of Chinese imperial dynasties.",
+      "implicit": "One of these dynasties ended in 1644, the other in 1912.",
+      "explicit": "The Manchu-led state came after the dynasty known for its blue-and-white pottery.",
+      "updatedAt": "2026-12-09T05:19:35.201Z"
+    },
+    "mxbi1yfiinynprv": {
+      "vague": "Think about the survival of Roman institutions.",
+      "implicit": "The eastern capital was Constantinople.",
+      "explicit": "This empire maintained Roman legal and administrative traditions for a millennium after the West fell.",
+      "updatedAt": "2026-12-09T05:19:35.201Z"
+    },
+    "mxbi1yfjwewywow": {
+      "vague": "Consider the social structure of pre-modern Japan.",
+      "implicit": "These individuals were the elite military caste.",
+      "explicit": "They served the daimyo and lived by the bushido code.",
+      "updatedAt": "2026-12-09T05:19:35.201Z"
+    },
+    "mxbi1yfjusbnios": {
+      "vague": "Think about the birth of the United States.",
+      "implicit": "This document was adopted in Philadelphia.",
+      "explicit": "It was ratified in the late 18th century during the American Revolution.",
+      "updatedAt": "2026-12-09T05:19:35.201Z"
+    },
+    "mxbi1yfjxgpe2fb": {
+      "vague": "Consider the duration of major 18th-century global conflicts.",
+      "implicit": "The name of the war is misleading regarding its actual length.",
+      "explicit": "The conflict actually spanned nine years, from 1754 to 1763.",
+      "updatedAt": "2026-12-09T05:19:35.201Z"
     }
   }
 }
