@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:15:45.774Z",
+  "publishedAt": "2026-12-09T06:16:21.022Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -32810,6 +32810,144 @@
       "implicit": "Focus on whether there is feedback from the system.",
       "explicit": "One applies a pre-calculated sequence, the other adjusts based on real-time monitoring.",
       "updatedAt": "2026-12-09T06:15:45.440Z"
+    },
+    "mxbk9j7b3j6q3gb": {
+      "vague": "Consider mathematical properties of condensed matter systems.",
+      "implicit": "Focus on global geometric invariants and geometric phases in wavefunctions.",
+      "explicit": "One relates to integer values in the Hall effect, the other to the geometric phase acquired during adiabatic evolution.",
+      "updatedAt": "2026-12-09T06:16:20.773Z"
+    },
+    "mxbk9j7ct5sx18w": {
+      "vague": "Think about secure communication protocols.",
+      "implicit": "These methods rely on the principles of quantum superposition and no-cloning.",
+      "explicit": "One is the original 1984 protocol, the other was proposed by an author in 1991.",
+      "updatedAt": "2026-12-09T06:16:20.774Z"
+    },
+    "mxbk9j7cfw7b3tw": {
+      "vague": "Look into high-resolution imaging techniques.",
+      "implicit": "These methods bypass the classical diffraction limit of light.",
+      "explicit": "One involves stimulated emission depletion, the other uses photo-activated localization.",
+      "updatedAt": "2026-12-09T06:16:20.774Z"
+    },
+    "mxbk9j7d8658ow2": {
+      "vague": "Consider how we interact with quantum systems.",
+      "implicit": "One involves a collapse of the wavefunction, the other involves minimal disturbance.",
+      "explicit": "One is the standard von Neumann approach, the other involves limited information extraction.",
+      "updatedAt": "2026-12-09T06:16:20.774Z"
+    },
+    "mxbk9j7dahha4hn": {
+      "vague": "Think about infrastructure for quantum communication.",
+      "implicit": "These are essential for extending the range of quantum information transmission.",
+      "explicit": "One acts as a signal booster for quantum states, the other is the global vision of a connected quantum network.",
+      "updatedAt": "2026-12-09T06:16:20.774Z"
+    },
+    "mxbk9mbggpcxpmg": {
+      "vague": "Think about the fundamental interactions governing matter.",
+      "implicit": "There are four primary forces, but we are looking for three specific ones.",
+      "explicit": "These govern interactions between charged particles, atomic stability, and radioactive decay.",
+      "updatedAt": "2026-12-09T06:16:20.775Z"
+    },
+    "mxbk9mboa7323m7": {
+      "vague": "Consider how we label electron states in an atom.",
+      "implicit": "These are part of the set of four values defining an electron's energy and orbital.",
+      "explicit": "One relates to the shell level, the other to the subshell shape.",
+      "updatedAt": "2026-12-09T06:16:20.775Z"
+    },
+    "mxbk9mbtvu8elrx": {
+      "vague": "Think about the classification of matter at the smallest scales.",
+      "implicit": "One group is fundamental, the other is composite.",
+      "explicit": "One includes electrons, the other includes protons and neutrons.",
+      "updatedAt": "2026-12-09T06:16:20.775Z"
+    },
+    "mxbk9mbx8q2b3ek": {
+      "vague": "Consider the structural parts of an atom.",
+      "implicit": "One is the dense center, the other is the surrounding region.",
+      "explicit": "One contains the mass, the other contains the orbiting negative charges.",
+      "updatedAt": "2026-12-09T06:16:20.775Z"
+    },
+    "mxbk9mc1q7jbcw3": {
+      "vague": "Think about the basic binary values in computing.",
+      "implicit": "These represent the computational basis states.",
+      "explicit": "They are the quantum equivalent of the classical bit values.",
+      "updatedAt": "2026-12-09T06:16:20.775Z"
+    },
+    "mxbk9mc2bostydg": {
+      "vague": "Consider particles with integer spin.",
+      "implicit": "These particles act as force carriers.",
+      "explicit": "One carries the electromagnetic force, the other carries the strong nuclear force.",
+      "updatedAt": "2026-12-09T06:16:20.775Z"
+    },
+    "mxbk9mc22261vgi": {
+      "vague": "Think about intrinsic characteristics of a subatomic particle.",
+      "implicit": "These are two fundamental physical quantities used to describe an electron.",
+      "explicit": "One is its rest weight, the other is its intrinsic angular momentum.",
+      "updatedAt": "2026-12-09T06:16:20.776Z"
+    },
+    "mxbk9mc3fw58d9a": {
+      "vague": "Consider ways that multiple quantum particles can be linked.",
+      "implicit": "These describe specific configurations of multipartite systems.",
+      "explicit": "One is named after a famous physicist, the other is an acronym for a three-particle state.",
+      "updatedAt": "2026-12-09T06:16:20.776Z"
+    },
+    "mxbk9mc4oo2xyrz": {
+      "vague": "Think about operations performed on quantum bits.",
+      "implicit": "These are the fundamental building blocks of quantum circuits.",
+      "explicit": "One creates superposition, the other performs a conditional flip.",
+      "updatedAt": "2026-12-09T06:16:20.776Z"
+    },
+    "mxbk9mc558i13b1": {
+      "vague": "Think about types of neutral, nearly massless particles.",
+      "implicit": "These are associated with specific charged leptons.",
+      "explicit": "One is linked to the primary lepton, the other to its heavier cousin.",
+      "updatedAt": "2026-12-09T06:16:20.776Z"
+    },
+    "mxbk9mc6zsganhn": {
+      "vague": "Consider interactions between particles.",
+      "implicit": "These are two of the four fundamental forces of nature.",
+      "explicit": "One acts on charged particles, the other is responsible for beta decay.",
+      "updatedAt": "2026-12-09T06:16:20.777Z"
+    },
+    "mxbk9mc72opa3qq": {
+      "vague": "Think about physical platforms for quantum hardware.",
+      "implicit": "These utilize different physical systems to maintain coherence.",
+      "explicit": "One uses low-temperature circuits, the other uses electromagnetic fields to hold particles.",
+      "updatedAt": "2026-12-09T06:16:20.777Z"
+    },
+    "mxbk9mc8i4zngiq": {
+      "vague": "Consider the energy status of a system.",
+      "implicit": "These refer to the lowest and higher energy configurations.",
+      "explicit": "One is the baseline state, the other is any state above it.",
+      "updatedAt": "2026-12-09T06:16:20.777Z"
+    },
+    "mxbk9mc9o639m2s": {
+      "vague": "Think about phenomena where particles pass through barriers.",
+      "implicit": "These are specific instances where this quantum effect occurs.",
+      "explicit": "One is a form of radioactive decay, the other involves electron emission from metals.",
+      "updatedAt": "2026-12-09T06:16:20.777Z"
+    },
+    "mxbk9mcazn0us46": {
+      "vague": "Consider force-carrying particles.",
+      "implicit": "These are associated with the Standard Model gauge fields.",
+      "explicit": "One is the particle of light, the other is a massive carrier of the weak force.",
+      "updatedAt": "2026-12-09T06:16:20.777Z"
+    },
+    "mxbk9mcbfw3zdnx": {
+      "vague": "Think about composite particles made of quarks.",
+      "implicit": "These are specific types of hadrons containing a quark and an antiquark.",
+      "explicit": "One is the lightest, the other contains a strange quark.",
+      "updatedAt": "2026-12-09T06:16:20.777Z"
+    },
+    "mxbk9mcbl9bxhdc": {
+      "vague": "Consider particles made of three quarks.",
+      "implicit": "These are the constituents of the atomic nucleus.",
+      "explicit": "One is positively charged, the other is neutral.",
+      "updatedAt": "2026-12-09T06:16:20.778Z"
+    },
+    "mxbk9mccnwinnvj": {
+      "vague": "Think about factors that degrade quantum information.",
+      "implicit": "These are common errors in quantum computing systems.",
+      "explicit": "One involves the loss of phase coherence, the other involves the loss of state purity.",
+      "updatedAt": "2026-12-09T06:16:20.778Z"
     }
   }
 }
