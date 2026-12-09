@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:08:55.905Z",
+  "publishedAt": "2026-12-09T06:09:35.606Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -30716,6 +30716,156 @@
       "implicit": "Ensures measurable physical quantities are observable.",
       "explicit": "An operator that is equal to its own adjoint, ensuring non-imaginary results.",
       "updatedAt": "2026-12-09T06:08:55.641Z"
+    },
+    "mxbk777fp90fyvz": {
+      "vague": "Relates to linear algebra in Hilbert space.",
+      "implicit": "Deals with diagonalizing operators.",
+      "explicit": "Describes how an operator can be represented by a set of orthogonal vectors.",
+      "updatedAt": "2026-12-09T06:09:35.270Z"
+    },
+    "mxbk777hg9y332m": {
+      "vague": "A method for calculating transition amplitudes.",
+      "implicit": "Involves summing over all possible trajectories.",
+      "explicit": "Formulated by a Nobel laureate known for his work in electrodynamics.",
+      "updatedAt": "2026-12-09T06:09:35.270Z"
+    },
+    "mxbk777igimjrzz": {
+      "vague": "Relates to the study of non-integrable systems.",
+      "implicit": "Focuses on how microscopic systems behave in ways that seem unpredictable.",
+      "explicit": "The study of quantum systems whose classical counterparts exhibit sensitive dependence on initial conditions.",
+      "updatedAt": "2026-12-09T06:09:35.270Z"
+    },
+    "mxbk777kyhj9c6x": {
+      "vague": "A tool for statistical representation.",
+      "implicit": "Used when the exact configuration of a system is not fully known.",
+      "explicit": "A mathematical object that represents the statistical ensemble of a system.",
+      "updatedAt": "2026-12-09T06:09:35.270Z"
+    },
+    "mxbk777mizi732h": {
+      "vague": "A geometric representation.",
+      "implicit": "Used to map two-level systems.",
+      "explicit": "A sphere where the surface points represent pure states of a two-level system.",
+      "updatedAt": "2026-12-09T06:09:35.270Z"
+    },
+    "mxbk777nu0vpxsz": {
+      "vague": "Relates to particle interactions.",
+      "implicit": "Maps initial states to final states.",
+      "explicit": "A central object in particle physics that relates incoming particles to outgoing particles.",
+      "updatedAt": "2026-12-09T06:09:35.270Z"
+    },
+    "mxbk7bo5gy4wgcm": {
+      "vague": "A fundamental particle.",
+      "implicit": "It carries electromagnetic radiation.",
+      "explicit": "The discrete packet of energy that makes up electromagnetic waves.",
+      "updatedAt": "2026-12-09T06:09:35.271Z"
+    },
+    "mxbk7bociz04sve": {
+      "vague": "A very small number.",
+      "implicit": "Relates energy to frequency.",
+      "explicit": "The proportionality constant used in the relationship between a quantum of energy and its frequency.",
+      "updatedAt": "2026-12-09T06:09:35.271Z"
+    },
+    "mxbk7bol26pqrw8": {
+      "vague": "The central part of a structure.",
+      "implicit": "Contains most of the mass of an atom.",
+      "explicit": "The dense region consisting of protons and neutrons.",
+      "updatedAt": "2026-12-09T06:09:35.271Z"
+    },
+    "mxbk7bonq8egjf0": {
+      "vague": "A famous Danish physicist.",
+      "implicit": "Proposed that electrons orbit at fixed energy levels.",
+      "explicit": "The scientist who introduced the atomic model where electrons occupy quantized orbits.",
+      "updatedAt": "2026-12-09T06:09:35.271Z"
+    },
+    "mxbk7bop487jx8w": {
+      "vague": "A strange quantum phenomenon.",
+      "implicit": "Being in multiple states simultaneously.",
+      "explicit": "The principle where a system exists in all possible configurations until measured.",
+      "updatedAt": "2026-12-09T06:09:35.272Z"
+    },
+    "mxbk7borqekirrc": {
+      "vague": "Interactions between light and matter.",
+      "implicit": "Light energy ejecting particles from a surface.",
+      "explicit": "The phenomenon that provided evidence for the particle nature of light.",
+      "updatedAt": "2026-12-09T06:09:35.272Z"
+    },
+    "mxbk7bosz5123wb": {
+      "vague": "An electrical property.",
+      "implicit": "Opposite of the proton's property.",
+      "explicit": "The sign of the elementary charge carried by a subatomic particle found in shells.",
+      "updatedAt": "2026-12-09T06:09:35.273Z"
+    },
+    "mxbk7boyt5r5wzp": {
+      "vague": "A foundational wave equation.",
+      "implicit": "Describes how the quantum state changes over time.",
+      "explicit": "The Austrian physicist who formulated the primary equation for non-relativistic quantum systems.",
+      "updatedAt": "2026-12-09T06:09:35.273Z"
+    },
+    "mxbk7bozp3g1hnx": {
+      "vague": "Overcoming a barrier.",
+      "implicit": "A particle crossing a region it classically cannot enter.",
+      "explicit": "The effect where a particle traverses a potential energy barrier higher than its kinetic energy.",
+      "updatedAt": "2026-12-09T06:09:35.273Z"
+    },
+    "mxbk7bp2fj6i95i": {
+      "vague": "A classic demonstration of quantum behavior.",
+      "implicit": "Particles creating an interference pattern.",
+      "explicit": "The setup where particles are fired through two narrow apertures to observe wave-like interference.",
+      "updatedAt": "2026-12-09T06:09:35.273Z"
+    },
+    "mxbk7bp386mcjfr": {
+      "vague": "A deep connection between particles.",
+      "implicit": "Distance does not break the link.",
+      "explicit": "The phenomenon where particles remain correlated such that the state of one instantly influences the other.",
+      "updatedAt": "2026-12-09T06:09:35.273Z"
+    },
+    "mxbk7bp7ug6usai": {
+      "vague": "A type of subatomic particle.",
+      "implicit": "Follows Bose-Einstein statistics.",
+      "explicit": "The particle associated with the mechanism that gives mass to other elementary particles.",
+      "updatedAt": "2026-12-09T06:09:35.274Z"
+    },
+    "mxbk7bpbg2v3pwa": {
+      "vague": "One of the fundamental forces.",
+      "implicit": "Operates at the scale of the atomic core.",
+      "explicit": "The interaction responsible for holding protons and neutrons together within an atom.",
+      "updatedAt": "2026-12-09T06:09:35.274Z"
+    },
+    "mxbk7bpdc1esjt9": {
+      "vague": "A Greek letter.",
+      "implicit": "Used to denote the state of a system.",
+      "explicit": "The symbol commonly used to represent the mathematical description of a quantum state.",
+      "updatedAt": "2026-12-09T06:09:35.274Z"
+    },
+    "mxbk7bpermzu62z": {
+      "vague": "A classification of particles.",
+      "implicit": "Follows the Pauli exclusion principle.",
+      "explicit": "Particles characterized by having a spin value that is an odd multiple of one-half.",
+      "updatedAt": "2026-12-09T06:09:35.274Z"
+    },
+    "mxbk7bpfukz1tj6": {
+      "vague": "Relates energy to frequency.",
+      "implicit": "Uses a specific constant of proportionality.",
+      "explicit": "The product of the Planck constant and the frequency of the radiation.",
+      "updatedAt": "2026-12-09T06:09:35.274Z"
+    },
+    "mxbk7bpg40edmhg": {
+      "vague": "A quasi-particle.",
+      "implicit": "Relates to vibrational modes in a lattice.",
+      "explicit": "The collective excitation in a periodic, elastic arrangement of atoms or molecules.",
+      "updatedAt": "2026-12-09T06:09:35.275Z"
+    },
+    "mxbk7bpht04aksg": {
+      "vague": "A theoretical framework.",
+      "implicit": "Combines special relativity with quantum mechanics.",
+      "explicit": "The standard framework used to describe particles as excitations in underlying fields.",
+      "updatedAt": "2026-12-09T06:09:35.275Z"
+    },
+    "mxbk7bpig6r3ply": {
+      "vague": "An ideal constraint.",
+      "implicit": "The potential energy is infinite outside the boundaries.",
+      "explicit": "The likelihood of finding a particle in a region where the potential energy is infinite.",
+      "updatedAt": "2026-12-09T06:09:35.275Z"
     }
   }
 }
