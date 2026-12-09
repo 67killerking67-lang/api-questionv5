@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:29:53.027Z",
+  "publishedAt": "2026-12-09T05:30:08.468Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -13040,6 +13040,156 @@
       "implicit": "Consider the state of matter at the center of the planet.",
       "explicit": "The high temperatures maintain a molten metallic state at the center.",
       "updatedAt": "2026-12-09T05:29:52.779Z"
+    },
+    "mxbj8hsv4bw1hg3": {
+      "vague": "Consider the density of different states of matter.",
+      "implicit": "Molecules are packed more tightly in liquid than in gas.",
+      "explicit": "Vibrations propagate more efficiently through a denser medium.",
+      "updatedAt": "2026-12-09T05:30:08.161Z"
+    },
+    "mxbj8hsweflcmv2": {
+      "vague": "Think about the fundamental constants of physics.",
+      "implicit": "This value remains consistent regardless of the observer's motion.",
+      "explicit": "The cosmic speed limit is invariant in a vacuum.",
+      "updatedAt": "2026-12-09T05:30:08.161Z"
+    },
+    "mxbj8hswe2c4n5i": {
+      "vague": "Consider the scale of thermal energy.",
+      "implicit": "The freezing point of water is not the lowest possible temperature.",
+      "explicit": "The theoretical limit where all molecular motion ceases is significantly lower than the freezing point of water.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8hsykzgtcz4": {
+      "vague": "Consider cellular organization.",
+      "implicit": "These organisms store their genetic material in the cytoplasm rather than a membrane-bound organelle.",
+      "explicit": "The name of this cell type literally means 'before the nut' or kernel.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8hsyiulnz3j": {
+      "vague": "Consider the second law of thermodynamics.",
+      "implicit": "Energy tends to disperse and become less organized over time.",
+      "explicit": "The measure of disorder in an isolated system naturally trends upward.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht0lw0nn2w": {
+      "vague": "Consider the periodic table's final column.",
+      "implicit": "This element is chemically inert.",
+      "explicit": "It is the lightest element in the group characterized by a full valence electron shell.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht1b4o16hw": {
+      "vague": "Consider astronomical distance units.",
+      "implicit": "A light-year is the distance light travels in one year.",
+      "explicit": "One of these units is equivalent to approximately 3.26 light-years.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht2lh6pt65": {
+      "vague": "Consider the composition of stars.",
+      "implicit": "The primary fuel for stellar fusion is the lightest element.",
+      "explicit": "The most abundant element in our star is the one with atomic number one.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht3py9xial": {
+      "vague": "Consider subatomic particles.",
+      "implicit": "These are the fundamental constituents that make up baryons.",
+      "explicit": "Three of these particles combine to form the components of an atomic nucleus.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht3yi6567q": {
+      "vague": "Consider the mass-energy budget of the cosmos.",
+      "implicit": "Ordinary matter accounts for only a small fraction of the total.",
+      "explicit": "The invisible substance that exerts gravitational influence makes up the majority of the universe's content.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht4zpsjroz": {
+      "vague": "Consider quantum mechanics.",
+      "implicit": "There is a fundamental limit to the precision with which certain pairs of physical properties can be known.",
+      "explicit": "Knowing the position of a particle precisely makes its momentum inherently unknowable.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht4r1cpscp": {
+      "vague": "Consider celestial objects.",
+      "implicit": "This is a highly magnetized, rotating stellar remnant.",
+      "explicit": "It is a type of neutron star that emits beams of radiation.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht5bam6t5s": {
+      "vague": "Consider cellular biology.",
+      "implicit": "This organelle is the site of aerobic respiration.",
+      "explicit": "It generates the chemical energy currency used by the cell.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht5w3ee9de": {
+      "vague": "Consider hypothetical particles.",
+      "implicit": "These particles are theorized to always move faster than the speed of light.",
+      "explicit": "They would require infinite energy to slow down to the speed of light.",
+      "updatedAt": "2026-12-09T05:30:08.162Z"
+    },
+    "mxbj8ht6t7qppdv": {
+      "vague": "Consider atomic structure.",
+      "implicit": "These variants of an element share the same number of protons.",
+      "explicit": "The difference between these forms lies solely in the number of neutral subatomic particles in the nucleus.",
+      "updatedAt": "2026-12-09T05:30:08.163Z"
+    },
+    "mxbj8ht6w8mme5h": {
+      "vague": "Consider gravitational singularities.",
+      "implicit": "This is the point of no return.",
+      "explicit": "Once an object crosses this boundary, the gravitational pull is too strong for anything, even light, to escape.",
+      "updatedAt": "2026-12-09T05:30:08.163Z"
+    },
+    "mxbj8ht7v6rr94x": {
+      "vague": "Consider plant cell anatomy.",
+      "implicit": "This process requires specialized organelles containing chlorophyll.",
+      "explicit": "The storage sac is not the site where light energy is converted into sugar.",
+      "updatedAt": "2026-12-09T05:30:08.163Z"
+    },
+    "mxbj8l7fk805js2": {
+      "vague": "Consider the shape of our planet.",
+      "implicit": "Gravity pulls matter toward the center of mass, creating a sphere.",
+      "explicit": "Observations from space and circumnavigation confirm the planet is a geoid.",
+      "updatedAt": "2026-12-09T05:30:08.163Z"
+    },
+    "mxbj8l7ncq55seb": {
+      "vague": "Consider the motion of celestial bodies.",
+      "implicit": "The smaller body is gravitationally bound to the larger one.",
+      "explicit": "The natural satellite completes a revolution around our home planet.",
+      "updatedAt": "2026-12-09T05:30:08.163Z"
+    },
+    "mxbj8l7q0reyr0q": {
+      "vague": "Consider the properties of water.",
+      "implicit": "Most substances contract when frozen, but this one behaves differently.",
+      "explicit": "The crystalline structure of the solid state occupies more volume than the liquid state.",
+      "updatedAt": "2026-12-09T05:30:08.163Z"
+    },
+    "mxbj8l7r2x4dssm": {
+      "vague": "Consider plant biology.",
+      "implicit": "It develops from the ovary of a flowering plant and contains seeds.",
+      "explicit": "Despite being used as a vegetable in culinary contexts, it fits the scientific definition of a ripened ovary.",
+      "updatedAt": "2026-12-09T05:30:08.164Z"
+    },
+    "mxbj8l7rphgqhlr": {
+      "vague": "Consider cellular organelles.",
+      "implicit": "The organelle in question is responsible for energy production, not genetic storage.",
+      "explicit": "The control center of the cell is not the same as the site of ATP synthesis.",
+      "updatedAt": "2026-12-09T05:30:08.164Z"
+    },
+    "mxbj8l7stureqay": {
+      "vague": "Consider planetary temperatures.",
+      "implicit": "Distance from the star is not the only factor; atmospheric composition matters.",
+      "explicit": "The thick, greenhouse-gas-rich atmosphere makes this world hotter than the one closest to the sun.",
+      "updatedAt": "2026-12-09T05:30:08.164Z"
+    },
+    "mxbj8l7s4l7o2d9": {
+      "vague": "Consider human genetics.",
+      "implicit": "The total count of these structures is an even number, but not that high.",
+      "explicit": "Humans typically possess 23 pairs of these structures in their somatic cells.",
+      "updatedAt": "2026-12-09T05:30:08.164Z"
+    },
+    "mxbj8l7uwqpb9xd": {
+      "vague": "Consider marine biology.",
+      "implicit": "This mammal dwarfs all other known species in history.",
+      "explicit": "It is the largest creature known to have ever existed on Earth.",
+      "updatedAt": "2026-12-09T05:30:08.164Z"
     }
   }
 }
