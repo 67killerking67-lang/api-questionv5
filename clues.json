@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:57:00.358Z",
+  "publishedAt": "2026-12-09T05:57:19.472Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -26132,6 +26132,156 @@
       "implicit": "It lives in a very cold climate.",
       "explicit": "It is a tuxedo-colored bird that swims instead of flying.",
       "updatedAt": "2026-12-09T05:57:00.131Z"
+    },
+    "mxbjwre2zyfwgew": {
+      "vague": "Consider celestial phenomena.",
+      "implicit": "It travels through space with a glowing trail.",
+      "explicit": "Often associated with a long, icy debris path visible from Earth.",
+      "updatedAt": "2026-12-09T05:57:19.203Z"
+    },
+    "mxbjwum3f4e4zno": {
+      "vague": "Think about tools for information or music.",
+      "implicit": "These items help you navigate, perform, or input data.",
+      "explicit": "Consider an instrument, a geographical guide, and a typing device.",
+      "updatedAt": "2026-12-09T05:57:19.203Z"
+    },
+    "mxbjwum717tg7lz": {
+      "vague": "Think about the sequence of the day.",
+      "implicit": "These are the two meals that follow the first one.",
+      "explicit": "The daily progression of meals excludes the morning one.",
+      "updatedAt": "2026-12-09T05:57:19.204Z"
+    },
+    "mxbjwumbhwl5jxu": {
+      "vague": "Consider an object used after bathing.",
+      "implicit": "It absorbs moisture from your skin.",
+      "explicit": "The more it performs its primary function, the more saturated it becomes.",
+      "updatedAt": "2026-12-09T05:57:19.204Z"
+    },
+    "mxbjwumgocshkjd": {
+      "vague": "Consider the calendar.",
+      "implicit": "Think about the shortest duration of a calendar unit.",
+      "explicit": "Every single unit in the standard yearly cycle contains at least this many days.",
+      "updatedAt": "2026-12-09T05:57:19.204Z"
+    },
+    "mxbjwumkmjfyxir": {
+      "vague": "Think about a concept related to time passing.",
+      "implicit": "It is a measurement of how long you have existed.",
+      "explicit": "This value only increases as time progresses.",
+      "updatedAt": "2026-12-09T05:57:19.204Z"
+    },
+    "mxbjwumli3h8wm8": {
+      "vague": "Consider the structural components of a vehicle.",
+      "implicit": "These parts provide stability and house the power source.",
+      "explicit": "They remain stationary even when the vehicle is in motion.",
+      "updatedAt": "2026-12-09T05:57:19.204Z"
+    },
+    "mxbjwumorqvuptk": {
+      "vague": "Think about personal identity.",
+      "implicit": "It is something assigned to you at birth.",
+      "explicit": "You are rarely the one who says it aloud; others use it to refer to you.",
+      "updatedAt": "2026-12-09T05:57:19.204Z"
+    },
+    "mxbjwumqcsblqok": {
+      "vague": "Consider common household furniture.",
+      "implicit": "These items support people or objects.",
+      "explicit": "They have four extensions for stability but cannot move on their own.",
+      "updatedAt": "2026-12-09T05:57:19.205Z"
+    },
+    "mxbjwumrhoyqo73": {
+      "vague": "Think about natural geography.",
+      "implicit": "It involves a flowing body of water.",
+      "explicit": "The bottom of this natural water channel is referred to by a furniture term.",
+      "updatedAt": "2026-12-09T05:57:19.205Z"
+    },
+    "mxbjwumsrf1pc3m": {
+      "vague": "Think about items worn on the feet.",
+      "implicit": "This feature is the strip of material inside the item.",
+      "explicit": "It is a central part of footwear but lacks the ability to articulate speech.",
+      "updatedAt": "2026-12-09T05:57:19.206Z"
+    },
+    "mxbjwumu9lihj22": {
+      "vague": "Think about small metallic objects.",
+      "implicit": "These are often used for currency or games.",
+      "explicit": "They have a distinct back side, but no anatomical torso.",
+      "updatedAt": "2026-12-09T05:57:19.206Z"
+    },
+    "mxbjwumwtrztauz": {
+      "vague": "Consider small household or workshop items.",
+      "implicit": "These objects have a rounded top part.",
+      "explicit": "They are often used for fastening or creating fire, but lack cognitive function.",
+      "updatedAt": "2026-12-09T05:57:19.206Z"
+    },
+    "mxbjwumxjypycjr": {
+      "vague": "Consider natural phenomena or events.",
+      "implicit": "These involve intense atmospheric activity.",
+      "explicit": "The center of this phenomenon is called an anatomical feature.",
+      "updatedAt": "2026-12-09T05:57:19.206Z"
+    },
+    "mxbjwun01nttnyn": {
+      "vague": "Think about cleaning tools.",
+      "implicit": "It is porous and used for scrubbing.",
+      "explicit": "Despite being riddled with gaps, it is highly absorbent.",
+      "updatedAt": "2026-12-09T05:57:19.206Z"
+    },
+    "mxbjwun1lxztwlt": {
+      "vague": "Consider items used for reading.",
+      "implicit": "These are bound collections of pages.",
+      "explicit": "They contain many sheets of paper, often referred to by a botanical term.",
+      "updatedAt": "2026-12-09T05:57:19.206Z"
+    },
+    "mxbjwun2s4mpsh9": {
+      "vague": "Think about objects that hold information.",
+      "implicit": "It has a central structural support.",
+      "explicit": "The binding edge of this object is called an anatomical term.",
+      "updatedAt": "2026-12-09T05:57:19.206Z"
+    },
+    "mxbjwun3xozg7r9": {
+      "vague": "Think about openings that do not speak.",
+      "implicit": "One is natural, the other is man-made for storage.",
+      "explicit": "Both have an opening from which things flow or are removed.",
+      "updatedAt": "2026-12-09T05:57:19.206Z"
+    },
+    "mxbjwun55hri6wj": {
+      "vague": "Think about measurement or elevation.",
+      "implicit": "These have a base unit of support.",
+      "explicit": "They are identified by a measurement tool or a large geological formation.",
+      "updatedAt": "2026-12-09T05:57:19.206Z"
+    },
+    "mxbjwun6gq5019a": {
+      "vague": "Think about symbolic representations.",
+      "implicit": "One is a vegetable, the other is used for games.",
+      "explicit": "Both have a central component named after a vital organ.",
+      "updatedAt": "2026-12-09T05:57:19.207Z"
+    },
+    "mxbjwun7vz1pr16": {
+      "vague": "Think about mechanical or fastening components.",
+      "implicit": "These have serrated edges.",
+      "explicit": "They are used to lock things together or transfer motion.",
+      "updatedAt": "2026-12-09T05:57:19.207Z"
+    },
+    "mxbjwun8badjl7h": {
+      "vague": "Think about items with a top feature.",
+      "implicit": "One is part of your body, one is a plant.",
+      "explicit": "They possess a top part referred to as a royal headpiece.",
+      "updatedAt": "2026-12-09T05:57:19.207Z"
+    },
+    "mxbjwunamzjm55b": {
+      "vague": "Think about objects that track time.",
+      "implicit": "It has numbers and hands.",
+      "explicit": "It has a front side that displays information but lacks visual organs.",
+      "updatedAt": "2026-12-09T05:57:19.207Z"
+    },
+    "mxbjwunbemu5e8g": {
+      "vague": "Think about items that use loops.",
+      "implicit": "One is a musical instrument, the other is decorative.",
+      "explicit": "They are played or tied using a specific knotted loop shape.",
+      "updatedAt": "2026-12-09T05:57:19.207Z"
+    },
+    "mxbjwunca9bycqq": {
+      "vague": "Think about natural geography.",
+      "implicit": "It is a flowing body of water.",
+      "explicit": "The sides of this water feature are called by a financial term.",
+      "updatedAt": "2026-12-09T05:57:19.207Z"
     }
   }
 }
