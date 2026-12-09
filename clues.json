@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:00:45.908Z",
+  "publishedAt": "2026-12-09T06:01:07.416Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -27908,6 +27908,156 @@
       "implicit": "It contains seeds and develops from a flower.",
       "explicit": "Botanically, it is classified as a fruit because it develops from the ovary of a flowering plant.",
       "updatedAt": "2026-12-09T06:00:45.631Z"
+    },
+    "mxbjzzsoqhn1y0r": {
+      "vague": "Consider the origin of common kitchen spices.",
+      "implicit": "Think about how woody plants are harvested for flavor.",
+      "explicit": "It is obtained by peeling the outer layer of a tropical evergreen.",
+      "updatedAt": "2026-12-09T06:01:07.142Z"
+    },
+    "mxbjzzsogzah7c2": {
+      "vague": "Look into the anatomy of nightshades.",
+      "implicit": "The heat is concentrated in the internal membrane, not the small pips.",
+      "explicit": "The white pith attached to the inner wall contains the highest concentration of capsaicin.",
+      "updatedAt": "2026-12-09T06:01:07.142Z"
+    },
+    "mxbjzzspmnyl5fe": {
+      "vague": "Consider the production process of aged condiments.",
+      "implicit": "Think about the primary agricultural product used in Italian vinegar production.",
+      "explicit": "It is produced by a slow aging process of grape must in wooden casks.",
+      "updatedAt": "2026-12-09T06:01:07.143Z"
+    },
+    "mxbjzzsqlemr95u": {
+      "vague": "Consider the classification of common snack foods.",
+      "implicit": "Think about the structure of the seed that expands when heated.",
+      "explicit": "It is a cereal crop that retains its bran, germ, and endosperm.",
+      "updatedAt": "2026-12-09T06:01:07.143Z"
+    },
+    "mxbjzzsqa01pepf": {
+      "vague": "Consider physiological reactions to certain ingredients.",
+      "implicit": "Think about how the body regulates temperature after consuming heat-inducing compounds.",
+      "explicit": "The sensation of heat triggers sweat production, which cools the body through evaporation.",
+      "updatedAt": "2026-12-09T06:01:07.143Z"
+    },
+    "mxbjzzsroiroxds": {
+      "vague": "Consider the unique pollination method of certain fruits.",
+      "implicit": "Think about the symbiotic relationship between a specific flower and a tiny insect.",
+      "explicit": "The pollination process involves a female insect entering the bloom and becoming trapped inside.",
+      "updatedAt": "2026-12-09T06:01:07.143Z"
+    },
+    "mxbjzzssydiv4dh": {
+      "vague": "Consider the botanical definition of this tropical produce.",
+      "implicit": "It is actually a drupe, not a botanical nut.",
+      "explicit": "The hard, hairy shell is technically the endocarp of a large seed.",
+      "updatedAt": "2026-12-09T06:01:07.143Z"
+    },
+    "mxbjzzsszhi0bue": {
+      "vague": "Consider the variety of dairy products from Italy.",
+      "implicit": "Think about the distinct veining found in certain aged dairy items.",
+      "explicit": "It is a famous Italian product known for its characteristic greenish-blue mold veins.",
+      "updatedAt": "2026-12-09T06:01:07.143Z"
+    },
+    "mxbjzzst55f9ijn": {
+      "vague": "Consider the source of common table seasonings.",
+      "implicit": "Think about the processing of the same drupe at different stages of ripeness.",
+      "explicit": "Both seasonings originate from the same vine, processed differently to achieve varying colors.",
+      "updatedAt": "2026-12-09T06:01:07.143Z"
+    },
+    "mxbk02rg344zqnq": {
+      "vague": "Consider the botanical classification of common garden produce.",
+      "implicit": "Think about what defines a structure containing seeds.",
+      "explicit": "Because it develops from the ovary of a flowering plant and contains seeds, it meets the botanical criteria.",
+      "updatedAt": "2026-12-09T06:01:07.144Z"
+    },
+    "mxbk02rlkdmdn0n": {
+      "vague": "Consider the biological family of this popular legume.",
+      "implicit": "Think about whether this item grows on a tree or in the ground.",
+      "explicit": "It is a legume that grows underground, distinct from those that grow on woody branches.",
+      "updatedAt": "2026-12-09T06:01:07.144Z"
+    },
+    "mxbk02rqdr0mn64": {
+      "vague": "Consider the main component of a popular Mediterranean dip.",
+      "implicit": "Think about the legume commonly used in Middle Eastern cuisine.",
+      "explicit": "The primary base is a beige, round legume often used in salads and dips.",
+      "updatedAt": "2026-12-09T06:01:07.144Z"
+    },
+    "mxbk02rwe820s3o": {
+      "vague": "Consider the production of common condiments.",
+      "implicit": "Think about the difficulty of cultivating the authentic plant used for this green paste.",
+      "explicit": "Most commercial versions are a blend of root vegetables and coloring rather than the rare, authentic rhizome.",
+      "updatedAt": "2026-12-09T06:01:07.144Z"
+    },
+    "mxbk02s2g7uzpih": {
+      "vague": "Consider the historical value of luxury goods.",
+      "implicit": "Think about ancient civilizations in Mesoamerica.",
+      "explicit": "The beans were so highly valued by the Aztecs that they served as a medium of exchange.",
+      "updatedAt": "2026-12-09T06:01:07.145Z"
+    },
+    "mxbk02s4irghq6g": {
+      "vague": "Consider the geographic origins of common tubers.",
+      "implicit": "Think about the continent where this crop was first domesticated.",
+      "explicit": "This staple crop originated in the Andes mountains of South America, not Europe.",
+      "updatedAt": "2026-12-09T06:01:07.145Z"
+    },
+    "mxbk02s5r96055q": {
+      "vague": "Consider the botanical definition of common fruits.",
+      "implicit": "Think about where the seeds are located on this specific plant.",
+      "explicit": "Because the seeds are on the exterior, it does not fit the strict botanical definition of a true berry.",
+      "updatedAt": "2026-12-09T06:01:07.145Z"
+    },
+    "mxbk02s99io6i58": {
+      "vague": "Consider the chemical properties of tropical fruits.",
+      "implicit": "Think about why this fruit can make your tongue feel tingly or raw.",
+      "explicit": "It contains a proteolytic enzyme that actively breaks down proteins upon contact.",
+      "updatedAt": "2026-12-09T06:01:07.145Z"
+    },
+    "mxbk02sa95ir98j": {
+      "vague": "Consider the texture of various dairy products.",
+      "implicit": "Think about the difference between aged, firm items and those with a soft, creamy interior.",
+      "explicit": "This item is defined by its soft, bloomy rind and creamy, spreadable interior.",
+      "updatedAt": "2026-12-09T06:01:07.145Z"
+    },
+    "mxbk02sbxo6qa12": {
+      "vague": "Consider the botanical classification of common produce.",
+      "implicit": "Think about the definition of a fruit with a single seed and fleshy pulp.",
+      "explicit": "It meets the botanical criteria for a berry because it has a fleshy pericarp and a single seed.",
+      "updatedAt": "2026-12-09T06:01:07.145Z"
+    },
+    "mxbk02sdqk3u3rq": {
+      "vague": "Consider the global production of spices.",
+      "implicit": "Think about the island nation off the coast of East Africa.",
+      "explicit": "A single island nation is responsible for the vast majority of the world's supply of this orchid-derived flavor.",
+      "updatedAt": "2026-12-09T06:01:07.145Z"
+    },
+    "mxbk02ser6hgy41": {
+      "vague": "Consider the botanical family of stone fruits.",
+      "implicit": "Think about the relationship between the pit of this seed and other orchard fruits.",
+      "explicit": "It is a member of the same genus as peaches, plums, and cherries.",
+      "updatedAt": "2026-12-09T06:01:07.145Z"
+    },
+    "mxbk02sivzwslre": {
+      "vague": "Consider the traditional ingredients used in cheese making.",
+      "implicit": "Think about the animal-derived substance often used to curdle milk.",
+      "explicit": "Traditional production requires rennet, an enzyme sourced from the stomach lining of calves.",
+      "updatedAt": "2026-12-09T06:01:07.146Z"
+    },
+    "mxbk02sjkqf80o7": {
+      "vague": "Consider the growth habit of tropical nuts.",
+      "implicit": "Think about the unusual structure that hangs from the tree.",
+      "explicit": "The edible portion is attached to the bottom of a fleshy, pear-shaped structure.",
+      "updatedAt": "2026-12-09T06:01:07.146Z"
+    },
+    "mxbk02slh5zte8s": {
+      "vague": "Consider the botanical classification of nightshades.",
+      "implicit": "Think about the definition of a fleshy fruit produced from a single ovary.",
+      "explicit": "Despite their savory use, they are botanically classified as berries due to their internal structure.",
+      "updatedAt": "2026-12-09T06:01:07.146Z"
+    },
+    "mxbk02sl5s9jtnu": {
+      "vague": "Consider the botanical definition of garden produce.",
+      "implicit": "Think about what contains the seeds of the plant.",
+      "explicit": "Since it develops from a flower and houses seeds, it is botanically a fruit.",
+      "updatedAt": "2026-12-09T06:01:07.146Z"
     }
   }
 }
