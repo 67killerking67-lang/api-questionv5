@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:52:19.280Z",
+  "publishedAt": "2026-12-09T05:52:32.392Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -23498,6 +23498,150 @@
       "implicit": "Think of the gases in the final column of the periodic table.",
       "explicit": "These include the lightest, the one used in glowing signs, and the one common in lightbulbs.",
       "updatedAt": "2026-12-09T05:52:19.055Z"
+    },
+    "mxbjkzeg1vdqk8k": {
+      "vague": "Think about our celestial neighborhood.",
+      "implicit": "These are large bodies orbiting a central star.",
+      "explicit": "Name four of the eight major bodies in our local system.",
+      "updatedAt": "2026-12-09T05:52:32.066Z"
+    },
+    "mxbjkzeitt5s0e6": {
+      "vague": "Consider the foundation of color theory.",
+      "implicit": "These are the base pigments used to create all other hues.",
+      "explicit": "Identify the three hues that cannot be created by mixing others.",
+      "updatedAt": "2026-12-09T05:52:32.067Z"
+    },
+    "mxbjkzeln9liedh": {
+      "vague": "Look toward Northern Europe.",
+      "implicit": "These nations border a specific sea named after the region.",
+      "explicit": "Name three countries situated along the eastern shore of a sea north of Germany.",
+      "updatedAt": "2026-12-09T05:52:32.067Z"
+    },
+    "mxbjkzemntk55pj": {
+      "vague": "Think about major waterways.",
+      "implicit": "These are iconic geographical features of the second-largest continent.",
+      "explicit": "Name two significant African watercourses.",
+      "updatedAt": "2026-12-09T05:52:32.067Z"
+    },
+    "mxbjkzens32drjl": {
+      "vague": "Consider the earth beneath your feet.",
+      "implicit": "These are categorized by how they are formed.",
+      "explicit": "List three distinct geological classifications of solid earth material.",
+      "updatedAt": "2026-12-09T05:52:32.067Z"
+    },
+    "mxbjkzenf5s1gqm": {
+      "vague": "Think about the periodic table.",
+      "implicit": "These are fundamental substances that make up matter.",
+      "explicit": "List four basic building blocks of the physical world.",
+      "updatedAt": "2026-12-09T05:52:32.067Z"
+    },
+    "mxbjkzeogm7echm": {
+      "vague": "Consider the Iberian Peninsula.",
+      "implicit": "These nations share a land boundary with the country known for flamenco.",
+      "explicit": "Name two European countries that share a border with the nation containing Madrid.",
+      "updatedAt": "2026-12-09T05:52:32.067Z"
+    },
+    "mxbjkzepl4rzvqd": {
+      "vague": "Think about major global economic powers.",
+      "implicit": "This group represents seven of the world's most advanced economies.",
+      "explicit": "Name three nations that are part of the G7 forum.",
+      "updatedAt": "2026-12-09T05:52:32.067Z"
+    },
+    "mxbjkzepew2uj4r": {
+      "vague": "Consider the components of your circulatory system.",
+      "implicit": "These are the primary solid parts suspended in plasma.",
+      "explicit": "Identify two main functional categories of cells found in human veins and arteries.",
+      "updatedAt": "2026-12-09T05:52:32.068Z"
+    },
+    "mxbjkzeqzfrvcys": {
+      "vague": "Think about an orchestra.",
+      "implicit": "These are the standard groupings based on how sound is produced.",
+      "explicit": "List four distinct categories of musical instruments.",
+      "updatedAt": "2026-12-09T05:52:32.068Z"
+    },
+    "mxbjkzeqv08htct": {
+      "vague": "Think about arid landscapes.",
+      "implicit": "These areas receive very little annual precipitation.",
+      "explicit": "Name two famous large-scale dry, sandy or rocky environments.",
+      "updatedAt": "2026-12-09T05:52:32.068Z"
+    },
+    "mxbjkzerhyrrjuo": {
+      "vague": "Look toward Northern Europe.",
+      "implicit": "These nations share a cultural and historical region.",
+      "explicit": "Name three countries located on the Scandinavian Peninsula or nearby.",
+      "updatedAt": "2026-12-09T05:52:32.068Z"
+    },
+    "mxbjkzesq9n0ix3": {
+      "vague": "Think about the air we breathe.",
+      "implicit": "These are the two most abundant gases surrounding our planet.",
+      "explicit": "Identify the two gases that make up the vast majority of the atmosphere.",
+      "updatedAt": "2026-12-09T05:52:32.068Z"
+    },
+    "mxbjkzes12nttv8": {
+      "vague": "Consider a common game set.",
+      "implicit": "These are the four distinct categories of cards in a standard deck.",
+      "explicit": "List the four symbols used to categorize cards in a typical deck.",
+      "updatedAt": "2026-12-09T05:52:32.068Z"
+    },
+    "mxbjkzet2ny4l8p": {
+      "vague": "Think about the spectrum of light.",
+      "implicit": "These are distinct hues visible after a rainstorm.",
+      "explicit": "Name three of the seven colors found in a natural arc in the sky.",
+      "updatedAt": "2026-12-09T05:52:32.068Z"
+    },
+    "mxbjkzeuk8uj1vq": {
+      "vague": "Think about the largest continent.",
+      "implicit": "These are the seats of government for major nations in the East.",
+      "explicit": "Name two major administrative centers of countries in the Asian continent.",
+      "updatedAt": "2026-12-09T05:52:32.069Z"
+    },
+    "mxbjkzevwtzx4m4": {
+      "vague": "Consider geometry.",
+      "implicit": "These are classifications based on the equality of side lengths.",
+      "explicit": "List three ways to categorize a three-sided polygon based on its edges.",
+      "updatedAt": "2026-12-09T05:52:32.069Z"
+    },
+    "mxbjkzevqc2dwuc": {
+      "vague": "Think about sour produce.",
+      "implicit": "These are popular fruits known for their high vitamin C content.",
+      "explicit": "Name two common types of acidic, pulpy fruits with a thick rind.",
+      "updatedAt": "2026-12-09T05:52:32.069Z"
+    },
+    "mxbjkzewwncz5ka": {
+      "vague": "Think about ancient wisdom.",
+      "implicit": "These individuals laid the groundwork for Western thought.",
+      "explicit": "Name three influential thinkers from ancient Athens.",
+      "updatedAt": "2026-12-09T05:52:32.069Z"
+    },
+    "mxbjkzewovrfkxw": {
+      "vague": "Think about a specific island nation.",
+      "implicit": "These are two of the four constituent parts of the sovereign state.",
+      "explicit": "Name two of the four countries that form a single kingdom in Northwestern Europe.",
+      "updatedAt": "2026-12-09T05:52:32.069Z"
+    },
+    "mxbjkzf09opj6bn": {
+      "vague": "Think about global belief systems.",
+      "implicit": "These are faiths with massive follower counts worldwide.",
+      "explicit": "List three widespread belief systems practiced across the globe.",
+      "updatedAt": "2026-12-09T05:52:32.070Z"
+    },
+    "mxbjkzf3yjn04k3": {
+      "vague": "Think about energy sources.",
+      "implicit": "These are non-renewable resources extracted from the ground.",
+      "explicit": "Name two common combustible materials derived from ancient organic matter.",
+      "updatedAt": "2026-12-09T05:52:32.070Z"
+    },
+    "mxbjkzf4yx0t8x0": {
+      "vague": "Think about basic arithmetic.",
+      "implicit": "These are the fundamental ways to manipulate numbers.",
+      "explicit": "List the four primary methods used to calculate numerical values.",
+      "updatedAt": "2026-12-09T05:52:32.070Z"
+    },
+    "mxbjkzf5b9dq9s3": {
+      "vague": "Think about human biology.",
+      "implicit": "These are vital parts located inside the torso.",
+      "explicit": "Identify two major biological structures housed within the body cavity.",
+      "updatedAt": "2026-12-09T05:52:32.070Z"
     }
   }
 }
