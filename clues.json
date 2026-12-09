@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:33:06.388Z",
+  "publishedAt": "2026-12-09T05:33:25.500Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -15242,6 +15242,150 @@
       "implicit": "The story follows a high-society woman preparing for a party.",
       "explicit": "The author was a key member of the Bloomsbury Group.",
       "updatedAt": "2026-12-09T05:33:06.120Z"
+    },
+    "mxbja7rlknr4ma8": {
+      "vague": "A 20th-century work from the Soviet era.",
+      "implicit": "Features a visit by the devil to Moscow.",
+      "explicit": "Penned by a writer whose surname starts with B and ends with v.",
+      "updatedAt": "2026-12-09T05:33:25.218Z"
+    },
+    "mxbja7rmu0oepc1": {
+      "vague": "A classic work of post-colonial fiction.",
+      "implicit": "Explores the impact of European missionaries on a Nigerian village.",
+      "explicit": "Written by a renowned Nigerian novelist known for his critique of colonial narratives.",
+      "updatedAt": "2026-12-09T05:33:25.219Z"
+    },
+    "mxbja7rnjcaqclw": {
+      "vague": "A central figure in an existentialist novel.",
+      "implicit": "He famously displays indifference at his mother's funeral.",
+      "explicit": "The name is a two-syllable French surname starting with M.",
+      "updatedAt": "2026-12-09T05:33:25.219Z"
+    },
+    "mxbja7rnjam304k": {
+      "vague": "A dense mystery set in a medieval monastery.",
+      "implicit": "Combines semiotics, biblical analysis, and detective work.",
+      "explicit": "Authored by an Italian professor and philosopher.",
+      "updatedAt": "2026-12-09T05:33:25.219Z"
+    },
+    "mxbja7ro8nutyyn": {
+      "vague": "A story involving a struggle at sea.",
+      "implicit": "Focuses on an aging fisherman's battle with a giant marlin.",
+      "explicit": "A short masterpiece by the author of A Farewell to Arms.",
+      "updatedAt": "2026-12-09T05:33:25.219Z"
+    },
+    "mxbjacztve8h18d": {
+      "vague": "A man living under a totalitarian regime.",
+      "implicit": "He works at the Ministry of Truth.",
+      "explicit": "His first name is shared with a famous British wartime leader.",
+      "updatedAt": "2026-12-09T05:33:25.220Z"
+    },
+    "mxbjad04orfmeh3": {
+      "vague": "A psychological exploration of guilt and redemption.",
+      "implicit": "Set in St. Petersburg, focusing on a student who commits a murder.",
+      "explicit": "Written by the Russian author of The Brothers Karamazov.",
+      "updatedAt": "2026-12-09T05:33:25.220Z"
+    },
+    "mxbjad0591wvd7w": {
+      "vague": "A historical novel set during the French Revolution.",
+      "implicit": "Contrasts life in London and Paris.",
+      "explicit": "A famous work by the author of Oliver Twist.",
+      "updatedAt": "2026-12-09T05:33:25.220Z"
+    },
+    "mxbjad0783dtef5": {
+      "vague": "A legendary detective based in London.",
+      "implicit": "Known for his residence on Baker Street.",
+      "explicit": "Created by a Scottish physician who also wrote historical adventures.",
+      "updatedAt": "2026-12-09T05:33:25.220Z"
+    },
+    "mxbjad09lwv2p42": {
+      "vague": "A survival story featuring schoolboys.",
+      "implicit": "The social order breaks down after a plane crash.",
+      "explicit": "The location is a remote, uninhabited tropical landmass.",
+      "updatedAt": "2026-12-09T05:33:25.221Z"
+    },
+    "mxbjad0ewloj9a4": {
+      "vague": "A gothic tale about a scientific experiment gone wrong.",
+      "implicit": "The being is often mistakenly called by the scientist's surname.",
+      "explicit": "The entity is technically unnamed and referred to by its nature.",
+      "updatedAt": "2026-12-09T05:33:25.222Z"
+    },
+    "mxbjad0g9ihrr5p": {
+      "vague": "A Pulitzer Prize-winning novel about the legacy of slavery.",
+      "implicit": "Centers on a mother haunted by the ghost of her child.",
+      "explicit": "Written by the first African American woman to win the Nobel Prize in Literature.",
+      "updatedAt": "2026-12-09T05:33:25.222Z"
+    },
+    "mxbjad0hm2su3yg": {
+      "vague": "An ancient epic poem.",
+      "implicit": "Details a long, difficult journey home after a war.",
+      "explicit": "Attributed to the legendary blind poet of ancient Greece.",
+      "updatedAt": "2026-12-09T05:33:25.222Z"
+    },
+    "mxbjad0hhnkzji0": {
+      "vague": "A young girl growing up in the American South.",
+      "implicit": "Her father is a lawyer defending a man falsely accused of a crime.",
+      "explicit": "The nickname of Jean Louise, a character created by Harper Lee.",
+      "updatedAt": "2026-12-09T05:33:25.222Z"
+    },
+    "mxbjad0i8c054a2": {
+      "vague": "A Shakespearean tragedy.",
+      "implicit": "The protagonist seeks revenge for his father's death in Denmark.",
+      "explicit": "The title is the name of the Prince of Denmark.",
+      "updatedAt": "2026-12-09T05:33:25.223Z"
+    },
+    "mxbjad0j9hlqzne": {
+      "vague": "A landmark of magical realism.",
+      "implicit": "Follows the Buendía family through several generations.",
+      "explicit": "Written by a Colombian Nobel laureate.",
+      "updatedAt": "2026-12-09T05:33:25.223Z"
+    },
+    "mxbjad0j06l5ffj": {
+      "vague": "A novel about vanity and moral corruption.",
+      "implicit": "A man remains young while his portrait ages.",
+      "explicit": "Written by the Irish playwright and wit who wrote The Importance of Being Earnest.",
+      "updatedAt": "2026-12-09T05:33:25.223Z"
+    },
+    "mxbjad0kgahqxmt": {
+      "vague": "A classic 19th-century romance of manners.",
+      "implicit": "Focuses on the romantic tensions between a spirited woman and a wealthy landowner.",
+      "explicit": "A famous novel by Jane Austen.",
+      "updatedAt": "2026-12-09T05:33:25.223Z"
+    },
+    "mxbjad0mg60n6cn": {
+      "vague": "The vessel used to hunt a legendary white whale.",
+      "implicit": "Commanded by Captain Ahab.",
+      "explicit": "A name starting with P, often associated with this specific literary voyage.",
+      "updatedAt": "2026-12-09T05:33:25.223Z"
+    },
+    "mxbjad0np5blmh4": {
+      "vague": "A dark, atmospheric poem.",
+      "implicit": "Features a talking bird that repeatedly says a single word.",
+      "explicit": "Written by the master of the macabre who wrote The Tell-Tale Heart.",
+      "updatedAt": "2026-12-09T05:33:25.223Z"
+    },
+    "mxbjad0n4am9s5e": {
+      "vague": "A gothic novel set on the Yorkshire moors.",
+      "implicit": "Focuses on the intense, destructive relationship between Heathcliff and Catherine.",
+      "explicit": "Written by one of the three famous literary sisters of the 19th century.",
+      "updatedAt": "2026-12-09T05:33:25.223Z"
+    },
+    "mxbjad0oq4gt61l": {
+      "vague": "A critique of 1920s American society.",
+      "implicit": "Explores the corruption of wealth and the pursuit of social status.",
+      "explicit": "The elusive goal of prosperity that drives the protagonist.",
+      "updatedAt": "2026-12-09T05:33:25.224Z"
+    },
+    "mxbjad0o8bz44uh": {
+      "vague": "A massive French novel about social injustice.",
+      "implicit": "Follows Jean Valjean's struggle for redemption.",
+      "explicit": "Written by the author of The Hunchback of Notre-Dame.",
+      "updatedAt": "2026-12-09T05:33:25.224Z"
+    },
+    "mxbjad0pob2lhig": {
+      "vague": "A novel about teenage alienation.",
+      "implicit": "The protagonist wanders New York City after being expelled from school.",
+      "explicit": "Written by J.D. Salinger.",
+      "updatedAt": "2026-12-09T05:33:25.224Z"
     }
   }
 }
