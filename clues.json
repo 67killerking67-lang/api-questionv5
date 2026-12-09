@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:45:59.768Z",
+  "publishedAt": "2026-12-09T05:46:17.622Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -20696,6 +20696,144 @@
       "implicit": "These are the primary islands that form the bulk of the nation.",
       "explicit": "List the four largest islands that comprise the majority of this country's land.",
       "updatedAt": "2026-12-09T05:45:59.516Z"
+    },
+    "mxbjh2lqsu5ci5y": {
+      "vague": "Look to Northern Europe.",
+      "implicit": "These nations share historical ties and linguistic similarities.",
+      "explicit": "Include the nations of the Nordic region excluding Finland and Iceland.",
+      "updatedAt": "2026-12-09T05:46:17.379Z"
+    },
+    "mxbjh2lrchpv7mi": {
+      "vague": "Consider the vast bodies of saltwater covering the globe.",
+      "implicit": "They are ranked by their total surface area.",
+      "explicit": "Include the one surrounding the North Pole and the three major basins between the landmasses.",
+      "updatedAt": "2026-12-09T05:46:17.380Z"
+    },
+    "mxbjh2lsml4hvsm": {
+      "vague": "Consider global demographic giants.",
+      "implicit": "Two are in Asia, one is in North America.",
+      "explicit": "These nations occupy the top three spots in current global census data.",
+      "updatedAt": "2026-12-09T05:46:17.380Z"
+    },
+    "mxbjh2lsjxzzs27": {
+      "vague": "Focus on Central Europe.",
+      "implicit": "This landlocked nation is surrounded by five neighbors.",
+      "explicit": "The neighbors include a microstate, two major powers to the north and west, and two southern neighbors.",
+      "updatedAt": "2026-12-09T05:46:17.380Z"
+    },
+    "mxbjh2lt82vx85o": {
+      "vague": "Think about tectonic activity.",
+      "implicit": "They describe how crustal segments interact at their edges.",
+      "explicit": "One involves pulling apart, one pushing together, and one sliding past.",
+      "updatedAt": "2026-12-09T05:46:17.380Z"
+    },
+    "mxbjh2luwo6xw1h": {
+      "vague": "Think about the annual cycle.",
+      "implicit": "These are defined by the Earth's axial tilt.",
+      "explicit": "The cycle begins with renewal, transitions to heat, then harvest, and finally dormancy.",
+      "updatedAt": "2026-12-09T05:46:17.381Z"
+    },
+    "mxbjh2luj5nemmb": {
+      "vague": "Look at the upper left corner of the contiguous United States.",
+      "implicit": "These states are known for their mountainous terrain and coastal proximity.",
+      "explicit": "The group consists of two coastal states and one inland state.",
+      "updatedAt": "2026-12-09T05:46:17.381Z"
+    },
+    "mxbjh2lv66cuwr1": {
+      "vague": "Think of major emerging economies.",
+      "implicit": "This acronym represents five large nations across four continents.",
+      "explicit": "The group includes the largest nations in South America, Eurasia, South Asia, East Asia, and Southern Africa.",
+      "updatedAt": "2026-12-09T05:46:17.381Z"
+    },
+    "mxbjh2lxb5xlvf2": {
+      "vague": "Consider how temperature varies by latitude.",
+      "implicit": "They categorize regions based on their distance from the equator.",
+      "explicit": "The categories are the hot belt, the middle zone, and the cold zones.",
+      "updatedAt": "2026-12-09T05:46:17.381Z"
+    },
+    "mxbjh2lyyq194bu": {
+      "vague": "Think about the internal structure of the planet.",
+      "implicit": "The composition changes from the surface toward the center.",
+      "explicit": "Includes the outer shell, the thick middle layer, and two central metallic sections.",
+      "updatedAt": "2026-12-09T05:46:17.382Z"
+    },
+    "mxbjh2lyxm0ezed": {
+      "vague": "Consider regions with extremely low precipitation.",
+      "implicit": "The top two are defined by ice and cold rather than sand.",
+      "explicit": "The largest is at the South Pole, the second is at the North Pole, and the third is in Northern Africa.",
+      "updatedAt": "2026-12-09T05:46:17.382Z"
+    },
+    "mxbjh2m0ji6hr62": {
+      "vague": "Think of the world's most dense urban centers.",
+      "implicit": "These are the largest metropolitan areas by total inhabitants.",
+      "explicit": "Includes one in Japan, one in India, one in China, and one in Brazil.",
+      "updatedAt": "2026-12-09T05:46:17.382Z"
+    },
+    "mxbjh2m08ejk5nl": {
+      "vague": "Consider the major elevated landforms in Europe.",
+      "implicit": "These ranges are located in the central, southwestern, and eastern parts of the continent.",
+      "explicit": "One is central, one is on the border of Spain and France, and one is in Eastern Europe.",
+      "updatedAt": "2026-12-09T05:46:17.382Z"
+    },
+    "mxbjh2m1gr9zlq9": {
+      "vague": "Look at the largest inland body of water.",
+      "implicit": "It is bordered by nations in Central Asia, the Caucasus, and Eastern Europe.",
+      "explicit": "The bordering nations include the largest country in the world, the largest landlocked country, and three others.",
+      "updatedAt": "2026-12-09T05:46:17.382Z"
+    },
+    "mxbjh2m2m95tyls": {
+      "vague": "Think about the geological classification of solid ground.",
+      "implicit": "They are categorized by how they are formed.",
+      "explicit": "One comes from cooling magma, one from compacted particles, and one from heat and pressure.",
+      "updatedAt": "2026-12-09T05:46:17.382Z"
+    },
+    "mxbjh2m20ahgb34": {
+      "vague": "Think about the compass points.",
+      "implicit": "Translate the four standard directions into the language of Spain.",
+      "explicit": "The terms correspond to the top, bottom, right, and left of a map.",
+      "updatedAt": "2026-12-09T05:46:17.383Z"
+    },
+    "mxbjh2m3z6f4srp": {
+      "vague": "Look at the western coast of South America.",
+      "implicit": "The nation is long and narrow.",
+      "explicit": "Its neighbors are to the north, northeast, and east.",
+      "updatedAt": "2026-12-09T05:46:17.383Z"
+    },
+    "mxbjh2m44deewdr": {
+      "vague": "Consider the land area of US states.",
+      "implicit": "The list includes the largest state and four others in the West.",
+      "explicit": "The list includes the state at the far north, two in the Southwest, one in the West, and one in the Mountain region.",
+      "updatedAt": "2026-12-09T05:46:17.383Z"
+    },
+    "mxbjh2m57w0lk4v": {
+      "vague": "Think about major American waterways.",
+      "implicit": "One is the longest, one is its primary tributary, and one flows through the Grand Canyon.",
+      "explicit": "The list includes the main central artery, its largest tributary, and the primary river of the Southwest.",
+      "updatedAt": "2026-12-09T05:46:17.383Z"
+    },
+    "mxbjh2m6nshgaf3": {
+      "vague": "Look at the easternmost point of the African continent.",
+      "implicit": "These nations are situated near the Gulf of Aden.",
+      "explicit": "Includes the nation with the longest history, the one that gained independence from it, and the one on the coast.",
+      "updatedAt": "2026-12-09T05:46:17.383Z"
+    },
+    "mxbjh2m7cj1xnlf": {
+      "vague": "Consider the central European power.",
+      "implicit": "It shares borders with nine countries.",
+      "explicit": "Name five of the nine, including the ones to the west, north, east, and southeast.",
+      "updatedAt": "2026-12-09T05:46:17.383Z"
+    },
+    "mxbjh2m7xc38ooj": {
+      "vague": "Think about the most populated urban areas in Canada.",
+      "implicit": "Two are in the east, one is on the west coast.",
+      "explicit": "The list includes the largest city in Ontario, the largest in Quebec, and the largest in British Columbia.",
+      "updatedAt": "2026-12-09T05:46:17.384Z"
+    },
+    "mxbjh2m80l0s90d": {
+      "vague": "Consider the large landmasses within the Mediterranean Sea.",
+      "implicit": "They are ranked by their total area.",
+      "explicit": "The list includes the largest island in the sea, the second largest, the third largest, and the fourth largest.",
+      "updatedAt": "2026-12-09T05:46:17.384Z"
     }
   }
 }
