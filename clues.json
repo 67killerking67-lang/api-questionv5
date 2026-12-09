@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:34:28.884Z",
+  "publishedAt": "2026-12-09T05:34:45.946Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -15536,6 +15536,156 @@
       "implicit": "The group descends into savagery and tribalism.",
       "explicit": "This character leads the group that eventually hunts the others.",
       "updatedAt": "2026-12-09T05:34:28.656Z"
+    },
+    "mxbjahyjtbyny09": {
+      "vague": "A classic 19th-century English novel.",
+      "implicit": "Set in a wild, desolate landscape in northern England.",
+      "explicit": "The location shares its name with the rugged, hilly terrain of a specific northern county.",
+      "updatedAt": "2026-12-09T05:34:45.660Z"
+    },
+    "mxbjahyl9azfnld": {
+      "vague": "A seminal work of 20th-century absurdist fiction.",
+      "implicit": "Written by a German-speaking author from Prague.",
+      "explicit": "The author is famous for his surname being synonymous with nightmarish, bureaucratic situations.",
+      "updatedAt": "2026-12-09T05:34:45.661Z"
+    },
+    "mxbjahyqcy796dk": {
+      "vague": "A Pulitzer Prize-winning American novel.",
+      "implicit": "Explores the legacy of slavery in the post-Civil War era.",
+      "explicit": "Written by the first African American woman to win the Nobel Prize in Literature.",
+      "updatedAt": "2026-12-09T05:34:45.661Z"
+    },
+    "mxbjahyr3swoubz": {
+      "vague": "A chemical substance used for social control.",
+      "implicit": "Used in a famous dystopian future to ensure happiness.",
+      "explicit": "A two-syllable word that sounds like a common medical prefix.",
+      "updatedAt": "2026-12-09T05:34:45.661Z"
+    },
+    "mxbjahysgfvnpdh": {
+      "vague": "A mid-20th-century novel set in Mexico.",
+      "implicit": "The narrative focuses on a British consul during the Day of the Dead.",
+      "explicit": "The author is a British writer whose surname sounds like a low-lying area.",
+      "updatedAt": "2026-12-09T05:34:45.661Z"
+    },
+    "mxbjahytvi1x539": {
+      "vague": "A landmark novel about identity and race.",
+      "implicit": "The character is never given a proper name throughout the text.",
+      "explicit": "The narrator remains a mystery, representing a collective experience rather than an individual.",
+      "updatedAt": "2026-12-09T05:34:45.661Z"
+    },
+    "mxbjahyu889nzw6": {
+      "vague": "The first volume of a massive multi-part French masterpiece.",
+      "implicit": "Focuses on the narrator's childhood memories in a specific village.",
+      "explicit": "Named after the family that the narrator's family visits in the countryside.",
+      "updatedAt": "2026-12-09T05:34:45.662Z"
+    },
+    "mxbjahyv1vgjb0t": {
+      "vague": "A novel depicting Gilded Age New York society.",
+      "implicit": "Focuses on the rigid social codes of the upper class.",
+      "explicit": "Written by a Pulitzer Prize-winning female author known for her focus on social manners.",
+      "updatedAt": "2026-12-09T05:34:45.662Z"
+    },
+    "mxbjahyx5re27id": {
+      "vague": "A famous 20th-century political writer.",
+      "implicit": "Used a pen name for his most famous works.",
+      "explicit": "His birth name is a common English surname shared with a former British Prime Minister.",
+      "updatedAt": "2026-12-09T05:34:45.662Z"
+    },
+    "mxbjahyxk455uq9": {
+      "vague": "A monumental work of Austrian modernist literature.",
+      "implicit": "Explores the intellectual and cultural decline of the Austro-Hungarian Empire.",
+      "explicit": "The author shares a surname with a famous Austrian composer of the same era.",
+      "updatedAt": "2026-12-09T05:34:45.662Z"
+    },
+    "mxbjahyy3u276ao": {
+      "vague": "A single day is the focus of this entire novel.",
+      "implicit": "The date is celebrated annually by fans of the book.",
+      "explicit": "Occurs in the middle of the sixth month of the year 1904.",
+      "updatedAt": "2026-12-09T05:34:45.663Z"
+    },
+    "mxbjahz0b330qaw": {
+      "vague": "A character trapped in a nightmarish legal system.",
+      "implicit": "He is arrested for a crime that is never explained.",
+      "explicit": "The name consists of a common first name followed by a single letter.",
+      "updatedAt": "2026-12-09T05:34:45.663Z"
+    },
+    "mxbjahz03ks750q": {
+      "vague": "A series of novels by an Egyptian Nobel laureate.",
+      "implicit": "Follows three generations of a family in a capital city.",
+      "explicit": "The title refers to the capital city of Egypt.",
+      "updatedAt": "2026-12-09T05:34:45.663Z"
+    },
+    "mxbjahz1owyqvod": {
+      "vague": "A novel about the decline of the Habsburg Empire.",
+      "implicit": "Follows the history of a family over three generations.",
+      "explicit": "The title refers to a specific military musical composition.",
+      "updatedAt": "2026-12-09T05:34:45.663Z"
+    },
+    "mxbjahz24eup2l5": {
+      "vague": "An English country house is central to the plot.",
+      "implicit": "The story is narrated by Charles Ryder.",
+      "explicit": "The house shares its name with the title of the novel.",
+      "updatedAt": "2026-12-09T05:34:45.663Z"
+    },
+    "mxbjahz3mes029f": {
+      "vague": "A major post-war German novel.",
+      "implicit": "The protagonist uses a loud instrument to protest society.",
+      "explicit": "The title refers to a small percussion instrument made of metal.",
+      "updatedAt": "2026-12-09T05:34:45.663Z"
+    },
+    "mxbjahz4duwo3p8": {
+      "vague": "An anonymous Middle English author.",
+      "implicit": "Named after one of his other famous poems.",
+      "explicit": "The author is identified by the title of a poem about a lost child.",
+      "updatedAt": "2026-12-09T05:34:45.664Z"
+    },
+    "mxbjahz5mjumwbp": {
+      "vague": "The central figure in a complex postmodern novel.",
+      "implicit": "He is a lieutenant involved in secret rocket research.",
+      "explicit": "His surname is a synonym for a slow-moving creature.",
+      "updatedAt": "2026-12-09T05:34:45.664Z"
+    },
+    "mxbjahz6baf8rus": {
+      "vague": "The national epic of Portugal.",
+      "implicit": "Celebrates the voyages of Vasco da Gama.",
+      "explicit": "The author is the most famous poet in the Portuguese language.",
+      "updatedAt": "2026-12-09T05:34:45.664Z"
+    },
+    "mxbjahz7q6o842p": {
+      "vague": "A Roman-inspired title for a famous jazz-age novel.",
+      "implicit": "Refers to a character from the Satyricon.",
+      "explicit": "The name of a wealthy freedman known for his lavish banquet.",
+      "updatedAt": "2026-12-09T05:34:45.664Z"
+    },
+    "mxbjahz7vefr62m": {
+      "vague": "A play by a famous German dramatist.",
+      "implicit": "Uses alienation effects and political themes.",
+      "explicit": "The author is known for his epic theater and collaboration with Kurt Weill.",
+      "updatedAt": "2026-12-09T05:34:45.664Z"
+    },
+    "mxbjahz8hlzw7f3": {
+      "vague": "The setting of a famous Shakespearean play.",
+      "implicit": "It is a remote location where magic occurs.",
+      "explicit": "The text never provides a specific geographical name for the landmass.",
+      "updatedAt": "2026-12-09T05:34:45.664Z"
+    },
+    "mxbjahz9qwcjy93": {
+      "vague": "A posthumously published masterpiece of Portuguese literature.",
+      "implicit": "A collection of fragments and philosophical musings.",
+      "explicit": "Written by a poet who used many different heteronyms.",
+      "updatedAt": "2026-12-09T05:34:45.664Z"
+    },
+    "mxbjahz9dkdm0nj": {
+      "vague": "A medieval monastery building.",
+      "implicit": "It houses the forbidden knowledge in the novel.",
+      "explicit": "The name is Latin for a large building or structure.",
+      "updatedAt": "2026-12-09T05:34:45.664Z"
+    },
+    "mxbjahzag4wkj0b": {
+      "vague": "An 18th-century English novel known for its digressions.",
+      "implicit": "The narrator struggles to tell his own life story.",
+      "explicit": "The title includes the name of the main character and his status as a gentleman.",
+      "updatedAt": "2026-12-09T05:34:45.665Z"
     }
   }
 }
