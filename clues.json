@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:53:32.231Z",
+  "publishedAt": "2026-12-09T05:53:47.984Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -24218,6 +24218,156 @@
       "implicit": "It has a flat surface supported by vertical pillars.",
       "explicit": "It stands on four supports but remains stationary.",
       "updatedAt": "2026-12-09T05:53:31.985Z"
+    },
+    "mxbjpv4kkd333bb": {
+      "vague": "It is a common physical condition.",
+      "implicit": "You often catch it during winter months.",
+      "explicit": "It involves sneezing, coughing, and feeling under the weather.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4lu3s8nxz": {
+      "vague": "It is a household cleaning tool.",
+      "implicit": "It is porous and absorbent.",
+      "explicit": "It is often used in the kitchen to wipe up spills.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4nze7cp7w": {
+      "vague": "It is a small tool used in crafts.",
+      "implicit": "It is used for joining fabrics together.",
+      "explicit": "It is thin, sharp, and pulls thread through material.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4os8skojh": {
+      "vague": "It is an abstract measure of time.",
+      "implicit": "It only moves in one direction throughout a lifetime.",
+      "explicit": "It is the number of years you have lived.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4pcqg6gq9": {
+      "vague": "It is a source of information.",
+      "implicit": "It contains many pages of written content.",
+      "explicit": "It is bound together and found in libraries.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4qry24kb1": {
+      "vague": "It is something you possess.",
+      "implicit": "It is how people identify you.",
+      "explicit": "It is the word people call you by.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4r85eby0x": {
+      "vague": "It is an item of clothing.",
+      "implicit": "It is designed to cover your hand.",
+      "explicit": "It has separate sections for each digit.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4scp437eb": {
+      "vague": "It is a container.",
+      "implicit": "It is used for brewing a hot beverage.",
+      "explicit": "It has a spout and a handle, and the word starts and ends with the same letter.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4srdixah7": {
+      "vague": "It is a small paper item.",
+      "implicit": "It is used for mailing letters.",
+      "explicit": "It is stuck to an envelope to pay for delivery.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4tqr73mh4": {
+      "vague": "It is a small metal object.",
+      "implicit": "It is used as currency.",
+      "explicit": "It has two sides, often featuring a face and a symbol.",
+      "updatedAt": "2026-12-09T05:53:47.734Z"
+    },
+    "mxbjpv4td3q28jw": {
+      "vague": "It is a concept of time.",
+      "implicit": "It is the day following the current one.",
+      "explicit": "It is always just one day away.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4uf7q79g9": {
+      "vague": "It is an intangible commitment.",
+      "implicit": "It involves giving your word to someone.",
+      "explicit": "If you fail to keep it, you have betrayed trust.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4vk7owxzn": {
+      "vague": "It is an electronic interface.",
+      "implicit": "It is used for typing on a computer.",
+      "explicit": "It features a layout of letters, numbers, and symbols.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4vq0mc64o": {
+      "vague": "It is a biological organism.",
+      "implicit": "It is a type of fungus.",
+      "explicit": "It has a cap and a stem, and grows in damp places.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4wdqgx7kc": {
+      "vague": "It is a linguistic riddle.",
+      "implicit": "It refers to the way a specific word is written.",
+      "explicit": "The word itself is the answer to the riddle.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4w33qlugx": {
+      "vague": "It is a part of your body.",
+      "implicit": "It is located on your right arm.",
+      "explicit": "It is the joint that allows your right arm to bend.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4xzark2qb": {
+      "vague": "It is a household object.",
+      "implicit": "It provides light as it is consumed.",
+      "explicit": "It is made of wax and has a burning wick.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4x7p2uw3a": {
+      "vague": "It is a financial institution.",
+      "implicit": "It manages money and accounts.",
+      "explicit": "It is a place where you deposit or withdraw funds.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4yx1rk2oi": {
+      "vague": "It is an environmental condition.",
+      "implicit": "It is the absence of light.",
+      "explicit": "It occurs when the sun goes down.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4yc3yzu6o": {
+      "vague": "It is a natural feature.",
+      "implicit": "It is a flowing body of water.",
+      "explicit": "It has banks and a mouth, but no furniture.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4z82qsa06": {
+      "vague": "It is a natural element.",
+      "implicit": "It flows downhill.",
+      "explicit": "It is essential for life and fills oceans.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv4zys3w8sy": {
+      "vague": "It is a plant.",
+      "implicit": "It is a type of vegetable.",
+      "explicit": "It has a heart, leaves, and is often eaten in dips.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv5065tl2ty": {
+      "vague": "It is something you produce.",
+      "implicit": "It is necessary for survival.",
+      "explicit": "It is the air you inhale and exhale.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv50812tdlq": {
+      "vague": "It is a personal accessory.",
+      "implicit": "It is used to keep track of time.",
+      "explicit": "It is worn on the wrist.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv51d68cgqf": {
+      "vague": "It is a form of humor.",
+      "implicit": "It is meant to make people laugh.",
+      "explicit": "It is a short story or statement with a punchline.",
+      "updatedAt": "2026-12-09T05:53:47.735Z"
     }
   }
 }
