@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:22:38.543Z",
+  "publishedAt": "2026-12-09T05:22:49.300Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -7562,6 +7562,138 @@
       "implicit": "One wrote about the early empire's corruption; the other wrote the history of the city's rise.",
       "explicit": "The author of the 'Annals' and the author of 'Ab Urbe Condita'.",
       "updatedAt": "2026-12-09T05:22:38.302Z"
+    },
+    "mxbi92nzev206rn": {
+      "vague": "Think of the mid-20th century global conflict.",
+      "implicit": "Consider the primary nations that formed an alliance against the Allies.",
+      "explicit": "Include the central European nation, the East Asian archipelago, and the Mediterranean peninsula.",
+      "updatedAt": "2026-12-09T05:22:49.024Z"
+    },
+    "mxbi92o06nvt5tu": {
+      "vague": "Look at the early history of the American executive branch.",
+      "implicit": "These individuals served during the late 18th and early 19th centuries.",
+      "explicit": "The list begins with the general who led the revolution and ends with the primary author of the Constitution.",
+      "updatedAt": "2026-12-09T05:22:49.024Z"
+    },
+    "mxbi92o0v1n3brv": {
+      "vague": "Focus on the region known as the cradle of civilization.",
+      "implicit": "These waterways define the area between the Zagros Mountains and the Arabian Desert.",
+      "explicit": "One name starts with T and the other with E; they flow through modern-day Iraq.",
+      "updatedAt": "2026-12-09T05:22:49.024Z"
+    },
+    "mxbi92o1anlpohh": {
+      "vague": "Think of the national emblem of a major Western European republic.",
+      "implicit": "The flag is composed of three vertical bands.",
+      "explicit": "The colors represent liberty, equality, and fraternity.",
+      "updatedAt": "2026-12-09T05:22:49.024Z"
+    },
+    "mxbi92o3lzio3p6": {
+      "vague": "Look toward the mythology of Northern Europe.",
+      "implicit": "These figures are associated with the pantheon of the Norse people.",
+      "explicit": "Include the All-Father, the wielder of the hammer, and the trickster.",
+      "updatedAt": "2026-12-09T05:22:49.024Z"
+    },
+    "mxbi92o3198f7uz": {
+      "vague": "Focus on a catastrophic natural event in ancient Italy.",
+      "implicit": "The event involved a volcanic eruption near the Bay of Naples.",
+      "explicit": "One site is famous for its preserved ruins, the other for its library of papyri.",
+      "updatedAt": "2026-12-09T05:22:49.024Z"
+    },
+    "mxbi92o4ra2ghxo": {
+      "vague": "Consider the belief systems with the largest global followings.",
+      "implicit": "These are traditions that have shaped human civilization for millennia.",
+      "explicit": "Think of the major monotheistic and dharmic faiths.",
+      "updatedAt": "2026-12-09T05:22:49.025Z"
+    },
+    "mxbi92o47pvmee1": {
+      "vague": "Look at the expansion of the American union during the mid-20th century.",
+      "implicit": "These were the last two territories to be granted full statehood.",
+      "explicit": "One is the largest state by area; the other is an island chain in the Pacific.",
+      "updatedAt": "2026-12-09T05:22:49.025Z"
+    },
+    "mxbi92o5m49l7pc": {
+      "vague": "Think of the political alliance that dominated the late Roman Republic.",
+      "implicit": "This was an informal pact between three powerful Roman figures.",
+      "explicit": "Includes the conqueror of Gaul, the wealthy financier, and the famous general who was his rival.",
+      "updatedAt": "2026-12-09T05:22:49.025Z"
+    },
+    "mxbi92o5ce6n07g": {
+      "vague": "Focus on the ancient Mediterranean struggle for dominance.",
+      "implicit": "These conflicts spanned over a century between two rival powers.",
+      "explicit": "One power was based in the Italian peninsula, the other in North Africa.",
+      "updatedAt": "2026-12-09T05:22:49.025Z"
+    },
+    "mxbi92o51anusnk": {
+      "vague": "Consider the timeline of the major political upheaval in late 18th-century Europe.",
+      "implicit": "The movement shifted from constitutional reform to extreme violence and finally to a new order.",
+      "explicit": "The phases include the initial constitutional period, the period of terror, and the executive committee period.",
+      "updatedAt": "2026-12-09T05:22:49.026Z"
+    },
+    "mxbi92o6pxihze9": {
+      "vague": "Look at the spiritual beliefs of the Andean empire.",
+      "implicit": "These deities were central to the state religion of the civilization centered in Cusco.",
+      "explicit": "Include the Sun god, the creator god, and the Earth mother.",
+      "updatedAt": "2026-12-09T05:22:49.026Z"
+    },
+    "mxbi92o7qoiud4x": {
+      "vague": "Think of the Age of Discovery.",
+      "implicit": "These individuals sailed across the Atlantic to map the Americas.",
+      "explicit": "Include the Italian who sailed for Spain, the Portuguese navigator, and the French explorer of Canada.",
+      "updatedAt": "2026-12-09T05:22:49.026Z"
+    },
+    "mxbi92o7c7vi2jz": {
+      "vague": "Focus on the leaders of the 20th-century communist superpower.",
+      "implicit": "These figures held supreme power in the Kremlin.",
+      "explicit": "Include the founder of the state and his immediate successor who industrialized the nation.",
+      "updatedAt": "2026-12-09T05:22:49.026Z"
+    },
+    "mxbi92o79s3tk4m": {
+      "vague": "Consider the foundational thinkers of the Western intellectual tradition.",
+      "implicit": "They lived in Athens during the classical period.",
+      "explicit": "The lineage flows from the teacher of the man who wrote the dialogues to the tutor of Alexander the Great.",
+      "updatedAt": "2026-12-09T05:22:49.026Z"
+    },
+    "mxbi92o7iroyo9a": {
+      "vague": "Think of the long-lasting imperial eras of East Asia.",
+      "implicit": "These periods are named after the ruling families that unified the region.",
+      "explicit": "Include the era of silk road expansion, the golden age of poetry, and the final two imperial houses.",
+      "updatedAt": "2026-12-09T05:22:49.026Z"
+    },
+    "mxbi92o7vleemdd": {
+      "vague": "Look at the female monarchs who defined eras in British history.",
+      "implicit": "One reigned during the Renaissance; the other during the Industrial Revolution.",
+      "explicit": "One was the last Tudor; the other was the grandmother of Europe.",
+      "updatedAt": "2026-12-09T05:22:49.026Z"
+    },
+    "mxbi92o7e51e9ow": {
+      "vague": "Focus on the territories established in the Levant during the Middle Ages.",
+      "implicit": "These were formed as a result of the expeditions to the Holy Land.",
+      "explicit": "Include the county in northern Mesopotamia, the principality in Syria, and the capital of the kingdom.",
+      "updatedAt": "2026-12-09T05:22:49.027Z"
+    },
+    "mxbi92o7rgr5r4l": {
+      "vague": "Think of the architectural styles of ancient Greece.",
+      "implicit": "These are the three primary orders of classical building design.",
+      "explicit": "One is simple, one features scrolls, and one features elaborate acanthus leaves.",
+      "updatedAt": "2026-12-09T05:22:49.027Z"
+    },
+    "mxbi92o7clts4l7": {
+      "vague": "Consider the urban centers of the pre-Columbian civilization in Central America.",
+      "implicit": "These sites are famous for their stepped pyramids and astronomical observatories.",
+      "explicit": "Include the major power in the Petén Basin and the site famous for its massive pyramid temple.",
+      "updatedAt": "2026-12-09T05:22:49.027Z"
+    },
+    "mxbi92o8wp2n466": {
+      "vague": "Focus on the naval and island-hopping campaigns in the Pacific.",
+      "implicit": "These engagements were pivotal to the Allied victory over Japan.",
+      "explicit": "Include the turning point naval battle, the volcanic island siege, and the final major amphibious assault.",
+      "updatedAt": "2026-12-09T05:22:49.027Z"
+    },
+    "mxbi92o87b0fyaj": {
+      "vague": "Consider the economic collapse of the late 1920s.",
+      "implicit": "These events triggered a decade of global financial hardship.",
+      "explicit": "The events involve the collapse of the New York trading floor and the widespread failure of financial institutions.",
+      "updatedAt": "2026-12-09T05:22:49.027Z"
     }
   }
 }
