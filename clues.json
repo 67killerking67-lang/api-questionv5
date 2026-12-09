@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:18:37.662Z",
+  "publishedAt": "2026-12-09T06:18:55.277Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -33812,6 +33812,156 @@
       "implicit": "It is a high number in the thousands.",
       "explicit": "It is two and a half times one thousand.",
       "updatedAt": "2026-12-09T06:18:37.408Z"
+    },
+    "mxbkj2cjw9kprdx": {
+      "vague": "Relates to visual rendering technology.",
+      "implicit": "Concerns the most advanced rendering setting available.",
+      "explicit": "Refers to the setting that simulates light behavior in the engine.",
+      "updatedAt": "2026-12-09T06:18:54.986Z"
+    },
+    "mxbkj2ck8ckae9s": {
+      "vague": "Relates to the environment background.",
+      "implicit": "It is the most basic, generic term for the heavens above.",
+      "explicit": "A simple, three-letter word for the firmament.",
+      "updatedAt": "2026-12-09T06:18:54.987Z"
+    },
+    "mxbkj2ckloa06uy": {
+      "vague": "Relates to visual interface development.",
+      "implicit": "The primary container class for all on-screen elements.",
+      "explicit": "A container that holds all visual components for a player.",
+      "updatedAt": "2026-12-09T06:18:54.987Z"
+    },
+    "mxbkj2cl5r77v0k": {
+      "vague": "Relates to monetization limits.",
+      "implicit": "The cap is a round number in the hundreds.",
+      "explicit": "The limit is exactly one century of items.",
+      "updatedAt": "2026-12-09T06:18:54.987Z"
+    },
+    "mxbkj2cln5d8f35": {
+      "vague": "Relates to audio management.",
+      "implicit": "It is the designated container for all auditory assets.",
+      "explicit": "A service named after the primary auditory output.",
+      "updatedAt": "2026-12-09T06:18:54.987Z"
+    },
+    "mxbkj2cmhy0yn31": {
+      "vague": "Relates to numerical limits in programming.",
+      "implicit": "It represents a value that is effectively infinite.",
+      "explicit": "A mathematical constant used to represent the highest possible numerical value.",
+      "updatedAt": "2026-12-09T06:18:54.987Z"
+    },
+    "mxbkj2cnjn0m9uy": {
+      "vague": "Relates to object properties.",
+      "implicit": "Controls how much light passes through an object.",
+      "explicit": "A value ranging from zero to one that dictates visibility.",
+      "updatedAt": "2026-12-09T06:18:54.987Z"
+    },
+    "mxbkj2cof5qos4v": {
+      "vague": "Relates to persistent information.",
+      "implicit": "A service dedicated to keeping player progress saved.",
+      "explicit": "The standard system for storing game-specific information.",
+      "updatedAt": "2026-12-09T06:18:54.987Z"
+    },
+    "mxbkj2cpys5chqq": {
+      "vague": "Relates to player perspective.",
+      "implicit": "The default setting for how the camera behaves.",
+      "explicit": "It is the setting that allows for bespoke camera logic.",
+      "updatedAt": "2026-12-09T06:18:54.987Z"
+    },
+    "mxbkj2cptwgoy47": {
+      "vague": "Relates to group size limits.",
+      "implicit": "There is no cap on how many people can join a group.",
+      "explicit": "The count is not restricted by any number.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7izvr2wjii": {
+      "vague": "Relates to digital commerce.",
+      "implicit": "Used to purchase items and upgrades.",
+      "explicit": "A five-letter term for the platform's primary money.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7j3sqgxzdo": {
+      "vague": "Relates to the scripting language.",
+      "implicit": "A modified version of a popular lightweight language.",
+      "explicit": "A four-letter name that is a play on the word Lua.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7jbp3m8afv": {
+      "vague": "Relates to the creation environment.",
+      "implicit": "The primary application used for building experiences.",
+      "explicit": "The official software suite for game creation.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7je40qngqg": {
+      "vague": "Relates to character movement.",
+      "implicit": "The most common key used for vertical elevation.",
+      "explicit": "The longest key on a standard keyboard.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7ji58rmekm": {
+      "vague": "Relates to the company's origin.",
+      "implicit": "The person who co-founded the platform.",
+      "explicit": "The individual often credited as the primary creator.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7jki3x3mei": {
+      "vague": "Relates to branding colors.",
+      "implicit": "The color associated with the primary logo.",
+      "explicit": "The color of the primary logo is a primary color.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7jmyq54j2l": {
+      "vague": "Relates to digital currency.",
+      "implicit": "The primary unit of exchange.",
+      "explicit": "A five-letter name for the platform's virtual money.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7jm1qhjghq": {
+      "vague": "Relates to building blocks.",
+      "implicit": "The fundamental physical unit of construction.",
+      "explicit": "The basic building unit used in the engine.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7jo65edoh9": {
+      "vague": "Relates to the marketplace.",
+      "implicit": "The place where users browse items for their avatar.",
+      "explicit": "A term often used for a list of items for sale.",
+      "updatedAt": "2026-12-09T06:18:54.988Z"
+    },
+    "mxbkj7jppsj7pca": {
+      "vague": "Relates to interface terminology.",
+      "implicit": "Refers to how a user interacts with a screen.",
+      "explicit": "The standard term for a visual interface.",
+      "updatedAt": "2026-12-09T06:18:54.989Z"
+    },
+    "mxbkj7jpvnp130r": {
+      "vague": "Relates to object manipulation.",
+      "implicit": "Used to change the position of an object in 3D space.",
+      "explicit": "The tool named after the action of shifting an object.",
+      "updatedAt": "2026-12-09T06:18:54.989Z"
+    },
+    "mxbkj7jqgza45dr": {
+      "vague": "Relates to the creation software.",
+      "implicit": "The official program for developing experiences.",
+      "explicit": "The primary environment for building and scripting.",
+      "updatedAt": "2026-12-09T06:18:54.989Z"
+    },
+    "mxbkj7jrfmnjaa2": {
+      "vague": "Relates to the starting environment.",
+      "implicit": "The floor that appears when starting a new project.",
+      "explicit": "The default flat surface provided in a new workspace.",
+      "updatedAt": "2026-12-09T06:18:54.989Z"
+    },
+    "mxbkj7jr2o7nuct": {
+      "vague": "Relates to system controls.",
+      "implicit": "The key used to open the main settings menu.",
+      "explicit": "The key located at the top-left of the keyboard.",
+      "updatedAt": "2026-12-09T06:18:54.989Z"
+    },
+    "mxbkj7jstvsx018": {
+      "vague": "Relates to retired features.",
+      "implicit": "A former currency that was phased out years ago.",
+      "explicit": "A plural noun for the paper slips used as currency.",
+      "updatedAt": "2026-12-09T06:18:54.989Z"
     }
   }
 }
