@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:17:39.232Z",
+  "publishedAt": "2026-12-09T06:17:58.238Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -33368,6 +33368,150 @@
       "implicit": "Binary states of particle orientation.",
       "explicit": "The two primary orientations relative to a magnetic field.",
       "updatedAt": "2026-12-09T06:17:38.910Z"
+    },
+    "mxbk9t7kaol8ozr": {
+      "vague": "Essential building blocks for logic operations.",
+      "implicit": "Fundamental operations that manipulate qubit states.",
+      "explicit": "One involves a single-qubit flip, the other a multi-qubit conditional operation.",
+      "updatedAt": "2026-12-09T06:17:57.957Z"
+    },
+    "mxbk9t7kk9f0x36": {
+      "vague": "Core concepts in classical and subatomic mechanics.",
+      "implicit": "The two primary components of total mechanical energy.",
+      "explicit": "One relates to motion, the other to position within a field.",
+      "updatedAt": "2026-12-09T06:17:57.957Z"
+    },
+    "mxbk9t7mnncl7k8": {
+      "vague": "Invariants in closed systems.",
+      "implicit": "Physical quantities that remain constant over time according to Noether's theorem.",
+      "explicit": "One involves linear motion, the other rotational motion.",
+      "updatedAt": "2026-12-09T06:17:57.957Z"
+    },
+    "mxbk9t7of53raea": {
+      "vague": "The fundamental binary basis of quantum information.",
+      "implicit": "The two distinct computational states represented by a single qubit.",
+      "explicit": "Represented by the digits used in binary code.",
+      "updatedAt": "2026-12-09T06:17:57.958Z"
+    },
+    "mxbk9t7psxlb6uw": {
+      "vague": "Broad classifications of elementary particles.",
+      "implicit": "Distinction based on spin statistics and Pauli exclusion principle.",
+      "explicit": "One type follows Fermi-Dirac statistics, the other follows Bose-Einstein.",
+      "updatedAt": "2026-12-09T06:17:57.958Z"
+    },
+    "mxbk9t7qxe3oljb": {
+      "vague": "The primary constituents of an atom's core.",
+      "implicit": "The two nucleons found in the center of an atom.",
+      "explicit": "One is positively charged, the other is electrically neutral.",
+      "updatedAt": "2026-12-09T06:17:57.958Z"
+    },
+    "mxbk9t7ry82zl70": {
+      "vague": "Foundational values in physical science.",
+      "implicit": "Two constants that define the scale of quantum and thermal phenomena.",
+      "explicit": "One is the action constant, the other relates energy to temperature.",
+      "updatedAt": "2026-12-09T06:17:57.958Z"
+    },
+    "mxbk9t7srxt7srj": {
+      "vague": "Entities that mediate fundamental interactions.",
+      "implicit": "Bosons that act as messengers for forces.",
+      "explicit": "One is the carrier of electromagnetism, the other mediates the weak interaction.",
+      "updatedAt": "2026-12-09T06:17:57.958Z"
+    },
+    "mxbk9t7uq6xeld5": {
+      "vague": "Mathematical requirements for probability amplitudes.",
+      "implicit": "Conditions ensuring a valid quantum state representation.",
+      "explicit": "One ensures the total probability equals one, the other ensures distinct states are independent.",
+      "updatedAt": "2026-12-09T06:17:57.958Z"
+    },
+    "mxbk9t7xkvn56dc": {
+      "vague": "Phenomena where particles cross forbidden barriers.",
+      "implicit": "Specific mechanisms involving barrier penetration.",
+      "explicit": "One is a radioactive emission process, the other involves metal surfaces and electric fields.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t7zbaivfxw": {
+      "vague": "Shapes of electron probability clouds.",
+      "implicit": "The first two labels used in spectroscopic notation for electron shells.",
+      "explicit": "The first is spherical, the second has a dumbbell shape.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t807mfs8n9": {
+      "vague": "Frameworks combining quantum mechanics and special relativity.",
+      "implicit": "The two most prominent theories describing fundamental forces.",
+      "explicit": "One deals with electromagnetism, the other with the strong nuclear force.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t81sjdqria": {
+      "vague": "Aspects of phase relationship maintenance.",
+      "implicit": "Types of coherence related to time and space.",
+      "explicit": "One refers to phase stability over distance, the other over time.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t83o1tzw83": {
+      "vague": "Particles characterized by half-integer spin.",
+      "implicit": "The primary constituents of matter that obey the exclusion principle.",
+      "explicit": "One is a fundamental lepton, the other is a constituent of hadrons.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t84u2z42sr": {
+      "vague": "Quantum behaviors appearing in large-scale systems.",
+      "implicit": "Phenomena involving zero resistance or zero viscosity.",
+      "explicit": "One involves electricity, the other involves fluid flow.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t85nc7o07d": {
+      "vague": "Ways particles interact with fields or other particles.",
+      "implicit": "Fundamental processes in experimental particle physics.",
+      "explicit": "One involves particles bouncing off each other, the other involves energy uptake.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t86044g9m8": {
+      "vague": "Architectures for quantum computational logic.",
+      "implicit": "Classes of transformations applied to quantum states.",
+      "explicit": "One refers to the ability to undo operations, the other to preserving probability.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t8858mxstj": {
+      "vague": "Instruments for identifying subatomic events.",
+      "implicit": "Historical and modern devices for tracking particles.",
+      "explicit": "One uses electrical discharge in gas, the other uses vapor condensation.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t893n6o7l5": {
+      "vague": "Varieties of quantum state overlap.",
+      "implicit": "Different physical domains where a system can exist in multiple states simultaneously.",
+      "explicit": "One relates to position, the other to intrinsic angular momentum.",
+      "updatedAt": "2026-12-09T06:17:57.959Z"
+    },
+    "mxbk9t8a49quf3a": {
+      "vague": "Methods for transferring quantum information.",
+      "implicit": "Famous theoretical frameworks for state transmission.",
+      "explicit": "One is named after the physicist who proposed the 1993 paper, the other involves coding efficiency.",
+      "updatedAt": "2026-12-09T06:17:57.960Z"
+    },
+    "mxbk9t8c9482kty": {
+      "vague": "Computational procedures for quantum hardware.",
+      "implicit": "The two most famous algorithms for factoring and search.",
+      "explicit": "One is for prime factorization, the other is for database searching.",
+      "updatedAt": "2026-12-09T06:17:57.960Z"
+    },
+    "mxbk9t8dogn3jlr": {
+      "vague": "Classifications of quantum information content.",
+      "implicit": "Distinction based on whether the state is fully known or a statistical blend.",
+      "explicit": "One is a single vector, the other is a density matrix.",
+      "updatedAt": "2026-12-09T06:17:57.960Z"
+    },
+    "mxbk9t8eemkm9z1": {
+      "vague": "Rules governing the distribution of particles.",
+      "implicit": "Statistical frameworks for different types of particles.",
+      "explicit": "One for integer spin particles, one for half-integer spin particles.",
+      "updatedAt": "2026-12-09T06:17:57.960Z"
+    },
+    "mxbk9t8f3zuj2fz": {
+      "vague": "Invariances under specific transformations.",
+      "implicit": "Fundamental symmetries in physical laws.",
+      "explicit": "One involves spatial reflection, the other involves reversing the arrow of time.",
+      "updatedAt": "2026-12-09T06:17:57.960Z"
     }
   }
 }
