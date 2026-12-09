@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:21:05.367Z",
+  "publishedAt": "2026-12-09T05:21:15.642Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -6536,6 +6536,150 @@
       "implicit": "Famous individuals who held the throne.",
       "explicit": "Three notable figures from the early or middle imperial period.",
       "updatedAt": "2026-12-09T05:21:05.098Z"
+    },
+    "mxbi8pu0csa0kbq": {
+      "vague": "Conflicts defining American independence.",
+      "implicit": "Turning points in the 18th-century struggle against Britain.",
+      "explicit": "One occurred in Virginia, the other in upstate New York.",
+      "updatedAt": "2026-12-09T05:21:15.341Z"
+    },
+    "mxbi8pu1wb26ypu": {
+      "vague": "Early 19th-century American expedition leaders.",
+      "implicit": "They were commissioned by Thomas Jefferson to map the West.",
+      "explicit": "Their surnames are the primary identifiers of this famous duo.",
+      "updatedAt": "2026-12-09T05:21:15.341Z"
+    },
+    "mxbi8pu1h28jpfv": {
+      "vague": "European power bloc before the Great War.",
+      "implicit": "A pact between three major nations to counter German influence.",
+      "explicit": "Includes the nation of the Eiffel Tower, the British Isles, and the largest country in Eastern Europe.",
+      "updatedAt": "2026-12-09T05:21:15.341Z"
+    },
+    "mxbi8pu1zt7rfz2": {
+      "vague": "Key figures in the 1917 political upheaval.",
+      "implicit": "Architects of the Soviet state and the Red Army.",
+      "explicit": "One led the Bolsheviks, the other was a primary military strategist.",
+      "updatedAt": "2026-12-09T05:21:15.341Z"
+    },
+    "mxbi8pu48b2gzb0": {
+      "vague": "Ancient societies in Central America.",
+      "implicit": "Pre-Columbian cultures known for monumental architecture.",
+      "explicit": "One is often called the 'mother culture,' the other built famous step pyramids.",
+      "updatedAt": "2026-12-09T05:21:15.341Z"
+    },
+    "mxbi8pu5yfa1d9k": {
+      "vague": "Nations in the northernmost part of Europe.",
+      "implicit": "Countries sharing a peninsula and cultural history.",
+      "explicit": "Includes the home of the Vikings and the land of the midnight sun.",
+      "updatedAt": "2026-12-09T05:21:15.341Z"
+    },
+    "mxbi8pu5t7axeaa": {
+      "vague": "Spiritual paths moved along ancient trade routes.",
+      "implicit": "Major belief systems that traveled from Asia to the West.",
+      "explicit": "One originated in India, the other in the Arabian Peninsula.",
+      "updatedAt": "2026-12-09T05:21:15.342Z"
+    },
+    "mxbi8pu5yds7aby": {
+      "vague": "Historical eras of military rule in Japan.",
+      "implicit": "Periods defined by the dominance of the warrior class.",
+      "explicit": "One marks the start of the feudal era, the other the final period before modernization.",
+      "updatedAt": "2026-12-09T05:21:15.342Z"
+    },
+    "mxbi8pu6re8j3bj": {
+      "vague": "Famous faces carved into a granite mountain.",
+      "implicit": "Four iconic American leaders represented in stone.",
+      "explicit": "Includes the first president, the author of the Declaration, and the emancipator.",
+      "updatedAt": "2026-12-09T05:21:15.342Z"
+    },
+    "mxbi8pu683ktlb6": {
+      "vague": "Clashes involving the French Emperor.",
+      "implicit": "Major 19th-century military engagements in Europe.",
+      "explicit": "One was a decisive victory in Moravia, the other the final defeat in Belgium.",
+      "updatedAt": "2026-12-09T05:21:15.342Z"
+    },
+    "mxbi8pu7hwfj6da": {
+      "vague": "Ancient imperial eras in East Asia.",
+      "implicit": "Periods of significant cultural and territorial expansion.",
+      "explicit": "One shares a name with the majority ethnic group, the other is known for a golden age of poetry.",
+      "updatedAt": "2026-12-09T05:21:15.342Z"
+    },
+    "mxbi8pu7bc7r0z7": {
+      "vague": "Key figures in the 16th-century religious split.",
+      "implicit": "Theologians who challenged the authority of the Catholic Church.",
+      "explicit": "One posted 95 theses, the other authored a major theological institute.",
+      "updatedAt": "2026-12-09T05:21:15.342Z"
+    },
+    "mxbi8pu78indiv3": {
+      "vague": "European alliance formed before 1914.",
+      "implicit": "A pact involving central powers and a Mediterranean nation.",
+      "explicit": "Includes the German Empire, the Austro-Hungarian Empire, and a boot-shaped nation.",
+      "updatedAt": "2026-12-09T05:21:15.343Z"
+    },
+    "mxbi8pu8bnh5upz": {
+      "vague": "Major 19th-century American conflicts.",
+      "implicit": "Engagements that occurred during the war between the states.",
+      "explicit": "One was the bloodiest single day, the other a massive three-day turning point.",
+      "updatedAt": "2026-12-09T05:21:15.343Z"
+    },
+    "mxbi8pu8ilhci63": {
+      "vague": "Rulers of the English dynasty from 1485 to 1603.",
+      "implicit": "A family that oversaw the English Reformation.",
+      "explicit": "Includes the king with many wives and his two daughters who reigned.",
+      "updatedAt": "2026-12-09T05:21:15.343Z"
+    },
+    "mxbi8pu8qbs6nbc": {
+      "vague": "Thinkers from Ancient Greece.",
+      "implicit": "Foundational figures in Western philosophy.",
+      "explicit": "One was a student of Socrates, the other a student of the first.",
+      "updatedAt": "2026-12-09T05:21:15.343Z"
+    },
+    "mxbi8pu8qf33mgu": {
+      "vague": "Major military engagements of the Great War.",
+      "implicit": "Western Front battles that defined the conflict.",
+      "explicit": "Includes a long-running siege, an offensive on a river, and a defensive maneuver near Paris.",
+      "updatedAt": "2026-12-09T05:21:15.343Z"
+    },
+    "mxbi8pu97iqc5xc": {
+      "vague": "Significant time periods in Japanese history.",
+      "implicit": "The transition from isolation to global power.",
+      "explicit": "One is the final feudal era, the other the period of rapid industrialization.",
+      "updatedAt": "2026-12-09T05:21:15.343Z"
+    },
+    "mxbi8pu9fzeq20l": {
+      "vague": "Major ruling powers in ancient India.",
+      "implicit": "Dynasties that unified large portions of the subcontinent.",
+      "explicit": "One was the first major empire, the other is associated with a classical golden age.",
+      "updatedAt": "2026-12-09T05:21:15.343Z"
+    },
+    "mxbi8pum4gcqosb": {
+      "vague": "Prominent figures in the American civil rights movement.",
+      "implicit": "Activists who fought for equality in the mid-20th century.",
+      "explicit": "Includes a famous preacher, a woman who refused to move on a bus, and a long-time congressman.",
+      "updatedAt": "2026-12-09T05:21:15.344Z"
+    },
+    "mxbi8puolvwuwey": {
+      "vague": "Conflicts between Rome and Carthage.",
+      "implicit": "Battles that determined the fate of the Mediterranean.",
+      "explicit": "One was a massive ambush in Italy, the other the final defeat in Africa.",
+      "updatedAt": "2026-12-09T05:21:15.344Z"
+    },
+    "mxbi8puoy3lfq2j": {
+      "vague": "Navigators who opened global trade routes.",
+      "implicit": "Explorers who reached Asia by sea.",
+      "explicit": "One led the first circumnavigation, the other found the sea route to India.",
+      "updatedAt": "2026-12-09T05:21:15.344Z"
+    },
+    "mxbi8puvg17lqa3": {
+      "vague": "Artists of the European cultural rebirth.",
+      "implicit": "Polymaths who defined the high period of this movement.",
+      "explicit": "One painted the Mona Lisa, the other sculpted the David.",
+      "updatedAt": "2026-12-09T05:21:15.344Z"
+    },
+    "mxbi8puvjuhmwim": {
+      "vague": "Key clashes in the 17th-century European war.",
+      "implicit": "Military engagements involving the Swedish army.",
+      "explicit": "Both occurred in the Holy Roman Empire and were decisive for the Protestant cause.",
+      "updatedAt": "2026-12-09T05:21:15.344Z"
     }
   }
 }
