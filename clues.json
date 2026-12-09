@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:44:27.724Z",
+  "publishedAt": "2026-12-09T05:44:44.659Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -19994,6 +19994,156 @@
       "implicit": "These are countries that share a border with the nation famous for the Amazon.",
       "explicit": "They include the nation to the south, the one to the west, and two in the northwest.",
       "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3txday49y": {
+      "vague": "Think of the largest continent.",
+      "implicit": "Focus on the vast interior regions without ocean access.",
+      "explicit": "Consider the massive Sahel and Saharan belt nations.",
+      "updatedAt": "2026-12-09T05:44:44.397Z"
+    },
+    "mxbjgq3upxrwdqv": {
+      "vague": "Look at a small corner of Western Europe.",
+      "implicit": "This is a political and economic union of three neighboring states.",
+      "explicit": "The name is a portmanteau of the three member nations.",
+      "updatedAt": "2026-12-09T05:44:44.398Z"
+    },
+    "mxbjgq3u856b94b": {
+      "vague": "These are highly industrialized major global economies.",
+      "implicit": "The group represents leading democratic nations.",
+      "explicit": "Think of the world's largest advanced economies that meet annually to discuss global policy.",
+      "updatedAt": "2026-12-09T05:44:44.398Z"
+    },
+    "mxbjgq3uq3xmu7v": {
+      "vague": "Consider a major inland sea in Eurasia.",
+      "implicit": "These nations are located at the crossroads of Europe and Asia.",
+      "explicit": "Think of the states surrounding the body of water north of Anatolia.",
+      "updatedAt": "2026-12-09T05:44:44.398Z"
+    },
+    "mxbjgq3vxnfz3h2": {
+      "vague": "Look toward the sunrise side of the Asian continent.",
+      "implicit": "These nations share significant cultural and historical ties in the Pacific region.",
+      "explicit": "Think of the major powers located east of the Gobi Desert.",
+      "updatedAt": "2026-12-09T05:44:44.399Z"
+    },
+    "mxbjgq3vrh34c5a": {
+      "vague": "Focus on the continent south of the Panama Canal.",
+      "implicit": "These nations are part of a landmass dominated by the Andes and the Amazon.",
+      "explicit": "Think of the countries spanning from the Caribbean coast down to the southern tip.",
+      "updatedAt": "2026-12-09T05:44:44.399Z"
+    },
+    "mxbjgq3vayy4phd": {
+      "vague": "Think of nations where a specific Romance language is the primary tongue.",
+      "implicit": "This language originated in the Iberian Peninsula.",
+      "explicit": "Consider the most populous nations in the Americas and Europe that share this linguistic heritage.",
+      "updatedAt": "2026-12-09T05:44:44.399Z"
+    },
+    "mxbjgq3v3y75koi": {
+      "vague": "Focus on the archipelago off the northwest coast of mainland Europe.",
+      "implicit": "This includes two sovereign states and several self-governing dependencies.",
+      "explicit": "Think of the islands surrounding the Irish Sea.",
+      "updatedAt": "2026-12-09T05:44:44.399Z"
+    },
+    "mxbjgq3wss78tku": {
+      "vague": "Look at the continent between the Arctic and the Caribbean.",
+      "implicit": "This includes the massive northern landmass and the isthmus connecting to the south.",
+      "explicit": "Think of the nations spanning from the polar regions down to the Central American bridge.",
+      "updatedAt": "2026-12-09T05:44:44.399Z"
+    },
+    "mxbjgq3w7sehsin": {
+      "vague": "Think of the narrow sea separating Africa and the Arabian Peninsula.",
+      "implicit": "These nations have coastlines along this vital shipping route.",
+      "explicit": "Consider the countries located on the African and Asian shores of this tropical sea.",
+      "updatedAt": "2026-12-09T05:44:44.399Z"
+    },
+    "mxbjgq3w19ysqe1": {
+      "vague": "Focus on the easternmost projection of the African continent.",
+      "implicit": "This region is known for its distinct shape jutting into the Indian Ocean.",
+      "explicit": "Think of the nations surrounding the Gulf of Aden.",
+      "updatedAt": "2026-12-09T05:44:44.400Z"
+    },
+    "mxbjgq3x5w1x1tb": {
+      "vague": "Look at the southeastern peninsula of Europe.",
+      "implicit": "This region is known for its complex history and mountainous terrain.",
+      "explicit": "Think of the countries that emerged from the former Yugoslav territory and its neighbors.",
+      "updatedAt": "2026-12-09T05:44:44.400Z"
+    },
+    "mxbjgq3xvavce3h": {
+      "vague": "Think of the region composed of islands in the Pacific.",
+      "implicit": "This includes a large continental landmass and smaller island nations.",
+      "explicit": "Consider the countries located in the southwestern Pacific basin.",
+      "updatedAt": "2026-12-09T05:44:44.401Z"
+    },
+    "mxbjgq3x9hejmo8": {
+      "vague": "Focus on the longest continental mountain range in the world.",
+      "implicit": "These nations share a high-altitude spine running through the continent.",
+      "explicit": "Think of the countries that contain portions of the western South American mountain chain.",
+      "updatedAt": "2026-12-09T05:44:44.401Z"
+    },
+    "mxbjgq3ybu8643u": {
+      "vague": "Look at the heart of the Eurasian landmass.",
+      "implicit": "These nations are landlocked and were formerly part of a single massive union.",
+      "explicit": "Think of the 'stans' located between the Caspian Sea and China.",
+      "updatedAt": "2026-12-09T05:44:44.401Z"
+    },
+    "mxbjgq3y0t57xkf": {
+      "vague": "Focus on the northernmost waters of the globe.",
+      "implicit": "These nations have territories within the polar circle.",
+      "explicit": "Think of the countries that share a border with the northern ice cap.",
+      "updatedAt": "2026-12-09T05:44:44.401Z"
+    },
+    "mxbjgq3ycd2xgmz": {
+      "vague": "Look at the bottom portion of the African continent.",
+      "implicit": "These nations are located south of the tropical belt.",
+      "explicit": "Think of the countries surrounding the southern tip of the continent.",
+      "updatedAt": "2026-12-09T05:44:44.402Z"
+    },
+    "mxbjgq3zx463u3t": {
+      "vague": "Focus on the industrialized heart of Europe.",
+      "implicit": "These nations are generally west of the former Iron Curtain.",
+      "explicit": "Think of the countries bordering the Rhine or located in the Alpine region.",
+      "updatedAt": "2026-12-09T05:44:44.402Z"
+    },
+    "mxbjgq3z8ohkroa": {
+      "vague": "Look at the northwestern corner of Africa.",
+      "implicit": "These nations share a common cultural and geographic identity along the coast.",
+      "explicit": "Think of the countries situated between the Sahara and the Mediterranean.",
+      "updatedAt": "2026-12-09T05:44:44.402Z"
+    },
+    "mxbjgq3zaqoefy1": {
+      "vague": "Think of the body of water between the Arabian Peninsula and Iran.",
+      "implicit": "These nations are major energy producers in the Middle East.",
+      "explicit": "Consider the states located on the western and southern shores of this gulf.",
+      "updatedAt": "2026-12-09T05:44:44.402Z"
+    },
+    "mxbjgq401jt1aun": {
+      "vague": "Look at the sea between North and South America.",
+      "implicit": "These are primarily island nations.",
+      "explicit": "Think of the tropical archipelago nations located in this basin.",
+      "updatedAt": "2026-12-09T05:44:44.403Z"
+    },
+    "mxbjgq40mb4snbs": {
+      "vague": "Think of a major East Asian currency.",
+      "implicit": "This currency is issued by the central bank of a major island nation.",
+      "explicit": "The currency is the legal tender of the nation famous for its capital, Tokyo.",
+      "updatedAt": "2026-12-09T05:44:44.403Z"
+    },
+    "mxbjgq40po65qqg": {
+      "vague": "Look at the trade bloc in South America.",
+      "implicit": "These nations are united by their shared geography along a major mountain range.",
+      "explicit": "Think of the countries that formed a customs union based on their Andean location.",
+      "updatedAt": "2026-12-09T05:44:44.403Z"
+    },
+    "mxbjgu1xnanpdig": {
+      "vague": "Think of the basic hues found in earth and sediment.",
+      "implicit": "These colors are often used to describe different mineral contents in dirt.",
+      "explicit": "Consider the primary pigments associated with iron oxides and organic matter in soil.",
+      "updatedAt": "2026-12-09T05:44:44.403Z"
+    },
+    "mxbjgu217w79ioz": {
+      "vague": "Look at the massive freshwater system in North America.",
+      "implicit": "These are five interconnected basins on the border of two countries.",
+      "explicit": "Think of the largest group of freshwater lakes on Earth by surface area.",
+      "updatedAt": "2026-12-09T05:44:44.403Z"
     }
   }
 }
