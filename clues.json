@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:30:31.566Z",
+  "publishedAt": "2026-12-09T06:30:51.535Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -41012,6 +41012,138 @@
       "implicit": "Think about the very beginning of the sequence.",
       "explicit": "What is the first character in the standard English writing system?",
       "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe64bas20wl3bd": {
+      "vague": "Consider parts of speech.",
+      "implicit": "It provides extra information about a person, place, or thing.",
+      "explicit": "Often used to express qualities like color, size, or shape.",
+      "updatedAt": "2026-12-09T06:30:51.284Z"
+    },
+    "mxe64basp55l129": {
+      "vague": "Think about sentence structure.",
+      "implicit": "These are used to link two independent clauses.",
+      "explicit": "One of the seven words found in a common mnemonic acronym.",
+      "updatedAt": "2026-12-09T06:30:51.285Z"
+    },
+    "mxe64bat0jc28mg": {
+      "vague": "Consider irregular nouns.",
+      "implicit": "The spelling changes significantly rather than just adding an 's'.",
+      "explicit": "Refers to a group of small rodents.",
+      "updatedAt": "2026-12-09T06:30:51.285Z"
+    },
+    "mxe64batld41lul": {
+      "vague": "Think about positive emotions.",
+      "implicit": "Describes a state of being pleased or delighted.",
+      "explicit": "A four-letter word starting with G often used to express satisfaction.",
+      "updatedAt": "2026-12-09T06:30:51.286Z"
+    },
+    "mxe64baui826fo8": {
+      "vague": "Consider vocabulary relationships.",
+      "implicit": "Refers to words with polar opposite meanings.",
+      "explicit": "The prefix 'anti-' is a strong clue to this term.",
+      "updatedAt": "2026-12-09T06:30:51.286Z"
+    },
+    "mxe64bav1lh9com": {
+      "vague": "Think about writing mechanics.",
+      "implicit": "It is a small mark placed above the line.",
+      "explicit": "Used to denote ownership or missing letters in a contraction.",
+      "updatedAt": "2026-12-09T06:30:51.286Z"
+    },
+    "mxe64bav6ff82u2": {
+      "vague": "Consider time frames in grammar.",
+      "implicit": "Describes events occurring at this very moment.",
+      "explicit": "It is the opposite of past or future.",
+      "updatedAt": "2026-12-09T06:30:51.286Z"
+    },
+    "mxe64baw3bkvu7h": {
+      "vague": "Think about verb forms.",
+      "implicit": "The third form of a very common movement verb.",
+      "explicit": "It is used after 'has' or 'have' to indicate completed travel.",
+      "updatedAt": "2026-12-09T06:30:51.286Z"
+    },
+    "mxe64bax0xqvzso": {
+      "vague": "Think about writing mechanics.",
+      "implicit": "Used to indicate a pause within a sentence.",
+      "explicit": "It is the symbol used to separate items in a series.",
+      "updatedAt": "2026-12-09T06:30:51.286Z"
+    },
+    "mxe64bay9jzwavv": {
+      "vague": "Consider word relationships.",
+      "implicit": "Words that sound identical but have different meanings and spellings.",
+      "explicit": "The prefix 'homo-' indicates sameness in sound.",
+      "updatedAt": "2026-12-09T06:30:51.287Z"
+    },
+    "mxe64bayrychxoa": {
+      "vague": "Think about poetic structure.",
+      "implicit": "A classic rhythm pattern consisting of five pairs of syllables.",
+      "explicit": "Often associated with Shakespearean sonnets.",
+      "updatedAt": "2026-12-09T06:30:51.287Z"
+    },
+    "mxe64bazmcqhedf": {
+      "vague": "Consider literary devices.",
+      "implicit": "Attributing human characteristics to inanimate objects or animals.",
+      "explicit": "The word stems from the concept of making something a person.",
+      "updatedAt": "2026-12-09T06:30:51.287Z"
+    },
+    "mxe64bb0l0dehfe": {
+      "vague": "Consider word formation.",
+      "implicit": "A term created by taking the initial letters of a phrase.",
+      "explicit": "Examples include NASA or SCUBA.",
+      "updatedAt": "2026-12-09T06:30:51.287Z"
+    },
+    "mxe64bb09yh4sur": {
+      "vague": "Think about pronouns.",
+      "implicit": "Refers to non-specific people or things.",
+      "explicit": "Includes words ending in '-one' or '-body'.",
+      "updatedAt": "2026-12-09T06:30:51.287Z"
+    },
+    "mxe64bb1wafxvqg": {
+      "vague": "Consider literary comparisons.",
+      "implicit": "A direct comparison using specific connecting words.",
+      "explicit": "Always includes the words 'like' or 'as'.",
+      "updatedAt": "2026-12-09T06:30:51.287Z"
+    },
+    "mxe64bb1nb6bdgf": {
+      "vague": "Think about verb forms.",
+      "implicit": "A verb that functions as a noun.",
+      "explicit": "Always ends in the suffix '-ing'.",
+      "updatedAt": "2026-12-09T06:30:51.288Z"
+    },
+    "mxe64bb2a7q2237": {
+      "vague": "Consider sentence types.",
+      "implicit": "A standard sentence used to convey information.",
+      "explicit": "It ends with a period and does not ask a question or give a command.",
+      "updatedAt": "2026-12-09T06:30:51.288Z"
+    },
+    "mxe64bb3zyjocg0": {
+      "vague": "Consider classic English literature.",
+      "implicit": "A famous play involving a royal figure or tragic hero.",
+      "explicit": "The title character is a Prince of Denmark.",
+      "updatedAt": "2026-12-09T06:30:51.288Z"
+    },
+    "mxe64bb3080zv4e": {
+      "vague": "Consider sound devices in poetry.",
+      "implicit": "The repetition of the same sound at the start of adjacent words.",
+      "explicit": "Often used in tongue twisters like 'Peter Piper'.",
+      "updatedAt": "2026-12-09T06:30:51.288Z"
+    },
+    "mxe64bb4o57p02j": {
+      "vague": "Think about poetic rhythm.",
+      "implicit": "A metrical unit consisting of one unstressed followed by one stressed syllable.",
+      "explicit": "The foundation of the most common meter in English verse.",
+      "updatedAt": "2026-12-09T06:30:51.288Z"
+    },
+    "mxe64bb5ov0rx00": {
+      "vague": "Consider rhetorical devices.",
+      "implicit": "A figure of speech involving extreme exaggeration.",
+      "explicit": "Used to make a point without being literally true, like 'I'm so hungry I could eat a horse'.",
+      "updatedAt": "2026-12-09T06:30:51.288Z"
+    },
+    "mxe64bb5a4d5gy9": {
+      "vague": "Think about language history.",
+      "implicit": "The earliest form of the English language.",
+      "explicit": "Spoken by Germanic tribes before the Norman Conquest.",
+      "updatedAt": "2026-12-09T06:30:51.288Z"
     }
   }
 }
