@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:35:35.660Z",
+  "publishedAt": "2026-12-09T05:35:48.824Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -16136,6 +16136,156 @@
       "implicit": "The story features a character named Winston Smith and a figurehead named Big Brother.",
       "explicit": "The author is the British writer who also penned Animal Farm.",
       "updatedAt": "2026-12-09T05:35:35.425Z"
+    },
+    "mxbjb6fkqq0sh6o": {
+      "vague": "This concerns a 19th-century American maritime classic.",
+      "implicit": "It involves a captain obsessed with a white whale.",
+      "explicit": "The author is the creator of Ishmael and Captain Ahab.",
+      "updatedAt": "2026-12-09T05:35:48.517Z"
+    },
+    "mxbjb6fn1yd64rw": {
+      "vague": "This relates to a foundational work of modern fantasy.",
+      "implicit": "The story follows a journey through Middle-earth.",
+      "explicit": "The creator is a famous philologist and professor at Oxford.",
+      "updatedAt": "2026-12-09T05:35:48.517Z"
+    },
+    "mxbjb6fp4hfuqm1": {
+      "vague": "This is a classic piece of American literature set in the South.",
+      "implicit": "It features a mischievous boy and his fence-painting escapades.",
+      "explicit": "The author is a famous humorist known for his Mississippi river tales.",
+      "updatedAt": "2026-12-09T05:35:48.517Z"
+    },
+    "mxbjb6fsxo0jwg5": {
+      "vague": "This work depicts the harsh realities of Victorian England.",
+      "implicit": "The protagonist is an orphan who asks for more porridge.",
+      "explicit": "The author is a Victorian novelist famous for creating characters like Fagin.",
+      "updatedAt": "2026-12-09T05:35:48.517Z"
+    },
+    "mxbjb6ftniqg752": {
+      "vague": "This is an ancient epic poem from Greece.",
+      "implicit": "It recounts the long journey of a king returning from a great war.",
+      "explicit": "The blind bard credited with this and the Iliad is the subject here.",
+      "updatedAt": "2026-12-09T05:35:48.517Z"
+    },
+    "mxbjb6fvnvmke80": {
+      "vague": "This is a seminal work of dystopian fiction.",
+      "implicit": "It explores a future society controlled by conditioning and technology.",
+      "explicit": "The author is a British intellectual who also wrote 'The Doors of Perception'.",
+      "updatedAt": "2026-12-09T05:35:48.518Z"
+    },
+    "mxbjb6g0i721ooc": {
+      "vague": "This concerns a famous 19th-century aesthetic novel.",
+      "implicit": "The plot involves a portrait that ages while the subject remains young.",
+      "explicit": "The author is a flamboyant Irish playwright and wit.",
+      "updatedAt": "2026-12-09T05:35:48.518Z"
+    },
+    "mxbjb6g0kxj72kn": {
+      "vague": "This is a masterpiece of absurdist fiction.",
+      "implicit": "A man wakes up to find himself transformed into a giant insect.",
+      "explicit": "The author is a German-speaking writer from Prague known for themes of alienation.",
+      "updatedAt": "2026-12-09T05:35:48.518Z"
+    },
+    "mxbjb6g1xz1w7m1": {
+      "vague": "This is a monumental epic poem from the Middle Ages.",
+      "implicit": "The narrative follows a journey through the afterlife.",
+      "explicit": "The author is the Italian poet who wrote about the circles of hell.",
+      "updatedAt": "2026-12-09T05:35:48.518Z"
+    },
+    "mxbjb6g25xqokuq": {
+      "vague": "This is a classic Gothic novel set on the moors.",
+      "implicit": "It centers on the intense and destructive romance between Heathcliff and Catherine.",
+      "explicit": "The author is one of three famous literary sisters from Haworth.",
+      "updatedAt": "2026-12-09T05:35:48.518Z"
+    },
+    "mxbjb6g2f9r8o33": {
+      "vague": "This is a landmark work of Middle English literature.",
+      "implicit": "It features a group of pilgrims traveling to a shrine.",
+      "explicit": "The author is often called the father of English literature.",
+      "updatedAt": "2026-12-09T05:35:48.518Z"
+    },
+    "mxbjb6g3ejd9kvc": {
+      "vague": "This is a dark 20th-century novel about human nature.",
+      "implicit": "Schoolboys become stranded on an island and descend into savagery.",
+      "explicit": "The author is a British novelist who won the Nobel Prize for Literature.",
+      "updatedAt": "2026-12-09T05:35:48.518Z"
+    },
+    "mxbjb6g3liahxbu": {
+      "vague": "This is a prominent work of speculative fiction.",
+      "implicit": "It depicts a near-future totalitarian regime that subjugates women.",
+      "explicit": "The author is a renowned Canadian writer and poet.",
+      "updatedAt": "2026-12-09T05:35:48.518Z"
+    },
+    "mxbjb6g4vuekmet": {
+      "vague": "This is a foundational work of Western literature from Spain.",
+      "implicit": "The protagonist tilts at windmills, believing them to be giants.",
+      "explicit": "The author is a Spanish writer often considered the greatest in his language.",
+      "updatedAt": "2026-12-09T05:35:48.519Z"
+    },
+    "mxbjb6g4eafpqql": {
+      "vague": "This is a profound psychological novel from Russia.",
+      "implicit": "The story follows a student who commits a murder to test a theory.",
+      "explicit": "The author is a Russian master known for exploring the human psyche.",
+      "updatedAt": "2026-12-09T05:35:48.519Z"
+    },
+    "mxbjb6g5zsoszxz": {
+      "vague": "This is a mid-20th-century American play.",
+      "implicit": "It focuses on the tragic decline of a man obsessed with success.",
+      "explicit": "The playwright was married to Marilyn Monroe and wrote about the American Dream.",
+      "updatedAt": "2026-12-09T05:35:48.519Z"
+    },
+    "mxbjb6gjp2oukiz": {
+      "vague": "This is a major work of 20th-century Japanese literature.",
+      "implicit": "It chronicles the decline of an aristocratic family in Osaka.",
+      "explicit": "The author is a prominent Japanese novelist known for his aesthetic sensibilities.",
+      "updatedAt": "2026-12-09T05:35:48.519Z"
+    },
+    "mxbjb6glvjt4zfm": {
+      "vague": "This is a significant work of Brazilian literature.",
+      "implicit": "It explores the life of a woman living in poverty in Rio de Janeiro.",
+      "explicit": "The author is a famous female writer known for her introspective style.",
+      "updatedAt": "2026-12-09T05:35:48.519Z"
+    },
+    "mxbjb6gm0yiuoz6": {
+      "vague": "This is a contemporary novel by a Nobel Prize winner.",
+      "implicit": "A sudden epidemic of sightlessness causes society to collapse.",
+      "explicit": "The author is a Portuguese writer known for his unique punctuation style.",
+      "updatedAt": "2026-12-09T05:35:48.519Z"
+    },
+    "mxbjb6gmcct8q4c": {
+      "vague": "This is a controversial work of magical realism.",
+      "implicit": "It was inspired by the life of the Prophet and caused a global political firestorm.",
+      "explicit": "The author is a British-Indian novelist who faced a fatwa.",
+      "updatedAt": "2026-12-09T05:35:48.519Z"
+    },
+    "mxbjb9lcltpz56v": {
+      "vague": "This concerns the authorship of a famous Gothic romance.",
+      "implicit": "The book is associated with the Brontë family, not the author of 'Pride and Prejudice'.",
+      "explicit": "The writer of 'Emma' did not pen this tale of the moors.",
+      "updatedAt": "2026-12-09T05:35:48.520Z"
+    },
+    "mxbjb9lfjls2fdx": {
+      "vague": "This concerns the origins of a classic Greek epic.",
+      "implicit": "The poem is traditionally credited to the legendary blind poet of antiquity.",
+      "explicit": "The historical attribution of this epic is to the author of the Iliad.",
+      "updatedAt": "2026-12-09T05:35:48.520Z"
+    },
+    "mxbjb9lhl62kvnk": {
+      "vague": "This concerns the authorship of a 20th-century American play.",
+      "implicit": "The play is set in the mid-20th century, long after the Elizabethan era.",
+      "explicit": "The Bard of Avon did not write this story about Willy Loman.",
+      "updatedAt": "2026-12-09T05:35:48.520Z"
+    },
+    "mxbjb9ljvuiwuiz": {
+      "vague": "This concerns the subject matter of a famous nautical novel.",
+      "implicit": "The creature in the title is a marine mammal, not a cephalopod.",
+      "explicit": "The antagonist of this story is a large white cetacean.",
+      "updatedAt": "2026-12-09T05:35:48.520Z"
+    },
+    "mxbjb9lmqfen7sx": {
+      "vague": "This concerns the origin of a famous Gothic horror story.",
+      "implicit": "The author wrote this while staying at a villa near Lake Geneva.",
+      "explicit": "The creator is the wife of the poet Percy Bysshe Shelley.",
+      "updatedAt": "2026-12-09T05:35:48.520Z"
     }
   }
 }
