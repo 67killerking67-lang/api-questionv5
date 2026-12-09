@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:51:22.792Z",
+  "publishedAt": "2026-12-09T05:51:35.999Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -23060,6 +23060,150 @@
       "implicit": "These represent the transition of the moon's illumination.",
       "explicit": "The four primary stages of the lunar monthly progression.",
       "updatedAt": "2026-12-09T05:51:22.527Z"
+    },
+    "mxbjkpic2marxe4": {
+      "vague": "Geology and earth movement.",
+      "implicit": "How lithospheric segments interact at their edges.",
+      "explicit": "Think about moving apart, colliding, and sliding past each other.",
+      "updatedAt": "2026-12-09T05:51:35.740Z"
+    },
+    "mxbjkpic4h9d1zr": {
+      "vague": "Biological movement systems.",
+      "implicit": "Internal structures responsible for motion and force.",
+      "explicit": "Consider the voluntary, involuntary, and heart-specific varieties.",
+      "updatedAt": "2026-12-09T05:51:35.740Z"
+    },
+    "mxbjkpidm47h46q": {
+      "vague": "Methods of written expression.",
+      "implicit": "Broad categories used to classify written works.",
+      "explicit": "Think of imaginative stories, factual accounts, and rhythmic verse.",
+      "updatedAt": "2026-12-09T05:51:35.741Z"
+    },
+    "mxbjkpidoab3pwp": {
+      "vague": "Methods of creating sound.",
+      "implicit": "Ways to categorize objects that produce music.",
+      "explicit": "Think of vibrating cords, air columns, and striking surfaces.",
+      "updatedAt": "2026-12-09T05:51:35.741Z"
+    },
+    "mxbjkpiefgknx7h": {
+      "vague": "Forms of a common substance.",
+      "implicit": "Physical manifestations of H2O depending on temperature.",
+      "explicit": "Consider the solid, liquid, and gaseous phases.",
+      "updatedAt": "2026-12-09T05:51:35.741Z"
+    },
+    "mxbjkpie6twh40y": {
+      "vague": "A national emblem.",
+      "implicit": "The vertical stripes found on a European tricolor.",
+      "explicit": "Think of the colors representing liberty, equality, and fraternity.",
+      "updatedAt": "2026-12-09T05:51:35.741Z"
+    },
+    "mxbjkpiftmy8uao": {
+      "vague": "Biological components of a reproductive cell.",
+      "implicit": "The protective, nourishing, and embryonic parts of a bird's offspring container.",
+      "explicit": "Think of the outer casing, the yellow center, and the clear fluid.",
+      "updatedAt": "2026-12-09T05:51:35.742Z"
+    },
+    "mxbjkpifw6kp470": {
+      "vague": "High-level atmospheric formations.",
+      "implicit": "Wispy or layered structures found in the upper troposphere.",
+      "explicit": "Think of names starting with a specific prefix denoting high elevation.",
+      "updatedAt": "2026-12-09T05:51:35.742Z"
+    },
+    "mxbjkpifu0l3rsw": {
+      "vague": "Mechanical advantage tools.",
+      "implicit": "Fundamental devices that make work easier.",
+      "explicit": "Think of things that pivot, rotate, or lift using ropes.",
+      "updatedAt": "2026-12-09T05:51:35.742Z"
+    },
+    "mxbjkpihwv9fue2": {
+      "vague": "Large-scale stellar systems.",
+      "implicit": "The primary shapes used to classify groupings of stars.",
+      "explicit": "Think of swirling, oval, and shapeless categories.",
+      "updatedAt": "2026-12-09T05:51:35.742Z"
+    },
+    "mxbjkpiirutz461": {
+      "vague": "Essential elements for plant growth.",
+      "implicit": "The major chemical components required for healthy earth.",
+      "explicit": "Often represented by the N-P-K ratio on fertilizer bags.",
+      "updatedAt": "2026-12-09T05:51:35.743Z"
+    },
+    "mxbjkpijrb3yrt4": {
+      "vague": "Atmospheric moisture producers.",
+      "implicit": "Specific formations that bring precipitation.",
+      "explicit": "Think of layers, heaps, or storm-associated structures.",
+      "updatedAt": "2026-12-09T05:51:35.743Z"
+    },
+    "mxbjkpij7bnnqm6": {
+      "vague": "Social structure of an insect hive.",
+      "implicit": "The different roles required to maintain a colony.",
+      "explicit": "Consider the leader, the laborers, and the males.",
+      "updatedAt": "2026-12-09T05:51:35.743Z"
+    },
+    "mxbjkpik7xgd3x4": {
+      "vague": "Botanical components of a bloom.",
+      "implicit": "The reproductive and decorative parts of a plant.",
+      "explicit": "Think of the colorful leaves, the base, and the male/female organs.",
+      "updatedAt": "2026-12-09T05:51:35.743Z"
+    },
+    "mxbjkpikr97prxs": {
+      "vague": "Geological vents.",
+      "implicit": "The physical shapes of mountains formed by magma.",
+      "explicit": "Think of broad domes, small piles, and layered cones.",
+      "updatedAt": "2026-12-09T05:51:35.743Z"
+    },
+    "mxbjkpil847qde1": {
+      "vague": "Components of the circulatory system.",
+      "implicit": "The solid parts suspended in plasma.",
+      "explicit": "Think of the oxygen carriers, the defenders, and the clotters.",
+      "updatedAt": "2026-12-09T05:51:35.744Z"
+    },
+    "mxbjkpil0fnrtgj": {
+      "vague": "Grammatical structures.",
+      "implicit": "Ways to categorize how we express thoughts.",
+      "explicit": "Think of statements, orders, questions, and exclamations.",
+      "updatedAt": "2026-12-09T05:51:35.744Z"
+    },
+    "mxbjkpilmx1fz2z": {
+      "vague": "Anatomy of hearing.",
+      "implicit": "The three main sections of the auditory organ.",
+      "explicit": "Think of the external, central, and internal regions.",
+      "updatedAt": "2026-12-09T05:51:35.744Z"
+    },
+    "mxbjkpimrfot3a4": {
+      "vague": "Mid-level atmospheric formations.",
+      "implicit": "Clouds found at moderate heights.",
+      "explicit": "Think of names starting with a prefix denoting middle altitude.",
+      "updatedAt": "2026-12-09T05:51:35.744Z"
+    },
+    "mxbjksvx7egnqsv": {
+      "vague": "Fundamental hues.",
+      "implicit": "Colors that cannot be created by mixing others.",
+      "explicit": "Think of the base shades used in traditional color theory.",
+      "updatedAt": "2026-12-09T05:51:35.744Z"
+    },
+    "mxbjksvzayjxado": {
+      "vague": "Celestial bodies.",
+      "implicit": "Objects orbiting our local star.",
+      "explicit": "Think of the neighbors closest to our own world.",
+      "updatedAt": "2026-12-09T05:51:35.744Z"
+    },
+    "mxbjksw2ca6pww3": {
+      "vague": "Temporal cycles.",
+      "implicit": "The annual changes in weather and daylight.",
+      "explicit": "Think of the four distinct phases of the solar year.",
+      "updatedAt": "2026-12-09T05:51:35.744Z"
+    },
+    "mxbjksw54iadkl3": {
+      "vague": "Geopolitical regions.",
+      "implicit": "Subdivisions of a major North American nation.",
+      "explicit": "Think of the largest state by area and the peninsula state.",
+      "updatedAt": "2026-12-09T05:51:35.744Z"
+    },
+    "mxbjksw8r0aoahj": {
+      "vague": "Large bodies of saltwater.",
+      "implicit": "The vast expanses separating continents.",
+      "explicit": "Think of the two largest basins on the globe.",
+      "updatedAt": "2026-12-09T05:51:35.744Z"
     }
   }
 }
