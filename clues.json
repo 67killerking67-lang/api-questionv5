@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:13:22.226Z",
+  "publishedAt": "2026-12-09T05:13:31.259Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -2066,6 +2066,156 @@
       "implicit": "They are the primary sounds used in the English alphabet.",
       "explicit": "The set of five letters that are essential for forming syllables.",
       "updatedAt": "2026-12-09T05:13:21.952Z"
+    },
+    "mxbe3lw2r6icwlw": {
+      "vague": "Think about how we categorize words in a sentence.",
+      "implicit": "These are the fundamental building blocks of grammar.",
+      "explicit": "Consider the primary functional categories like naming words, action words, and descriptors.",
+      "updatedAt": "2026-12-09T05:13:31.050Z"
+    },
+    "mxbe3lw2358rhys": {
+      "vague": "Think about words that express necessity or possibility.",
+      "implicit": "These words accompany a main verb to change its nuance.",
+      "explicit": "These auxiliary words often express ability, permission, or obligation.",
+      "updatedAt": "2026-12-09T05:13:31.050Z"
+    },
+    "mxbe3lw2afepqii": {
+      "vague": "Consider words that link elements of equal importance.",
+      "implicit": "There is a common mnemonic used to recall this specific group of short words.",
+      "explicit": "These words connect words, phrases, or clauses of equal grammatical rank.",
+      "updatedAt": "2026-12-09T05:13:31.050Z"
+    },
+    "mxbe3lw2vuaxaxd": {
+      "vague": "Think about the foundational building blocks of English grammar.",
+      "implicit": "This is the classic set of categories taught in traditional linguistics.",
+      "explicit": "This set includes everything from naming words and descriptors to connecting and exclamatory words.",
+      "updatedAt": "2026-12-09T05:13:31.050Z"
+    },
+    "mxbe3nsgw1c2hr8": {
+      "vague": "Think about words used to join two independent ideas.",
+      "implicit": "These are part of a specific group used to link equal parts of a sentence.",
+      "explicit": "One is a simple addition word, the other indicates a contrast.",
+      "updatedAt": "2026-12-09T05:13:31.050Z"
+    },
+    "mxbe3nsgmmpuyfg": {
+      "vague": "Consider the symbols used to structure written text.",
+      "implicit": "These are the most basic tools for indicating pauses or stops in writing.",
+      "explicit": "One symbol denotes a full stop, the other indicates a brief pause.",
+      "updatedAt": "2026-12-09T05:13:31.050Z"
+    },
+    "mxbe3nsgbu23urz": {
+      "vague": "Think about words used to point to specific objects.",
+      "implicit": "These words indicate the proximity of an item to the speaker.",
+      "explicit": "One refers to something nearby, the other to something further away.",
+      "updatedAt": "2026-12-09T05:13:31.050Z"
+    },
+    "mxbe3nsh8ve15ba": {
+      "vague": "Think about the most common irregular verb in the language.",
+      "implicit": "These are the forms used to describe states of being in the past.",
+      "explicit": "One is used for singular subjects, the other for plural.",
+      "updatedAt": "2026-12-09T05:13:31.050Z"
+    },
+    "mxbe3nshjvi8g4t": {
+      "vague": "Think about words that connect dependent clauses to main clauses.",
+      "implicit": "These words establish a relationship of time, cause, or condition.",
+      "explicit": "One explains a reason, the other introduces a contrast.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nshqn79gp2": {
+      "vague": "Think about verbs that do not describe physical movement.",
+      "implicit": "These verbs describe states or assist in forming tenses.",
+      "explicit": "One connects a subject to a description, the other assists the main verb.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nshaoujasa": {
+      "vague": "Think about words that refer to unspecified people or things.",
+      "implicit": "These words function as nouns but lack a specific identity.",
+      "explicit": "Both words end in the same suffix and refer to a person.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nsio2mb4kh": {
+      "vague": "Think about classic 14-line poetic structures.",
+      "implicit": "These are named after their most famous practitioners or origins.",
+      "explicit": "One is associated with a famous English playwright, the other with an Italian poet.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nsjq0zo6av": {
+      "vague": "Think about words that express mood or possibility.",
+      "implicit": "These are auxiliary verbs that change the tone of the main verb.",
+      "explicit": "Both are past tense forms often used in conditional statements.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nsjcbx1q41": {
+      "vague": "Think about the rhythmic units in poetry.",
+      "implicit": "These are defined by the pattern of stressed and unstressed syllables.",
+      "explicit": "One is a light-heavy pattern, the other is a heavy-light pattern.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nsjd3jdodn": {
+      "vague": "Think about parts of a sentence that cannot stand alone.",
+      "implicit": "These are identified by the function they perform within a larger sentence.",
+      "explicit": "One acts like a naming word, the other acts like a descriptor.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nsjua54qvp": {
+      "vague": "Think about literary devices used to create imagery.",
+      "implicit": "These are methods of comparing two distinct things.",
+      "explicit": "One uses 'like' or 'as', the other makes a direct assertion.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nsk4wznqth": {
+      "vague": "Think about the linguistic family tree.",
+      "implicit": "English evolved from a specific regional branch of languages.",
+      "explicit": "It is the specific branch that includes German, Dutch, and English.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nskjyo4tcz": {
+      "vague": "Think about the history of the language before the modern era.",
+      "implicit": "These are the two earliest recognized stages of the language.",
+      "explicit": "One corresponds to the era of Beowulf, the other to the era of Chaucer.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nsk9ocyv6d": {
+      "vague": "Think about words derived from verbs that function as other parts of speech.",
+      "implicit": "These phrases are built around non-finite verb forms.",
+      "explicit": "One ends in -ing, the other is preceded by 'to'.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nsk505jxb4": {
+      "vague": "Think about ancient persuasive techniques.",
+      "implicit": "These are foundational concepts in the art of rhetoric.",
+      "explicit": "One appeals to credibility, the other appeals to reason.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe3nskbxlpvfk": {
+      "vague": "Think about how pronouns change based on their role in a sentence.",
+      "implicit": "These categories describe whether the pronoun is the actor or the receiver.",
+      "explicit": "One is for the subject, the other is for the object.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe43mw4uyhrk8": {
+      "vague": "Consider the definition of a basic grammatical category.",
+      "implicit": "This category is used to identify entities in the world.",
+      "explicit": "It is the standard definition for a word representing an entity or concept.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe43mxcoig1xa": {
+      "vague": "Consider the formation of past tense for irregular verbs.",
+      "implicit": "Not all verbs follow the standard suffix pattern for past tense.",
+      "explicit": "The suggested form is an incorrect application of a regular suffix to an irregular verb.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe43mxbt97vex": {
+      "vague": "Consider the function of different word categories.",
+      "implicit": "This category is used for describing, not for modifying actions.",
+      "explicit": "The definition provided describes an adverb, not the category in question.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe43mxthno38n": {
+      "vague": "Consider the requirements for a complete thought.",
+      "implicit": "A sentence needs both an actor and an action to be functional.",
+      "explicit": "A grammatical unit requires a predicate and a performer to be considered complete.",
+      "updatedAt": "2026-12-09T05:13:31.051Z"
     }
   }
 }
