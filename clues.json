@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:26:48.381Z",
+  "publishedAt": "2026-12-09T05:27:01.975Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -10508,6 +10508,156 @@
       "implicit": "Think about the rate of change for a value that never changes.",
       "explicit": "If a value is constant, its slope or rate of change is zero.",
       "updatedAt": "2026-12-09T05:26:48.152Z"
+    },
+    "mxbim9k3z2zspwa": {
+      "vague": "Consider the size of infinite sets.",
+      "implicit": "Think about Cantor's diagonal argument.",
+      "explicit": "This set is strictly larger than the collection of counting numbers.",
+      "updatedAt": "2026-12-09T05:27:01.693Z"
+    },
+    "mxbim9k3ooijj59": {
+      "vague": "Consider linear algebra fundamentals.",
+      "implicit": "Focus on the structure of the multiplicative neutral element.",
+      "explicit": "This square array has ones on the main diagonal and zeros elsewhere.",
+      "updatedAt": "2026-12-09T05:27:01.694Z"
+    },
+    "mxbim9k3jbeevh4": {
+      "vague": "Think about basic geometry.",
+      "implicit": "Consider the properties of a polygon with three equal sides.",
+      "explicit": "The sum of interior angles in any triangle is 180 degrees, divided equally here.",
+      "updatedAt": "2026-12-09T05:27:01.694Z"
+    },
+    "mxbim9k4143vy40": {
+      "vague": "Consider exponentiation rules.",
+      "implicit": "Think about what power a base must be raised to in order to reach unity.",
+      "explicit": "Any non-zero number raised to the power of zero equals one.",
+      "updatedAt": "2026-12-09T05:27:01.694Z"
+    },
+    "mxbim9k4k3eyzt2": {
+      "vague": "Consider mapping properties.",
+      "implicit": "Think about the relationship between domain and codomain elements.",
+      "explicit": "This describes a one-to-one mapping where distinct inputs yield distinct outputs.",
+      "updatedAt": "2026-12-09T05:27:01.694Z"
+    },
+    "mxbim9k46cqaekc": {
+      "vague": "Think about set operations.",
+      "implicit": "Consider if two overlapping collections share common elements.",
+      "explicit": "Two sets can share elements, resulting in a non-null intersection.",
+      "updatedAt": "2026-12-09T05:27:01.694Z"
+    },
+    "mxbim9k55kwq38f": {
+      "vague": "Consider famous mathematical constants.",
+      "implicit": "Think about a specific equation linking complex numbers and trigonometry.",
+      "explicit": "This equation relates the base of natural logs, the imaginary unit, and the ratio of a circle's circumference.",
+      "updatedAt": "2026-12-09T05:27:01.694Z"
+    },
+    "mxbim9k539r60ec": {
+      "vague": "Consider infinite processes.",
+      "implicit": "Think about whether adding infinitely many terms can yield a finite result.",
+      "explicit": "When the common ratio is between negative one and one, the total sum approaches a specific value.",
+      "updatedAt": "2026-12-09T05:27:01.694Z"
+    },
+    "mxbim9k61qcrs4a": {
+      "vague": "Think about calculus properties.",
+      "implicit": "Consider the relationship between smoothness and unbroken lines.",
+      "explicit": "A shape like a sharp peak is unbroken but lacks a defined slope at the point.",
+      "updatedAt": "2026-12-09T05:27:01.694Z"
+    },
+    "mxbim9k6ddms39p": {
+      "vague": "Consider non-Euclidean geometry.",
+      "implicit": "Think about surfaces with only one side.",
+      "explicit": "This shape has no distinct inside or outside, making it non-orientable.",
+      "updatedAt": "2026-12-09T05:27:01.694Z"
+    },
+    "mxbim9k7nk7d52h": {
+      "vague": "Consider famous unsolved problems.",
+      "implicit": "Think about the distribution of numbers divisible only by one and themselves.",
+      "explicit": "This problem relates the zeros of a specific zeta function to the frequency of numbers that cannot be factored.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9k75y441ku": {
+      "vague": "Consider matrix operations.",
+      "implicit": "Think about flipping a matrix over its main diagonal.",
+      "explicit": "If a matrix is equal to its own mirror image across the diagonal, the property holds.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9k7cce8xq6": {
+      "vague": "Consider abstract algebra structures.",
+      "implicit": "Think about the requirements for a set to satisfy group axioms.",
+      "explicit": "There must be a neutral element that leaves other elements unchanged under the operation.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9k8igbjzkx": {
+      "vague": "Consider recursive number patterns.",
+      "implicit": "Think about a sequence where each term is the sum of the previous two.",
+      "explicit": "The sequence begins with the two smallest positive integers.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9k8f9xh7ye": {
+      "vague": "Consider geometric formulas.",
+      "implicit": "Think about the relationship between radius and circular space.",
+      "explicit": "The formula involves the square of the radius, not a linear multiplier.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9k8ki351ln": {
+      "vague": "Consider linear algebra definitions.",
+      "implicit": "Think about the requirement for the zero element.",
+      "explicit": "Every such structure must contain at least the additive neutral element.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9k9ga87w3f": {
+      "vague": "Consider number sets.",
+      "implicit": "Think about whether you can always find a fraction between two decimals.",
+      "explicit": "Between any two distinct real values, there exists at least one value expressible as a ratio of integers.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9k9p6slrcw": {
+      "vague": "Consider 20th-century mathematical history.",
+      "implicit": "Think about the resolution of a centuries-old claim regarding exponents.",
+      "explicit": "A British mathematician famously spent years in isolation to finalize this proof.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9k9o73fipk": {
+      "vague": "Consider fundamental set theory.",
+      "implicit": "Think about the definition of a subset.",
+      "explicit": "A collection containing no elements is technically contained within any other collection.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9kauwz4mn7": {
+      "vague": "Consider point-set topology.",
+      "implicit": "Think about separation axioms.",
+      "explicit": "This property ensures that any two distinct points can be isolated by disjoint neighborhoods.",
+      "updatedAt": "2026-12-09T05:27:01.695Z"
+    },
+    "mxbim9kabyoxpve": {
+      "vague": "Consider foundational logic.",
+      "implicit": "Think about principles used to select items from infinite collections.",
+      "explicit": "These two statements are logically equivalent frameworks within set theory.",
+      "updatedAt": "2026-12-09T05:27:01.696Z"
+    },
+    "mxbim9kb97vcif3": {
+      "vague": "Consider infinite set sizes.",
+      "implicit": "Think about the comparison between integers and real numbers.",
+      "explicit": "The set of real numbers is uncountably infinite, unlike the set of natural numbers.",
+      "updatedAt": "2026-12-09T05:27:01.696Z"
+    },
+    "mxbim9kbm1qsx0r": {
+      "vague": "Consider analysis properties.",
+      "implicit": "Think about the Bolzano-Weierstrass theorem.",
+      "explicit": "The statement is only true for sequences in specific spaces, not generally for all bounded sequences in all contexts.",
+      "updatedAt": "2026-12-09T05:27:01.696Z"
+    },
+    "mxbim9kbboi2tl6": {
+      "vague": "Consider algebraic structures.",
+      "implicit": "Think about the hierarchy of rings.",
+      "explicit": "A structure where every non-zero element has a multiplicative inverse must satisfy these conditions.",
+      "updatedAt": "2026-12-09T05:27:01.696Z"
+    },
+    "mxbim9kc5wp4fgh": {
+      "vague": "Consider algebraic topology.",
+      "implicit": "Think about how loops in a shape are classified.",
+      "explicit": "The number of times a loop winds around the center corresponds to the set of integers.",
+      "updatedAt": "2026-12-09T05:27:01.696Z"
     }
   }
 }
