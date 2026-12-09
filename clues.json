@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:31:29.656Z",
+  "publishedAt": "2026-12-09T05:31:42.860Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -14072,6 +14072,150 @@
       "implicit": "Consider temperature-dependent states.",
       "explicit": "One is frozen solid, the other is a gaseous vapor.",
       "updatedAt": "2026-12-09T05:31:29.444Z"
+    },
+    "mxbj95v3bom83zc": {
+      "vague": "Consider parts of the human body used for eating.",
+      "implicit": "These are found in the oral cavity.",
+      "explicit": "They are categorized by their shape and function, such as those used for cutting or grinding.",
+      "updatedAt": "2026-12-09T05:31:42.648Z"
+    },
+    "mxbj95v5kge6o0w": {
+      "vague": "Think about how ancient biological remains are preserved.",
+      "implicit": "These involve impressions or fillings of prehistoric life in rock.",
+      "explicit": "One is an empty space left behind, the other is a mineralized infilling of that space.",
+      "updatedAt": "2026-12-09T05:31:42.649Z"
+    },
+    "mxbj95v7tucd1re": {
+      "vague": "Consider the classification of solid earth materials.",
+      "implicit": "These are categorized by how they are formed within the crust.",
+      "explicit": "Think of materials formed from cooling magma versus those formed from accumulated particles.",
+      "updatedAt": "2026-12-09T05:31:42.649Z"
+    },
+    "mxbj95v822agzpj": {
+      "vague": "Consider substances that trap heat in the atmosphere.",
+      "implicit": "These are released by industrial activity and biological processes.",
+      "explicit": "One is the primary byproduct of respiration, the other is the simplest hydrocarbon.",
+      "updatedAt": "2026-12-09T05:31:42.649Z"
+    },
+    "mxbj95vahcjfina": {
+      "vague": "Think about how different species interact in nature.",
+      "implicit": "These describe long-term biological associations between organisms.",
+      "explicit": "One involves both parties benefiting, while the other involves one party harming the host.",
+      "updatedAt": "2026-12-09T05:31:42.649Z"
+    },
+    "mxbj95vbfcs77zm": {
+      "vague": "Think about the internal structure of our planet.",
+      "implicit": "These are distinct compositional zones beneath the surface.",
+      "explicit": "One is the thin outer shell, the other is the thick layer beneath it.",
+      "updatedAt": "2026-12-09T05:31:42.649Z"
+    },
+    "mxbj95vczkwgguy": {
+      "vague": "Consider fundamental measurements used in science.",
+      "implicit": "These are the building blocks of the metric system.",
+      "explicit": "One measures spatial extent, the other measures quantity of matter.",
+      "updatedAt": "2026-12-09T05:31:42.649Z"
+    },
+    "mxbj95vckka8tb6": {
+      "vague": "Think of objects orbiting in space.",
+      "implicit": "These are smaller bodies found within our solar system.",
+      "explicit": "One is typically rocky, the other is icy and develops a tail near the sun.",
+      "updatedAt": "2026-12-09T05:31:42.649Z"
+    },
+    "mxbj95vd0k78kep": {
+      "vague": "Think of essential nutrients for human health.",
+      "implicit": "These are organic compounds required in small amounts.",
+      "explicit": "They are often identified by the first few letters of the alphabet.",
+      "updatedAt": "2026-12-09T05:31:42.649Z"
+    },
+    "mxbj95vd1b77udc": {
+      "vague": "Consider principles governing energy and heat.",
+      "implicit": "These define how energy is conserved and how entropy behaves.",
+      "explicit": "One relates to the conservation of energy, the other to the direction of heat flow.",
+      "updatedAt": "2026-12-09T05:31:42.650Z"
+    },
+    "mxbj95veyoh0clu": {
+      "vague": "Think about how the Earth's lithosphere moves.",
+      "implicit": "These describe the interaction zones between major crustal segments.",
+      "explicit": "One involves plates moving away from each other, the other involves them colliding.",
+      "updatedAt": "2026-12-09T05:31:42.650Z"
+    },
+    "mxbj95vot1k4z63": {
+      "vague": "Consider the spectrum of light and energy.",
+      "implicit": "These are high-energy forms of invisible light.",
+      "explicit": "One is commonly used for medical imaging, the other is the highest energy form.",
+      "updatedAt": "2026-12-09T05:31:42.650Z"
+    },
+    "mxbj95vp7fd3uf2": {
+      "vague": "Consider different types of biological fibers.",
+      "implicit": "These are specialized tissues capable of contraction.",
+      "explicit": "One is found in the walls of organs, the other is exclusive to the heart.",
+      "updatedAt": "2026-12-09T05:31:42.650Z"
+    },
+    "mxbj95vpnxssnnh": {
+      "vague": "Think about molecules involved in protein synthesis.",
+      "implicit": "These are different functional forms of genetic transcript molecules.",
+      "explicit": "One carries the code, the other transports amino acids.",
+      "updatedAt": "2026-12-09T05:31:42.650Z"
+    },
+    "mxbj95vq4409ur6": {
+      "vague": "Think about the nature of volcanic activity.",
+      "implicit": "These describe the intensity and style of magma release.",
+      "explicit": "One describes violent, fragmented output, the other describes a steady flow.",
+      "updatedAt": "2026-12-09T05:31:42.650Z"
+    },
+    "mxbj95vrnqaddbz": {
+      "vague": "Think about groups of stars held together by gravity.",
+      "implicit": "These are categorized by their density and shape.",
+      "explicit": "One is a dense, spherical collection, the other is loose and irregular.",
+      "updatedAt": "2026-12-09T05:31:42.650Z"
+    },
+    "mxbj95vr2yjn6sc": {
+      "vague": "Think about changes in DNA sequences.",
+      "implicit": "These describe how the genetic code is altered.",
+      "explicit": "One involves a single base change, the other involves an insertion or deletion.",
+      "updatedAt": "2026-12-09T05:31:42.650Z"
+    },
+    "mxbj95vsg02fkzv": {
+      "vague": "Think about methods used to separate chemical mixtures.",
+      "implicit": "These utilize a stationary and a mobile phase.",
+      "explicit": "One uses a sheet of cellulose, the other uses a vaporized sample.",
+      "updatedAt": "2026-12-09T05:31:42.650Z"
+    },
+    "mxbj95vs3wjpejy": {
+      "vague": "Think about anaerobic energy production in cells.",
+      "implicit": "These are metabolic pathways that do not require oxygen.",
+      "explicit": "One produces a byproduct found in muscles, the other produces ethanol.",
+      "updatedAt": "2026-12-09T05:31:42.651Z"
+    },
+    "mxbj95vtqkp2spj": {
+      "vague": "Think about the appearance of volcanic rocks.",
+      "implicit": "These describe the size of crystals within the rock.",
+      "explicit": "One describes large, visible crystals, the other describes microscopic ones.",
+      "updatedAt": "2026-12-09T05:31:42.651Z"
+    },
+    "mxbj95vtb6n44bo": {
+      "vague": "Think about reflective surfaces.",
+      "implicit": "These are curved surfaces used to manipulate light.",
+      "explicit": "One curves inward, the other curves outward.",
+      "updatedAt": "2026-12-09T05:31:42.651Z"
+    },
+    "mxbj95vuzo8p2sd": {
+      "vague": "Think about how ecosystems change over time.",
+      "implicit": "These describe the stages of colonization in a habitat.",
+      "explicit": "One starts on barren rock, the other starts after a disturbance in existing soil.",
+      "updatedAt": "2026-12-09T05:31:42.651Z"
+    },
+    "mxbj95vurn4q4yo": {
+      "vague": "Think about molecules with the same formula but different structures.",
+      "implicit": "These are different arrangements of the same atoms.",
+      "explicit": "One refers to connectivity, the other to spatial orientation.",
+      "updatedAt": "2026-12-09T05:31:42.651Z"
+    },
+    "mxbj95vuz1118t2": {
+      "vague": "Think about how meteorologists group clouds.",
+      "implicit": "These are prefixes based on altitude or appearance.",
+      "explicit": "These prefixes denote high-altitude formations.",
+      "updatedAt": "2026-12-09T05:31:42.651Z"
     }
   }
 }
