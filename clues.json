@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:25:48.995Z",
+  "publishedAt": "2026-12-09T06:26:03.228Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -37898,6 +37898,156 @@
       "implicit": "It is a liquid applied to surfaces.",
       "explicit": "It is a layer applied to a wall while in a liquid state.",
       "updatedAt": "2026-12-09T06:25:48.703Z"
+    },
+    "mxbkqjij40hn194": {
+      "vague": "Look at personal care items.",
+      "implicit": "It is used for grooming hair.",
+      "explicit": "It has many tines but no mouth.",
+      "updatedAt": "2026-12-09T06:26:02.957Z"
+    },
+    "mxbkqjikdt0wmoy": {
+      "vague": "Think about something vital.",
+      "implicit": "It is something every living person does involuntarily.",
+      "explicit": "It relates to the air you inhale and exhale.",
+      "updatedAt": "2026-12-09T06:26:02.957Z"
+    },
+    "mxbkqjise0do2i9": {
+      "vague": "Think about musical instruments.",
+      "implicit": "It creates melodies through percussion.",
+      "explicit": "It has black and white ivory components.",
+      "updatedAt": "2026-12-09T06:26:02.957Z"
+    },
+    "mxbkqjiwf6wbt93": {
+      "vague": "Focus on wordplay.",
+      "implicit": "The answer is literally contained within the question.",
+      "explicit": "Add a pair of characters to the word describing the opposite of tall.",
+      "updatedAt": "2026-12-09T06:26:02.958Z"
+    },
+    "mxbkqjiy0k51ywy": {
+      "vague": "Think about nature.",
+      "implicit": "It flows across the landscape.",
+      "explicit": "It has a bed but never sleeps.",
+      "updatedAt": "2026-12-09T06:26:02.958Z"
+    },
+    "mxbkqjj4kx26m6f": {
+      "vague": "Look at the spelling of words.",
+      "implicit": "Focus on the characters within the phrases provided.",
+      "explicit": "Identify the thirteenth character of the alphabet in the text.",
+      "updatedAt": "2026-12-09T06:26:02.958Z"
+    },
+    "mxbkqjj72kl136k": {
+      "vague": "Think about currency.",
+      "implicit": "It is used for transactions.",
+      "explicit": "It features two sides that are not anatomical.",
+      "updatedAt": "2026-12-09T06:26:02.958Z"
+    },
+    "mxbkqjj8pwufa03": {
+      "vague": "Think about kitchen staples.",
+      "implicit": "It is a fragile food item.",
+      "explicit": "You must crack its shell to access the contents.",
+      "updatedAt": "2026-12-09T06:26:02.958Z"
+    },
+    "mxbkqjjmdn0k3zs": {
+      "vague": "Think about sports.",
+      "implicit": "It is used in a court-based game.",
+      "explicit": "It is struck with a racket.",
+      "updatedAt": "2026-12-09T06:26:02.958Z"
+    },
+    "mxbkqjjo3wrrqf6": {
+      "vague": "Think about transportation infrastructure.",
+      "implicit": "It connects locations across land.",
+      "explicit": "It is a paved surface for vehicles.",
+      "updatedAt": "2026-12-09T06:26:02.959Z"
+    },
+    "mxbkqjjq4mnqncv": {
+      "vague": "Think about clothing.",
+      "implicit": "It is worn on the extremities.",
+      "explicit": "It has separate slots for each digit.",
+      "updatedAt": "2026-12-09T06:26:02.959Z"
+    },
+    "mxbkqjjr78tczp9": {
+      "vague": "Think about your own anatomy.",
+      "implicit": "It is the organ responsible for thought.",
+      "explicit": "The more you learn and study, the more capable it becomes.",
+      "updatedAt": "2026-12-09T06:26:02.960Z"
+    },
+    "mxbkqjjsik93ks4": {
+      "vague": "Think about verbal commitments.",
+      "implicit": "It is a social contract made with words.",
+      "explicit": "It is something you give to someone that you should not violate.",
+      "updatedAt": "2026-12-09T06:26:02.960Z"
+    },
+    "mxbkqjjtka9ljt6": {
+      "vague": "Think about tropical produce.",
+      "implicit": "It has a hard, fibrous shell.",
+      "explicit": "It is often associated with beaches and island imagery.",
+      "updatedAt": "2026-12-09T06:26:02.960Z"
+    },
+    "mxbkqjju6h1lav3": {
+      "vague": "Think about geographic features.",
+      "implicit": "It is a body of water that flows.",
+      "explicit": "It has a source and a delta but no vocal cords.",
+      "updatedAt": "2026-12-09T06:26:02.960Z"
+    },
+    "mxbkqo3g4yd1sju": {
+      "vague": "Think about the status of the people involved.",
+      "implicit": "Consider the condition of those who survived.",
+      "explicit": "People who are still living do not require a burial plot.",
+      "updatedAt": "2026-12-09T06:26:02.961Z"
+    },
+    "mxbkqo3k5p7skky": {
+      "vague": "Consider the units of measurement.",
+      "implicit": "The quantity is identical for both items.",
+      "explicit": "The weight specified is the same for both substances regardless of volume.",
+      "updatedAt": "2026-12-09T06:26:02.961Z"
+    },
+    "mxbkqo3u5clxb9s": {
+      "vague": "Think about musical equipment.",
+      "implicit": "It has a large range of notes.",
+      "explicit": "It is a large instrument with many ivory levers.",
+      "updatedAt": "2026-12-09T06:26:02.961Z"
+    },
+    "mxbkqo3wztndes5": {
+      "vague": "Think about the mechanics of racing.",
+      "implicit": "You are replacing the person who was previously in that position.",
+      "explicit": "If you overtake the person in the position behind the leader, you take their spot.",
+      "updatedAt": "2026-12-09T06:26:02.962Z"
+    },
+    "mxbkqo49y7jvq48": {
+      "vague": "Think about the biology of an egg.",
+      "implicit": "The color of that part is not what is suggested.",
+      "explicit": "The part mentioned is actually yellow.",
+      "updatedAt": "2026-12-09T06:26:02.962Z"
+    },
+    "mxbkqo4jf74o43p": {
+      "vague": "Think about sensory experiences.",
+      "implicit": "It is something you create using your vocal cords.",
+      "explicit": "It is audible but lacks physical form.",
+      "updatedAt": "2026-12-09T06:26:02.962Z"
+    },
+    "mxbkqo4k3d97t5c": {
+      "vague": "Think about navigation tools.",
+      "implicit": "It represents geographical features on paper.",
+      "explicit": "It shows terrain and boundaries without actual physical structures.",
+      "updatedAt": "2026-12-09T06:26:02.962Z"
+    },
+    "mxbkqo4lxskgqoi": {
+      "vague": "Think about time.",
+      "implicit": "It has not happened yet.",
+      "explicit": "It is the period of time following the present moment.",
+      "updatedAt": "2026-12-09T06:26:02.962Z"
+    },
+    "mxbkqo4p4yfpdbs": {
+      "vague": "Think about light sources.",
+      "implicit": "It is made of wax.",
+      "explicit": "It consumes its own body as it burns down.",
+      "updatedAt": "2026-12-09T06:26:02.963Z"
+    },
+    "mxbkqo4qgftqs9h": {
+      "vague": "Think about physical capabilities.",
+      "implicit": "It is a trick regarding the nature of the object.",
+      "explicit": "Since objects cannot jump, you can clear any of them.",
+      "updatedAt": "2026-12-09T06:26:02.963Z"
     }
   }
 }
