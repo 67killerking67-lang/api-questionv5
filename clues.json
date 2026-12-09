@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:41:09.071Z",
+  "publishedAt": "2026-12-09T05:41:32.012Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -18656,6 +18656,156 @@
       "implicit": "It separates the Arabian Peninsula from Africa.",
       "explicit": "This narrow sea connects to the Mediterranean via the Suez Canal.",
       "updatedAt": "2026-12-09T05:41:08.833Z"
+    },
+    "mxbjf2bcxygqkpt": {
+      "vague": "Located in South America.",
+      "implicit": "Famous for high-altitude Andean civilizations.",
+      "explicit": "Home to a historic citadel built by a pre-Columbian empire.",
+      "updatedAt": "2026-12-09T05:41:31.776Z"
+    },
+    "mxbjf2bgo9h6l79": {
+      "vague": "It is a major body of water.",
+      "implicit": "Separates the Americas from Europe and Africa.",
+      "explicit": "The primary ocean bordering the eastern seaboard of the United States.",
+      "updatedAt": "2026-12-09T05:41:31.776Z"
+    },
+    "mxbjf2blaacuovr": {
+      "vague": "A massive landmass surrounded by water.",
+      "implicit": "Located in the far north, mostly covered by ice.",
+      "explicit": "An autonomous territory within the Kingdom of Denmark, often mistaken for a continent.",
+      "updatedAt": "2026-12-09T05:41:31.776Z"
+    },
+    "mxbjf2boli4lw0v": {
+      "vague": "A major waterway in North America.",
+      "implicit": "It is a primary tributary of the Mississippi.",
+      "explicit": "Named after a specific state in the American Midwest.",
+      "updatedAt": "2026-12-09T05:41:31.776Z"
+    },
+    "mxbjf2bpuuve027": {
+      "vague": "A Nordic nation.",
+      "implicit": "Known for its extensive boreal forests and cold winters.",
+      "explicit": "Famous for having over 180,000 bodies of water within its borders.",
+      "updatedAt": "2026-12-09T05:41:31.776Z"
+    },
+    "mxbjf68kvr3drxy": {
+      "vague": "A major European hub.",
+      "implicit": "Known for iconic iron architecture and art.",
+      "explicit": "The city containing the Louvre and the Arc de Triomphe.",
+      "updatedAt": "2026-12-09T05:41:31.777Z"
+    },
+    "mxbjf68nzd5u6i1": {
+      "vague": "The biggest body of water on the planet.",
+      "implicit": "Located between Asia and the Americas.",
+      "explicit": "Covers more area than all the world's landmasses combined.",
+      "updatedAt": "2026-12-09T05:41:31.777Z"
+    },
+    "mxbjf68ypvk98wz": {
+      "vague": "A nation in the Southern Hemisphere.",
+      "implicit": "Known for unique wildlife like kangaroos.",
+      "explicit": "The only country that is also classified as an entire landmass.",
+      "updatedAt": "2026-12-09T05:41:31.777Z"
+    },
+    "mxbjf692x3rp53h": {
+      "vague": "A large body of water.",
+      "implicit": "Connects to the Atlantic through the Strait of Gibraltar.",
+      "explicit": "The central basin surrounded by Southern Europe, North Africa, and the Middle East.",
+      "updatedAt": "2026-12-09T05:41:31.777Z"
+    },
+    "mxbjf69aze44ucz": {
+      "vague": "The lowest point on Earth.",
+      "implicit": "Located in the western part of the Pacific.",
+      "explicit": "A crescent-shaped depression near the Guam islands.",
+      "updatedAt": "2026-12-09T05:41:31.777Z"
+    },
+    "mxbjf69ckk1ufw2": {
+      "vague": "A vast transcontinental nation.",
+      "implicit": "Spans across both Europe and Asia.",
+      "explicit": "The largest country by land area in the world.",
+      "updatedAt": "2026-12-09T05:41:31.778Z"
+    },
+    "mxbjf69ds2128p9": {
+      "vague": "An island nation in the Indian Ocean.",
+      "implicit": "Located near the southern tip of the Indian subcontinent.",
+      "explicit": "Formerly known as Ceylon.",
+      "updatedAt": "2026-12-09T05:41:31.778Z"
+    },
+    "mxbjf69f9qm5yg5": {
+      "vague": "A massive waterway in South America.",
+      "implicit": "Flows through a vast tropical rainforest.",
+      "explicit": "Carries the largest volume of water of any river on Earth.",
+      "updatedAt": "2026-12-09T05:41:31.778Z"
+    },
+    "mxbjf69hq2xnsnl": {
+      "vague": "A nation in the Southern Hemisphere.",
+      "implicit": "Famous for its coral ecosystems.",
+      "explicit": "The country where the world's largest reef system is located.",
+      "updatedAt": "2026-12-09T05:41:31.778Z"
+    },
+    "mxbjf69ipedg9do": {
+      "vague": "A vast arid region.",
+      "implicit": "Located in Southern Africa.",
+      "explicit": "A semi-arid basin that covers much of Botswana.",
+      "updatedAt": "2026-12-09T05:41:31.778Z"
+    },
+    "mxbjf69ic8csqsa": {
+      "vague": "A major geological feature.",
+      "implicit": "Located along the western edge of South America.",
+      "explicit": "The world's longest continental mountain range.",
+      "updatedAt": "2026-12-09T05:41:31.778Z"
+    },
+    "mxbjf69j39oim04": {
+      "vague": "A nation without a coastline.",
+      "implicit": "Located in the heart of South America.",
+      "explicit": "Shares a border with Brazil, Paraguay, Argentina, Chile, and Peru.",
+      "updatedAt": "2026-12-09T05:41:31.779Z"
+    },
+    "mxbjf69kxgs6w5v": {
+      "vague": "A Western European nation.",
+      "implicit": "Famous for its culinary and artistic history.",
+      "explicit": "The country where a famous iron lattice tower stands in its capital.",
+      "updatedAt": "2026-12-09T05:41:31.779Z"
+    },
+    "mxbjf69lzv5s5ht": {
+      "vague": "A massive inland body of water.",
+      "implicit": "Often debated as either a lake or a sea.",
+      "explicit": "The largest enclosed inland body of water by surface area.",
+      "updatedAt": "2026-12-09T05:41:31.779Z"
+    },
+    "mxbjf69nxdnpqax": {
+      "vague": "A landmass at the bottom of the world.",
+      "implicit": "Almost entirely covered by a thick ice sheet.",
+      "explicit": "The southern polar continent.",
+      "updatedAt": "2026-12-09T05:41:31.779Z"
+    },
+    "mxbjf69q1qewbt2": {
+      "vague": "A city in the South Pacific.",
+      "implicit": "Located on the North Island.",
+      "explicit": "The southernmost capital city of a sovereign state.",
+      "updatedAt": "2026-12-09T05:41:31.779Z"
+    },
+    "mxbjf69x0tnzpsr": {
+      "vague": "A major ocean.",
+      "implicit": "Located east of Africa and west of Australia.",
+      "explicit": "Named after the subcontinent that borders its northern coast.",
+      "updatedAt": "2026-12-09T05:41:31.779Z"
+    },
+    "mxbjf6a2htpps0y": {
+      "vague": "A nation in North Africa.",
+      "implicit": "Bordered by the Mediterranean Sea.",
+      "explicit": "The largest country on the African continent by area.",
+      "updatedAt": "2026-12-09T05:41:31.779Z"
+    },
+    "mxbjf6a3paq4p4z": {
+      "vague": "A major city in Central Europe.",
+      "implicit": "Located on the Vistula River.",
+      "explicit": "The capital of the country that borders Germany to the east.",
+      "updatedAt": "2026-12-09T05:41:31.779Z"
+    },
+    "mxbjg0hwyvu1n00": {
+      "vague": "A geological superlative.",
+      "implicit": "Located in the Himalayas.",
+      "explicit": "The peak with the highest altitude above sea level on Earth.",
+      "updatedAt": "2026-12-09T05:41:31.779Z"
     }
   }
 }
