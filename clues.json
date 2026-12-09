@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:30:08.468Z",
+  "publishedAt": "2026-12-09T05:30:24.230Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -13190,6 +13190,156 @@
       "implicit": "This mammal dwarfs all other known species in history.",
       "explicit": "It is the largest creature known to have ever existed on Earth.",
       "updatedAt": "2026-12-09T05:30:08.164Z"
+    },
+    "mxbj8l7wvolhpjt": {
+      "vague": "Consider the composition of biological tissues.",
+      "implicit": "Think about the primary structural component of neural matter.",
+      "explicit": "Lipids make up a vast majority of the dry weight of this organ.",
+      "updatedAt": "2026-12-09T05:30:23.922Z"
+    },
+    "mxbj8l7x4ojc9tx": {
+      "vague": "Think about geological events.",
+      "implicit": "This relates to how we quantify the energy released by tectonic shifts.",
+      "explicit": "It is the standard logarithmic scale for seismic magnitude.",
+      "updatedAt": "2026-12-09T05:30:23.922Z"
+    },
+    "mxbj8l7yu09y8rd": {
+      "vague": "Look at the beginning of the periodic table.",
+      "implicit": "The first entry is the lightest noble gas.",
+      "explicit": "The lightest element has an atomic number of one, not the one mentioned.",
+      "updatedAt": "2026-12-09T05:30:23.922Z"
+    },
+    "mxbj8l7zadqsdjv": {
+      "vague": "Consider human anatomy.",
+      "implicit": "Think about the outer covering of the body.",
+      "explicit": "This external system is the largest by surface area and weight.",
+      "updatedAt": "2026-12-09T05:30:23.923Z"
+    },
+    "mxbj8l7zk5njuzc": {
+      "vague": "Consider the behavior of waves.",
+      "implicit": "Think about how light interacts with different materials.",
+      "explicit": "Refraction occurs because light changes speed when entering denser materials.",
+      "updatedAt": "2026-12-09T05:30:23.923Z"
+    },
+    "mxbj8l802qs3368": {
+      "vague": "Think about geology and chemistry.",
+      "implicit": "Consider the composition of the outer layer of our planet.",
+      "explicit": "This silvery-white metal is the most common metallic element in the lithosphere.",
+      "updatedAt": "2026-12-09T05:30:23.923Z"
+    },
+    "mxbj8l81r8z3e1k": {
+      "vague": "Think about biological phenomena.",
+      "implicit": "Consider how some deep-sea creatures create their own illumination.",
+      "explicit": "It is a chemical reaction within an organism that emits visible energy.",
+      "updatedAt": "2026-12-09T05:30:23.923Z"
+    },
+    "mxbj8l8167mnxwv": {
+      "vague": "Consider atomic structure.",
+      "implicit": "Think about variations of the same chemical element.",
+      "explicit": "These variants share identical proton counts but differ in their mass numbers.",
+      "updatedAt": "2026-12-09T05:30:23.923Z"
+    },
+    "mxbj8l82izakco5": {
+      "vague": "Think about the structure of our planet.",
+      "implicit": "Consider the layers beneath the crust.",
+      "explicit": "The core is the innermost region, not the layer located between it and the crust.",
+      "updatedAt": "2026-12-09T05:30:23.923Z"
+    },
+    "mxbj8l83mvfm3h7": {
+      "vague": "Consider chemical properties of acids.",
+      "implicit": "Think about industrial strength chemicals.",
+      "explicit": "This substance is a highly corrosive, strong diprotic mineral acid.",
+      "updatedAt": "2026-12-09T05:30:23.923Z"
+    },
+    "mxbj8l84sn1lkjd": {
+      "vague": "Consider galactic movements.",
+      "implicit": "Think about our nearest large galactic neighbor.",
+      "explicit": "Local Group dynamics show this spiral galaxy is on a collision course with our own.",
+      "updatedAt": "2026-12-09T05:30:23.924Z"
+    },
+    "mxbj8l85cy1ubjt": {
+      "vague": "Consider quantum mechanics.",
+      "implicit": "Think about the scale at which quantum phenomena are observed.",
+      "explicit": "This correlation effect is typically restricted to subatomic particles, not everyday objects.",
+      "updatedAt": "2026-12-09T05:30:23.924Z"
+    },
+    "mxbj8l86whhdzov": {
+      "vague": "Consider stellar nucleosynthesis.",
+      "implicit": "Think about how heavy elements are forged.",
+      "explicit": "While stellar explosions create many elements, others originate from different cosmic processes like neutron star mergers.",
+      "updatedAt": "2026-12-09T05:30:23.924Z"
+    },
+    "mxbj8l86vqv3qt8": {
+      "vague": "Consider astronomical distance measurements.",
+      "implicit": "Think about units used for interstellar space.",
+      "explicit": "This unit is derived from parallax and represents a specific distance beyond a light-year.",
+      "updatedAt": "2026-12-09T05:30:23.924Z"
+    },
+    "mxbj8l87lur3le2": {
+      "vague": "Consider thermodynamics.",
+      "implicit": "Think about the direction of disorder in a system.",
+      "explicit": "The second law states that disorder in an isolated system tends to increase over time.",
+      "updatedAt": "2026-12-09T05:30:23.924Z"
+    },
+    "mxbj8l87sfjwo3d": {
+      "vague": "Consider stellar evolution.",
+      "implicit": "Think about the maximum mass for a white dwarf.",
+      "explicit": "This value defines the mass threshold before a white dwarf collapses.",
+      "updatedAt": "2026-12-09T05:30:23.924Z"
+    },
+    "mxbj8l88ayvwjll": {
+      "vague": "Consider cosmology.",
+      "implicit": "Think about what makes up the majority of the universe's content.",
+      "explicit": "This mysterious force is responsible for the accelerated expansion of the cosmos.",
+      "updatedAt": "2026-12-09T05:30:23.924Z"
+    },
+    "mxbj8l882qecpue": {
+      "vague": "Consider fundamental forces.",
+      "implicit": "Think about the four forces of physics.",
+      "explicit": "Gravity is not currently integrated into the framework that describes the other three fundamental interactions.",
+      "updatedAt": "2026-12-09T05:30:23.924Z"
+    },
+    "mxbj8odo84kf2y7": {
+      "vague": "Think about cellular biology.",
+      "implicit": "Consider the organelle responsible for energy production.",
+      "explicit": "This double-membrane structure generates ATP for the cell.",
+      "updatedAt": "2026-12-09T05:30:23.925Z"
+    },
+    "mxbj8odrktzs2xn": {
+      "vague": "Consider human genetics.",
+      "implicit": "Think about the number of DNA bundles in a typical somatic cell.",
+      "explicit": "The count is 23 pairs of these structures.",
+      "updatedAt": "2026-12-09T05:30:23.925Z"
+    },
+    "mxbj8odt8q3q7nc": {
+      "vague": "Consider the physics of waves.",
+      "implicit": "Think about the medium required for sound propagation.",
+      "explicit": "Sound requires matter to travel, making it impossible in a vacuum.",
+      "updatedAt": "2026-12-09T05:30:23.925Z"
+    },
+    "mxbj8odvoy76l3u": {
+      "vague": "Consider molecular chemistry.",
+      "implicit": "Think about the components of a common solvent.",
+      "explicit": "The molecule consists of two atoms of the first element and one of the eighth.",
+      "updatedAt": "2026-12-09T05:30:23.925Z"
+    },
+    "mxbj8odz5hsdmpj": {
+      "vague": "Consider biological respiration.",
+      "implicit": "Think about what humans exhale versus what they inhale.",
+      "explicit": "Humans require oxygen to survive, not the byproduct of respiration.",
+      "updatedAt": "2026-12-09T05:30:23.925Z"
+    },
+    "mxbj8oe25axqdso": {
+      "vague": "Consider physical forces.",
+      "implicit": "Think about why objects fall downward.",
+      "explicit": "Massive bodies exert an attractive force toward their center of mass.",
+      "updatedAt": "2026-12-09T05:30:23.925Z"
+    },
+    "mxbj8oe3g8so61c": {
+      "vague": "Consider the speed of waves.",
+      "implicit": "Compare electromagnetic waves to mechanical waves.",
+      "explicit": "Electromagnetic waves travel significantly faster than mechanical vibrations.",
+      "updatedAt": "2026-12-09T05:30:23.925Z"
     }
   }
 }
