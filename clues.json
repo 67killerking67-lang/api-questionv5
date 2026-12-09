@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:14:33.579Z",
+  "publishedAt": "2026-12-09T05:15:37.889Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -3104,6 +3104,156 @@
       "implicit": "He abandoned traditional polytheism for the worship of the sun disk.",
       "explicit": "He was the father of the boy king whose tomb was found intact in 1922.",
       "updatedAt": "2026-12-09T05:14:33.319Z"
+    },
+    "mxbejpko3r0abkn": {
+      "vague": "This conflict occurred during the Greco-Persian Wars.",
+      "implicit": "It was a decisive naval engagement.",
+      "explicit": "It took place in the straits between the mainland and a nearby island.",
+      "updatedAt": "2026-12-09T05:15:37.627Z"
+    },
+    "mxbejpkolie9pj1": {
+      "vague": "This involves a transition between two major medieval French royal lines.",
+      "implicit": "The succession occurred in the 14th century following the death of the last direct male heir of the previous house.",
+      "explicit": "The name of this house is derived from a county in the Île-de-France region.",
+      "updatedAt": "2026-12-09T05:15:37.634Z"
+    },
+    "mxbejpkolyvi905": {
+      "vague": "This agreement concluded a massive religious and political struggle in Central Europe.",
+      "implicit": "It is named after the region in Germany where the negotiations were held.",
+      "explicit": "It is often cited as the origin of the modern concept of state sovereignty.",
+      "updatedAt": "2026-12-09T05:15:37.634Z"
+    },
+    "mxbejpkp93rkr50": {
+      "vague": "This figure is central to the history of the Caribbean.",
+      "implicit": "He was a former enslaved person who rose to command revolutionary forces.",
+      "explicit": "He is known as the Black Napoleon for his military leadership during the colonial uprising.",
+      "updatedAt": "2026-12-09T05:15:37.634Z"
+    },
+    "mxbejpkpo51adqm": {
+      "vague": "This event marked a major shift in imperial Roman policy.",
+      "implicit": "It occurred in the early 4th century under the reign of Constantine the Great.",
+      "explicit": "It happened exactly twelve years before the First Council of Nicaea.",
+      "updatedAt": "2026-12-09T05:15:37.634Z"
+    },
+    "mxbejpkpn1kmbye": {
+      "vague": "This ruler is famous for his multiple marriages.",
+      "implicit": "He sought an annulment that the Pope refused to grant.",
+      "explicit": "He presided over the English Reformation and established himself as the Supreme Head of the national church.",
+      "updatedAt": "2026-12-09T05:15:37.635Z"
+    },
+    "mxbejpkpa4nl7wb": {
+      "vague": "This civilization was located in present-day Mexico.",
+      "implicit": "Their capital city was built on an island in Lake Texcoco.",
+      "explicit": "They were known for their complex calendar systems and the construction of massive pyramids.",
+      "updatedAt": "2026-12-09T05:15:37.635Z"
+    },
+    "mxbejpkq3ctcr05": {
+      "vague": "This was a top-secret wartime research initiative.",
+      "implicit": "It was based in the United States and focused on advanced physics.",
+      "explicit": "The laboratory was located in Los Alamos, New Mexico.",
+      "updatedAt": "2026-12-09T05:15:37.635Z"
+    },
+    "mxbejpkqq4l03mg": {
+      "vague": "This refers to the original name of a famous Mongol conqueror.",
+      "implicit": "He was born into the Borjigin clan.",
+      "explicit": "The name translates to 'of iron' or 'blacksmith'.",
+      "updatedAt": "2026-12-09T05:15:37.635Z"
+    },
+    "mxbejpkqe6nb3p0": {
+      "vague": "This general is famous for crossing the Alps with elephants.",
+      "implicit": "He was the primary antagonist of Rome during the second major conflict between the two powers.",
+      "explicit": "He famously won the Battle of Cannae against Roman forces.",
+      "updatedAt": "2026-12-09T05:15:37.635Z"
+    },
+    "mxbejpkqrrqhax7": {
+      "vague": "This reform was implemented to correct the drift of the seasonal calendar.",
+      "implicit": "It was introduced by a Pope to fix inaccuracies in the previous system.",
+      "explicit": "It occurred in the late 16th century, specifically the same year as the death of Teresa of Ávila.",
+      "updatedAt": "2026-12-09T05:15:37.636Z"
+    },
+    "mxbejpkri1ku7g3": {
+      "vague": "This was the final stand of the traditional warrior class in Japan.",
+      "implicit": "It occurred during the early years of the Meiji Restoration.",
+      "explicit": "The conflict is named after the southern province where the uprising began.",
+      "updatedAt": "2026-12-09T05:15:37.636Z"
+    },
+    "mxbejpkrx4o4uu7": {
+      "vague": "She was a powerful female ruler of ancient Egypt.",
+      "implicit": "She belonged to the 18th Dynasty and served as a regent before taking the throne.",
+      "explicit": "She is famous for her mortuary temple at Deir el-Bahari.",
+      "updatedAt": "2026-12-09T05:15:37.636Z"
+    },
+    "mxbejpkrx9nq78z": {
+      "vague": "This agreement settled colonial disputes between two Iberian powers.",
+      "implicit": "It established a line of demarcation in the Atlantic Ocean.",
+      "explicit": "It is named after the Spanish town where the final document was signed.",
+      "updatedAt": "2026-12-09T05:15:37.636Z"
+    },
+    "mxbejpkrd0jv6vi": {
+      "vague": "The author was a prominent 18th-century English historian.",
+      "implicit": "His most famous work examines the collapse of a Mediterranean superpower.",
+      "explicit": "He was a member of the British Parliament and a contemporary of Samuel Johnson.",
+      "updatedAt": "2026-12-09T05:15:37.637Z"
+    },
+    "mxbejpksnxkssgu": {
+      "vague": "This polymath lived in the city of Syracuse.",
+      "implicit": "He made significant contributions to geometry and hydrostatics.",
+      "explicit": "He is famously associated with the cry 'Eureka!'.",
+      "updatedAt": "2026-12-09T05:15:37.637Z"
+    },
+    "mxbejpksnl1o6mw": {
+      "vague": "This dynasty took the throne after the last Tudor monarch died without an heir.",
+      "implicit": "The first monarch of this house was already the King of Scotland.",
+      "explicit": "This house ruled during the English Civil War.",
+      "updatedAt": "2026-12-09T05:15:37.637Z"
+    },
+    "mxbejw8800d1e9s": {
+      "vague": "This vessel is synonymous with the arrival of settlers in New England.",
+      "implicit": "It carried passengers seeking religious freedom.",
+      "explicit": "The name combines a spring month and a common garden plant.",
+      "updatedAt": "2026-12-09T05:15:37.637Z"
+    },
+    "mxbejw88stbu1aa": {
+      "vague": "This year marked the conclusion of the deadliest global conflict in history.",
+      "implicit": "It was the year the Axis powers surrendered.",
+      "explicit": "It is the year the United Nations was established.",
+      "updatedAt": "2026-12-09T05:15:37.638Z"
+    },
+    "mxbejw89wf760nw": {
+      "vague": "This long-standing conflict was fought between two neighboring European powers.",
+      "implicit": "The war was primarily fought over territorial claims and the succession to the throne.",
+      "explicit": "The conflict involved figures like Joan of Arc.",
+      "updatedAt": "2026-12-09T05:15:37.638Z"
+    },
+    "mxbejw89dlx0zrn": {
+      "vague": "This ruler created one of the largest empires in the ancient world.",
+      "implicit": "He was a student of Aristotle.",
+      "explicit": "He was the King of a kingdom in northern Greece.",
+      "updatedAt": "2026-12-09T05:15:37.638Z"
+    },
+    "mxbejw8919u5g10": {
+      "vague": "This English king is notorious for his marital history.",
+      "implicit": "He separated his nation from the Roman Catholic Church.",
+      "explicit": "He was the second monarch of the Tudor dynasty.",
+      "updatedAt": "2026-12-09T05:15:37.638Z"
+    },
+    "mxbejw8a9amjbka": {
+      "vague": "This assassination served as the immediate catalyst for World War I.",
+      "implicit": "It took place in the capital of Bosnia and Herzegovina.",
+      "explicit": "The city name begins with an 'S' and ends with an 'o'.",
+      "updatedAt": "2026-12-09T05:15:37.638Z"
+    },
+    "mxbejw8ai87y8mo": {
+      "vague": "This civilization flourished in the Andes mountains.",
+      "implicit": "They were known for their sophisticated stone masonry and road networks.",
+      "explicit": "Their empire was centered in Cusco before the Spanish conquest.",
+      "updatedAt": "2026-12-09T05:15:37.638Z"
+    },
+    "mxbejw8abi0ivs7": {
+      "vague": "This event marked the end of the Middle Ages.",
+      "implicit": "The capital city of the Eastern Roman Empire was captured by the Sultan.",
+      "explicit": "The date is exactly 40 years after the death of Joan of Arc.",
+      "updatedAt": "2026-12-09T05:15:37.638Z"
     }
   }
 }
