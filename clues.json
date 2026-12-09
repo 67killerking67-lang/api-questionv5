@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:23:05.791Z",
+  "publishedAt": "2026-12-09T05:23:20.544Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -7844,6 +7844,150 @@
       "implicit": "It relates to the circumference of a circle.",
       "explicit": "It is the value often approximated as three point one four.",
       "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbiduxhvwrre02": {
+      "vague": "This is a basic multiplication problem.",
+      "implicit": "It involves the product of two identical single-digit numbers.",
+      "explicit": "The result is one less than eighty-two.",
+      "updatedAt": "2026-12-09T05:23:20.267Z"
+    },
+    "mxbiduxino51cum": {
+      "vague": "This involves calculating a portion of a whole number.",
+      "implicit": "A quarter of the total amount is required.",
+      "explicit": "Divide the total amount by four.",
+      "updatedAt": "2026-12-09T05:23:20.267Z"
+    },
+    "mxbiduxir8y1kaw": {
+      "vague": "This is a simple algebraic equation.",
+      "implicit": "Subtract five from the total on the right side.",
+      "explicit": "The difference between twelve and five provides the solution.",
+      "updatedAt": "2026-12-09T05:23:20.267Z"
+    },
+    "mxbiduxiropu7h5": {
+      "vague": "This relates to geometric measurement.",
+      "implicit": "It represents half of a full circular rotation.",
+      "explicit": "The value is equal to two right angles.",
+      "updatedAt": "2026-12-09T05:23:20.267Z"
+    },
+    "mxbiduxiklapz1q": {
+      "vague": "This is an exponentiation problem.",
+      "implicit": "The number is multiplied by itself.",
+      "explicit": "It is the result of a dozen times a dozen.",
+      "updatedAt": "2026-12-09T05:23:20.267Z"
+    },
+    "mxbiduxiem4cju2": {
+      "vague": "This involves the boundary of a four-sided shape.",
+      "implicit": "Add all four sides together: length plus width plus length plus width.",
+      "explicit": "The sum of four, five, four, and five.",
+      "updatedAt": "2026-12-09T05:23:20.268Z"
+    },
+    "mxbiduxiughsj7l": {
+      "vague": "This is a division problem.",
+      "implicit": "Split the larger value into eight equal parts.",
+      "explicit": "It is the same as two to the power of seven.",
+      "updatedAt": "2026-12-09T05:23:20.268Z"
+    },
+    "mxbiduxjnbwfjo0": {
+      "vague": "This requires finding a percentage of a number.",
+      "implicit": "Ten percent of the value is eight; add half of that to get the total.",
+      "explicit": "The result is the product of one point five and eight.",
+      "updatedAt": "2026-12-09T05:23:20.268Z"
+    },
+    "mxbiduxjd5ssrmi": {
+      "vague": "This is a two-digit multiplication.",
+      "implicit": "It is the product of two consecutive prime numbers.",
+      "explicit": "One hundred plus forty-three.",
+      "updatedAt": "2026-12-09T05:23:20.268Z"
+    },
+    "mxbiduxj0a94g9g": {
+      "vague": "Solve for the variable.",
+      "implicit": "Add four to both sides, then divide by two.",
+      "explicit": "Fourteen divided by two.",
+      "updatedAt": "2026-12-09T05:23:20.268Z"
+    },
+    "mxbiduxkn16y498": {
+      "vague": "This is a root operation.",
+      "implicit": "Find a number that, when multiplied by itself three times, equals the target.",
+      "explicit": "The integer just above two.",
+      "updatedAt": "2026-12-09T05:23:20.269Z"
+    },
+    "mxbiduxkt8d96xs": {
+      "vague": "This is a decimal multiplication.",
+      "implicit": "Multiply the fractions one-half by one-half.",
+      "explicit": "The result is one-quarter expressed as a decimal.",
+      "updatedAt": "2026-12-09T05:23:20.269Z"
+    },
+    "mxbiduxkz0vdybw": {
+      "vague": "This relates to the structure of a 3D box.",
+      "implicit": "Count the lines where the faces meet.",
+      "explicit": "There are four on the top, four on the bottom, and four connecting them.",
+      "updatedAt": "2026-12-09T05:23:20.269Z"
+    },
+    "mxbiduxkmafph93": {
+      "vague": "This is an exponentiation problem.",
+      "implicit": "Multiply two by itself five times.",
+      "explicit": "The result is equal to sixteen times two.",
+      "updatedAt": "2026-12-09T05:23:20.269Z"
+    },
+    "mxbiduxk50bl8ee": {
+      "vague": "This is a measure of central tendency.",
+      "implicit": "Identify the middle value in the ordered sequence.",
+      "explicit": "The fourth number in the provided list.",
+      "updatedAt": "2026-12-09T05:23:20.269Z"
+    },
+    "mxbiduxlt9xp1b9": {
+      "vague": "This is a number theory concept.",
+      "implicit": "Identify the next integer divisible only by one and itself after seven.",
+      "explicit": "The number between ten and twelve.",
+      "updatedAt": "2026-12-09T05:23:20.269Z"
+    },
+    "mxbiduxlwz0yxcw": {
+      "vague": "This is a square of a two-digit number.",
+      "implicit": "The number ends in five, so the result ends in twenty-five.",
+      "explicit": "The product of fifteen and fifteen.",
+      "updatedAt": "2026-12-09T05:23:20.269Z"
+    },
+    "mxbiduxlxzt0w3d": {
+      "vague": "This is a percentage calculation.",
+      "implicit": "One-fifth of the total.",
+      "explicit": "Divide one hundred fifty by five.",
+      "updatedAt": "2026-12-09T05:23:20.270Z"
+    },
+    "mxbiduxm2pisf99": {
+      "vague": "This is an algebraic square root problem.",
+      "implicit": "Find the positive integer that results in the target when squared.",
+      "explicit": "The square root of eighty-one.",
+      "updatedAt": "2026-12-09T05:23:20.270Z"
+    },
+    "mxbiduxm5wwikk2": {
+      "vague": "This is a calculus operation.",
+      "implicit": "Apply the power rule for differentiation.",
+      "explicit": "The exponent moves to the front as a coefficient.",
+      "updatedAt": "2026-12-09T05:23:20.270Z"
+    },
+    "mxbiduxmxwa9p0s": {
+      "vague": "This involves circular geometry.",
+      "implicit": "Use the formula involving the square of the radius.",
+      "explicit": "Multiply the square of three by the constant pi.",
+      "updatedAt": "2026-12-09T05:23:20.270Z"
+    },
+    "mxbiduxmlgul57j": {
+      "vague": "This is a product of all positive integers up to a specific number.",
+      "implicit": "The result is a very large number starting with four hundred million.",
+      "explicit": "The product of all integers from one to twelve.",
+      "updatedAt": "2026-12-09T05:23:20.270Z"
+    },
+    "mxbiduxnr7k7tca": {
+      "vague": "This is a linear equation property.",
+      "implicit": "Look for the coefficient attached to the variable.",
+      "explicit": "The number multiplying the x term.",
+      "updatedAt": "2026-12-09T05:23:20.270Z"
+    },
+    "mxbiduxnegotx5a": {
+      "vague": "This is a logarithmic operation.",
+      "implicit": "Determine the power to which the base must be raised to get the argument.",
+      "explicit": "Ten raised to what power equals one hundred?",
+      "updatedAt": "2026-12-09T05:23:20.270Z"
     }
   }
 }
