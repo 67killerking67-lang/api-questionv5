@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:43:43.701Z",
+  "publishedAt": "2026-12-09T05:43:55.693Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -19556,6 +19556,156 @@
       "implicit": "This range is a famous landmark in Central Europe, not the Americas.",
       "explicit": "These mountains are located in countries like Switzerland, France, and Italy.",
       "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgapr0c0z5w5": {
+      "vague": "Consider oceanic features.",
+      "implicit": "Think about a massive biological structure.",
+      "explicit": "It is situated in the Coral Sea near the Queensland shoreline.",
+      "updatedAt": "2026-12-09T05:43:55.447Z"
+    },
+    "mxbjgapt0tlxhd6": {
+      "vague": "Consider geography of East Asia.",
+      "implicit": "It is nestled between two major powers.",
+      "explicit": "It has no direct access to any sea or ocean.",
+      "updatedAt": "2026-12-09T05:43:55.447Z"
+    },
+    "mxbjgapu6u1lsmy": {
+      "vague": "Consider global topography.",
+      "implicit": "The longest terrestrial range is in South America.",
+      "explicit": "The range spanning the western edge of the southern continent holds this title.",
+      "updatedAt": "2026-12-09T05:43:55.447Z"
+    },
+    "mxbjgapv5s02e8l": {
+      "vague": "Think about European geography.",
+      "implicit": "It is a narrow passage between two continents.",
+      "explicit": "It separates the Iberian Peninsula from North Africa.",
+      "updatedAt": "2026-12-09T05:43:55.448Z"
+    },
+    "mxbjgapw6xdyk4z": {
+      "vague": "Think about East Asian urban centers.",
+      "implicit": "The seat of government is not the former imperial residence.",
+      "explicit": "The current administrative center is the most populous city in the nation.",
+      "updatedAt": "2026-12-09T05:43:55.448Z"
+    },
+    "mxbjgapxw4izchd": {
+      "vague": "Think about South American climates.",
+      "implicit": "It is located in the northern part of Chile.",
+      "explicit": "This region is known for extreme aridity due to rain shadows.",
+      "updatedAt": "2026-12-09T05:43:55.448Z"
+    },
+    "mxbjgapxu61epq3": {
+      "vague": "Think about transcontinental nations.",
+      "implicit": "It serves as a bridge between two major landmasses.",
+      "explicit": "Its territory spans across the Bosporus and Dardanelles straits.",
+      "updatedAt": "2026-12-09T05:43:55.448Z"
+    },
+    "mxbjgapyqb5xrbi": {
+      "vague": "Consider North African hubs.",
+      "implicit": "It is the largest city in its country.",
+      "explicit": "It sits near the Nile Delta.",
+      "updatedAt": "2026-12-09T05:43:55.449Z"
+    },
+    "mxbjgaq1vbhoshe": {
+      "vague": "Think about oceanic basins.",
+      "implicit": "It is a semi-enclosed sea.",
+      "explicit": "It is geographically bounded by the Americas and the Antillean islands.",
+      "updatedAt": "2026-12-09T05:43:55.449Z"
+    },
+    "mxbjgaq3vpu5wjk": {
+      "vague": "Consider African peaks.",
+      "implicit": "The highest point is a dormant volcano.",
+      "explicit": "The tallest summit is located in Tanzania.",
+      "updatedAt": "2026-12-09T05:43:55.449Z"
+    },
+    "mxbjgaq5i6pta4l": {
+      "vague": "Consider East Asian capitals.",
+      "implicit": "It is the primary metropolis of the peninsula.",
+      "explicit": "It is located in the northwestern part of the country near the border.",
+      "updatedAt": "2026-12-09T05:43:55.451Z"
+    },
+    "mxbjgaq6dxm1jol": {
+      "vague": "Consider maritime shortcuts.",
+      "implicit": "It cuts through Central America.",
+      "explicit": "It links the Atlantic and Pacific via a series of locks.",
+      "updatedAt": "2026-12-09T05:43:55.451Z"
+    },
+    "mxbjgaq72g3uecy": {
+      "vague": "Consider major German cities.",
+      "implicit": "The seat of government is in the northeast.",
+      "explicit": "The capital is known for its iconic gate and history as a divided city.",
+      "updatedAt": "2026-12-09T05:43:55.451Z"
+    },
+    "mxbjgaq8avjx2rq": {
+      "vague": "Think about Western European borders.",
+      "implicit": "It is a small nation between larger neighbors.",
+      "explicit": "It shares a southern border with the country famous for Paris.",
+      "updatedAt": "2026-12-09T05:43:55.452Z"
+    },
+    "mxbjgaq8aa7k19y": {
+      "vague": "Consider Swiss urban centers.",
+      "implicit": "The capital is not the largest financial hub.",
+      "explicit": "The seat of government is located in Bern.",
+      "updatedAt": "2026-12-09T05:43:55.452Z"
+    },
+    "mxbjgaq9n7pryxf": {
+      "vague": "Think about European regions.",
+      "implicit": "It is a mountainous area in the southern part of the continent.",
+      "explicit": "It includes countries like Greece, Albania, and Bulgaria.",
+      "updatedAt": "2026-12-09T05:43:55.452Z"
+    },
+    "mxbjgaqau2uc9aa": {
+      "vague": "Consider North American capitals.",
+      "implicit": "It is one of the highest-altitude capitals in the world.",
+      "explicit": "It was built over the ruins of an ancient Aztec city.",
+      "updatedAt": "2026-12-09T05:43:55.452Z"
+    },
+    "mxbjgaqcgkzjrc9": {
+      "vague": "Consider Himalayan geography.",
+      "implicit": "It is situated between two massive neighbors.",
+      "explicit": "It has no coastline and is nestled in the mountains.",
+      "updatedAt": "2026-12-09T05:43:55.452Z"
+    },
+    "mxbjgaqddso55tc": {
+      "vague": "Consider South Asian urban centers.",
+      "implicit": "The capital is in the north, not the financial center on the coast.",
+      "explicit": "The seat of government is New Delhi.",
+      "updatedAt": "2026-12-09T05:43:55.452Z"
+    },
+    "mxbjgaqdauzm4an": {
+      "vague": "Think about Southwestern Europe.",
+      "implicit": "It is a large landmass jutting into the sea.",
+      "explicit": "It is bordered by the Atlantic and the Mediterranean.",
+      "updatedAt": "2026-12-09T05:43:55.452Z"
+    },
+    "mxbjgdpi6akm0g0": {
+      "vague": "Consider South American size.",
+      "implicit": "It occupies nearly half the continent.",
+      "explicit": "It is the only Portuguese-speaking nation in the region.",
+      "updatedAt": "2026-12-09T05:43:55.452Z"
+    },
+    "mxbjgdpnvad5f1m": {
+      "vague": "Consider northern nations.",
+      "implicit": "It has massive islands and multiple oceans.",
+      "explicit": "Its border touches three different oceans.",
+      "updatedAt": "2026-12-09T05:43:55.452Z"
+    },
+    "mxbjgdpptdt6c6t": {
+      "vague": "Think about European landmarks.",
+      "implicit": "The structure is in the capital of France.",
+      "explicit": "It is located on the Champ de Mars in Paris.",
+      "updatedAt": "2026-12-09T05:43:55.453Z"
+    },
+    "mxbjgdpq0ynsy2x": {
+      "vague": "Think about tropical rainforests.",
+      "implicit": "It is located in the Western Hemisphere.",
+      "explicit": "The largest portion of this basin is in Brazil.",
+      "updatedAt": "2026-12-09T05:43:55.453Z"
+    },
+    "mxbjgdprqad7tta": {
+      "vague": "Consider East African landmarks.",
+      "implicit": "It is a dormant stratovolcano.",
+      "explicit": "It is the highest peak on the entire continent.",
+      "updatedAt": "2026-12-09T05:43:55.453Z"
     }
   }
 }
