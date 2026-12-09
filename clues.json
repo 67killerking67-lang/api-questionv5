@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:22:26.856Z",
+  "publishedAt": "2026-12-09T05:22:38.543Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -7412,6 +7412,156 @@
       "implicit": "Think of the periods that solidified the Chinese identity and the era of cosmopolitan culture.",
       "explicit": "Name the dynasty that gave its name to the majority ethnic group and the one famous for its golden age of poetry.",
       "updatedAt": "2026-12-09T05:22:26.620Z"
+    },
+    "mxbi8z1j1mjfz8m": {
+      "vague": "Think of the major powers in Europe before 1914.",
+      "implicit": "These nations formed an alliance to counter German influence.",
+      "explicit": "Consider the primary Western European powers and their Slavic ally in the East.",
+      "updatedAt": "2026-12-09T05:22:38.297Z"
+    },
+    "mxbi8z1kob3gvsj": {
+      "vague": "Look toward the Andes mountain range.",
+      "implicit": "One is the imperial capital, the other is a famous mountain retreat.",
+      "explicit": "The former is the administrative heart; the latter is the iconic 'lost' site.",
+      "updatedAt": "2026-12-09T05:22:38.297Z"
+    },
+    "mxbi8z1lo3lcipo": {
+      "vague": "Focus on the Eastern Roman Empire.",
+      "implicit": "These leaders oversaw significant legal, military, or territorial developments.",
+      "explicit": "One codified law, one fought Persians, and one was known as the 'Bulgar-Slayer'.",
+      "updatedAt": "2026-12-09T05:22:38.298Z"
+    },
+    "mxbi8z1lmj1rsly": {
+      "vague": "Think of the struggle between Rome and Carthage.",
+      "implicit": "These clashes were decisive moments in the Mediterranean conflict.",
+      "explicit": "One involved a massive encirclement tactic; the other occurred in North Africa.",
+      "updatedAt": "2026-12-09T05:22:38.298Z"
+    },
+    "mxbi8z1lkcsx6nx": {
+      "vague": "Consider the Achaemenid Empire.",
+      "implicit": "These rulers expanded the territory from the Indus to the Aegean.",
+      "explicit": "The founder, the administrator of provinces, and the one who invaded Greece.",
+      "updatedAt": "2026-12-09T05:22:38.298Z"
+    },
+    "mxbi8z1mqryjvog": {
+      "vague": "Focus on the Yucatan and Central American lowlands.",
+      "implicit": "These were powerful political centers during the Classic period.",
+      "explicit": "One is famous for its Great Plaza; the other is known for its intricate stone carvings.",
+      "updatedAt": "2026-12-09T05:22:38.298Z"
+    },
+    "mxbi8z1mjocdyt9": {
+      "vague": "Consider the cradle of Chinese civilization.",
+      "implicit": "These waterways define the northern and central agricultural heartlands.",
+      "explicit": "One is often called the 'cradle of civilization'; the other is the longest in the country.",
+      "updatedAt": "2026-12-09T05:22:38.298Z"
+    },
+    "mxbi8z1niimqnk7": {
+      "vague": "Focus on the Levant during the Middle Ages.",
+      "implicit": "These events were pivotal for control of the Holy Land.",
+      "explicit": "One saw the capture of the primary city; the other was a crushing defeat for the Crusaders.",
+      "updatedAt": "2026-12-09T05:22:38.299Z"
+    },
+    "mxbi8z1n4wtcb6p": {
+      "vague": "Think of the Italian peninsula during the 14th to 16th centuries.",
+      "implicit": "These were wealthy, independent hubs of commerce and art.",
+      "explicit": "The home of the Medici, the city of canals, and the industrial powerhouse of the north.",
+      "updatedAt": "2026-12-09T05:22:38.299Z"
+    },
+    "mxbi8z1nuad1dwg": {
+      "vague": "Think of the conflict between England and France.",
+      "implicit": "These battles showcased the dominance of the English longbow.",
+      "explicit": "One occurred in 1346, the other in 1415.",
+      "updatedAt": "2026-12-09T05:22:38.299Z"
+    },
+    "mxbi8z1oxjzu4xq": {
+      "vague": "Focus on the Indian subcontinent from the 16th to 18th centuries.",
+      "implicit": "These rulers consolidated vast territories and built iconic monuments.",
+      "explicit": "The unifier, the builder of the Taj Mahal, and the last of the 'Great' rulers.",
+      "updatedAt": "2026-12-09T05:22:38.300Z"
+    },
+    "mxbi8z1ozhkcu22": {
+      "vague": "Think of the religious wars in Central Europe.",
+      "implicit": "These were key engagements in the Holy Roman Empire.",
+      "explicit": "Both battles saw the Swedish King Gustavus Adolphus play a major role.",
+      "updatedAt": "2026-12-09T05:22:38.300Z"
+    },
+    "mxbi8z1o6aczxkd": {
+      "vague": "Focus on the expansion of the Russian state.",
+      "implicit": "These rulers modernized, terrorized, or oversaw the end of the monarchy.",
+      "explicit": "The westernizer, the brutal consolidator, and the final monarch.",
+      "updatedAt": "2026-12-09T05:22:38.300Z"
+    },
+    "mxbi8z1pa4hnc6x": {
+      "vague": "Think of the dynastic struggle in medieval England.",
+      "implicit": "These were the final and bloodiest encounters of the conflict.",
+      "explicit": "One ended the Plantagenet line; the other is considered the bloodiest battle on English soil.",
+      "updatedAt": "2026-12-09T05:22:38.300Z"
+    },
+    "mxbi8z1ped8ewc5": {
+      "vague": "Think of the early governance of the Islamic world.",
+      "implicit": "These dynasties succeeded the Prophet and expanded the faith.",
+      "explicit": "The 'Rightly Guided', the Syrian-based dynasty, and the Baghdad-based successors.",
+      "updatedAt": "2026-12-09T05:22:38.300Z"
+    },
+    "mxbi8z1ptjb7hey": {
+      "vague": "Think of the conflict between Athens and Sparta.",
+      "implicit": "These battles effectively decided the outcome of the war.",
+      "explicit": "One was a disastrous naval expedition; the other was the final naval defeat for Athens.",
+      "updatedAt": "2026-12-09T05:22:38.300Z"
+    },
+    "mxbi8z1pkwyml4z": {
+      "vague": "Think of the foundations of Western thought in Athens.",
+      "implicit": "One was a teacher who questioned everything; the other was his most famous student.",
+      "explicit": "The man who drank hemlock and the author of 'The Republic'.",
+      "updatedAt": "2026-12-09T05:22:38.300Z"
+    },
+    "mxbi8z1qy6htcmg": {
+      "vague": "Consider the mid-19th century conflict in North America.",
+      "implicit": "These battles were fought during the campaign to capture the capital.",
+      "explicit": "One was a major city fight; the other took place at a fortress overlooking the capital.",
+      "updatedAt": "2026-12-09T05:22:38.300Z"
+    },
+    "mxbi8z1qjymjvb8": {
+      "vague": "Focus on the leaders of the American colonies' independence.",
+      "implicit": "One led the army, one wrote the declaration, and one was the chief diplomat.",
+      "explicit": "The General, the Virginian author, and the polymath inventor.",
+      "updatedAt": "2026-12-09T05:22:38.301Z"
+    },
+    "mxbi8z1s2yz2cqy": {
+      "vague": "Think of the global conflict between Britain and France in the 18th century.",
+      "implicit": "One battle secured North America; the other secured India.",
+      "explicit": "The battle on the Plains of Abraham and the victory of Robert Clive.",
+      "updatedAt": "2026-12-09T05:22:38.301Z"
+    },
+    "mxbi8z1sep9gg9y": {
+      "vague": "Think of the rise and peak of the Ottoman Empire.",
+      "implicit": "These leaders expanded the empire into Europe and the Middle East.",
+      "explicit": "The conqueror of Constantinople, the 'Magnificent' lawgiver, and the conqueror of Egypt.",
+      "updatedAt": "2026-12-09T05:22:38.301Z"
+    },
+    "mxbi8z1t9ezclmq": {
+      "vague": "Think of the war in Southern Africa.",
+      "implicit": "These were early engagements involving the British Empire.",
+      "explicit": "Both are named after the locations of significant British setbacks.",
+      "updatedAt": "2026-12-09T05:22:38.301Z"
+    },
+    "mxbi8z1twpl6w72": {
+      "vague": "Think of the war to determine the Spanish throne in the early 1700s.",
+      "implicit": "These were major victories for the Duke of Marlborough.",
+      "explicit": "The battle in Bavaria, the battle in the Low Countries, and the bloodiest of the three.",
+      "updatedAt": "2026-12-09T05:22:38.301Z"
+    },
+    "mxbi8z1u4zet5j0": {
+      "vague": "Focus on the conflict on the Korean peninsula.",
+      "implicit": "These were turning points or stalemates during the war.",
+      "explicit": "The amphibious landing, the winter retreat, and the brutal hill fight.",
+      "updatedAt": "2026-12-09T05:22:38.301Z"
+    },
+    "mxbi8z1u2e0hqta": {
+      "vague": "Think of the chroniclers of the Roman Empire.",
+      "implicit": "One wrote about the early empire's corruption; the other wrote the history of the city's rise.",
+      "explicit": "The author of the 'Annals' and the author of 'Ab Urbe Condita'.",
+      "updatedAt": "2026-12-09T05:22:38.302Z"
     }
   }
 }
