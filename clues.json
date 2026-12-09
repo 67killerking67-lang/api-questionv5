@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:09:33.814Z",
+  "publishedAt": "2026-12-09T05:09:41.793Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -602,6 +602,156 @@
       "implicit": "It describes something found in all places simultaneously.",
       "explicit": "It is a formal term for being present everywhere.",
       "updatedAt": "2026-12-09T05:09:33.234Z"
+    },
+    "mxbaaemezx3y0jj": {
+      "vague": "Think about the passage of time.",
+      "implicit": "It describes something that lasts for a very long time.",
+      "explicit": "It is the opposite of something that is short-lived or transient.",
+      "updatedAt": "2026-12-09T05:09:41.248Z"
+    },
+    "mxbaaemecsw2co9": {
+      "vague": "Consider Latin-based nouns.",
+      "implicit": "It follows a pattern similar to cactus or fungus.",
+      "explicit": "The ending changes from -us to -i.",
+      "updatedAt": "2026-12-09T05:09:41.248Z"
+    },
+    "mxbaaemefqll86k": {
+      "vague": "Look for a specific auxiliary verb combination.",
+      "implicit": "It indicates an action completed before another past event.",
+      "explicit": "It uses the helping verb that precedes the past participle of the main verb.",
+      "updatedAt": "2026-12-09T05:09:41.248Z"
+    },
+    "mxbaaemet0hd8qz": {
+      "vague": "Think about appearances versus reality.",
+      "implicit": "It describes a situation that seems bad but leads to a positive outcome.",
+      "explicit": "It refers to a benefit that is not immediately apparent.",
+      "updatedAt": "2026-12-09T05:09:41.248Z"
+    },
+    "mxbaaemeff5mszf": {
+      "vague": "Consider words with multiple pronunciations.",
+      "implicit": "The spelling remains the same, but the sound changes based on context.",
+      "explicit": "It is a metal used in pencils or plumbing that changes sound when used as a verb.",
+      "updatedAt": "2026-12-09T05:09:41.248Z"
+    },
+    "mxbaaeme12r95zi": {
+      "vague": "Think about rhetorical devices.",
+      "implicit": "It is used for dramatic effect rather than literal truth.",
+      "explicit": "It is a figure of speech involving extreme overstatement.",
+      "updatedAt": "2026-12-09T05:09:41.249Z"
+    },
+    "mxbaaemen21ir84": {
+      "vague": "Consider the role of verb forms in a sentence.",
+      "implicit": "It acts as an adjective to describe a person, place, or thing.",
+      "explicit": "It provides additional information about a subject or object.",
+      "updatedAt": "2026-12-09T05:09:41.249Z"
+    },
+    "mxbaaemeeym8lui": {
+      "vague": "Think about the objective case of a pronoun.",
+      "implicit": "It is used when the pronoun is the object of a preposition.",
+      "explicit": "It is the pronoun used after a preposition, replacing the subjective form.",
+      "updatedAt": "2026-12-09T05:09:41.249Z"
+    },
+    "mxbaaemebdyzm0o": {
+      "vague": "Think about Latin roots.",
+      "implicit": "It is commonly found in words relating to kindness or charity.",
+      "explicit": "It signifies a positive or beneficial quality.",
+      "updatedAt": "2026-12-09T05:09:41.249Z"
+    },
+    "mxbaaemed9chdbg": {
+      "vague": "Think about attention to detail.",
+      "implicit": "It describes someone who does not miss any small parts.",
+      "explicit": "It means performing a task with extreme care and completeness.",
+      "updatedAt": "2026-12-09T05:09:41.254Z"
+    },
+    "mxbaaemeu481dj6": {
+      "vague": "Think about contradictory terms.",
+      "implicit": "It pairs two words with opposite meanings together.",
+      "explicit": "It describes a lack of sound using a term for high volume.",
+      "updatedAt": "2026-12-09T05:09:41.254Z"
+    },
+    "mxbaaemevfjyvbd": {
+      "vague": "Consider Latin-derived nouns ending in -ix.",
+      "implicit": "The plural form replaces the ending with -ices.",
+      "explicit": "It refers to the extra section at the back of a book.",
+      "updatedAt": "2026-12-09T05:09:41.254Z"
+    },
+    "mxbaaemeys607k5": {
+      "vague": "Think about grammatical harmony.",
+      "implicit": "Both verbs must exist in the same time frame.",
+      "explicit": "The sentence avoids shifting between past and present forms.",
+      "updatedAt": "2026-12-09T05:09:41.254Z"
+    },
+    "mxbaaemedkncmii": {
+      "vague": "Think about making a situation better.",
+      "implicit": "It is the act of reducing the severity of a problem.",
+      "explicit": "It is the opposite of making something worse.",
+      "updatedAt": "2026-12-09T05:09:41.254Z"
+    },
+    "mxbaaeme003gcbh": {
+      "vague": "Think about clarity.",
+      "implicit": "It describes something that is not clear or has room for interpretation.",
+      "explicit": "It applies when a statement can be understood in more than one way.",
+      "updatedAt": "2026-12-09T05:09:41.254Z"
+    },
+    "mxbaaemeuqspv3m": {
+      "vague": "Think about giving life to inanimate things.",
+      "implicit": "It attributes human qualities to non-human entities.",
+      "explicit": "It is a literary device that makes objects seem as though they have feelings or actions.",
+      "updatedAt": "2026-12-09T05:09:41.254Z"
+    },
+    "mxbaaemetytvz9r": {
+      "vague": "Think about compound modifiers.",
+      "implicit": "It connects two words that act as a single adjective before a noun.",
+      "explicit": "The punctuation mark is placed between the words only when they precede the noun they modify.",
+      "updatedAt": "2026-12-09T05:09:41.255Z"
+    },
+    "mxbaaemeltmajqj": {
+      "vague": "Think about changing states of matter.",
+      "implicit": "It is the form used after the auxiliary verb 'has' or 'was'.",
+      "explicit": "It describes water that has turned into ice.",
+      "updatedAt": "2026-12-09T05:09:41.255Z"
+    },
+    "mxbaaemevwt87m9": {
+      "vague": "Think about words with opposite meanings.",
+      "implicit": "The word can mean both to permit and to punish.",
+      "explicit": "It is a term often used in international relations or legal contexts.",
+      "updatedAt": "2026-12-09T05:09:41.255Z"
+    },
+    "mxbaaemec476x96": {
+      "vague": "Think about productivity.",
+      "implicit": "It refers to staying awake past normal hours to finish a task.",
+      "explicit": "It describes putting in extra effort during the late night.",
+      "updatedAt": "2026-12-09T05:09:41.255Z"
+    },
+    "mxbaaeme09uazbz": {
+      "vague": "Think about intense emotional reactions.",
+      "implicit": "It is used to describe an irrational aversion.",
+      "explicit": "It is the suffix denoting an overwhelming sense of dread.",
+      "updatedAt": "2026-12-09T05:09:41.255Z"
+    },
+    "mxbaaeme2yazj22": {
+      "vague": "Think about relevance.",
+      "implicit": "It refers to something that is no longer in use.",
+      "explicit": "It describes technology or items that have been replaced by newer versions.",
+      "updatedAt": "2026-12-09T05:09:41.255Z"
+    },
+    "mxbaaeme3i2nal1": {
+      "vague": "Consider mathematical terms.",
+      "implicit": "It follows the Latin pluralization rule for words ending in -us.",
+      "explicit": "It is the plural form of the distance from the center of a circle to its edge.",
+      "updatedAt": "2026-12-09T05:09:41.255Z"
+    },
+    "mxbaaemep5gxvlo": {
+      "vague": "Think about direct comparisons.",
+      "implicit": "It equates two things without using 'like' or 'as'.",
+      "explicit": "It states that one thing is another to create a symbolic meaning.",
+      "updatedAt": "2026-12-09T05:09:41.255Z"
+    },
+    "mxbaaemen8bjb8f": {
+      "vague": "Think about personality traits.",
+      "implicit": "It describes someone who does not speak very often.",
+      "explicit": "It refers to a person who is habitually silent or uncommunicative.",
+      "updatedAt": "2026-12-09T05:09:41.255Z"
     }
   }
 }
