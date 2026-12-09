@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:31:42.860Z",
+  "publishedAt": "2026-12-09T05:31:56.800Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -14216,6 +14216,156 @@
       "implicit": "These are prefixes based on altitude or appearance.",
       "explicit": "These prefixes denote high-altitude formations.",
       "updatedAt": "2026-12-09T05:31:42.651Z"
+    },
+    "mxbj95vvldd66b3": {
+      "vague": "Consider large-scale cosmic structures.",
+      "implicit": "Think about how astronomers categorize the visual appearance of star systems.",
+      "explicit": "One involves a winding, rotating disk, while the other is a featureless, rounded cluster.",
+      "updatedAt": "2026-12-09T05:31:56.477Z"
+    },
+    "mxbj95vvjzabgf2": {
+      "vague": "Look at how atoms arrange themselves in solids.",
+      "implicit": "Focus on the most efficient ways to pack spheres in a lattice.",
+      "explicit": "These refer to the center-focused and face-focused cubic unit cell arrangements.",
+      "updatedAt": "2026-12-09T05:31:56.477Z"
+    },
+    "mxbj95vwzu5fhaw": {
+      "vague": "Consider the descriptors for electron states.",
+      "implicit": "Think about the values that define an orbital's energy and angular momentum.",
+      "explicit": "One defines the main energy level, the other defines the shape of the orbital.",
+      "updatedAt": "2026-12-09T05:31:56.478Z"
+    },
+    "mxbj95vw63vaa01": {
+      "vague": "Consider the architecture of biological molecules.",
+      "implicit": "Focus on the secondary folding patterns of polypeptide chains.",
+      "explicit": "One is a coiled, corkscrew-like pattern, while the other is a flat, pleated arrangement.",
+      "updatedAt": "2026-12-09T05:31:56.478Z"
+    },
+    "mxbj95vw2qnohu8": {
+      "vague": "Think about how the Earth's crust breaks.",
+      "implicit": "Consider the vertical movement of rock blocks relative to one another.",
+      "explicit": "One occurs when the hanging wall moves down, the other when it moves up.",
+      "updatedAt": "2026-12-09T05:31:56.478Z"
+    },
+    "mxbj95vyc46cwos": {
+      "vague": "Think about microscopic life.",
+      "implicit": "Consider the basic geometric categories used to classify single-celled organisms.",
+      "explicit": "One is spherical, the other is rod-shaped.",
+      "updatedAt": "2026-12-09T05:31:56.478Z"
+    },
+    "mxbj95vzpllvo0s": {
+      "vague": "Consider the fundamental forces of nature.",
+      "implicit": "Think about the forces that govern nuclear physics.",
+      "explicit": "One holds the nucleus together, the other is responsible for radioactive decay.",
+      "updatedAt": "2026-12-09T05:31:56.478Z"
+    },
+    "mxbj95vz1wkw28s": {
+      "vague": "Consider how chemical reaction rates are reduced.",
+      "implicit": "Think about how molecules interfere with a catalyst's active site.",
+      "explicit": "One competes for the active site, the other binds elsewhere to alter the site's shape.",
+      "updatedAt": "2026-12-09T05:31:56.478Z"
+    },
+    "mxbj95w0g123jll": {
+      "vague": "Consider how light interacts with matter.",
+      "implicit": "Think about the dark and bright lines seen in a prism's output.",
+      "explicit": "One is produced by energy release, the other by energy capture.",
+      "updatedAt": "2026-12-09T05:31:56.478Z"
+    },
+    "mxbj95w0cad586x": {
+      "vague": "Think about changes in the state of matter.",
+      "implicit": "Consider transitions that bypass the liquid phase entirely.",
+      "explicit": "One is solid to gas, the other is gas to solid.",
+      "updatedAt": "2026-12-09T05:31:56.478Z"
+    },
+    "mxbj99gexvvld84": {
+      "vague": "Think about the visible spectrum.",
+      "implicit": "Consider the components used to create full-color displays.",
+      "explicit": "These are the three hues that, when combined, create white light.",
+      "updatedAt": "2026-12-09T05:31:56.479Z"
+    },
+    "mxbj99gijtt4ll4": {
+      "vague": "Consider the anatomy of a vascular organism.",
+      "implicit": "Think about the parts that grow above and below the surface.",
+      "explicit": "One anchors the organism, the other bears the leaves and flowers.",
+      "updatedAt": "2026-12-09T05:31:56.479Z"
+    },
+    "mxbj99glanxfqbi": {
+      "vague": "Think about fundamental atomic properties.",
+      "implicit": "Consider the two polarities that dictate electromagnetic attraction.",
+      "explicit": "One is symbolized by a plus sign, the other by a minus sign.",
+      "updatedAt": "2026-12-09T05:31:56.479Z"
+    },
+    "mxbj99gquieuvyz": {
+      "vague": "Consider how plants are categorized by their foliage.",
+      "implicit": "Think about how some plants shed leaves seasonally versus those that keep needles.",
+      "explicit": "One type loses leaves in autumn, the other keeps them year-round.",
+      "updatedAt": "2026-12-09T05:31:56.479Z"
+    },
+    "mxbj99gu7inavu7": {
+      "vague": "Consider the components of a biological unit.",
+      "implicit": "Think about the control center and the fluid surrounding it.",
+      "explicit": "One contains genetic material, the other is the jelly-like substance inside the membrane.",
+      "updatedAt": "2026-12-09T05:31:56.480Z"
+    },
+    "mxbj99gw7j7lqi3": {
+      "vague": "Consider how we measure distance.",
+      "implicit": "Think about standard units used in the metric and imperial systems.",
+      "explicit": "One is the base SI unit, the other is a common unit used in the US.",
+      "updatedAt": "2026-12-09T05:31:56.480Z"
+    },
+    "mxbj99gzo9smsq1": {
+      "vague": "Think about the internal structure of our planet.",
+      "implicit": "Consider the outer shell and the thick layer beneath it.",
+      "explicit": "One is the thin, rocky exterior, the other is the hot, viscous layer below it.",
+      "updatedAt": "2026-12-09T05:31:56.480Z"
+    },
+    "mxbj99h2yx6avqq": {
+      "vague": "Look at the first column of the periodic table.",
+      "implicit": "Consider highly reactive metals that are soft enough to cut.",
+      "explicit": "Common examples include the first three elements in the group.",
+      "updatedAt": "2026-12-09T05:31:56.480Z"
+    },
+    "mxbj99h328ean1o": {
+      "vague": "Think about the components of the circulatory system.",
+      "implicit": "Consider the cells responsible for oxygen transport, defense, and clotting.",
+      "explicit": "One carries oxygen, one fights infection, one helps with coagulation.",
+      "updatedAt": "2026-12-09T05:31:56.480Z"
+    },
+    "mxbj99h41uzkho5": {
+      "vague": "Think about the major divisions of the central nervous system.",
+      "implicit": "Consider the sections responsible for thought, balance, and basic life functions.",
+      "explicit": "The largest part, the structure for coordination, and the stalk connecting to the spine.",
+      "updatedAt": "2026-12-09T05:31:56.480Z"
+    },
+    "mxbj99h5dmhmwl9": {
+      "vague": "Think about how the Earth's surface moves.",
+      "implicit": "Consider the three ways lithospheric plates interact at their edges.",
+      "explicit": "One involves plates moving apart, one together, and one sliding past.",
+      "updatedAt": "2026-12-09T05:31:56.480Z"
+    },
+    "mxbj99h66tl8axu": {
+      "vague": "Think about rocks formed from cooling magma.",
+      "implicit": "Consider common examples of volcanic or plutonic stone.",
+      "explicit": "One is dark and fine-grained, one is coarse-grained, one is volcanic glass.",
+      "updatedAt": "2026-12-09T05:31:56.481Z"
+    },
+    "mxbj99h7rroyn04": {
+      "vague": "Think about the body's movement systems.",
+      "implicit": "Consider the three distinct categories of contractile tissue.",
+      "explicit": "One is attached to bones, one is in the heart, one lines internal organs.",
+      "updatedAt": "2026-12-09T05:31:56.481Z"
+    },
+    "mxbj99h91qohqpx": {
+      "vague": "Think about the macronutrients humans consume.",
+      "implicit": "Consider the primary sources of energy and building blocks in a diet.",
+      "explicit": "One builds tissue, one provides dense energy, one is the body's primary fuel source.",
+      "updatedAt": "2026-12-09T05:31:56.481Z"
+    },
+    "mxbj99hag1qe5oi": {
+      "vague": "Think about the spectrum of energy waves.",
+      "implicit": "Consider waves ranging from very low frequency to very high frequency.",
+      "explicit": "One is used for communication, one for medical imaging, one has the highest energy.",
+      "updatedAt": "2026-12-09T05:31:56.481Z"
     }
   }
 }
