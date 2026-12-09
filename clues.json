@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:17:31.733Z",
+  "publishedAt": "2026-12-09T05:17:41.466Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -4448,6 +4448,156 @@
       "implicit": "A city with deep ancient roots.",
       "explicit": "The capital of the country where the games originated.",
       "updatedAt": "2026-12-09T05:17:31.536Z"
+    },
+    "mxbembq2jgfz7gh": {
+      "vague": "A prominent European figure.",
+      "implicit": "A military general who rose to power after a major revolution.",
+      "explicit": "He was defeated by the British and spent his final years on a remote Atlantic island.",
+      "updatedAt": "2026-12-09T05:17:41.215Z"
+    },
+    "mxbembq3o3ejnyl": {
+      "vague": "A milestone in 20th-century exploration.",
+      "implicit": "The individual was a pilot from the Soviet Union.",
+      "explicit": "He completed a single orbit around the planet in 1961.",
+      "updatedAt": "2026-12-09T05:17:41.215Z"
+    },
+    "mxbembq4us11cnp": {
+      "vague": "An imperial period in East Asian history.",
+      "implicit": "This era is famous for its blue-and-white porcelain production.",
+      "explicit": "It followed the collapse of the Mongol-led Yuan rule and preceded the Manchu takeover.",
+      "updatedAt": "2026-12-09T05:17:41.215Z"
+    },
+    "mxbembq539taqxr": {
+      "vague": "A historical document of great significance.",
+      "implicit": "It was signed at Runnymede in 1215 to limit a sovereign's power.",
+      "explicit": "It established the principle that everyone, including the king, is subject to the law.",
+      "updatedAt": "2026-12-09T05:17:41.215Z"
+    },
+    "mxbembq6urwq2j6": {
+      "vague": "A decisive military engagement.",
+      "implicit": "It occurred in present-day Belgium in 1815.",
+      "explicit": "The defeat here ended the Hundred Days campaign for the French commander.",
+      "updatedAt": "2026-12-09T05:17:41.215Z"
+    },
+    "mxbembq7tcliwcn": {
+      "vague": "A major geopolitical shift in the mid-20th century.",
+      "implicit": "It involved the end of British colonial rule in South Asia.",
+      "explicit": "The partition of the subcontinent occurred during this year.",
+      "updatedAt": "2026-12-09T05:17:41.215Z"
+    },
+    "mxbembq8x43wxba": {
+      "vague": "A fundamental disagreement within a nation.",
+      "implicit": "The conflict was driven by economic and moral disputes over labor systems.",
+      "explicit": "The central issue was the forced servitude of people in the southern states.",
+      "updatedAt": "2026-12-09T05:17:41.215Z"
+    },
+    "mxbembq8tfifukh": {
+      "vague": "A multi-ethnic power that disintegrated.",
+      "implicit": "It was based in modern-day Turkey.",
+      "explicit": "Known as the 'Sick Man of Europe,' it dissolved following its defeat in the Great War.",
+      "updatedAt": "2026-12-09T05:17:41.215Z"
+    },
+    "mxbembq9to8lqf1": {
+      "vague": "A royal execution in the late 16th century.",
+      "implicit": "She was a rival to Elizabeth I of England.",
+      "explicit": "She was a Catholic monarch who was put to death after years of imprisonment.",
+      "updatedAt": "2026-12-09T05:17:41.216Z"
+    },
+    "mxbembqaluc0sc8": {
+      "vague": "An early milestone in the space race.",
+      "implicit": "It was launched by the United States in early 1958.",
+      "explicit": "This craft discovered the Van Allen radiation belts.",
+      "updatedAt": "2026-12-09T05:17:41.216Z"
+    },
+    "mxbembqbkzltfdz": {
+      "vague": "A figure from classical mythology.",
+      "implicit": "He is the son of Zeus and Hera.",
+      "explicit": "He is often depicted with a helmet, shield, and spear, representing the brutal aspect of combat.",
+      "updatedAt": "2026-12-09T05:17:41.216Z"
+    },
+    "mxbembqb238ae5t": {
+      "vague": "A legendary figure in Italian folklore.",
+      "implicit": "He is said to have killed his twin brother during a dispute.",
+      "explicit": "He is traditionally cited as the first king and namesake of the eternal city.",
+      "updatedAt": "2026-12-09T05:17:41.216Z"
+    },
+    "mxbembqcx1p7a72": {
+      "vague": "A devastating historical pandemic.",
+      "implicit": "It ravaged Europe during the 14th century.",
+      "explicit": "It was caused by a bacterium spread primarily by fleas on rodents.",
+      "updatedAt": "2026-12-09T05:17:41.216Z"
+    },
+    "mxbembqc06sq4n1": {
+      "vague": "A long-serving modern sovereign.",
+      "implicit": "She ascended the throne in the mid-20th century.",
+      "explicit": "She celebrated a Platinum Jubilee before passing away in 2022.",
+      "updatedAt": "2026-12-09T05:17:41.216Z"
+    },
+    "mxbembqdqwveqvb": {
+      "vague": "A field of scientific study.",
+      "implicit": "It involves excavating physical remains to understand past human life.",
+      "explicit": "Professionals in this field often use brushes and trowels to uncover artifacts.",
+      "updatedAt": "2026-12-09T05:17:41.216Z"
+    },
+    "mxbembqds4t3l58": {
+      "vague": "An age of discovery pioneer.",
+      "implicit": "He was a Portuguese navigator.",
+      "explicit": "He was the first European to reach the subcontinent by sailing around the Cape of Good Hope.",
+      "updatedAt": "2026-12-09T05:17:41.216Z"
+    },
+    "mxbembqedqjo5jo": {
+      "vague": "A historical linguistic standard.",
+      "implicit": "It was the official tongue of a vast Mediterranean power.",
+      "explicit": "It is the ancestor of the Romance languages and was used for law and administration.",
+      "updatedAt": "2026-12-09T05:17:41.216Z"
+    },
+    "mxbembqewp61t02": {
+      "vague": "A significant 19th-century internal conflict.",
+      "implicit": "It pitted the industrializing region against the agrarian region.",
+      "explicit": "The nation was divided between the Union and the Confederacy.",
+      "updatedAt": "2026-12-09T05:17:41.217Z"
+    },
+    "mxbembqfue3yg9j": {
+      "vague": "A vessel used in an iconic 1492 voyage.",
+      "implicit": "It was the flagship of a three-ship fleet.",
+      "explicit": "It famously ran aground on Christmas Day in the Caribbean.",
+      "updatedAt": "2026-12-09T05:17:41.217Z"
+    },
+    "mxbembqf3fb861v": {
+      "vague": "A writing system from antiquity.",
+      "implicit": "It was used by a culture along the Nile River.",
+      "explicit": "It consists of pictorial symbols carved into stone or written on papyrus.",
+      "updatedAt": "2026-12-09T05:17:41.217Z"
+    },
+    "mxbembqf73vqvpo": {
+      "vague": "A diplomatic agreement.",
+      "implicit": "It formally concluded a conflict between Britain and its former colonies.",
+      "explicit": "Signed in 1783, it officially recognized the sovereignty of the new nation.",
+      "updatedAt": "2026-12-09T05:17:41.217Z"
+    },
+    "mxbembqglx0wgd9": {
+      "vague": "A period of cultural rebirth.",
+      "implicit": "It followed the medieval era and saw a surge in art and science.",
+      "explicit": "It is associated with figures like Da Vinci and Michelangelo.",
+      "updatedAt": "2026-12-09T05:17:41.217Z"
+    },
+    "mxbembqgoq567u4": {
+      "vague": "A major belief system in the East.",
+      "implicit": "It was the state religion of the successor to the Roman Empire.",
+      "explicit": "The Great Schism eventually split this faith into two major branches.",
+      "updatedAt": "2026-12-09T05:17:41.217Z"
+    },
+    "mxbembqgmou9max": {
+      "vague": "A ruler of a European nation.",
+      "implicit": "He was the last to hold the title of King of the French.",
+      "explicit": "He reigned from 1830 until his abdication during the 1848 revolution.",
+      "updatedAt": "2026-12-09T05:17:41.217Z"
+    },
+    "mxbemgdgl54yj0w": {
+      "vague": "A famous female ruler of antiquity.",
+      "implicit": "She was the final active pharaoh of her kingdom.",
+      "explicit": "She was known for her alliances with Roman leaders like Caesar and Antony.",
+      "updatedAt": "2026-12-09T05:17:41.217Z"
     }
   }
 }
