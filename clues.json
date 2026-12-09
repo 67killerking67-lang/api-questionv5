@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:25:32.400Z",
+  "publishedAt": "2026-12-09T05:25:45.487Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -9464,6 +9464,156 @@
       "implicit": "Think about the number of edges on a three-sided polygon.",
       "explicit": "State the count of sides found on a basic three-sided geometric shape.",
       "updatedAt": "2026-12-09T05:25:32.184Z"
+    },
+    "mxbikt46lfkowlz": {
+      "vague": "Think about basic shapes.",
+      "implicit": "Consider the corners of a standard four-sided polygon.",
+      "explicit": "Provide the total count of corners in a square or rectangle.",
+      "updatedAt": "2026-12-09T05:25:45.271Z"
+    },
+    "mxbikt46y0pcchx": {
+      "vague": "Relate to color theory in digital screens.",
+      "implicit": "Think of the additive color model.",
+      "explicit": "Count the distinct components used to create full-color images.",
+      "updatedAt": "2026-12-09T05:25:45.271Z"
+    },
+    "mxbikt47yvtr9bx": {
+      "vague": "Consider a famous mathematical sequence.",
+      "implicit": "Each value is the sum of the previous two.",
+      "explicit": "Start with the unit value and follow the addition rule for the first three terms.",
+      "updatedAt": "2026-12-09T05:25:45.272Z"
+    },
+    "mxbikt477mtgpo4": {
+      "vague": "Think about building blocks of integers.",
+      "implicit": "These are the smallest numbers that multiply to reach the target.",
+      "explicit": "Identify the two smallest prime integers whose product is the target.",
+      "updatedAt": "2026-12-09T05:25:45.272Z"
+    },
+    "mxbikt48ru6ejv7": {
+      "vague": "Think about polygons.",
+      "implicit": "This shape has one more side than a pentagon.",
+      "explicit": "Count the edges of a polygon with six vertices.",
+      "updatedAt": "2026-12-09T05:25:45.272Z"
+    },
+    "mxbikt48krjzjkq": {
+      "vague": "Think about polygons.",
+      "implicit": "This shape is named after the number of its sides, similar to a stop sign.",
+      "explicit": "Count the edges of a polygon with eight vertices.",
+      "updatedAt": "2026-12-09T05:25:45.272Z"
+    },
+    "mxbikt480eh8x8x": {
+      "vague": "Think about ancient counting symbols.",
+      "implicit": "These are the standard single-letter representations.",
+      "explicit": "Provide the symbols for the first, fifth, and tenth values in this system.",
+      "updatedAt": "2026-12-09T05:25:45.272Z"
+    },
+    "mxbikt49afoqrry": {
+      "vague": "Think about classifying polygons by their lines.",
+      "implicit": "Consider how the lengths of the three segments compare to each other.",
+      "explicit": "Name the three categories based on whether zero, two, or three sides are equal.",
+      "updatedAt": "2026-12-09T05:25:45.272Z"
+    },
+    "mxbikt492ozxow9": {
+      "vague": "Think about arithmetic sequences.",
+      "implicit": "Start with the base number and keep adding it.",
+      "explicit": "List the results of multiplying the base by one, two, and three.",
+      "updatedAt": "2026-12-09T05:25:45.272Z"
+    },
+    "mxbikt49mmtolbb": {
+      "vague": "Think about computer logic.",
+      "implicit": "Consider the base-two numbering system.",
+      "explicit": "Identify the two specific symbols used to represent all values in this system.",
+      "updatedAt": "2026-12-09T05:25:45.272Z"
+    },
+    "mxbikt4arruf4wd": {
+      "vague": "Think about whole numbers that divide evenly.",
+      "implicit": "Find all positive integers that produce no remainder when dividing the target.",
+      "explicit": "List all six positive integer divisors of the target value.",
+      "updatedAt": "2026-12-09T05:25:45.273Z"
+    },
+    "mxbikt4byip0u8p": {
+      "vague": "Think about the coordinate system.",
+      "implicit": "The plane is divided by two perpendicular axes.",
+      "explicit": "Name the four regions created by the intersection of the X and Y axes.",
+      "updatedAt": "2026-12-09T05:25:45.273Z"
+    },
+    "mxbikt4baq4jqip": {
+      "vague": "Think about geometry classifications.",
+      "implicit": "These are angles smaller than a right angle.",
+      "explicit": "Identify the term for an angle measuring between zero and ninety degrees.",
+      "updatedAt": "2026-12-09T05:25:45.274Z"
+    },
+    "mxbikt4c59o1sif": {
+      "vague": "Think about exponential growth.",
+      "implicit": "Start with the exponent of zero and increase.",
+      "explicit": "Calculate the results of the base raised to the zero, first, second, and third powers.",
+      "updatedAt": "2026-12-09T05:25:45.274Z"
+    },
+    "mxbikt4cyvcs3b5": {
+      "vague": "Think about spatial measurement.",
+      "implicit": "Consider the properties needed to define a volume.",
+      "explicit": "Name the three standard measurements used to define a box-like object.",
+      "updatedAt": "2026-12-09T05:25:45.274Z"
+    },
+    "mxbikt4c2y427dr": {
+      "vague": "Think about prime factorization.",
+      "implicit": "Find the smallest prime numbers that multiply to reach the target.",
+      "explicit": "Identify the three prime integers that multiply together to equal the target.",
+      "updatedAt": "2026-12-09T05:25:45.274Z"
+    },
+    "mxbikt4dnw8g8ur": {
+      "vague": "Think about how shapes move or change.",
+      "implicit": "Consider ways to alter a figure's position or size on a grid.",
+      "explicit": "Name the four standard geometric operations that change a figure's orientation, location, or scale.",
+      "updatedAt": "2026-12-09T05:25:45.274Z"
+    },
+    "mxbikt4f2eo5ldt": {
+      "vague": "Think about factors.",
+      "implicit": "Identify all integers that divide the target without a remainder.",
+      "explicit": "List the four positive integers that divide the target evenly.",
+      "updatedAt": "2026-12-09T05:25:45.274Z"
+    },
+    "mxbikt4gb9x4a8l": {
+      "vague": "Think about numbers that are not prime.",
+      "implicit": "These are positive integers greater than one that have more than two factors.",
+      "explicit": "Identify the first three positive integers that are not prime.",
+      "updatedAt": "2026-12-09T05:25:45.274Z"
+    },
+    "mxbikt4guhqj8gn": {
+      "vague": "Think about basic polygons.",
+      "implicit": "Consider the corners of a four-sided regular polygon.",
+      "explicit": "State the number of corners present on a square.",
+      "updatedAt": "2026-12-09T05:25:45.274Z"
+    },
+    "mxbikt4ghfe5wrh": {
+      "vague": "Think about numbers with only two factors.",
+      "implicit": "These are the numbers greater than one that are not divisible by any smaller number other than one.",
+      "explicit": "List all prime integers that are less than ten.",
+      "updatedAt": "2026-12-09T05:25:45.275Z"
+    },
+    "mxbikt4hu0aa8t8": {
+      "vague": "Think about right-angled triangles.",
+      "implicit": "These are the six fundamental ratios relating sides and angles.",
+      "explicit": "Name the six primary functions used in trigonometry.",
+      "updatedAt": "2026-12-09T05:25:45.275Z"
+    },
+    "mxbikt4hszgzgl3": {
+      "vague": "Think about three-dimensional geometry.",
+      "implicit": "These are the five highly symmetrical convex polyhedra.",
+      "explicit": "List the five shapes whose faces are all congruent regular polygons.",
+      "updatedAt": "2026-12-09T05:25:45.275Z"
+    },
+    "mxbikt4ht59xuvf": {
+      "vague": "Think about special prime numbers.",
+      "implicit": "These are primes of the form two to the power of n minus one.",
+      "explicit": "List the first three primes that follow the formula two to the power of n minus one.",
+      "updatedAt": "2026-12-09T05:25:45.275Z"
+    },
+    "mxbikt4ip1e5cb2": {
+      "vague": "Think about shapes formed by cutting a cone.",
+      "implicit": "Consider the different curves created by slicing a cone at various angles.",
+      "explicit": "Name the four distinct geometric curves produced by intersecting a plane with a cone.",
+      "updatedAt": "2026-12-09T05:25:45.275Z"
     }
   }
 }
