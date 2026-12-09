@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:23:51.710Z",
+  "publishedAt": "2026-12-09T05:24:03.126Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -8288,6 +8288,156 @@
       "implicit": "It represents a quarter of a full circle.",
       "explicit": "It is the measure of the corner of a square.",
       "updatedAt": "2026-12-09T05:23:51.518Z"
+    },
+    "mxbie3pd1hl2iob": {
+      "vague": "Think about parts of a whole.",
+      "implicit": "Convert a fraction into a ratio out of one hundred.",
+      "explicit": "Divide the numerator by the denominator and multiply by the centesimal base.",
+      "updatedAt": "2026-12-09T05:24:02.836Z"
+    },
+    "mxbie3pfv6oq8kv": {
+      "vague": "This is a basic algebraic equation.",
+      "implicit": "Isolate the variable by performing an inverse operation.",
+      "explicit": "Divide the total by the coefficient of the variable.",
+      "updatedAt": "2026-12-09T05:24:02.836Z"
+    },
+    "mxbie3pisqkzh5t": {
+      "vague": "This involves repeated multiplication.",
+      "implicit": "Multiply the base by itself the specified number of times.",
+      "explicit": "Calculate two times two times two times two.",
+      "updatedAt": "2026-12-09T05:24:02.836Z"
+    },
+    "mxbie3pkt1wkupp": {
+      "vague": "Find the missing value.",
+      "implicit": "Subtract the constant from the sum.",
+      "explicit": "Determine what value added to three results in seven.",
+      "updatedAt": "2026-12-09T05:24:02.836Z"
+    },
+    "mxbie3po14foeis": {
+      "vague": "Find a portion of a larger total.",
+      "implicit": "This is equivalent to one-fourth of the total.",
+      "explicit": "Divide two hundred by four.",
+      "updatedAt": "2026-12-09T05:24:02.836Z"
+    },
+    "mxbie3pp3q4nx1r": {
+      "vague": "Follow the standard order of operations.",
+      "implicit": "Calculate the sum inside the parentheses first.",
+      "explicit": "Multiply three by the result of adding four and two.",
+      "updatedAt": "2026-12-09T05:24:02.836Z"
+    },
+    "mxbie3ppirtpsu3": {
+      "vague": "Relate to circular geometry.",
+      "implicit": "The formula involves a specific irrational constant.",
+      "explicit": "The area is calculated as the square of the radius multiplied by the circular constant.",
+      "updatedAt": "2026-12-09T05:24:02.836Z"
+    },
+    "mxbie3pr7b8wncs": {
+      "vague": "This is an exponentiation task.",
+      "implicit": "Multiply the base by itself three times.",
+      "explicit": "Calculate three times three times three.",
+      "updatedAt": "2026-12-09T05:24:02.836Z"
+    },
+    "mxbie3psko92gn8": {
+      "vague": "Find the root of the value.",
+      "implicit": "Identify the positive number that, when squared, yields the given total.",
+      "explicit": "Determine the positive integer whose square is forty-nine.",
+      "updatedAt": "2026-12-09T05:24:02.836Z"
+    },
+    "mxbie3ps50zroyd": {
+      "vague": "Find the distance around the shape.",
+      "implicit": "Add all four sides of the rectangle together.",
+      "explicit": "Sum two lengths of three and two widths of four.",
+      "updatedAt": "2026-12-09T05:24:02.837Z"
+    },
+    "mxbie3pss3zv349": {
+      "vague": "Convert a fraction to a base-ten representation.",
+      "implicit": "The denominator is a factor of ten.",
+      "explicit": "Multiply both numerator and denominator by two to get a denominator of ten.",
+      "updatedAt": "2026-12-09T05:24:02.838Z"
+    },
+    "mxbie3pthqtud1p": {
+      "vague": "Find the middle value in the set.",
+      "implicit": "Arrange the numbers in order and pick the center one.",
+      "explicit": "Identify the fourth number in the ordered sequence provided.",
+      "updatedAt": "2026-12-09T05:24:02.838Z"
+    },
+    "mxbie3ptlw6afw7": {
+      "vague": "This is a standard unit conversion.",
+      "implicit": "The prefix indicates one hundredth of the base unit.",
+      "explicit": "How many of the smaller metric units fit into the standard base unit?",
+      "updatedAt": "2026-12-09T05:24:02.838Z"
+    },
+    "mxbie3pw0wxtfeq": {
+      "vague": "This is a product of a sequence of integers.",
+      "implicit": "Multiply every positive integer from one up to the given number.",
+      "explicit": "Calculate five times four times three times two times one.",
+      "updatedAt": "2026-12-09T05:24:02.838Z"
+    },
+    "mxbie3pxmomw4qi": {
+      "vague": "This is a logarithmic operation.",
+      "implicit": "Identify the exponent needed to reach the target value.",
+      "explicit": "Determine what power two must be raised to in order to equal eight.",
+      "updatedAt": "2026-12-09T05:24:02.838Z"
+    },
+    "mxbie3pyyywvp3d": {
+      "vague": "Apply the power rule for calculus.",
+      "implicit": "Bring the exponent down as a coefficient and decrease the original exponent by one.",
+      "explicit": "The result is the exponent multiplied by the variable raised to the power of one.",
+      "updatedAt": "2026-12-09T05:24:02.838Z"
+    },
+    "mxbie3py911etxf": {
+      "vague": "Use the Pythagorean theorem.",
+      "implicit": "The square of the long side equals the sum of the squares of the other two sides.",
+      "explicit": "Calculate the square root of three squared plus four squared.",
+      "updatedAt": "2026-12-09T05:24:02.838Z"
+    },
+    "mxbie3pyqnrwbqz": {
+      "vague": "This is a trigonometric function value.",
+      "implicit": "Consider the unit circle at the top-most point.",
+      "explicit": "The vertical coordinate at ninety degrees on the unit circle.",
+      "updatedAt": "2026-12-09T05:24:02.838Z"
+    },
+    "mxbie3pz1wro66v": {
+      "vague": "Find the exponent for a base of two.",
+      "implicit": "Determine how many times two must be multiplied by itself to reach thirty-two.",
+      "explicit": "Count the factors of two required to reach the target product.",
+      "updatedAt": "2026-12-09T05:24:02.839Z"
+    },
+    "mxbie3pzehcbgnx": {
+      "vague": "This is a convergent series sum.",
+      "implicit": "The sum follows the formula for an infinite series with a ratio of one-half.",
+      "explicit": "The series approaches a whole unit.",
+      "updatedAt": "2026-12-09T05:24:02.839Z"
+    },
+    "mxbie3pz3p10aii": {
+      "vague": "Identify the rate of change in a linear equation.",
+      "implicit": "Look at the coefficient attached to the independent variable.",
+      "explicit": "The value multiplying the variable in the slope-intercept form.",
+      "updatedAt": "2026-12-09T05:24:02.839Z"
+    },
+    "mxbie3q0pnhhk5g": {
+      "vague": "Relate degrees to circular rotation.",
+      "implicit": "A full circle is two of these constants.",
+      "explicit": "Half of a full rotation expressed in terms of the circular constant.",
+      "updatedAt": "2026-12-09T05:24:02.839Z"
+    },
+    "mxbie3q0er90ri9": {
+      "vague": "Consider the rule for any non-zero number raised to the power of zero.",
+      "implicit": "Any base raised to the zero power results in the same specific integer.",
+      "explicit": "The multiplicative identity.",
+      "updatedAt": "2026-12-09T05:24:02.839Z"
+    },
+    "mxbie3q09souckz": {
+      "vague": "Identify the pattern in the sequence.",
+      "implicit": "The sequence increases by two for each step.",
+      "explicit": "Use the formula for the nth term of an arithmetic progression with a common difference of two.",
+      "updatedAt": "2026-12-09T05:24:02.839Z"
+    },
+    "mxbie3q1y2weext": {
+      "vague": "Find the roots of the quadratic equation.",
+      "implicit": "Factor the expression into two binomials.",
+      "explicit": "Identify the two values that make the expression equal to zero.",
+      "updatedAt": "2026-12-09T05:24:02.839Z"
     }
   }
 }
