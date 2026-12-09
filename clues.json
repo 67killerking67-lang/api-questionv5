@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:56:43.615Z",
+  "publishedAt": "2026-12-09T05:57:00.358Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -25982,6 +25982,156 @@
       "implicit": "It changes how it moves over a lifetime.",
       "explicit": "A creature that crawls as an infant, walks as an adult, and uses a cane in old age.",
       "updatedAt": "2026-12-09T05:56:43.383Z"
+    },
+    "mxbjwoemiho1sqr": {
+      "vague": "Consider something small and metallic.",
+      "implicit": "It is a unit of currency found in pockets.",
+      "explicit": "It features a profile on one side and a symbol on the other, minted in copper.",
+      "updatedAt": "2026-12-09T05:57:00.128Z"
+    },
+    "mxbjwoenoxd81xh": {
+      "vague": "Think about nature and growth.",
+      "implicit": "It is a woody perennial plant.",
+      "explicit": "Its age is determined by counting concentric circular markings inside its trunk.",
+      "updatedAt": "2026-12-09T05:57:00.128Z"
+    },
+    "mxbjwoen1jc08a5": {
+      "vague": "Focus on linguistic patterns.",
+      "implicit": "Look at the spelling of the two mentioned nouns.",
+      "explicit": "It is the character that begins the first word and concludes the second.",
+      "updatedAt": "2026-12-09T05:57:00.128Z"
+    },
+    "mxbjwoeortj3cto": {
+      "vague": "Think of something verbal or performative.",
+      "implicit": "It is meant to provoke laughter.",
+      "explicit": "It is a brief narrative or humorous anecdote shared among friends.",
+      "updatedAt": "2026-12-09T05:57:00.128Z"
+    },
+    "mxbjwrcsofkl2ns": {
+      "vague": "Think of a common household container.",
+      "implicit": "It is used for storing liquids.",
+      "explicit": "It has a narrow upper portion designed for pouring.",
+      "updatedAt": "2026-12-09T05:57:00.128Z"
+    },
+    "mxbjwrcwtovuyga": {
+      "vague": "Think of personal grooming tools.",
+      "implicit": "It is used to organize hair.",
+      "explicit": "It has a series of thin, rigid projections arranged in a row.",
+      "updatedAt": "2026-12-09T05:57:00.128Z"
+    },
+    "mxbjwrd7a5v6g6w": {
+      "vague": "Consider a linguistic observation.",
+      "implicit": "It refers to the accuracy of a specific term.",
+      "explicit": "The query describes the state of being incorrect, which is how that specific word is presented.",
+      "updatedAt": "2026-12-09T05:57:00.129Z"
+    },
+    "mxbjwrdb9qfp15d": {
+      "vague": "Think of a device for inputting data.",
+      "implicit": "It is used for typing on a computer.",
+      "explicit": "It is a board filled with buttons for letters and functions.",
+      "updatedAt": "2026-12-09T05:57:00.129Z"
+    },
+    "mxbjwrde76zd0nm": {
+      "vague": "Consider a place that stores many volumes.",
+      "implicit": "It houses a vast collection of literature.",
+      "explicit": "It is a facility containing countless narratives held within books.",
+      "updatedAt": "2026-12-09T05:57:00.129Z"
+    },
+    "mxbjwrdfys8btyu": {
+      "vague": "Think about communication and travel.",
+      "implicit": "It is a small adhesive item used for mail.",
+      "explicit": "It stays in one corner of an envelope while traversing the globe.",
+      "updatedAt": "2026-12-09T05:57:00.129Z"
+    },
+    "mxbjwrdhjs8b1mz": {
+      "vague": "Think about a common kitchen appliance.",
+      "implicit": "It is used for brewing a hot beverage.",
+      "explicit": "It is a vessel with a spout used for steeping and serving leaves.",
+      "updatedAt": "2026-12-09T05:57:00.130Z"
+    },
+    "mxbjwrdknx6riqg": {
+      "vague": "Think of an instrument for measuring time.",
+      "implicit": "It is often found on walls or wrists.",
+      "explicit": "It has numbers and hands that move in a circular motion.",
+      "updatedAt": "2026-12-09T05:57:00.130Z"
+    },
+    "mxbjwrdlg9gyq4v": {
+      "vague": "Think of a vital biological process.",
+      "implicit": "It is something you do constantly to survive.",
+      "explicit": "It is the act of inhaling and exhaling air.",
+      "updatedAt": "2026-12-09T05:57:00.130Z"
+    },
+    "mxbjwrdm9nc3g7h": {
+      "vague": "Think of a void or an empty space.",
+      "implicit": "The more material you remove, the larger the void becomes.",
+      "explicit": "It is an excavation in the ground or a gap in a surface.",
+      "updatedAt": "2026-12-09T05:57:00.130Z"
+    },
+    "mxbjwrdpp80xaxs": {
+      "vague": "Think of something essential for life.",
+      "implicit": "It is invisible and constantly in motion.",
+      "explicit": "It is the air you draw into your lungs.",
+      "updatedAt": "2026-12-09T05:57:00.130Z"
+    },
+    "mxbjwrdqdnth1te": {
+      "vague": "Think of a type of vegetation.",
+      "implicit": "It is an evergreen found in forests.",
+      "explicit": "It has sharp, pointed foliage and produces cones.",
+      "updatedAt": "2026-12-09T05:57:00.130Z"
+    },
+    "mxbjwrdqmz8bgdv": {
+      "vague": "Think of an item of clothing.",
+      "implicit": "It is worn on the foot.",
+      "explicit": "It has a part that sits inside, but it cannot articulate words.",
+      "updatedAt": "2026-12-09T05:57:00.130Z"
+    },
+    "mxbjwrdsuf1tloq": {
+      "vague": "Think of a fungus.",
+      "implicit": "It grows in damp, shaded environments.",
+      "explicit": "It has a stalk and a rounded top portion.",
+      "updatedAt": "2026-12-09T05:57:00.130Z"
+    },
+    "mxbjwrdujon90pl": {
+      "vague": "Think of a small metallic object.",
+      "implicit": "It is used as legal tender.",
+      "explicit": "It has two distinct sides, often showing a face and a value.",
+      "updatedAt": "2026-12-09T05:57:00.131Z"
+    },
+    "mxbjwrdv0teigk8": {
+      "vague": "Think of a manual tool.",
+      "implicit": "It is used for cutting wood or metal.",
+      "explicit": "It has a jagged metal blade with multiple sharp points.",
+      "updatedAt": "2026-12-09T05:57:00.131Z"
+    },
+    "mxbjwrdwnc81cn9": {
+      "vague": "Think of a tool for measurement.",
+      "implicit": "It is used in classrooms and drafting.",
+      "explicit": "It is a straight, flat instrument marked with inches or centimeters.",
+      "updatedAt": "2026-12-09T05:57:00.131Z"
+    },
+    "mxbjwrdw7zpj4vy": {
+      "vague": "Think of a natural geological formation.",
+      "implicit": "It is found in mountains or underground.",
+      "explicit": "It is a large, dark, hollow opening in the earth.",
+      "updatedAt": "2026-12-09T05:57:00.131Z"
+    },
+    "mxbjwrdyye5oedz": {
+      "vague": "Think of a common vegetable.",
+      "implicit": "It grows underground.",
+      "explicit": "It has small indentations on its skin often referred to as buds.",
+      "updatedAt": "2026-12-09T05:57:00.131Z"
+    },
+    "mxbjwrdyny6952v": {
+      "vague": "Think of a common fruit.",
+      "implicit": "It is round and grows on trees.",
+      "explicit": "It has a central part containing seeds, often associated with a specific color.",
+      "updatedAt": "2026-12-09T05:57:00.131Z"
+    },
+    "mxbjwre0yq4xa6m": {
+      "vague": "Think of a flightless bird.",
+      "implicit": "It lives in a very cold climate.",
+      "explicit": "It is a tuxedo-colored bird that swims instead of flying.",
+      "updatedAt": "2026-12-09T05:57:00.131Z"
     }
   }
 }
