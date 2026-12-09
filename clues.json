@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:59:30.340Z",
+  "publishedAt": "2026-12-09T05:59:49.758Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -27314,6 +27314,150 @@
       "implicit": "Harvested from a specific type of tree.",
       "explicit": "The oily, teardrop-shaped seed harvested from a cone-bearing tree.",
       "updatedAt": "2026-12-09T05:59:30.088Z"
+    },
+    "mxbjzihnbymqy66": {
+      "vague": "This is an aquatic creature.",
+      "implicit": "It is a bivalve often found in shells.",
+      "explicit": "It is a marine invertebrate with two hinged shells.",
+      "updatedAt": "2026-12-09T05:59:49.521Z"
+    },
+    "mxbjzmsnek4gb0e": {
+      "vague": "This item is known for its strong scent.",
+      "implicit": "It is a tropical fruit with a spiky exterior.",
+      "explicit": "Often banned on public transport due to its pungent aroma.",
+      "updatedAt": "2026-12-09T05:59:49.522Z"
+    },
+    "mxbjzmsuh2jmg83": {
+      "vague": "This is a legume-based dip.",
+      "implicit": "It is a staple of Middle Eastern cuisine.",
+      "explicit": "The main component is a tan-colored, round bean.",
+      "updatedAt": "2026-12-09T05:59:49.522Z"
+    },
+    "mxbjzmsx3au8paf": {
+      "vague": "This refers to a common edible fungus.",
+      "implicit": "It is the variety most frequently found in grocery stores.",
+      "explicit": "Its binomial name begins with 'A' and refers to the common button variety.",
+      "updatedAt": "2026-12-09T05:59:49.522Z"
+    },
+    "mxbjzmsyjc29bnk": {
+      "vague": "This involves the process of maceration.",
+      "implicit": "The pigment is located on the outer layer of the fruit.",
+      "explicit": "The color is extracted by soaking the fruit's exterior during the fermentation process.",
+      "updatedAt": "2026-12-09T05:59:49.522Z"
+    },
+    "mxbjzmt0ecr8nwj": {
+      "vague": "Botanical definitions differ from culinary ones.",
+      "implicit": "It grows on a large herbaceous plant, not a tree.",
+      "explicit": "This long, curved yellow fruit is botanically classified as a berry.",
+      "updatedAt": "2026-12-09T05:59:49.522Z"
+    },
+    "mxbjzmt0pb2e0zz": {
+      "vague": "This is a green, aromatic leaf.",
+      "implicit": "It is a key component in Italian sauces.",
+      "explicit": "This peppery, fragrant herb is essential for a classic Genovese sauce.",
+      "updatedAt": "2026-12-09T05:59:49.522Z"
+    },
+    "mxbjzmt1plx0gio": {
+      "vague": "This is a famous culinary export from East Asia.",
+      "implicit": "It involves vinegared rice and seafood.",
+      "explicit": "Often served as bite-sized pieces, this dish is synonymous with Japanese cuisine.",
+      "updatedAt": "2026-12-09T05:59:49.522Z"
+    },
+    "mxbjzmtfhvljbpf": {
+      "vague": "This is a fat derived from a plant seed.",
+      "implicit": "It is the primary solid fat extracted from the bean of the cacao tree.",
+      "explicit": "It is the pale, edible fat that remains after processing cocoa solids.",
+      "updatedAt": "2026-12-09T05:59:49.523Z"
+    },
+    "mxbjzmtgfh7n6gp": {
+      "vague": "A classic dish from the Provence region.",
+      "implicit": "It is a mixture of various summer garden produce.",
+      "explicit": "A vegetable medley typically containing zucchini, eggplant, and tomatoes.",
+      "updatedAt": "2026-12-09T05:59:49.523Z"
+    },
+    "mxbjzmtkdc7m3sl": {
+      "vague": "This is harvested from a flower.",
+      "implicit": "It requires thousands of blossoms to produce a small amount.",
+      "explicit": "A vibrant crimson thread used to color and flavor dishes like paella.",
+      "updatedAt": "2026-12-09T05:59:49.524Z"
+    },
+    "mxbjzmtm9s6y8d1": {
+      "vague": "This is a fried dough product.",
+      "implicit": "It is characterized by its twisted or ridged shape.",
+      "explicit": "A deep-fried pastry often sold in shops that specialize in glazed rings.",
+      "updatedAt": "2026-12-09T05:59:49.524Z"
+    },
+    "mxbjzmtp1qzmful": {
+      "vague": "This is a tropical fruit.",
+      "implicit": "It is known for its high vitamin C content.",
+      "explicit": "Among common fruits, this one contains a surprisingly high amount of protein per serving.",
+      "updatedAt": "2026-12-09T05:59:49.524Z"
+    },
+    "mxbjzmttmxcyvn8": {
+      "vague": "This is a popular snack nut.",
+      "implicit": "It grows attached to the bottom of a large fruit.",
+      "explicit": "The shell contains a caustic oil that must be removed through heating.",
+      "updatedAt": "2026-12-09T05:59:49.524Z"
+    },
+    "mxbjzmtujjbr2mg": {
+      "vague": "This is a fragrant green herb.",
+      "implicit": "It is the primary ingredient in a popular green sauce.",
+      "explicit": "It is a staple herb in Italian cooking, often paired with pine nuts and garlic.",
+      "updatedAt": "2026-12-09T05:59:49.525Z"
+    },
+    "mxbjzmtxsdudynn": {
+      "vague": "This is a microscopic organism.",
+      "implicit": "It is essential for making dough rise.",
+      "explicit": "A single-celled organism that converts sugars into carbon dioxide.",
+      "updatedAt": "2026-12-09T05:59:49.525Z"
+    },
+    "mxbjzmty98pe6zf": {
+      "vague": "This fruit grows on vines.",
+      "implicit": "It is the primary ingredient in viticulture.",
+      "explicit": "Small, round, and juicy, these are crushed to produce a fermented beverage.",
+      "updatedAt": "2026-12-09T05:59:49.525Z"
+    },
+    "mxbjzmu2xhl3htf": {
+      "vague": "This is a seed from a conifer.",
+      "implicit": "It is a classic ingredient in a traditional green sauce.",
+      "explicit": "A small, edible seed harvested from certain types of evergreen trees.",
+      "updatedAt": "2026-12-09T05:59:49.525Z"
+    },
+    "mxbjzmu3gfikvii": {
+      "vague": "This is a common green vegetable.",
+      "implicit": "It has a flowering head and a thick stalk.",
+      "explicit": "A member of the cabbage family known for its tree-like appearance.",
+      "updatedAt": "2026-12-09T05:59:49.525Z"
+    },
+    "mxbjzmu4acljfmc": {
+      "vague": "This is a small, red, seeded fruit.",
+      "implicit": "It is commonly used as a topping for desserts.",
+      "explicit": "A popular garden fruit with seeds on its exterior skin.",
+      "updatedAt": "2026-12-09T05:59:49.525Z"
+    },
+    "mxbjzmu50gkb5b8": {
+      "vague": "This is a bright yellow spice.",
+      "implicit": "It is a root related to ginger.",
+      "explicit": "The primary coloring agent in most yellow-hued spice blends.",
+      "updatedAt": "2026-12-09T05:59:49.525Z"
+    },
+    "mxbjzmu7pna2zpk": {
+      "vague": "This is a popular morning beverage.",
+      "implicit": "It is made from the roasted seeds of a tropical shrub.",
+      "explicit": "It is known for its stimulating caffeine content.",
+      "updatedAt": "2026-12-09T05:59:49.525Z"
+    },
+    "mxbjzwzrmugft8w": {
+      "vague": "This substance is extremely stable.",
+      "implicit": "Its low moisture content prevents bacterial growth.",
+      "explicit": "When stored correctly, this natural sweetener can remain edible for centuries.",
+      "updatedAt": "2026-12-09T05:59:49.526Z"
+    },
+    "mxbjzwzvys4l3l9": {
+      "vague": "Common names can be botanically misleading.",
+      "implicit": "The plant's reproductive structure does not fit the scientific definition.",
+      "explicit": "Botanically, this fruit is an aggregate accessory fruit, not a true berry.",
+      "updatedAt": "2026-12-09T05:59:49.526Z"
     }
   }
 }
