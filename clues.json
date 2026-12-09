@@ -1,0 +1,157 @@
+{
+  "app": "Quiz Bank Manager Plus Clues",
+  "version": 1,
+  "publishedAt": "2026-12-09T05:09:10.982Z",
+  "clues": {
+    "mxbaaemdvr4ch3c": {
+      "vague": "Consider parts of speech.",
+      "implicit": "Look for a word representing a feeling or state of being.",
+      "explicit": "It is a state of joy or contentment.",
+      "updatedAt": "2026-12-09T05:09:10.621Z"
+    },
+    "mxbaaemdhfgufvc": {
+      "vague": "Think about irregular word changes.",
+      "implicit": "The root word undergoes a vowel shift when pluralized.",
+      "explicit": "It refers to a group of young humans.",
+      "updatedAt": "2026-12-09T05:09:10.621Z"
+    },
+    "mxbaaemduun52fu": {
+      "vague": "Look for a descriptive term.",
+      "implicit": "It modifies a noun to describe light intensity.",
+      "explicit": "It describes something glowing or full of light.",
+      "updatedAt": "2026-12-09T05:09:10.622Z"
+    },
+    "mxbaaemdkqn2zob": {
+      "vague": "Consider irregular verb conjugations.",
+      "implicit": "The word describes movement away from a location in the past.",
+      "explicit": "It is the past tense of a verb meaning to travel.",
+      "updatedAt": "2026-12-09T05:09:10.622Z"
+    },
+    "mxbaaemdrntgk82": {
+      "vague": "Think about sentence endings.",
+      "implicit": "This symbol indicates an inquiry.",
+      "explicit": "It is the curved symbol used after a direct inquiry.",
+      "updatedAt": "2026-12-09T05:09:10.626Z"
+    },
+    "mxbaaemd77lmd69": {
+      "vague": "Consider temperature states.",
+      "implicit": "It describes the sensation of ice or low temperatures.",
+      "explicit": "It is the opposite of a high-temperature state.",
+      "updatedAt": "2026-12-09T05:09:10.626Z"
+    },
+    "mxbaaemd5twv8gz": {
+      "vague": "Look for an action word.",
+      "implicit": "It involves rapid movement on foot.",
+      "explicit": "It is the present participle form of a verb meaning to move quickly.",
+      "updatedAt": "2026-12-09T05:09:10.626Z"
+    },
+    "mxbaaemdgosbwsj": {
+      "vague": "Consider irregular plural forms.",
+      "implicit": "The word changes its internal vowels to signify more than one.",
+      "explicit": "These are small rodents often found in houses.",
+      "updatedAt": "2026-12-09T05:09:10.627Z"
+    },
+    "mxbaaemddg7cs3b": {
+      "vague": "Look for a word that replaces a noun.",
+      "implicit": "It refers to a group of people other than the speaker.",
+      "explicit": "It is a third-person plural subject pronoun.",
+      "updatedAt": "2026-12-09T05:09:10.627Z"
+    },
+    "mxbaaemdjgd3u72": {
+      "vague": "Think about time references.",
+      "implicit": "It describes something occurring after the expected time.",
+      "explicit": "It is the opposite of arriving ahead of schedule.",
+      "updatedAt": "2026-12-09T05:09:10.627Z"
+    },
+    "mxbaaemd4ogiq9t": {
+      "vague": "Think about the alphabet.",
+      "implicit": "It is the very first character in the sequence.",
+      "explicit": "It is the initial letter of the English alphabet.",
+      "updatedAt": "2026-12-09T05:09:10.627Z"
+    },
+    "mxbaaemd2o6purh": {
+      "vague": "Consider irregular past tense verbs.",
+      "implicit": "It describes the act of consuming food in the past.",
+      "explicit": "It is the past tense form of the verb to consume.",
+      "updatedAt": "2026-12-09T05:09:10.628Z"
+    },
+    "mxbaaemdibet1io": {
+      "vague": "Look for a word describing how an action is done.",
+      "implicit": "It often ends in the suffix -ly.",
+      "explicit": "It describes performing a task with great attention and caution.",
+      "updatedAt": "2026-12-09T05:09:10.628Z"
+    },
+    "mxbaaemd516ug3w": {
+      "vague": "Think about body parts.",
+      "implicit": "The plural form changes the internal vowels.",
+      "explicit": "These are the two parts of the body used for walking.",
+      "updatedAt": "2026-12-09T05:09:10.628Z"
+    },
+    "mxbaaemdtopniva": {
+      "vague": "Consider sentence punctuation.",
+      "implicit": "It denotes strong emotion or emphasis.",
+      "explicit": "It is the vertical line with a dot at the bottom.",
+      "updatedAt": "2026-12-09T05:09:10.628Z"
+    },
+    "mxbaaemdqdtdexz": {
+      "vague": "Think about emotional states.",
+      "implicit": "It describes a feeling of unhappiness.",
+      "explicit": "It is the opposite of feeling joyful.",
+      "updatedAt": "2026-12-09T05:09:10.628Z"
+    },
+    "mxbaaemdxdqk4uh": {
+      "vague": "Look for a connecting word.",
+      "implicit": "It is used to link two items or ideas together.",
+      "explicit": "It is a three-letter word used to join words or phrases.",
+      "updatedAt": "2026-12-09T05:09:10.628Z"
+    },
+    "mxbaaemdzyjhw94": {
+      "vague": "Consider dental anatomy.",
+      "implicit": "It refers to a single unit in the mouth.",
+      "explicit": "It is the singular form of the hard structures used for chewing.",
+      "updatedAt": "2026-12-09T05:09:10.628Z"
+    },
+    "mxbaaemdgz9jw1t": {
+      "vague": "Think about spatial relationships.",
+      "implicit": "It indicates being beneath something else.",
+      "explicit": "It describes a position lower than an object.",
+      "updatedAt": "2026-12-09T05:09:10.629Z"
+    },
+    "mxbaaemdkvz6yhv": {
+      "vague": "Consider irregular past tense actions.",
+      "implicit": "It describes the act of using a pen or pencil in the past.",
+      "explicit": "It is the past tense of the verb to compose text.",
+      "updatedAt": "2026-12-09T05:09:10.629Z"
+    },
+    "mxbaaemdazx75di": {
+      "vague": "Look for a specific name.",
+      "implicit": "It is a major city in the United Kingdom.",
+      "explicit": "It is the capital city of England.",
+      "updatedAt": "2026-12-09T05:09:10.629Z"
+    },
+    "mxbaaemdbxoevw1": {
+      "vague": "Consider capacity states.",
+      "implicit": "It means containing as much as possible.",
+      "explicit": "It is the opposite of having nothing inside.",
+      "updatedAt": "2026-12-09T05:09:10.629Z"
+    },
+    "mxbaaemd8suz80f": {
+      "vague": "Look for a common function word.",
+      "implicit": "It is a definite article used before nouns.",
+      "explicit": "It is the most common three-letter word in English.",
+      "updatedAt": "2026-12-09T05:09:10.629Z"
+    },
+    "mxbaaemdv0h3dcd": {
+      "vague": "Look for an action word.",
+      "implicit": "It describes moving through water.",
+      "explicit": "It is a verb for the physical activity of propelling oneself in a pool.",
+      "updatedAt": "2026-12-09T05:09:10.629Z"
+    },
+    "mxbaaemdo15p41k": {
+      "vague": "Think about physical ability.",
+      "implicit": "It describes lacking power or force.",
+      "explicit": "It is the opposite of having great physical strength.",
+      "updatedAt": "2026-12-09T05:09:10.629Z"
+    }
+  }
+}
