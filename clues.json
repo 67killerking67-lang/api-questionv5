@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:23:03.048Z",
+  "publishedAt": "2026-12-09T06:23:23.829Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -35894,6 +35894,156 @@
       "implicit": "Consider if the limit is strictly capped at a low number.",
       "explicit": "Many experiences support significantly higher player counts than the number mentioned.",
       "updatedAt": "2026-12-09T06:23:02.797Z"
+    },
+    "mxbkko3iyhw88vv": {
+      "vague": "Think about professional industry gatherings.",
+      "implicit": "Consider large-scale events held for creators.",
+      "explicit": "Refers to an annual meeting for those who build on the platform.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3jo15zzpi": {
+      "vague": "Think about character customization.",
+      "implicit": "Consider the ability to alter avatar appearance.",
+      "explicit": "Refers to the process of uploading custom image assets for avatar shirts or pants.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3lbf6uiy6": {
+      "vague": "Consider the monetization of experiences.",
+      "implicit": "Think about the cost of exclusive access.",
+      "explicit": "Many creators set a currency requirement for entry to their own instances.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3mdt766ya": {
+      "vague": "Think about the visual depth of the engine.",
+      "implicit": "Consider the perspective of the camera.",
+      "explicit": "The engine supports three-dimensional environments and depth.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3offosfzh": {
+      "vague": "Think about visual properties of objects.",
+      "implicit": "Consider how to make an object invisible.",
+      "explicit": "A property that controls the opacity level of a physical element.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3q3rdmjgd": {
+      "vague": "Think about the hierarchy of the game tree.",
+      "implicit": "Consider where the main world container resides.",
+      "explicit": "The main world container is a top-level object, not inside a storage container.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3sj8xewwh": {
+      "vague": "Think about where code executes.",
+      "implicit": "Consider the difference between client and server logic.",
+      "explicit": "This type of script runs exclusively on the player's device.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3t647i6k4": {
+      "vague": "Think about character mechanics.",
+      "implicit": "Consider what makes a model move and stay alive.",
+      "explicit": "An essential object added to a character model to manage health and physics.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3uc84c5sb": {
+      "vague": "Think about programming languages.",
+      "implicit": "Consider the primary language used in the engine.",
+      "explicit": "The engine uses a specific scripting language, not the one developed by Microsoft.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3vmdkf1ip": {
+      "vague": "Think about saving progress.",
+      "implicit": "Consider how information persists between sessions.",
+      "explicit": "A service designed to store player data in the cloud.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3wf20632t": {
+      "vague": "Think about physics behavior.",
+      "implicit": "Consider how to stop an object from falling.",
+      "explicit": "A boolean property that locks an object in place in the 3D world.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3y7uynxd3": {
+      "vague": "Think about collision detection.",
+      "implicit": "Consider how the engine knows when two things meet.",
+      "explicit": "An event that triggers when the physics engine detects a collision.",
+      "updatedAt": "2026-12-09T06:23:23.474Z"
+    },
+    "mxbkko3zmlzqny7": {
+      "vague": "Think about global physics settings.",
+      "implicit": "Consider where world-wide constants are stored.",
+      "explicit": "The top-level container for the game world holds environmental physics properties.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko40uo0a5fr": {
+      "vague": "Think about communication features.",
+      "implicit": "Consider account restrictions and age requirements.",
+      "explicit": "Access to certain social features depends on account verification and age.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko41v0wvy23": {
+      "vague": "Think about security updates.",
+      "implicit": "Consider how the engine handles client-server synchronization.",
+      "explicit": "A legacy setting that is now forced on to ensure secure replication.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko4226btcf5": {
+      "vague": "Think about script performance.",
+      "implicit": "Consider modern vs legacy timing functions.",
+      "explicit": "The newer, more efficient method for yielding execution in scripts.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko43l8ke9v2": {
+      "vague": "Think about engine events.",
+      "implicit": "Consider timing and frame updates.",
+      "explicit": "A service used to connect functions to the game's frame-by-frame update cycle.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko44a98ykmh": {
+      "vague": "Think about client-side access.",
+      "implicit": "Consider what the client can see in the game tree.",
+      "explicit": "The client has direct access to the main world container.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko469fo20ka": {
+      "vague": "Think about creating objects via code.",
+      "implicit": "Consider how to add things to the game hierarchy.",
+      "explicit": "The standard function used to spawn a new object into the game.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko47bkrxwnc": {
+      "vague": "Think about service locations.",
+      "implicit": "Consider where player management happens.",
+      "explicit": "The service for managing users is a top-level service, not inside a script container.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko48vh42do9": {
+      "vague": "Think about error management.",
+      "implicit": "Consider how to prevent scripts from crashing.",
+      "explicit": "A function used to wrap code to catch and handle errors safely.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko4a33dn5mw": {
+      "vague": "Think about coordinate systems.",
+      "implicit": "Consider the dimensions of the data type.",
+      "explicit": "This type is used for 3D space, involving X, Y, and Z axes.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko4b3f0vlgi": {
+      "vague": "Think about network communication.",
+      "implicit": "Consider two-way data exchange.",
+      "explicit": "An object that allows the client and server to send and receive data synchronously.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko4c96c9kl8": {
+      "vague": "Think about service roles.",
+      "implicit": "Consider what is stored in specific services.",
+      "explicit": "This service is dedicated to audio assets, not physical geometry.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko4dbm5xsmr": {
+      "vague": "Think about the underlying language.",
+      "implicit": "Consider the version of the scripting language.",
+      "explicit": "The engine uses a modified version of a popular lightweight scripting language.",
+      "updatedAt": "2026-12-09T06:23:23.475Z"
     }
   }
 }
