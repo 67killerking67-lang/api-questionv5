@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:11:58.158Z",
+  "publishedAt": "2026-12-09T06:12:15.891Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -31766,6 +31766,156 @@
       "implicit": "A linear combination of states is a valid state itself.",
       "explicit": "The addition of wavefunctions does not imply a change in total system energy.",
       "updatedAt": "2026-12-09T06:11:57.911Z"
+    },
+    "mxbk8kf49kzo2oh": {
+      "vague": "Think about the mathematical requirements for physical validity.",
+      "implicit": "Consider the constraints placed on a function to represent a finite probability.",
+      "explicit": "Must the integral of the absolute value squared be finite?",
+      "updatedAt": "2026-12-09T06:12:15.628Z"
+    },
+    "mxbk8kf5ri1glc4": {
+      "vague": "Consider the timeline of modern physics revolutions.",
+      "implicit": "This field emerged from the study of blackbody radiation and atomic spectra.",
+      "explicit": "Did this scientific paradigm shift occur before or after the turn of the 20th century?",
+      "updatedAt": "2026-12-09T06:12:15.628Z"
+    },
+    "mxbk8kf7il2dpl8": {
+      "vague": "Think of a famous American theoretical physicist.",
+      "implicit": "He is known for his work on electrodynamics and his visual approach to particle interactions.",
+      "explicit": "Was the sum-over-histories method pioneered by the Nobel laureate who played the bongo drums?",
+      "updatedAt": "2026-12-09T06:12:15.628Z"
+    },
+    "mxbk8kf8m3dygya": {
+      "vague": "Consider the interaction between an observer and a system.",
+      "implicit": "Relate the outcome of an observation to the mathematical representation of an observable.",
+      "explicit": "Are the possible results of an experiment restricted to the spectrum of the corresponding operator?",
+      "updatedAt": "2026-12-09T06:12:15.628Z"
+    },
+    "mxbk8nmla3i57a9": {
+      "vague": "Think about the scope of subatomic behavior.",
+      "implicit": "Does this phenomenon extend beyond light to massive objects?",
+      "explicit": "Is this behavior restricted solely to massless particles?",
+      "updatedAt": "2026-12-09T06:12:15.628Z"
+    },
+    "mxbk8nmoyc5vbjz": {
+      "vague": "Consider the fundamental governing equation of the field.",
+      "implicit": "It plays a role similar to Newton's second law in classical mechanics.",
+      "explicit": "Does this specific formula dictate the temporal evolution of a state vector?",
+      "updatedAt": "2026-12-09T06:12:15.628Z"
+    },
+    "mxbk8nmri9f3t55": {
+      "vague": "Reflect on the limitations of information transfer.",
+      "implicit": "Consider the constraints imposed by special relativity.",
+      "explicit": "Does the instantaneous correlation between distant particles violate the cosmic speed limit?",
+      "updatedAt": "2026-12-09T06:12:15.628Z"
+    },
+    "mxbk8nmvo7rnr9r": {
+      "vague": "Consider intrinsic angular momentum properties.",
+      "implicit": "Think about the specific value assigned to fermions like this particle.",
+      "explicit": "Is the characteristic angular momentum value for this lepton defined as one half?",
+      "updatedAt": "2026-12-09T06:12:15.628Z"
+    },
+    "mxbk8nmw8rlgmd9": {
+      "vague": "Consider the identity of particles that follow this rule.",
+      "implicit": "This rule governs particles with half-integer spin, not those with integer spin.",
+      "explicit": "Does the restriction on occupying the same state apply to particles with integer spin?",
+      "updatedAt": "2026-12-09T06:12:15.628Z"
+    },
+    "mxbk8nmyx1kqfy0": {
+      "vague": "Think about the mediators of fundamental interactions.",
+      "implicit": "Identify the particle responsible for light and magnetic fields.",
+      "explicit": "Is the gauge boson for the interaction between charged particles identified as this entity?",
+      "updatedAt": "2026-12-09T06:12:15.629Z"
+    },
+    "mxbk8nmz8e0j1h7": {
+      "vague": "Consider the interaction of light with matter.",
+      "implicit": "This phenomenon demonstrates that light behaves as discrete packets of energy.",
+      "explicit": "Does the emission of electrons from a surface confirm the corpuscular nature of light?",
+      "updatedAt": "2026-12-09T06:12:15.629Z"
+    },
+    "mxbk8nn0cch7p0x": {
+      "vague": "Consider the ability to overcome energy barriers.",
+      "implicit": "Think about the difference between classical and quantum particle behavior at obstacles.",
+      "explicit": "Can a particle pass through a potential barrier that is higher than its total energy?",
+      "updatedAt": "2026-12-09T06:12:15.629Z"
+    },
+    "mxbk8nn182tu0z8": {
+      "vague": "Consider the energy levels of bound systems.",
+      "implicit": "Think about the quantization of energy in atoms.",
+      "explicit": "Is the energy spectrum of a bound system always a smooth, unbroken range?",
+      "updatedAt": "2026-12-09T06:12:15.629Z"
+    },
+    "mxbk8nn2yi254nk": {
+      "vague": "Consider the basic unit of information in this field.",
+      "implicit": "Think about the ability to exist in multiple states simultaneously.",
+      "explicit": "Can this unit represent a linear combination of two basis states?",
+      "updatedAt": "2026-12-09T06:12:15.629Z"
+    },
+    "mxbk8nn35t410ye": {
+      "vague": "Consider the mathematical description of a quantum state.",
+      "implicit": "Think about what the square of this function represents.",
+      "explicit": "Does this function provide the likelihood of finding a particle in a specific region?",
+      "updatedAt": "2026-12-09T06:12:15.629Z"
+    },
+    "mxbk8nn42s3sjqs": {
+      "vague": "Consider the interpretation of the observation process.",
+      "implicit": "Think about the transition from a range of possibilities to a single outcome.",
+      "explicit": "Does the act of observing force the system into a single definite state?",
+      "updatedAt": "2026-12-09T06:12:15.629Z"
+    },
+    "mxbk8nn58d4hr61": {
+      "vague": "Consider the role of probability in this field.",
+      "implicit": "Think about whether future states are fixed by initial conditions.",
+      "explicit": "Is it possible to predict the exact outcome of every measurement with certainty?",
+      "updatedAt": "2026-12-09T06:12:15.629Z"
+    },
+    "mxbk8nn7rfhszwe": {
+      "vague": "Consider the wave-like properties of matter.",
+      "implicit": "Think about the relation between momentum and wavelength.",
+      "explicit": "Does every object with mass exhibit a wavelength related to its momentum?",
+      "updatedAt": "2026-12-09T06:12:15.629Z"
+    },
+    "mxbk8nn8kf50fnm": {
+      "vague": "Consider the debate over hidden variables.",
+      "implicit": "Think about the inequality that tests local realism.",
+      "explicit": "Does this mathematical result refute the idea that local hidden variables explain correlations?",
+      "updatedAt": "2026-12-09T06:12:15.630Z"
+    },
+    "mxbk8nnajo0610k": {
+      "vague": "Consider the properties of operators in Hilbert space.",
+      "implicit": "Think about the observable quantities in physics.",
+      "explicit": "Are the values produced by these operators restricted to the set of real numbers?",
+      "updatedAt": "2026-12-09T06:12:15.630Z"
+    },
+    "mxbk8nnbarigzhv": {
+      "vague": "Consider the nature of information versus matter.",
+      "implicit": "Think about what is actually being transferred in this process.",
+      "explicit": "Does the process move physical particles across space instantaneously?",
+      "updatedAt": "2026-12-09T06:12:15.630Z"
+    },
+    "mxbk8nndwtd1ovb": {
+      "vague": "Consider the interpretation of the mathematical state.",
+      "implicit": "Think about how we derive the likelihood of a particle's location.",
+      "explicit": "Is the probability density determined by the square of the magnitude of the state function?",
+      "updatedAt": "2026-12-09T06:12:15.630Z"
+    },
+    "mxbk8nnfsz0f4ac": {
+      "vague": "Consider the operator associated with energy.",
+      "implicit": "Think about the operator that appears in the time-dependent equation.",
+      "explicit": "Does this operator correspond to the total energy of the system?",
+      "updatedAt": "2026-12-09T06:12:15.630Z"
+    },
+    "mxbk8nngzftnjw8": {
+      "vague": "Consider the classification of particles by spin.",
+      "implicit": "Think about which particles follow Bose-Einstein statistics.",
+      "explicit": "Do particles with half-integer spin fall into the category defined by this name?",
+      "updatedAt": "2026-12-09T06:12:15.630Z"
+    },
+    "mxbk8nnikzfc9u3": {
+      "vague": "Consider the relationship between physical observables.",
+      "implicit": "Think about the mathematical condition for two operators not to share a basis.",
+      "explicit": "Does the inability of two operators to commute lead to a fundamental limit on precision?",
+      "updatedAt": "2026-12-09T06:12:15.630Z"
     }
   }
 }
