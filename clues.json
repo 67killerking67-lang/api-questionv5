@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:25:38.328Z",
+  "publishedAt": "2026-12-09T06:25:48.995Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -37748,6 +37748,156 @@
       "implicit": "It is what you are called by others.",
       "explicit": "It is the label used to identify you.",
       "updatedAt": "2026-12-09T06:25:38.048Z"
+    },
+    "mxbkqf9wy1hjhg2": {
+      "vague": "Think of common household cleaning items.",
+      "implicit": "It is porous and often used in a kitchen or bathroom.",
+      "explicit": "An absorbent tool that expands when soaked.",
+      "updatedAt": "2026-12-09T06:25:48.700Z"
+    },
+    "mxbkqf9xjgt23tg": {
+      "vague": "Consider an object found on a wall.",
+      "implicit": "It helps people track the passing of time.",
+      "explicit": "It features a circular face and rotating indicators.",
+      "updatedAt": "2026-12-09T06:25:48.700Z"
+    },
+    "mxbkqfa7r4tg5f8": {
+      "vague": "This involves a physical void.",
+      "implicit": "It is created by removing material from a surface.",
+      "explicit": "The more you dig out of the ground, the larger this becomes.",
+      "updatedAt": "2026-12-09T06:25:48.700Z"
+    },
+    "mxbkqfa84ex518a": {
+      "vague": "Think of a classroom setting.",
+      "implicit": "It is a surface used for instruction.",
+      "explicit": "It requires chalk to display information.",
+      "updatedAt": "2026-12-09T06:25:48.700Z"
+    },
+    "mxbkqfa9ku8et2r": {
+      "vague": "Consider something worn on the extremities.",
+      "implicit": "It is designed to protect or cover the hand.",
+      "explicit": "It has individual sections for each digit.",
+      "updatedAt": "2026-12-09T06:25:48.700Z"
+    },
+    "mxbkqfacmry8r4t": {
+      "vague": "Think of something used for commerce.",
+      "implicit": "It is a small, metallic object.",
+      "explicit": "It is currency that features two distinct sides.",
+      "updatedAt": "2026-12-09T06:25:48.700Z"
+    },
+    "mxbkqfadycx3ca8": {
+      "vague": "Consider a vital bodily function.",
+      "implicit": "You can control this, but you cannot grasp it physically.",
+      "explicit": "It is the air you inhale and exhale.",
+      "updatedAt": "2026-12-09T06:25:48.700Z"
+    },
+    "mxbkqfagdghtxxr": {
+      "vague": "Think of visual phenomena.",
+      "implicit": "It appears when you look at a smooth surface.",
+      "explicit": "It is an optical copy of yourself.",
+      "updatedAt": "2026-12-09T06:25:48.701Z"
+    },
+    "mxbkqfaiww47smu": {
+      "vague": "Think of an auditory state.",
+      "implicit": "It is the absence of any sound.",
+      "explicit": "Even a whisper destroys this state.",
+      "updatedAt": "2026-12-09T06:25:48.701Z"
+    },
+    "mxbkqfaj900gixs": {
+      "vague": "Think of a natural geographic feature.",
+      "implicit": "It flows across the landscape.",
+      "explicit": "It has banks and a channel, but it never sleeps.",
+      "updatedAt": "2026-12-09T06:25:48.701Z"
+    },
+    "mxbkqfak5b6onab": {
+      "vague": "Think of a navigation tool.",
+      "implicit": "It represents geographic locations on paper.",
+      "explicit": "It shows borders and urban areas but lacks physical structures.",
+      "updatedAt": "2026-12-09T06:25:48.701Z"
+    },
+    "mxbkqfamk7c1rve": {
+      "vague": "Consider a common garden vegetable.",
+      "implicit": "It grows underground.",
+      "explicit": "It has small indentations often referred to as its sight organs.",
+      "updatedAt": "2026-12-09T06:25:48.701Z"
+    },
+    "mxbkqfancvoadyv": {
+      "vague": "Think of a circular food item.",
+      "implicit": "It is a pastry with a hole in the center.",
+      "explicit": "Because of its continuous shape, it lacks distinct endpoints.",
+      "updatedAt": "2026-12-09T06:25:48.701Z"
+    },
+    "mxbkqfaotfvisup": {
+      "vague": "Think of something personal.",
+      "implicit": "It is a label used to identify you.",
+      "explicit": "You possess it, but others use it to address you.",
+      "updatedAt": "2026-12-09T06:25:48.701Z"
+    },
+    "mxbkqfapi1yfzrl": {
+      "vague": "Think of a fundamental physical phenomenon.",
+      "implicit": "It allows you to perceive your surroundings.",
+      "explicit": "It travels from a source to fill a space without occupying volume.",
+      "updatedAt": "2026-12-09T06:25:48.702Z"
+    },
+    "mxbkqfarxejqksn": {
+      "vague": "Think of an object used for reading.",
+      "implicit": "It contains pages bound together.",
+      "explicit": "It has a rigid part that holds the pages in place.",
+      "updatedAt": "2026-12-09T06:25:48.702Z"
+    },
+    "mxbkqfasnfbnixr": {
+      "vague": "Think of a large musical instrument.",
+      "implicit": "It requires pressing levers to produce sound.",
+      "explicit": "It features a long row of black and white toggles.",
+      "updatedAt": "2026-12-09T06:25:48.702Z"
+    },
+    "mxbkqfaul4yrkli": {
+      "vague": "Think of an architectural feature.",
+      "implicit": "It connects different levels of a building.",
+      "explicit": "It consists of steps that remain stationary while people walk on them.",
+      "updatedAt": "2026-12-09T06:25:48.702Z"
+    },
+    "mxbkqfb4zb00bjp": {
+      "vague": "Think of a biological necessity.",
+      "implicit": "It is something you do constantly to stay alive.",
+      "explicit": "It is difficult to hold this for a long period.",
+      "updatedAt": "2026-12-09T06:25:48.702Z"
+    },
+    "mxbkqfb66uygas2": {
+      "vague": "Think of a verbal commitment.",
+      "implicit": "You must possess it before sharing it.",
+      "explicit": "It is a promise or a pledge of honor.",
+      "updatedAt": "2026-12-09T06:25:48.702Z"
+    },
+    "mxbkqfb8iyzmfn2": {
+      "vague": "Think of something humorous.",
+      "implicit": "It is a form of verbal entertainment.",
+      "explicit": "It is a witty story meant to provoke laughter.",
+      "updatedAt": "2026-12-09T06:25:48.702Z"
+    },
+    "mxbkqji1pzlnvdz": {
+      "vague": "Think about the calendar.",
+      "implicit": "It is not limited to just one specific time of year.",
+      "explicit": "Every single one of them contains at least this many days.",
+      "updatedAt": "2026-12-09T06:25:48.702Z"
+    },
+    "mxbkqji7t9vomjx": {
+      "vague": "Think of a bodily function.",
+      "implicit": "It is something you can pause temporarily.",
+      "explicit": "You can hold this in your lungs, but never with your hands.",
+      "updatedAt": "2026-12-09T06:25:48.703Z"
+    },
+    "mxbkqjid7infz48": {
+      "vague": "Think of linguistic structure.",
+      "implicit": "It refers to how words are divided by sound.",
+      "explicit": "The answer is literally in the count of the word itself.",
+      "updatedAt": "2026-12-09T06:25:48.703Z"
+    },
+    "mxbkqjih1a41coa": {
+      "vague": "Think of a home improvement task.",
+      "implicit": "It is a liquid applied to surfaces.",
+      "explicit": "It is a layer applied to a wall while in a liquid state.",
+      "updatedAt": "2026-12-09T06:25:48.703Z"
     }
   }
 }
