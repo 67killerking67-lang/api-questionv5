@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:50:42.231Z",
+  "publishedAt": "2026-12-09T05:50:55.125Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -22622,6 +22622,156 @@
       "implicit": "Think about proportional strength.",
       "explicit": "These small creatures can carry significantly more than their own mass.",
       "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q71p1pt2o": {
+      "vague": "Consider biological history.",
+      "implicit": "Think about marine giants.",
+      "explicit": "Compare the mass of these cetaceans to prehistoric land giants.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9q7xto20ug": {
+      "vague": "Consider European landmarks.",
+      "implicit": "Think about the city where this iron structure resides.",
+      "explicit": "This landmark is synonymous with a specific French capital.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9q85l6fmsg": {
+      "vague": "Consider our cosmic neighborhood.",
+      "implicit": "Think about the gas giants.",
+      "explicit": "It is the fifth orbital body from our star.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9q9s918jdy": {
+      "vague": "Consider human anatomy.",
+      "implicit": "Think about the largest external covering.",
+      "explicit": "The organ in question is the skin.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qagg44f20": {
+      "vague": "Consider solar orbits.",
+      "implicit": "Think about the planet closest to the heat source.",
+      "explicit": "It is the smallest planet and shares a name with a Roman messenger god.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qb88gnei7": {
+      "vague": "Consider environmental myths.",
+      "implicit": "Think about the source of the atmosphere's gas.",
+      "explicit": "Most of the gas comes from oceanic plankton, not terrestrial forests.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qbb35pbpl": {
+      "vague": "Consider insect intelligence.",
+      "implicit": "Think about visual recognition capabilities in arthropods.",
+      "explicit": "Research shows these pollinators can distinguish individual human features.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qcf6yqro5": {
+      "vague": "Consider ancient architecture.",
+      "implicit": "Think about the surviving Seven Wonders.",
+      "explicit": "It is the only remaining structure from the original list of ancient wonders.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qex1u69dz": {
+      "vague": "Consider digestive biology.",
+      "implicit": "Think about ruminant animals.",
+      "explicit": "These bovines possess a complex, multi-chambered digestive system.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qf792r857": {
+      "vague": "Consider planetary atmospheres.",
+      "implicit": "Think about the composition of the fourth planet.",
+      "explicit": "The air there is composed primarily of the gas we exhale.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qglzpbkqd": {
+      "vague": "Consider physical constants.",
+      "implicit": "Think about the universal speed limit.",
+      "explicit": "It is approximately three hundred thousand kilometers per second.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qhd1a3zwl": {
+      "vague": "Consider optical phenomena.",
+      "implicit": "Think about refraction through glass.",
+      "explicit": "This device separates light into its component colors.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qhd70q1rn": {
+      "vague": "Consider geography.",
+      "implicit": "Think about major African waterways.",
+      "explicit": "This river flows through northeastern Africa into the Mediterranean.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qib1ajf2v": {
+      "vague": "Consider nautical measurements.",
+      "implicit": "Think about how sailors gauge depth.",
+      "explicit": "It is a unit equal to six feet.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjk9qjg7hrwti": {
+      "vague": "Consider planetary nicknames.",
+      "implicit": "Think about the color of the fourth planet.",
+      "explicit": "It is famous for its rusty, iron-oxide appearance.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcv22abjni3": {
+      "vague": "Consider arachnid anatomy.",
+      "implicit": "Think about the number of appendages on this creature.",
+      "explicit": "These eight-legged creatures are distinct from insects.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcv4lqybm2z": {
+      "vague": "Consider lunar composition.",
+      "implicit": "Think about the geological makeup of our satellite.",
+      "explicit": "It is composed of rock and dust, not dairy products.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcv5pplmtwa": {
+      "vague": "Consider human physiology.",
+      "implicit": "Think about the number of primary circulatory pumps.",
+      "explicit": "Humans possess only one central organ for pumping blood.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcv7upf3ahu": {
+      "vague": "Consider biological necessities.",
+      "implicit": "Think about what humans inhale to survive.",
+      "explicit": "This gas is essential for cellular respiration.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcv8wx5law2": {
+      "vague": "Consider global geography.",
+      "implicit": "Think about the longest river versus the largest volume river.",
+      "explicit": "The title for the longest river is often contested, but usually attributed to an African waterway.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcvasis51qj": {
+      "vague": "Consider climate classifications.",
+      "implicit": "Think about precipitation levels at the poles.",
+      "explicit": "A desert is defined by low annual precipitation, regardless of temperature.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcvb9idl2la": {
+      "vague": "Consider international monuments.",
+      "implicit": "Think about the history of the New York harbor statue.",
+      "explicit": "It was a gift from the people of France.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcvc53bejnq": {
+      "vague": "Consider marine biology.",
+      "implicit": "Think about the largest cartilaginous fish.",
+      "explicit": "This massive filter-feeder is not a mammal.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcveuz8nrfo": {
+      "vague": "Consider geometric shapes.",
+      "implicit": "Think about the number of sides on a hexagon.",
+      "explicit": "A hexagon has six sides, not seven.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcvfnhpkm9v": {
+      "vague": "Consider human biology.",
+      "implicit": "Think about the composition of the central nervous system.",
+      "explicit": "The organ is roughly three-quarters liquid.",
+      "updatedAt": "2026-12-09T05:50:54.875Z"
     }
   }
 }
