@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:26:14.969Z",
+  "publishedAt": "2026-12-09T06:26:30.564Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -38186,6 +38186,156 @@
       "implicit": "Living people are not buried.",
       "explicit": "A person currently residing somewhere is not deceased.",
       "updatedAt": "2026-12-09T06:26:14.715Z"
+    },
+    "mxbkr3fj87liiap": {
+      "vague": "Think about the calendar.",
+      "implicit": "Consider the duration of every single month.",
+      "explicit": "Every month has at least this many days.",
+      "updatedAt": "2026-12-09T06:26:30.286Z"
+    },
+    "mxbkr3flo80ptn8": {
+      "vague": "Consider the mechanics of the vehicle.",
+      "implicit": "Think about what powers the locomotive.",
+      "explicit": "This type of transport lacks a combustion engine.",
+      "updatedAt": "2026-12-09T06:26:30.286Z"
+    },
+    "mxbkr3fobgyrzk0": {
+      "vague": "Focus on the legal status of the people involved.",
+      "implicit": "Consider the state of the individuals after the event.",
+      "explicit": "You do not bury people who are still living.",
+      "updatedAt": "2026-12-09T06:26:30.286Z"
+    },
+    "mxbkr3fqzc5rrab": {
+      "vague": "Think about language and orthography.",
+      "implicit": "Consider how the word itself is written.",
+      "explicit": "The word is literally written in a non-standard way.",
+      "updatedAt": "2026-12-09T06:26:30.286Z"
+    },
+    "mxbkr3fruyhe0k5": {
+      "vague": "Consider the total value of the coins.",
+      "implicit": "Think about the denominations mentioned.",
+      "explicit": "One coin is fifty cents and the other is five.",
+      "updatedAt": "2026-12-09T06:26:30.287Z"
+    },
+    "mxbkr3fsvuv0pc5": {
+      "vague": "Focus on the possession of the items.",
+      "implicit": "Consider who is holding the fruit.",
+      "explicit": "The amount you have is defined by your action of taking.",
+      "updatedAt": "2026-12-09T06:26:30.287Z"
+    },
+    "mxbkr3ftt41vdre": {
+      "vague": "Think about the timing of the doses.",
+      "implicit": "Calculate the interval between the first and last pill.",
+      "explicit": "Only two intervals occur between three pills.",
+      "updatedAt": "2026-12-09T06:26:30.287Z"
+    },
+    "mxbkr3fus43vuzs": {
+      "vague": "Think about the properties of the item.",
+      "implicit": "Consider what happens to the item when it is wet.",
+      "explicit": "It is a coat of paint.",
+      "updatedAt": "2026-12-09T06:26:30.287Z"
+    },
+    "mxbkr3fvc38bcag": {
+      "vague": "Consider the spelling of the word.",
+      "implicit": "Look at the first letter of the word.",
+      "explicit": "The word starts with the twentieth letter of the alphabet.",
+      "updatedAt": "2026-12-09T06:26:30.287Z"
+    },
+    "mxbkr3fvq7q5j1x": {
+      "vague": "Consider the biological classification.",
+      "implicit": "Think about the physical capabilities of reptiles.",
+      "explicit": "This animal lacks wings and propulsion.",
+      "updatedAt": "2026-12-09T06:26:30.287Z"
+    },
+    "mxbkr3fw56vl6cb": {
+      "vague": "Consider the calendar system.",
+      "implicit": "Think about whether dates exist in other countries.",
+      "explicit": "The date exists globally, even if the holiday is not celebrated.",
+      "updatedAt": "2026-12-09T06:26:30.287Z"
+    },
+    "mxbkr3fwpgfi31r": {
+      "vague": "Focus on the quantity you possess.",
+      "implicit": "Think about what you are holding after the action.",
+      "explicit": "The amount you keep is equal to the amount you took.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3fxi2w5cu8": {
+      "vague": "Think about word structure.",
+      "implicit": "Consider the letters in the word itself.",
+      "explicit": "The word is literally 'short'.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3fy8adwqta": {
+      "vague": "Think about the rules of the sport.",
+      "implicit": "Consider the number of outs per half-inning.",
+      "explicit": "An inning consists of two halves, each with three outs.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3fydbbvnja": {
+      "vague": "Think about the definition of weight.",
+      "implicit": "Consider the units being compared.",
+      "explicit": "Both items have the exact same mass.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3fz82xgzjs": {
+      "vague": "Focus on the survivors.",
+      "implicit": "Consider the phrasing regarding the animals that did not perish.",
+      "explicit": "The number remaining is the number that did not die.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3g0wj4o2rc": {
+      "vague": "Think about something intangible.",
+      "implicit": "Consider common illnesses.",
+      "explicit": "You can catch a cold, but you cannot throw it.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3g192x0coe": {
+      "vague": "Think about the solar system.",
+      "implicit": "Consider the classification of the central star.",
+      "explicit": "It is a star, not a planet.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3g2bzk51gk": {
+      "vague": "Think about psychological priming.",
+      "implicit": "Consider the natural habit of the animal mentioned.",
+      "explicit": "Cows drink water, not the dairy product you are thinking of.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3g3wmo63oz": {
+      "vague": "Think about animal classification.",
+      "implicit": "Consider if color is the only defining feature.",
+      "explicit": "Other bears can also be white.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3g4lxbjab0": {
+      "vague": "Think about wordplay and logic.",
+      "implicit": "Consider the linguistic comparison.",
+      "explicit": "The word 'nothing' is logically superior to the divine in this riddle.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3g5fy8fhay": {
+      "vague": "Think about the math of time.",
+      "implicit": "Compare the number of days in a year to the number of weeks.",
+      "explicit": "Three hundred sixty-five is greater than fifty-two.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3g5ejjhpd7": {
+      "vague": "Think about the laws of physics.",
+      "implicit": "Consider the effect of gravity.",
+      "explicit": "Gravity acts on objects regardless of the surrounding medium.",
+      "updatedAt": "2026-12-09T06:26:30.288Z"
+    },
+    "mxbkr3g6hpw19fq": {
+      "vague": "Think about the nature of light.",
+      "implicit": "Consider if a projection has mass.",
+      "explicit": "It is an absence of light, not a physical object.",
+      "updatedAt": "2026-12-09T06:26:30.289Z"
+    },
+    "mxbkr3g7zlitild": {
+      "vague": "Think about circular arrangements.",
+      "implicit": "Consider standing back-to-back.",
+      "explicit": "Two people can stand in a circle facing away from each other.",
+      "updatedAt": "2026-12-09T06:26:30.289Z"
     }
   }
 }
