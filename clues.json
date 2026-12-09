@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:28:48.677Z",
+  "publishedAt": "2026-12-09T06:29:03.306Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -40124,6 +40124,156 @@
       "implicit": "The doctor is a parent.",
       "explicit": "The parent is the female progenitor.",
       "updatedAt": "2026-12-09T06:28:48.411Z"
+    },
+    "mxbkvkqhwco871w": {
+      "vague": "Consider a physiological necessity.",
+      "implicit": "It is something you constantly produce but cannot physically grasp.",
+      "explicit": "It is the vital air you inhale and exhale.",
+      "updatedAt": "2026-12-09T06:29:03.052Z"
+    },
+    "mxbkvkqiaqui1hr": {
+      "vague": "Think about something you wear.",
+      "implicit": "It is an item designed to cover a specific part of the body.",
+      "explicit": "It is a garment that fits over your fingers and palm.",
+      "updatedAt": "2026-12-09T06:29:03.052Z"
+    },
+    "mxbkvkqoq03g9ve": {
+      "vague": "Look at the names of the months.",
+      "implicit": "Examine the spelling of the two mentioned time periods.",
+      "explicit": "Focus on the character located in the center of the words.",
+      "updatedAt": "2026-12-09T06:29:03.053Z"
+    },
+    "mxbkvkqtz2xdydk": {
+      "vague": "This is a linguistic puzzle involving word length.",
+      "implicit": "The result is a direct description of the word's size.",
+      "explicit": "Adding two characters to a specific five-letter adjective creates a paradox.",
+      "updatedAt": "2026-12-09T06:29:03.054Z"
+    },
+    "mxbkvkquepo3p1p": {
+      "vague": "Think about something you might find in a fruit bowl.",
+      "implicit": "It is a round object that requires removing an outer layer before consumption.",
+      "explicit": "It is a common citrus fruit often associated with a specific color.",
+      "updatedAt": "2026-12-09T06:29:03.054Z"
+    },
+    "mxe62cy3sjpphqd": {
+      "vague": "Consider the essential components of a sentence.",
+      "implicit": "Think about whether a modifier is strictly required for a sentence to be complete.",
+      "explicit": "Many sentences function perfectly well using only subjects and actions.",
+      "updatedAt": "2026-12-09T06:29:03.054Z"
+    },
+    "mxe62cy5g19cghd": {
+      "vague": "Think about parts of speech.",
+      "implicit": "Consider the role of descriptive words in relation to naming words.",
+      "explicit": "This category of words provides detail about entities.",
+      "updatedAt": "2026-12-09T06:29:03.054Z"
+    },
+    "mxe62cy8we0sgu5": {
+      "vague": "Analyze the function of the word in the example.",
+      "implicit": "The word describes how an action is performed.",
+      "explicit": "Words ending in -ly that describe actions belong to a different category than descriptors of nouns.",
+      "updatedAt": "2026-12-09T06:29:03.054Z"
+    },
+    "mxe62cyavph4w11": {
+      "vague": "Consider how we avoid repeating names.",
+      "implicit": "Think about words that stand in for people, places, or things.",
+      "explicit": "These are shorthand identifiers for entities.",
+      "updatedAt": "2026-12-09T06:29:03.054Z"
+    },
+    "mxe62cybfln5swq": {
+      "vague": "Think about how we connect ideas in space and time.",
+      "implicit": "Consider words that indicate position or timing.",
+      "explicit": "These small words bridge the gap between nouns and the rest of the sentence.",
+      "updatedAt": "2026-12-09T06:29:03.055Z"
+    },
+    "mxe62cyddjqn4w4": {
+      "vague": "Think about verb classifications.",
+      "implicit": "Some actions do not require an object to be received.",
+      "explicit": "The term describes an action that is complete within itself.",
+      "updatedAt": "2026-12-09T06:29:03.055Z"
+    },
+    "mxe62cye9xgvft6": {
+      "vague": "Consider the conjugation of verbs.",
+      "implicit": "Think about the form of the verb used with 'have' or 'has'.",
+      "explicit": "The word describes the completed state of the action of putting words on paper.",
+      "updatedAt": "2026-12-09T06:29:03.055Z"
+    },
+    "mxe62cyexbvkfzz": {
+      "vague": "Think about how we glue parts of a sentence together.",
+      "implicit": "These words link phrases or clauses.",
+      "explicit": "Examples include 'and', 'but', and 'or'.",
+      "updatedAt": "2026-12-09T06:29:03.055Z"
+    },
+    "mxe62cyg935k2fi": {
+      "vague": "Consider the necessity of different parts of speech.",
+      "implicit": "Think about whether an exclamation is strictly required for a sentence to be grammatically sound.",
+      "explicit": "These words are used for emphasis but are not essential to the sentence structure.",
+      "updatedAt": "2026-12-09T06:29:03.055Z"
+    },
+    "mxe62cyj2isyhu2": {
+      "vague": "Consider the primary actor in a sentence.",
+      "implicit": "Think about the part of the sentence that performs the action.",
+      "explicit": "It is the 'who' or 'what' the sentence is about.",
+      "updatedAt": "2026-12-09T06:29:03.055Z"
+    },
+    "mxe62cyje5xnues": {
+      "vague": "Think about sentence complexity.",
+      "implicit": "Consider how multiple complete thoughts are combined.",
+      "explicit": "This structure involves joining two independent ideas.",
+      "updatedAt": "2026-12-09T06:29:03.055Z"
+    },
+    "mxe62cykpzi2chi": {
+      "vague": "Think about the ability of clauses to stand alone.",
+      "implicit": "Some clauses require more information to make sense.",
+      "explicit": "A clause that cannot function independently relies on the rest of the sentence.",
+      "updatedAt": "2026-12-09T06:29:03.055Z"
+    },
+    "mxe62cyljcw7g6t": {
+      "vague": "Consider the structure of a specific type of phrase.",
+      "implicit": "Think about what follows the word 'to' in these phrases.",
+      "explicit": "These phrases are formed by a particle followed by an action word.",
+      "updatedAt": "2026-12-09T06:29:03.055Z"
+    },
+    "mxe62cylbzvf348": {
+      "vague": "Think about the rules of language structure.",
+      "implicit": "It concerns the order and arrangement of words.",
+      "explicit": "It is the set of rules governing how words are organized into sentences.",
+      "updatedAt": "2026-12-09T06:29:03.056Z"
+    },
+    "mxe62cymvmck3gy": {
+      "vague": "Think about the study of language.",
+      "implicit": "It focuses on what words and sentences actually mean.",
+      "explicit": "This field examines the interpretation of language.",
+      "updatedAt": "2026-12-09T06:29:03.056Z"
+    },
+    "mxe62cymig0t0x4": {
+      "vague": "Think about the study of words.",
+      "implicit": "It looks at how words are built from smaller units.",
+      "explicit": "This field analyzes prefixes, suffixes, and roots.",
+      "updatedAt": "2026-12-09T06:29:03.056Z"
+    },
+    "mxe62cymc0s34xq": {
+      "vague": "Consider the study of sounds.",
+      "implicit": "Think about the physical production of speech sounds.",
+      "explicit": "It is not related to the history of writing systems.",
+      "updatedAt": "2026-12-09T06:29:03.056Z"
+    },
+    "mxe62cynqei75tf": {
+      "vague": "Think about words that sound identical.",
+      "implicit": "They share pronunciation but have different definitions.",
+      "explicit": "Think of words like 'sea' and 'see'.",
+      "updatedAt": "2026-12-09T06:29:03.056Z"
+    },
+    "mxe62cyn6l0rjx7": {
+      "vague": "Think about words that look identical.",
+      "implicit": "They share the same written form.",
+      "explicit": "They are spelled the same but may have different pronunciations or meanings.",
+      "updatedAt": "2026-12-09T06:29:03.056Z"
+    },
+    "mxe62cyoloecc9y": {
+      "vague": "Consider how abbreviations are spoken.",
+      "implicit": "Think about whether all shortened forms are read as single words.",
+      "explicit": "Some are read letter by letter, while others are read as words, so the rule is not universal.",
+      "updatedAt": "2026-12-09T06:29:03.056Z"
     }
   }
 }
