@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:25:06.274Z",
+  "publishedAt": "2026-12-09T06:25:17.313Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -37304,6 +37304,150 @@
       "implicit": "These are common metrics displayed in a list.",
       "explicit": "One tracks combat success, the other tracks match victories.",
       "updatedAt": "2026-12-09T06:25:05.991Z"
+    },
+    "mxbkm0niympcb3o": {
+      "vague": "Consider the data limit for sound assets.",
+      "implicit": "Think about the capacity for audio files in the engine.",
+      "explicit": "It is the same as the typical size of a high-quality song file in megabytes.",
+      "updatedAt": "2026-12-09T06:25:17.053Z"
+    },
+    "mxbkm0npce29ypl": {
+      "vague": "Think about removing something from the game world.",
+      "implicit": "It is a method used to delete an instance from the hierarchy.",
+      "explicit": "It is the standard command used to eliminate an object entirely.",
+      "updatedAt": "2026-12-09T06:25:17.053Z"
+    },
+    "mxbkm0nsnimpjaw": {
+      "vague": "Consider the anatomy of a character model.",
+      "implicit": "Look at the primary segments of a standard avatar.",
+      "explicit": "One is the top part, the other is the central trunk.",
+      "updatedAt": "2026-12-09T06:25:17.053Z"
+    },
+    "mxbkm0nvh95cuno": {
+      "vague": "Consider the annual gathering for creators.",
+      "implicit": "Think of the acronym for the developer summit.",
+      "explicit": "It stands for the annual conference for those who build the platform.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0nzw92i9ec": {
+      "vague": "Think about how the player views the game.",
+      "implicit": "Consider the different ways the perspective behaves.",
+      "explicit": "One is the original view style, the other tracks the character's movement.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0o1x47t0ms": {
+      "vague": "Consider the physical force pulling objects down.",
+      "implicit": "Think about the numerical constant used in the workspace properties.",
+      "explicit": "It is a specific number representing the acceleration due to downward force.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0o2d0xpiqf": {
+      "vague": "Think about rewards for player milestones.",
+      "implicit": "Consider the categories used for player accomplishments.",
+      "explicit": "One is a general commendation, the other is a specific goal met.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0o41l3ctdv": {
+      "vague": "Think about spawning a new object.",
+      "implicit": "It is the primary method for creating any new class in the engine.",
+      "explicit": "It is the standard constructor command for generating new elements.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0o5dblkfg1": {
+      "vague": "Think about groups of players.",
+      "implicit": "Consider the primary colors often used to distinguish sides.",
+      "explicit": "These are the two most common color-coded groups in competitive settings.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0o7195dax8": {
+      "vague": "Think about immersive technology.",
+      "implicit": "Consider the two-letter abbreviation for virtual reality.",
+      "explicit": "It is the standard industry term for simulated environments.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0o94cjs2g3": {
+      "vague": "Consider pausing execution in a script.",
+      "implicit": "Think about the modern way to yield code.",
+      "explicit": "It is the current recommended method for pausing a thread.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0obi1a49pi": {
+      "vague": "Think about how parts are connected.",
+      "implicit": "Consider the mechanics of physics constraints.",
+      "explicit": "One is a fixed bond, the other is a rotational connection.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0oc7cf3myc": {
+      "vague": "Think about security measures.",
+      "implicit": "It is the name of the software that protects against exploits.",
+      "explicit": "It is a mythological name used for the platform's primary defense system.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0oforuolot": {
+      "vague": "Think about storage capacity.",
+      "implicit": "Consider if there is a cap on how many items can be held.",
+      "explicit": "The capacity is not restricted by a specific number.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkm0ogudjasqq": {
+      "vague": "Think about geographical zones.",
+      "implicit": "Consider the two major western regions.",
+      "explicit": "One is the western continent, the other is the union of countries across the ocean.",
+      "updatedAt": "2026-12-09T06:25:17.054Z"
+    },
+    "mxbkqac65gb6vsr": {
+      "vague": "Think about the calendar structure.",
+      "implicit": "Consider how many months contain the number 28.",
+      "explicit": "Every single month in the year has at least 28 days.",
+      "updatedAt": "2026-12-09T06:25:17.055Z"
+    },
+    "mxbkqac9o0wx275": {
+      "vague": "Think about European geography.",
+      "implicit": "Consider the city known for the Eiffel Tower.",
+      "explicit": "It is the most famous city in the country of France.",
+      "updatedAt": "2026-12-09T06:25:17.055Z"
+    },
+    "mxbkqacc2lriazw": {
+      "vague": "Think about the status of the people involved.",
+      "implicit": "Consider the condition of those who survived the incident.",
+      "explicit": "Survivors are living people, so you do not bury them.",
+      "updatedAt": "2026-12-09T06:25:17.055Z"
+    },
+    "mxbkqacfgcx0xto": {
+      "vague": "Think about intangible things.",
+      "implicit": "Consider an illness you might get.",
+      "explicit": "It is a common ailment that you can pick up from others.",
+      "updatedAt": "2026-12-09T06:25:17.055Z"
+    },
+    "mxbkqaci4csra1b": {
+      "vague": "Think about household items.",
+      "implicit": "Consider something used after a bath.",
+      "explicit": "It is a fabric object that absorbs moisture.",
+      "updatedAt": "2026-12-09T06:25:17.055Z"
+    },
+    "mxbkqacl6eqbeay": {
+      "vague": "Think about how calendars work.",
+      "implicit": "Consider if the number 28 is exclusive to one specific month.",
+      "explicit": "Every month has at least 28 days, so all of them qualify.",
+      "updatedAt": "2026-12-09T06:25:17.055Z"
+    },
+    "mxbkqacoiyzzs9c": {
+      "vague": "Think about animal biology.",
+      "implicit": "Consider the gender of the animal mentioned.",
+      "explicit": "Male animals do not produce eggs.",
+      "updatedAt": "2026-12-09T06:25:17.055Z"
+    },
+    "mxbkqacrmoswycn": {
+      "vague": "Think about musical instruments.",
+      "implicit": "Consider an object with many black and white buttons.",
+      "explicit": "It is a large instrument that produces sound when you press its keys.",
+      "updatedAt": "2026-12-09T06:25:17.055Z"
+    },
+    "mxbkqacuqg4gdqw": {
+      "vague": "Think about something that changes over time.",
+      "implicit": "Consider a personal metric that never decreases.",
+      "explicit": "It is the measure of time you have been alive.",
+      "updatedAt": "2026-12-09T06:25:17.055Z"
     }
   }
 }
