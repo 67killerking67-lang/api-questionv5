@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:04:37.760Z",
+  "publishedAt": "2026-12-09T06:05:07.918Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -29372,6 +29372,156 @@
       "implicit": "These are highly prized by chefs for their unique flavor.",
       "explicit": "One is an underground tuber found by dogs or pigs, the other is a honeycomb-looking spring mushroom.",
       "updatedAt": "2026-12-09T06:04:37.485Z"
+    },
+    "mxbk2nlnb6tvftg": {
+      "vague": "Consider specialty sweeteners derived from nature.",
+      "implicit": "Look for varieties sourced from specific floral regions or unique geographic locations.",
+      "explicit": "One is associated with New Zealand, the other with the southern United States.",
+      "updatedAt": "2026-12-09T06:05:07.584Z"
+    },
+    "mxbk2nlo8z7oee4": {
+      "vague": "Think about finishing touches for gourmet dishes.",
+      "implicit": "These are harvested through evaporation processes, often prized for their texture.",
+      "explicit": "One is a French sea salt flake, the other is a famous English coastal variety.",
+      "updatedAt": "2026-12-09T06:05:07.584Z"
+    },
+    "mxbk2nlpvnskfzf": {
+      "vague": "Consider non-commercial garden produce.",
+      "implicit": "These varieties are known for their distinct colors and historical lineage.",
+      "explicit": "One is named after a Pennsylvania region, the other after a Native American tribe.",
+      "updatedAt": "2026-12-09T06:05:07.584Z"
+    },
+    "mxbk2nlqvi4niij": {
+      "vague": "Think about global protein sources outside of traditional livestock.",
+      "implicit": "These are common in many cultures for their high protein content and sustainability.",
+      "explicit": "One is a common chirping insect, the other is the larval stage of a beetle.",
+      "updatedAt": "2026-12-09T06:05:07.584Z"
+    },
+    "mxbk2nlrv9wud9e": {
+      "vague": "Consider proteins sourced from non-domesticated animals.",
+      "implicit": "These are often found in forests or mountainous regions.",
+      "explicit": "One is a common deer species, the other is a large North American cervid.",
+      "updatedAt": "2026-12-09T06:05:07.584Z"
+    },
+    "mxbk2nls4c0zm9l": {
+      "vague": "Think about how raw beans are prepared for roasting.",
+      "implicit": "These refer to the removal of the fruit flesh from the seed.",
+      "explicit": "One involves water immersion, the other allows the fruit to dry on the bean.",
+      "updatedAt": "2026-12-09T06:05:07.584Z"
+    },
+    "mxbk2nlt1jflvno": {
+      "vague": "Consider diverse types of taproots.",
+      "implicit": "One is long and white, the other is round with a colorful interior.",
+      "explicit": "One is a staple in East Asian cuisine, the other is named for its resemblance to a specific melon.",
+      "updatedAt": "2026-12-09T06:05:07.584Z"
+    },
+    "mxbk2nlunv73qtv": {
+      "vague": "Think about pungent dairy products with fungal veins.",
+      "implicit": "These are protected by regional naming conventions in Europe.",
+      "explicit": "One is a French sheep's milk variety, the other is a classic Italian cow's milk version.",
+      "updatedAt": "2026-12-09T06:05:07.584Z"
+    },
+    "mxbk2nlwvpogf4t": {
+      "vague": "Consider ancient varieties of legumes.",
+      "implicit": "These are named for their unique patterns or physical appearance.",
+      "explicit": "One is named after a biblical figure's livestock, the other after a marine mammal.",
+      "updatedAt": "2026-12-09T06:05:07.585Z"
+    },
+    "mxbk2nlxbmbgni1": {
+      "vague": "Think about exotic, non-standard citrus fruits.",
+      "implicit": "These are highly sought after by chefs for their distinct acidity or shape.",
+      "explicit": "One is a staple in Japanese cooking, the other is known for its caviar-like vesicles.",
+      "updatedAt": "2026-12-09T06:05:07.585Z"
+    },
+    "mxbk2nlyctekzpj": {
+      "vague": "Consider fungi foraged from the forest floor.",
+      "implicit": "These are highly prized in culinary circles for their flavor.",
+      "explicit": "One is known for its trumpet shape and golden color, the other for its meaty texture.",
+      "updatedAt": "2026-12-09T06:05:07.585Z"
+    },
+    "mxbk2nlzghfai2c": {
+      "vague": "Think about specialized grains for brewing.",
+      "implicit": "These are highly polished varieties grown specifically for premium beverages.",
+      "explicit": "These are the two most famous cultivars used in the Japanese brewing industry.",
+      "updatedAt": "2026-12-09T06:05:07.585Z"
+    },
+    "mxbk2nm0jtvbxfy": {
+      "vague": "Consider rare infusions from Asia.",
+      "implicit": "These are often produced in limited quantities using specific oxidation levels.",
+      "explicit": "One is a famous rock oolong, the other is a shade-grown Japanese green variety.",
+      "updatedAt": "2026-12-09T06:05:07.586Z"
+    },
+    "mxbk2nm1py8gu3r": {
+      "vague": "Think about underground plant parts used as flavorings or thickeners.",
+      "implicit": "These are common in tropical or Southeast Asian cooking.",
+      "explicit": "One is a fragrant rhizome related to ginger, the other is a starch-rich tuber.",
+      "updatedAt": "2026-12-09T06:05:07.586Z"
+    },
+    "mxbk2nm2e561cm9": {
+      "vague": "Consider plant-based fats used in cooking.",
+      "implicit": "These are extracted from the fruit or seed of specific plants.",
+      "explicit": "One is derived from a creamy green fruit, the other from the byproduct of winemaking.",
+      "updatedAt": "2026-12-09T06:05:07.586Z"
+    },
+    "mxbk2nm4hmoxlhg": {
+      "vague": "Think about expensive or niche flavorings.",
+      "implicit": "These are used sparingly to add intense color or aroma.",
+      "explicit": "One is harvested from a crocus flower, the other is made from the pits of a specific fruit.",
+      "updatedAt": "2026-12-09T06:05:07.586Z"
+    },
+    "mxbk2qrjn9p19su": {
+      "vague": "Consider the foundation of a popular dip.",
+      "implicit": "These are the essential base components for the classic version.",
+      "explicit": "One is the creamy green fruit, one is a citrus, and one is a mineral seasoning.",
+      "updatedAt": "2026-12-09T06:05:07.586Z"
+    },
+    "mxbk2qrrvtpj4p1": {
+      "vague": "Think about staple Italian grain products.",
+      "implicit": "These are common shapes found in most pantries.",
+      "explicit": "One is a long, thin strand; the other is a short, diagonal-cut tube.",
+      "updatedAt": "2026-12-09T06:05:07.586Z"
+    },
+    "mxbk2qrv6l2qe3u": {
+      "vague": "Consider popular additions to a flatbread base.",
+      "implicit": "These are standard items found at almost any pizza parlor.",
+      "explicit": "One is a cured meat, the other is a common edible fungus.",
+      "updatedAt": "2026-12-09T06:05:07.587Z"
+    },
+    "mxbk2qrzcxc1uip": {
+      "vague": "Think about the most basic components of a toasted sandwich.",
+      "implicit": "These are the two primary structural elements.",
+      "explicit": "One is the grain-based exterior, the other is the melted dairy filling.",
+      "updatedAt": "2026-12-09T06:05:07.587Z"
+    },
+    "mxbk2qs2f3z3in0": {
+      "vague": "Consider common salad base plants.",
+      "implicit": "These are widely available in grocery produce sections.",
+      "explicit": "One is known for its crunch, the other for its dark, nutrient-dense leaves.",
+      "updatedAt": "2026-12-09T06:05:07.587Z"
+    },
+    "mxbk2qs4tzua3zi": {
+      "vague": "Think about plants that grow underground.",
+      "implicit": "These are staples in many savory dishes.",
+      "explicit": "One is orange and crunchy, the other is starchy and versatile.",
+      "updatedAt": "2026-12-09T06:05:07.587Z"
+    },
+    "mxbk2qs6bzft5l9": {
+      "vague": "Consider standard morning grain meals.",
+      "implicit": "These are common pantry staples for the first meal of the day.",
+      "explicit": "One is often served as a porridge, the other is a crunchy, processed grain.",
+      "updatedAt": "2026-12-09T06:05:07.587Z"
+    },
+    "mxbk2qs8v9hvq3f": {
+      "vague": "Think about edible seeds with hard shells.",
+      "implicit": "These are popular snacks and baking ingredients.",
+      "explicit": "One is a drupe often associated with marzipan, the other has a brain-like appearance.",
+      "updatedAt": "2026-12-09T06:05:07.587Z"
+    },
+    "mxbk2qsaztz7lf2": {
+      "vague": "Consider the most basic components of a simple egg dish.",
+      "implicit": "These are the primary ingredients needed for the pan.",
+      "explicit": "One is the protein source, the other is the fat used to prevent sticking.",
+      "updatedAt": "2026-12-09T06:05:07.587Z"
     }
   }
 }
