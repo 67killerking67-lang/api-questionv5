@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:13:14.943Z",
+  "publishedAt": "2026-12-09T06:13:43.026Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -32366,6 +32366,156 @@
       "implicit": "These are discrete values defining an electron's configuration.",
       "explicit": "One defines the energy level, the other defines intrinsic angular momentum.",
       "updatedAt": "2026-12-09T06:13:14.703Z"
+    },
+    "mxbk9fmo0fq0ftt": {
+      "vague": "Consider fundamental physical attributes.",
+      "implicit": "Think about the capacity to perform work or the position within a field.",
+      "explicit": "One relates to motion, the other to stored configuration.",
+      "updatedAt": "2026-12-09T06:13:42.788Z"
+    },
+    "mxbk9fmo3wqvs6u": {
+      "vague": "These are building blocks of hadrons.",
+      "implicit": "They come in six flavors categorized by mass and charge.",
+      "explicit": "One flavor is associated with allure, the other with being peculiar.",
+      "updatedAt": "2026-12-09T06:13:42.788Z"
+    },
+    "mxbk9fmpc85ld36": {
+      "vague": "Think about characteristics of periodic oscillations.",
+      "implicit": "Consider how often a cycle repeats and the physical distance between peaks.",
+      "explicit": "One is measured in hertz, the other in meters.",
+      "updatedAt": "2026-12-09T06:13:42.788Z"
+    },
+    "mxbk9fmqzdqsdog": {
+      "vague": "Look for behaviors unique to subatomic entities.",
+      "implicit": "Consider how waves overlap or bend around obstacles.",
+      "explicit": "One involves the superposition of waves, the other involves spreading through an aperture.",
+      "updatedAt": "2026-12-09T06:13:42.789Z"
+    },
+    "mxbk9fmqr6w991t": {
+      "vague": "Think about primary observables in physics.",
+      "implicit": "Consider where something is and how it is moving.",
+      "explicit": "One is a spatial coordinate, the other is mass times velocity.",
+      "updatedAt": "2026-12-09T06:13:42.789Z"
+    },
+    "mxbk9fmr7guhzr7": {
+      "vague": "Consider intrinsic angular momentum orientations.",
+      "implicit": "Think about binary directions often represented in magnetic fields.",
+      "explicit": "The labels describe vertical orientation relative to an axis.",
+      "updatedAt": "2026-12-09T06:13:42.789Z"
+    },
+    "mxbk9fmrc5vvww2": {
+      "vague": "Consider mathematical representations of physical values across space.",
+      "implicit": "Think about entities defined by magnitude alone versus those requiring direction.",
+      "explicit": "One is a simple number per point, the other involves components in space.",
+      "updatedAt": "2026-12-09T06:13:42.789Z"
+    },
+    "mxbk9fms6tok62b": {
+      "vague": "Consider pioneers of the early 20th-century physics revolution.",
+      "implicit": "One proposed a model for the atom, the other formulated a relativistic wave equation.",
+      "explicit": "The first is Danish, the second is British.",
+      "updatedAt": "2026-12-09T06:13:42.789Z"
+    },
+    "mxbk9fmsmspx940": {
+      "vague": "Think about the composition of the universe.",
+      "implicit": "Consider standard atomic components versus the unseen substance exerting gravity.",
+      "explicit": "One is visible stuff, the other is the elusive gravitational glue.",
+      "updatedAt": "2026-12-09T06:13:42.789Z"
+    },
+    "mxbk9fmt7c836lr": {
+      "vague": "Think about energy levels in a system.",
+      "implicit": "One is the lowest possible configuration, the other is higher than baseline.",
+      "explicit": "One is the resting state, the other is a jump above it.",
+      "updatedAt": "2026-12-09T06:13:42.789Z"
+    },
+    "mxbk9fmuqsm5p3n": {
+      "vague": "Think about high-energy emissions.",
+      "implicit": "These are ionizing forms of electromagnetic waves.",
+      "explicit": "One is nuclear in origin, the other is often associated with medical imaging.",
+      "updatedAt": "2026-12-09T06:13:42.790Z"
+    },
+    "mxbk9fmu8sman75": {
+      "vague": "Consider early 20th-century mathematical frameworks for atomic theory.",
+      "implicit": "One uses arrays of numbers, the other focuses on oscillatory properties.",
+      "explicit": "Heisenberg and Schrödinger are the respective architects.",
+      "updatedAt": "2026-12-09T06:13:42.790Z"
+    },
+    "mxbk9fmvj9gzoni": {
+      "vague": "Consider fundamental transformations in particle physics.",
+      "implicit": "Think about charge conjugation and spatial inversion.",
+      "explicit": "The names are single letters representing these transformations.",
+      "updatedAt": "2026-12-09T06:13:42.790Z"
+    },
+    "mxbk9fmvgcf0jmp": {
+      "vague": "Think about mathematical properties regarding sign changes.",
+      "implicit": "Consider how a function behaves when its spatial coordinates are mirrored.",
+      "explicit": "One remains unchanged, the other flips sign.",
+      "updatedAt": "2026-12-09T06:13:42.791Z"
+    },
+    "mxbk9fmwqjn4gec": {
+      "vague": "Consider fundamental forces in the standard model.",
+      "implicit": "One is responsible for beta decay, the other binds nuclei together.",
+      "explicit": "The names describe their relative intensity.",
+      "updatedAt": "2026-12-09T06:13:42.791Z"
+    },
+    "mxbk9fmwgn9xjkd": {
+      "vague": "Consider how particles are categorized by their intrinsic angular momentum.",
+      "implicit": "Think about the distinction between whole numbers and fractional values.",
+      "explicit": "One group follows Bose-Einstein, the other follows Fermi-Dirac.",
+      "updatedAt": "2026-12-09T06:13:42.791Z"
+    },
+    "mxbk9fmxu3qpgol": {
+      "vague": "Consider states of potential energy in field theory.",
+      "implicit": "One is a local minimum, the other is a higher energy state that might decay.",
+      "explicit": "The labels contrast the reality of the state's stability.",
+      "updatedAt": "2026-12-09T06:13:42.791Z"
+    },
+    "mxbk9fmx8h5pdx6": {
+      "vague": "Think about the medium used to generate coherent light.",
+      "implicit": "Consider the state of matter inside the cavity.",
+      "explicit": "One uses vapors, the other uses a rigid crystalline or glass structure.",
+      "updatedAt": "2026-12-09T06:13:42.791Z"
+    },
+    "mxbk9fmyajci9cc": {
+      "vague": "Think about branches of light study.",
+      "implicit": "One deals with traditional rays, the other with photons and superposition.",
+      "explicit": "One is the study of light as a particle-wave system, the other is traditional ray theory.",
+      "updatedAt": "2026-12-09T06:13:42.791Z"
+    },
+    "mxbk9fmzzcbziej": {
+      "vague": "Consider applications of quantum mechanics for information transfer.",
+      "implicit": "One involves moving states across distance, the other concerns secure messaging.",
+      "explicit": "One is about state transfer, the other is about secret keys.",
+      "updatedAt": "2026-12-09T06:13:42.791Z"
+    },
+    "mxbk9fmzh4wylxs": {
+      "vague": "Think about hardware implementations for quantum computing.",
+      "implicit": "One uses circuits with zero resistance, the other uses electromagnetic fields.",
+      "explicit": "One involves chilled loops, the other involves suspended charged atoms.",
+      "updatedAt": "2026-12-09T06:13:42.792Z"
+    },
+    "mxbk9fn00w4k6i4": {
+      "vague": "Consider how quantum systems lose their coherence.",
+      "implicit": "One is caused by heat, the other by interaction with the surroundings.",
+      "explicit": "One is energy-driven, the other is interaction-driven.",
+      "updatedAt": "2026-12-09T06:13:42.792Z"
+    },
+    "mxbk9fn0bittr8i": {
+      "vague": "Consider mathematical arrays in quantum mechanics.",
+      "implicit": "One is a set of three specific matrices, the other describes a transformation preserving length.",
+      "explicit": "Named after a Nobel winner, and a general term for norm-preserving operations.",
+      "updatedAt": "2026-12-09T06:13:42.792Z"
+    },
+    "mxbk9fn0ejjzksu": {
+      "vague": "Consider physical quantities that remain constant over time.",
+      "implicit": "Think about electric properties and the ability to do work.",
+      "explicit": "One is the total amount of electric influence, the other is total capacity for work.",
+      "updatedAt": "2026-12-09T06:13:42.792Z"
+    },
+    "mxbk9fn12cvh94u": {
+      "vague": "Consider mathematical tools used to extract information from states.",
+      "implicit": "One represents the total energy, the other relates to motion.",
+      "explicit": "One is the H-operator, the other is the P-operator.",
+      "updatedAt": "2026-12-09T06:13:42.792Z"
     }
   }
 }
