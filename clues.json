@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:14:16.004Z",
+  "publishedAt": "2026-12-09T05:14:24.104Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -2810,6 +2810,150 @@
       "implicit": "His tomb was found nearly intact in the Valley of the Kings.",
       "explicit": "He ascended to the throne as a child and died in his teens.",
       "updatedAt": "2026-12-09T05:14:15.724Z"
+    },
+    "mxbejj58jl9u8af": {
+      "vague": "A long-standing medieval conflict.",
+      "implicit": "Involved two major Western European powers separated by a channel.",
+      "explicit": "The primary rival across the channel from the English crown.",
+      "updatedAt": "2026-12-09T05:14:23.897Z"
+    },
+    "mxbejj5815aihwj": {
+      "vague": "A prominent 19th-century political theorist.",
+      "implicit": "A German philosopher and close collaborator of the main author.",
+      "explicit": "The co-author who provided financial support and edited the second and third volumes of Das Kapital.",
+      "updatedAt": "2026-12-09T05:14:23.898Z"
+    },
+    "mxbejj58xchdq00": {
+      "vague": "A long-standing medieval conflict.",
+      "implicit": "Involved two major Western European powers separated by a channel.",
+      "explicit": "The primary rival across the channel from the English crown.",
+      "updatedAt": "2026-12-09T05:14:23.899Z"
+    },
+    "mxbejj59l51wxs1": {
+      "vague": "A ruler who unified a major Asian civilization.",
+      "implicit": "Started the imperial era and began a massive wall project.",
+      "explicit": "His name begins with the dynasty he founded, meaning 'First Emperor'.",
+      "updatedAt": "2026-12-09T05:14:23.898Z"
+    },
+    "mxbejj59ya9jd2d": {
+      "vague": "A vast ancient Near Eastern power.",
+      "implicit": "The rival of the Greeks during the Greco-Persian Wars.",
+      "explicit": "The civilization centered in modern-day Iran that preceded the Parthians.",
+      "updatedAt": "2026-12-09T05:14:23.898Z"
+    },
+    "mxbejj59wljrk9d": {
+      "vague": "The mid-15th century.",
+      "implicit": "The final collapse of the Roman legacy in the East.",
+      "explicit": "The year the capital city fell to the Ottoman Turks.",
+      "updatedAt": "2026-12-09T05:14:23.898Z"
+    },
+    "mxbejj59xp7246a": {
+      "vague": "A British wartime leader.",
+      "implicit": "Known for his defiant speeches and 'V' for victory sign.",
+      "explicit": "The successor to Neville Chamberlain who led the country through the Blitz.",
+      "updatedAt": "2026-12-09T05:14:23.899Z"
+    },
+    "mxbejj5a3cwys1f": {
+      "vague": "A royal figure from the early 20th century.",
+      "implicit": "The final monarch of a long-standing imperial dynasty.",
+      "explicit": "He was forced to abdicate during the 1917 revolution.",
+      "updatedAt": "2026-12-09T05:14:23.899Z"
+    },
+    "mxbejj5a8w3xq0h": {
+      "vague": "A massive mid-20th-century amphibious assault.",
+      "implicit": "The opening phase of the liberation of Western Europe.",
+      "explicit": "The code name for the D-Day landings in Normandy.",
+      "updatedAt": "2026-12-09T05:14:23.899Z"
+    },
+    "mxbejj5ah40bvk2": {
+      "vague": "A major diplomatic resolution in the 17th century.",
+      "implicit": "Ended a devastating religious conflict across Central Europe.",
+      "explicit": "Named after the region in Germany where the negotiations occurred.",
+      "updatedAt": "2026-12-09T05:14:23.899Z"
+    },
+    "mxbejj5a5v7n6yo": {
+      "vague": "A nomadic leader from the Asian steppes.",
+      "implicit": "United various tribes to create the largest contiguous land empire.",
+      "explicit": "His original name was Temujin before receiving his famous title.",
+      "updatedAt": "2026-12-09T05:14:23.900Z"
+    },
+    "mxbejj5akkoy7gj": {
+      "vague": "A political murder in the Balkans.",
+      "implicit": "The victim was an heir to an Austro-Hungarian throne.",
+      "explicit": "The event took place in Sarajevo in June 1914.",
+      "updatedAt": "2026-12-09T05:14:23.900Z"
+    },
+    "mxbejj5bkgc1em6": {
+      "vague": "A legendary Greek city-state.",
+      "implicit": "Renowned for a society focused entirely on martial prowess.",
+      "explicit": "The rival city-state to Athens, known for the agoge training system.",
+      "updatedAt": "2026-12-09T05:14:23.900Z"
+    },
+    "mxbejj5bklpsdbu": {
+      "vague": "A founding father of the United States.",
+      "implicit": "A Virginian who served as the third president.",
+      "explicit": "The primary drafter of the document adopted in 1776.",
+      "updatedAt": "2026-12-09T05:14:23.900Z"
+    },
+    "mxbejj5bjplu1gg": {
+      "vague": "The center of an Eastern empire.",
+      "implicit": "Located on the Bosporus, bridging Europe and Asia.",
+      "explicit": "Renamed after the first Christian Roman emperor.",
+      "updatedAt": "2026-12-09T05:14:23.900Z"
+    },
+    "mxbejj5b29xegcd": {
+      "vague": "A famous Roman political leader.",
+      "implicit": "His death marked the end of the Roman Republic.",
+      "explicit": "Stabbed by senators including Brutus and Cassius.",
+      "updatedAt": "2026-12-09T05:14:23.900Z"
+    },
+    "mxbejj5cp7myehz": {
+      "vague": "Late 16th century.",
+      "implicit": "A failed naval invasion attempt against England.",
+      "explicit": "Occurred during the reign of Elizabeth I.",
+      "updatedAt": "2026-12-09T05:14:23.900Z"
+    },
+    "mxbejj5c4i2oldp": {
+      "vague": "A Frankish king and unifier of Europe.",
+      "implicit": "Crowned by the Pope on Christmas Day.",
+      "explicit": "Known as the 'Father of Europe' and King of the Franks.",
+      "updatedAt": "2026-12-09T05:14:23.900Z"
+    },
+    "mxbejj5c0ct8l4s": {
+      "vague": "A disaster for the Roman military.",
+      "implicit": "Took place in the deep forests of Germania.",
+      "explicit": "Led by the Germanic chieftain Arminius.",
+      "updatedAt": "2026-12-09T05:14:23.901Z"
+    },
+    "mxbejj5dfzuq3s4": {
+      "vague": "An ancient Greek historian and soldier.",
+      "implicit": "Wrote about the retreat of ten thousand mercenaries.",
+      "explicit": "A student of Socrates who documented his experiences in Persia.",
+      "updatedAt": "2026-12-09T05:14:23.901Z"
+    },
+    "mxbejj5dmuznv6k": {
+      "vague": "A medieval English monarch.",
+      "implicit": "Forced to sign a document limiting his royal powers.",
+      "explicit": "The younger brother of Richard the Lionheart.",
+      "updatedAt": "2026-12-09T05:14:23.901Z"
+    },
+    "mxbejj5dim0bxo2": {
+      "vague": "A judicial body in early modern England.",
+      "implicit": "Known for its secretive and arbitrary proceedings.",
+      "explicit": "Named after the ceiling decoration of the room where it met.",
+      "updatedAt": "2026-12-09T05:14:23.901Z"
+    },
+    "mxbejj5dj1415s3": {
+      "vague": "A legendary enemy of Rome.",
+      "implicit": "Led a massive force across the Alps.",
+      "explicit": "The commander who famously used war elephants in his campaign.",
+      "updatedAt": "2026-12-09T05:14:23.901Z"
+    },
+    "mxbejj5e2ypuarc": {
+      "vague": "An ancient civilization in the Horn of Africa.",
+      "implicit": "A major trading power between the Roman and Indian worlds.",
+      "explicit": "The era when this kingdom adopted Christianity as its state religion.",
+      "updatedAt": "2026-12-09T05:14:23.901Z"
     }
   }
 }
