@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:33:11.860Z",
+  "publishedAt": "2026-12-09T06:33:22.804Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -42056,6 +42056,132 @@
       "implicit": "Focuses on how the verb describes the duration or completion of an action.",
       "explicit": "Includes categories for completed, ongoing, and unmarked states.",
       "updatedAt": "2026-12-09T06:33:11.594Z"
+    },
+    "mxethx70n7sk3ju": {
+      "vague": "Consider how the subject relates to the object in a sentence.",
+      "implicit": "Think about the direction of the action between participants.",
+      "explicit": "Includes categories like the standard subject-oriented form and the object-focused form.",
+      "updatedAt": "2026-12-09T06:33:22.559Z"
+    },
+    "mxethx7211r4812": {
+      "vague": "Think about how languages categorize nouns.",
+      "implicit": "Consider the biological or inanimate classifications found in some languages.",
+      "explicit": "Refers to the classic triad of biological sex and inanimate status.",
+      "updatedAt": "2026-12-09T06:33:22.559Z"
+    },
+    "mxethx74d0wq1xo": {
+      "vague": "Think about the speaker's attitude or intent.",
+      "implicit": "Relates to the necessity, possibility, or obligation expressed.",
+      "explicit": "Includes categories for logical necessity, social obligation, and internal ability.",
+      "updatedAt": "2026-12-09T06:33:22.559Z"
+    },
+    "mxethx765h8sybk": {
+      "vague": "Think about what we do when we speak.",
+      "implicit": "Relates to the function of an utterance in social interaction.",
+      "explicit": "Includes categories for stating facts, giving orders, making promises, and showing feelings.",
+      "updatedAt": "2026-12-09T06:33:22.559Z"
+    },
+    "mxetiq002hg79s9": {
+      "vague": "Think about historical changes in pronunciation.",
+      "implicit": "Refers to the major systematic alteration of long vowel sounds in Early Modern English.",
+      "explicit": "Focuses on the upward and forward movement of five specific long vowel positions.",
+      "updatedAt": "2026-12-09T06:33:22.559Z"
+    },
+    "mxetiq07lyi98mi": {
+      "vague": "Think about verb forms that do not indicate tense.",
+      "implicit": "These structures function as nouns, adjectives, or adverbs.",
+      "explicit": "Includes the -ing form, the 'to' form, and the -ed/-en form.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq0cox80nmu": {
+      "vague": "Think about how clauses are linked.",
+      "implicit": "Relates to the logical relationship between a dependent and an independent clause.",
+      "explicit": "Includes categories based on time, reason, condition, and concession.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq0jhri3p94": {
+      "vague": "Think about the speaker's perspective on reality.",
+      "implicit": "Relates to the grammatical category that expresses fact, command, or hypothetical states.",
+      "explicit": "Includes the categories for statements of fact, direct orders, and counterfactuals.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq0oomni8hx": {
+      "vague": "Think about the internal temporal structure of an event.",
+      "implicit": "Relates to whether an action is viewed as ongoing or completed.",
+      "explicit": "Includes the categories for finished, unfinished, and continuous states.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq0qllpts4c": {
+      "vague": "Think about how words relate to one another in meaning.",
+      "implicit": "Relates to the study of semantic fields and hierarchies.",
+      "explicit": "Includes relations of sameness, opposition, sub-types, and part-whole.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq0tpl5tu4g": {
+      "vague": "Think about parts of words that cannot stand alone.",
+      "implicit": "Relates to how words are built through attachment.",
+      "explicit": "Includes categories for grammatical markers, word-class changers, and attached pronouns.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq0v7t0h3zh": {
+      "vague": "Think about sentences with multiple interpretations.",
+      "implicit": "Relates to how the structure of a sentence can lead to confusion.",
+      "explicit": "Includes issues with modifier placement, grouping, and word-level meanings.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq0x9ob398g": {
+      "vague": "Think about clauses that modify nouns.",
+      "implicit": "Relates to how information is added to a noun phrase.",
+      "explicit": "Includes clauses that define, clauses that add extra info, and shortened versions.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq0zsih5m3b": {
+      "vague": "Think about the purpose of an utterance.",
+      "implicit": "Relates to the classification of speech as an action.",
+      "explicit": "Includes categories for stating, commanding, committing, and expressing.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq10ebjoq97": {
+      "vague": "Think about how sounds influence neighboring sounds.",
+      "implicit": "Relates to the process where one sound becomes more like another.",
+      "explicit": "Includes the direction of influence: forward, backward, or mutual.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetiq12j19nstx": {
+      "vague": "Think about how clauses are combined.",
+      "implicit": "Relates to the classification based on the number and type of clauses.",
+      "explicit": "Includes the four types ranging from one clause to multiple combined clauses.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetixqgftrl530": {
+      "vague": "Think about the classic acronym for joining words.",
+      "implicit": "These are the seven fundamental connectors in English grammar.",
+      "explicit": "Includes the seven words that link equivalent grammatical elements.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetixqkjhzfrlg": {
+      "vague": "Think about the fundamental ways to build a sentence.",
+      "implicit": "Relates to the count and type of independent and dependent clauses.",
+      "explicit": "Includes the four standard types based on clause composition.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetixqom338mej": {
+      "vague": "Think about the historical evolution of vowel pronunciation.",
+      "implicit": "Relates to the major shift in long vowel quality in English history.",
+      "explicit": "Focuses on the five primary long vowel positions that underwent the shift.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetixqxpqxppo1": {
+      "vague": "Think about the ways we organize writing.",
+      "implicit": "Relates to the traditional rhetorical modes of communication.",
+      "explicit": "Includes the six standard methods used to structure and present information.",
+      "updatedAt": "2026-12-09T06:33:22.560Z"
+    },
+    "mxetixr1eze491e": {
+      "vague": "Think about the early regional varieties of English.",
+      "implicit": "Relates to the historical kingdoms of Anglo-Saxon England.",
+      "explicit": "Includes the four distinct regional dialects of the pre-Middle English period.",
+      "updatedAt": "2026-12-09T06:33:22.561Z"
     }
   }
 }
