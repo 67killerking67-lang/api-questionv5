@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:09:35.606Z",
+  "publishedAt": "2026-12-09T06:09:57.511Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -30866,6 +30866,156 @@
       "implicit": "The potential energy is infinite outside the boundaries.",
       "explicit": "The likelihood of finding a particle in a region where the potential energy is infinite.",
       "updatedAt": "2026-12-09T06:09:35.275Z"
+    },
+    "mxbk7bpjuwmbrrl": {
+      "vague": "Consider the interaction between an observer and a system.",
+      "implicit": "The system transitions from a range of possibilities to a single outcome.",
+      "explicit": "It involves the sudden reduction of a probabilistic distribution to a definite state.",
+      "updatedAt": "2026-12-09T06:09:57.294Z"
+    },
+    "mxbk7bpkbqk09vr": {
+      "vague": "Look for the particle that carries the electromagnetic force.",
+      "implicit": "It is a gauge boson rather than a matter constituent.",
+      "explicit": "It is the massless force carrier of light.",
+      "updatedAt": "2026-12-09T06:09:57.294Z"
+    },
+    "mxbk7bpl9d6v43p": {
+      "vague": "Think about the mathematical representation of physical observables.",
+      "implicit": "The expression involves the imaginary unit and a spatial derivative.",
+      "explicit": "It is defined as the product of the imaginary unit, the reduced constant, and the negative partial derivative with respect to position.",
+      "updatedAt": "2026-12-09T06:09:57.294Z"
+    },
+    "mxbk7bpmvf6fvlv": {
+      "vague": "Consider the universal limit for information transfer.",
+      "implicit": "This constant is denoted by a single letter in physics equations.",
+      "explicit": "It is the symbol representing the invariant speed of light.",
+      "updatedAt": "2026-12-09T06:09:57.294Z"
+    },
+    "mxbk7bpng5k0n61": {
+      "vague": "Think about the unification of fundamental interactions.",
+      "implicit": "It combines two of the four known forces into one framework.",
+      "explicit": "The name refers to the synthesis of electromagnetic and weak nuclear interactions.",
+      "updatedAt": "2026-12-09T06:09:57.294Z"
+    },
+    "mxbk7bpojwrk9yj": {
+      "vague": "Consider the core governing equation for stationary states.",
+      "implicit": "It relates the energy operator to the state vector.",
+      "explicit": "It is the eigenvalue problem where the Hamiltonian acts on the wave function to yield energy.",
+      "updatedAt": "2026-12-09T06:09:57.294Z"
+    },
+    "mxbk7bppgdbcmoy": {
+      "vague": "Focus on the classification of particles by their spin statistics.",
+      "implicit": "These particles follow Bose-Einstein statistics.",
+      "explicit": "These are particles characterized by whole-number intrinsic angular momentum.",
+      "updatedAt": "2026-12-09T06:09:57.294Z"
+    },
+    "mxbk7bpqq61sk3t": {
+      "vague": "Identify the pioneer of early quantum formalisms.",
+      "implicit": "He is famous for his principle regarding the limits of measurement precision.",
+      "explicit": "He formulated the mechanics using arrays of numbers rather than traditional wave functions.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bpqc55w679": {
+      "vague": "Consider the hierarchy of descriptors for atomic orbitals.",
+      "implicit": "It is the first of the four numbers defining an electron's state.",
+      "explicit": "It primarily determines the shell and the overall size of the orbital.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bpsjpxdq9p": {
+      "vague": "Think about how external fields influence spectral signatures.",
+      "implicit": "It involves the splitting of lines due to a magnetic field.",
+      "explicit": "Named after a Dutch physicist, it describes the effect of magnetism on atomic emission.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bptii2hn06": {
+      "vague": "Consider the baseline energy level of a system.",
+      "implicit": "It is the lowest possible configuration in a potential well.",
+      "explicit": "It is the state where the system possesses the minimum possible energy allowed by physics.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bpv0dsoyas": {
+      "vague": "Consider the relationship between identical objects in quantum mechanics.",
+      "implicit": "It implies that swapping two such particles leaves the physical system unchanged.",
+      "explicit": "It is the property where two particles of the same type cannot be distinguished from one another.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bpwd6q7p1j": {
+      "vague": "Think about the force-carrying particles in the Standard Model.",
+      "implicit": "It mediates the strong nuclear force between quarks.",
+      "explicit": "It is the massless boson that keeps atomic nuclei bound together.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bpy6j17ssq": {
+      "vague": "Consider the intrinsic angular momentum of a fundamental lepton.",
+      "implicit": "It is the smallest non-zero value for an elementary particle.",
+      "explicit": "The value is expressed as a fraction of the reduced constant.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bpzkxbewen": {
+      "vague": "Think about the carriers of the weak nuclear interaction.",
+      "implicit": "These particles are massive and facilitate radioactive decay.",
+      "explicit": "They are the heavy force-carrying bosons denoted by a specific letter.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bq1hlp55jj": {
+      "vague": "Consider the rule regarding the occupation of quantum states.",
+      "implicit": "It dictates that no two identical particles can occupy the same state simultaneously.",
+      "explicit": "This principle specifically restricts particles with half-integer spin.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bq24ijdg0i": {
+      "vague": "Consider the conditions of a system trapped in a potential.",
+      "implicit": "The particle cannot escape to infinity.",
+      "explicit": "It describes a system where the total energy is lower than the potential at infinity.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk7bq3cam0lkn": {
+      "vague": "Identify the namesake of the fundamental action constant.",
+      "implicit": "He initiated the quantum revolution by proposing energy quantization.",
+      "explicit": "The constant is named after the German physicist who first proposed energy packets.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk8c65hoy7bwm": {
+      "vague": "Consider the nature of quantum systems before observation.",
+      "implicit": "It describes the ability to exist in multiple configurations simultaneously.",
+      "explicit": "The statement accurately reflects the principle of linear combinations in quantum systems.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk8c671id7tjr": {
+      "vague": "Consider the limitations on observing conjugate variables.",
+      "implicit": "It describes the trade-off in accuracy between position and momentum.",
+      "explicit": "The statement correctly identifies the fundamental constraint on simultaneous measurement precision.",
+      "updatedAt": "2026-12-09T06:09:57.295Z"
+    },
+    "mxbk8c6938t5ne0": {
+      "vague": "Consider the physical attributes of light carriers.",
+      "implicit": "They travel at the maximum speed allowed in the universe.",
+      "explicit": "The statement contradicts the fact that these particles are massless.",
+      "updatedAt": "2026-12-09T06:09:57.296Z"
+    },
+    "mxbk8c6baup4cvx": {
+      "vague": "Consider the environmental requirements for quantum correlations.",
+      "implicit": "It is a phenomenon observed in various conditions, not just extreme cold.",
+      "explicit": "The statement is incorrect because the phenomenon can persist at higher temperatures.",
+      "updatedAt": "2026-12-09T06:09:57.296Z"
+    },
+    "mxbk8c6dq0pkr54": {
+      "vague": "Consider the governing law for temporal evolution in quantum systems.",
+      "implicit": "It is the primary differential equation for wave functions.",
+      "explicit": "The statement correctly describes the function of this fundamental equation.",
+      "updatedAt": "2026-12-09T06:09:57.296Z"
+    },
+    "mxbk8c6eloa0b5n": {
+      "vague": "Consider the classification of matter particles.",
+      "implicit": "It possesses half-integer spin.",
+      "explicit": "The statement is incorrect because it is a fermion, not a boson.",
+      "updatedAt": "2026-12-09T06:09:57.296Z"
+    },
+    "mxbk8c6efx4b66u": {
+      "vague": "Consider the universality of quantum behavior.",
+      "implicit": "It is not limited to subatomic entities.",
+      "explicit": "The statement correctly identifies that all matter exhibits both wave and particle characteristics.",
+      "updatedAt": "2026-12-09T06:09:57.296Z"
     }
   }
 }
