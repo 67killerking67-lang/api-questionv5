@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:09:17.979Z",
+  "publishedAt": "2026-12-09T05:09:25.090Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -302,6 +302,156 @@
       "implicit": "The verb must match the singular subject.",
       "explicit": "It describes a person performing a daily action on foot.",
       "updatedAt": "2026-12-09T05:09:16.984Z"
+    },
+    "mxbaaemegchafj3": {
+      "vague": "Consider grammar rules for nouns.",
+      "implicit": "Focus on phonetic sounds at the start of words.",
+      "explicit": "Used before words starting with a vowel sound.",
+      "updatedAt": "2026-12-09T05:09:24.776Z"
+    },
+    "mxbaaemer9cz16g": {
+      "vague": "Think about irregular adjectives.",
+      "implicit": "It is not formed by adding -er or using more.",
+      "explicit": "The irregular form used to describe something superior to another.",
+      "updatedAt": "2026-12-09T05:09:24.776Z"
+    },
+    "mxbaaeme4i3u6mb": {
+      "vague": "Consider possessive pronouns versus contractions.",
+      "implicit": "The correct form shows ownership without an apostrophe.",
+      "explicit": "It is the possessive pronoun form of it.",
+      "updatedAt": "2026-12-09T05:09:24.776Z"
+    },
+    "mxbaaeme45dnwig": {
+      "vague": "Consider degrees of comparison.",
+      "implicit": "Refers to the highest degree of a quality.",
+      "explicit": "Formed by adding a three-letter suffix to the adjective.",
+      "updatedAt": "2026-12-09T05:09:24.776Z"
+    },
+    "mxbaaeme3ld0fu4": {
+      "vague": "Think about verb aspect and time.",
+      "implicit": "Uses an auxiliary verb to indicate an action completed in the past with relevance to the present.",
+      "explicit": "Combines a helper word with the past participle of the main verb.",
+      "updatedAt": "2026-12-09T05:09:24.776Z"
+    },
+    "mxbaaemeqkyi88g": {
+      "vague": "Consider size descriptors.",
+      "implicit": "Refers to something of great scale.",
+      "explicit": "A four-letter word meaning very large.",
+      "updatedAt": "2026-12-09T05:09:24.776Z"
+    },
+    "mxbaaemedy9j6eo": {
+      "vague": "Consider personality traits.",
+      "implicit": "Describes someone focused only on their own interests.",
+      "explicit": "The opposite of someone who shares or gives freely.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemeq5tra97": {
+      "vague": "Think about Greek-origin nouns ending in -is.",
+      "implicit": "The plural form requires a vowel change.",
+      "explicit": "Change the final 'is' to 'es' to indicate multiple items.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemeblz2s95": {
+      "vague": "Look for punctuation that joins independent clauses.",
+      "implicit": "Used to connect two complete thoughts without a coordinating conjunction.",
+      "explicit": "The mark separates two sentences that are closely related in meaning.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaeme0k2yrzj": {
+      "vague": "Consider subject-verb agreement rules.",
+      "implicit": "The verb must match a singular subject.",
+      "explicit": "Used when the subject is singular, despite the negative implication.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemek937lie": {
+      "vague": "Think about irregular verb conjugations.",
+      "implicit": "The form used after 'have' or 'has'.",
+      "explicit": "The third form of the verb indicating a selection made in the past.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemefn46tb6": {
+      "vague": "Consider indefinite pronouns and verb agreement.",
+      "implicit": "The subject is treated as singular.",
+      "explicit": "Requires a singular verb form regardless of the collective nature of the word.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemephp9szy": {
+      "vague": "Consider irregular pluralization patterns.",
+      "implicit": "Derived from Greek, ending in a specific vowel sound.",
+      "explicit": "The singular form ends in 'on' and the plural ends in 'a'.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemeq34fc79": {
+      "vague": "Think about how often an action happens.",
+      "implicit": "Describes the regularity of an event.",
+      "explicit": "Often ends in -ly and indicates that something occurs most of the time.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemewbv106v": {
+      "vague": "Consider social interactions.",
+      "implicit": "Refers to the initial stage of a meeting.",
+      "explicit": "The act of easing tension when meeting new people.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaeme6wppow3": {
+      "vague": "Consider figurative language.",
+      "implicit": "Uses comparative words to describe something.",
+      "explicit": "Identified by the presence of the word 'as' or 'like' to compare two things.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaeme4sxm4us": {
+      "vague": "Think about common spelling errors.",
+      "implicit": "Contains the root word for a specific conclusion.",
+      "explicit": "Starts with 'de' and ends with 'ly', often misspelled by omitting the middle 'i'.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemeze2lvx2": {
+      "vague": "Consider words that connect clauses.",
+      "implicit": "Introduces a reason or cause.",
+      "explicit": "A seven-letter word explaining why something happened.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaeme42n7agh": {
+      "vague": "Think about personal attitude.",
+      "implicit": "Describes someone ready to act.",
+      "explicit": "The opposite of being hesitant or resistant.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemey9lnogw": {
+      "vague": "Consider the focus of the sentence.",
+      "implicit": "The subject receives the action rather than performing it.",
+      "explicit": "Uses a form of 'to be' plus the past participle of the verb.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaeme02zozxu": {
+      "vague": "Think about possessive punctuation.",
+      "implicit": "The plural noun already ends in 'n'.",
+      "explicit": "Add an apostrophe and an 's' to the plural noun to show ownership.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemeloepkaf": {
+      "vague": "Consider hypothetical situations.",
+      "implicit": "Used for the subjunctive mood in conditional sentences.",
+      "explicit": "Even for singular subjects, this past tense form is used in 'if' clauses.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaeme8732cb9": {
+      "vague": "Think about word beginnings.",
+      "implicit": "Indicates a negative or incorrect action.",
+      "explicit": "A three-letter prefix that changes the meaning of a verb to indicate an error.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaeme11dgu2s": {
+      "vague": "Consider nouns that cannot be touched.",
+      "implicit": "Refers to a concept or state of being.",
+      "explicit": "Represents the state of being free.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaemep689dsp": {
+      "vague": "Think about irregular past tense verbs.",
+      "implicit": "The verb relates to looking for something.",
+      "explicit": "A six-letter word starting with 's' and ending in 't'.",
+      "updatedAt": "2026-12-09T05:09:24.777Z"
     }
   }
 }
