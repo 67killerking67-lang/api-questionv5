@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:28:17.050Z",
+  "publishedAt": "2026-12-09T06:28:26.849Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -39680,6 +39680,156 @@
       "implicit": "Both items share the same measurement.",
       "explicit": "When the mass is identical, the gravity acting upon them is the same.",
       "updatedAt": "2026-12-09T06:28:16.767Z"
+    },
+    "mxbkva6j8as0zzh": {
+      "vague": "Consider the order of participants.",
+      "implicit": "Think about the position of the person you just overtook.",
+      "explicit": "If you take the spot of the person in the position behind the leader, you occupy that same spot.",
+      "updatedAt": "2026-12-09T06:28:26.591Z"
+    },
+    "mxbkva6k3tykdrj": {
+      "vague": "Think about food preparation.",
+      "implicit": "It involves a fragile outer shell.",
+      "explicit": "This item is commonly laid by birds and used in baking.",
+      "updatedAt": "2026-12-09T06:28:26.591Z"
+    },
+    "mxbkva6k8lbjfq9": {
+      "vague": "Think about bathroom items.",
+      "implicit": "It is used after bathing or swimming.",
+      "explicit": "The more water this fabric absorbs, the more effective it is at its job.",
+      "updatedAt": "2026-12-09T06:28:26.591Z"
+    },
+    "mxbkva6lhqvqq5u": {
+      "vague": "Think about linguistic terminology.",
+      "implicit": "Focus on the literal meaning of the word itself.",
+      "explicit": "The word is spelled exactly as it is defined.",
+      "updatedAt": "2026-12-09T06:28:26.591Z"
+    },
+    "mxbkva6ns8i6ppc": {
+      "vague": "Think about musical instruments.",
+      "implicit": "It has many black and white components.",
+      "explicit": "Used to produce melody, this large instrument is played by pressing down on its board.",
+      "updatedAt": "2026-12-09T06:28:26.592Z"
+    },
+    "mxbkva6ovn0amb0": {
+      "vague": "Think about sewing tools.",
+      "implicit": "It is sharp and pointed.",
+      "explicit": "It is a small, slender metal tool used to pull thread through fabric.",
+      "updatedAt": "2026-12-09T06:28:26.592Z"
+    },
+    "mxbkva6pikxmuoo": {
+      "vague": "Think about timekeeping.",
+      "implicit": "It is found on walls or wrists.",
+      "explicit": "It has a face and rotating pointers to indicate hours and minutes.",
+      "updatedAt": "2026-12-09T06:28:26.592Z"
+    },
+    "mxbkva6s3xdg48y": {
+      "vague": "Think about grooming tools.",
+      "implicit": "It is used for hair maintenance.",
+      "explicit": "It features a row of thin, rigid projections used to untangle strands.",
+      "updatedAt": "2026-12-09T06:28:26.592Z"
+    },
+    "mxbkva6vtyqxodx": {
+      "vague": "Think about bodily functions.",
+      "implicit": "It is something you do to survive.",
+      "explicit": "You perform this action to regulate oxygen levels.",
+      "updatedAt": "2026-12-09T06:28:26.592Z"
+    },
+    "mxbkva6x5lqpawn": {
+      "vague": "Think about office equipment.",
+      "implicit": "It is used for typing.",
+      "explicit": "This peripheral device allows input via a board of buttons.",
+      "updatedAt": "2026-12-09T06:28:26.592Z"
+    },
+    "mxbkva6yhwuoz50": {
+      "vague": "Think about clothing.",
+      "implicit": "It covers your hand.",
+      "explicit": "It has separate compartments for each digit.",
+      "updatedAt": "2026-12-09T06:28:26.592Z"
+    },
+    "mxbkva70aerzimu": {
+      "vague": "Think about physical properties.",
+      "implicit": "What happens when an object enters a large body of water?",
+      "explicit": "Anything submerged in the ocean undergoes this physical state change.",
+      "updatedAt": "2026-12-09T06:28:26.593Z"
+    },
+    "mxbkva73f626e12": {
+      "vague": "Think about time-telling devices.",
+      "implicit": "It is a standard household object.",
+      "explicit": "It features a circular display with two rotating pointers.",
+      "updatedAt": "2026-12-09T06:28:26.593Z"
+    },
+    "mxbkva75ywedrks": {
+      "vague": "Think about abstract concepts.",
+      "implicit": "It is the opposite of noise.",
+      "explicit": "Even a whisper can break this state of quiet.",
+      "updatedAt": "2026-12-09T06:28:26.593Z"
+    },
+    "mxbkva75kew2b2q": {
+      "vague": "Think about navigational tools.",
+      "implicit": "It represents geographical features on paper.",
+      "explicit": "This flat representation shows boundaries and landmarks.",
+      "updatedAt": "2026-12-09T06:28:26.593Z"
+    },
+    "mxbkva76cq5nazw": {
+      "vague": "Think about internal air.",
+      "implicit": "It is essential for life.",
+      "explicit": "You cannot hold your own respiratory output for very long.",
+      "updatedAt": "2026-12-09T06:28:26.593Z"
+    },
+    "mxbkva77432qfhl": {
+      "vague": "Think about classroom objects.",
+      "implicit": "Teachers use it to write lessons.",
+      "explicit": "It is dark until you write on it with a light-colored mineral stick.",
+      "updatedAt": "2026-12-09T06:28:26.593Z"
+    },
+    "mxbkva79ryo972y": {
+      "vague": "Think about possession.",
+      "implicit": "The question asks what you have in your hand.",
+      "explicit": "If you take a specific quantity, that is the amount you possess.",
+      "updatedAt": "2026-12-09T06:28:26.593Z"
+    },
+    "mxbkva7avv279eg": {
+      "vague": "Think about food biology.",
+      "implicit": "Consider the color of the center of an egg.",
+      "explicit": "The premise of the question contains a factual error regarding color.",
+      "updatedAt": "2026-12-09T06:28:26.593Z"
+    },
+    "mxbkva7bjoh7vbq": {
+      "vague": "Think about geometry.",
+      "implicit": "Consider the interior and exterior.",
+      "explicit": "A round shape has an inside and an outside.",
+      "updatedAt": "2026-12-09T06:28:26.593Z"
+    },
+    "mxbkva7ci5bitnv": {
+      "vague": "Think about linguistics.",
+      "implicit": "Look at the spelling of the words.",
+      "explicit": "Identify the first character of the first word and the last character of the last word.",
+      "updatedAt": "2026-12-09T06:28:26.594Z"
+    },
+    "mxbkva7dlt6fnlk": {
+      "vague": "Think about names.",
+      "implicit": "Consider the animal he is riding.",
+      "explicit": "The name of his mount is the day of the week.",
+      "updatedAt": "2026-12-09T06:28:26.594Z"
+    },
+    "mxbkva7euu8askj": {
+      "vague": "Think about accessories.",
+      "implicit": "It is worn on the hand.",
+      "explicit": "It is a covering for the hand with a specific shape for each finger.",
+      "updatedAt": "2026-12-09T06:28:26.594Z"
+    },
+    "mxbkva7f2ak1taw": {
+      "vague": "Think about shapes.",
+      "implicit": "It is a circular food item.",
+      "explicit": "This pastry has a hole in the middle.",
+      "updatedAt": "2026-12-09T06:28:26.594Z"
+    },
+    "mxbkva7ge151v4c": {
+      "vague": "Think about biology.",
+      "implicit": "Consider the gender of the animal mentioned.",
+      "explicit": "Male animals do not produce eggs.",
+      "updatedAt": "2026-12-09T06:28:26.594Z"
     }
   }
 }
