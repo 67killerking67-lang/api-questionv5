@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:24:31.926Z",
+  "publishedAt": "2026-12-09T06:24:42.001Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -36878,6 +36878,156 @@
       "implicit": "The year the articulated character system arrived.",
       "explicit": "The year following 2015.",
       "updatedAt": "2026-12-09T06:24:31.699Z"
+    },
+    "mxbkltz2y0wk4b8": {
+      "vague": "Think about the environment.",
+      "implicit": "The primary foundation of a new project.",
+      "explicit": "The name of the initial flat surface object.",
+      "updatedAt": "2026-12-09T06:24:41.712Z"
+    },
+    "mxbkltz3r8za966": {
+      "vague": "Related to communication.",
+      "implicit": "A utility for handling player-generated strings.",
+      "explicit": "An API object dedicated to sanitizing user input.",
+      "updatedAt": "2026-12-09T06:24:41.712Z"
+    },
+    "mxbkltz40tdg6ct": {
+      "vague": "Regarding the engine's origins.",
+      "implicit": "The historical version of the scripting language used.",
+      "explicit": "The specific iteration number of the language that serves as the foundation.",
+      "updatedAt": "2026-12-09T06:24:41.712Z"
+    },
+    "mxbkltz5vhnmqhi": {
+      "vague": "Regarding geometric complexity.",
+      "implicit": "Is there a hard limit on how many components can be combined?",
+      "explicit": "Does the engine impose a strict ceiling on the number of combined primitives?",
+      "updatedAt": "2026-12-09T06:24:41.712Z"
+    },
+    "mxbkltz6wgbhlyx": {
+      "vague": "Related to code performance.",
+      "implicit": "A tool that transforms source code for efficiency.",
+      "explicit": "The specific branding of the engine's proprietary code transformation tool.",
+      "updatedAt": "2026-12-09T06:24:41.712Z"
+    },
+    "mxbkltz72zshngb": {
+      "vague": "Regarding avatar dimensions.",
+      "implicit": "The standard multiplier for character size.",
+      "explicit": "The numerical value representing the default character scale.",
+      "updatedAt": "2026-12-09T06:24:41.712Z"
+    },
+    "mxbkltz8er3w0ml": {
+      "vague": "Historical origins of the platform.",
+      "implicit": "The very first test environment created by the founders.",
+      "explicit": "The title of the initial development project created by the creators.",
+      "updatedAt": "2026-12-09T06:24:41.712Z"
+    },
+    "mxbklxibmcykv7s": {
+      "vague": "Standard avatar appearance.",
+      "implicit": "The default colors applied to the torso.",
+      "explicit": "The three colors that define the classic avatar torso look.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxig1w8zn8s": {
+      "vague": "Economic aspects of the platform.",
+      "implicit": "The primary and historical forms of value.",
+      "explicit": "The main currency and the retired secondary currency.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxiknpts03h": {
+      "vague": "Coding languages used in games.",
+      "implicit": "The engine's native language and its base.",
+      "explicit": "The primary language and its specific proprietary variant.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxindm0m5nr": {
+      "vague": "Fundamental building components.",
+      "implicit": "The most basic geometric shapes.",
+      "explicit": "The standard block and the angled slope.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxiq9r4k7h8": {
+      "vague": "Connecting objects together.",
+      "implicit": "Mechanical ways to link parts.",
+      "explicit": "The standard rigid link and the motorized rotating link.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxitamp7c0r": {
+      "vague": "Hardware access points.",
+      "implicit": "Where can you run the software?",
+      "explicit": "The desktop environment and the handheld device environment.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxiwqohj1eq": {
+      "vague": "Group management hierarchy.",
+      "implicit": "Positions of authority within a group.",
+      "explicit": "The creator rank and the staff rank.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxixa0rrbx4": {
+      "vague": "Unfair movement advantages.",
+      "implicit": "Bypassing standard physics.",
+      "explicit": "Moving through solid objects and defying gravity.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxiz5666848": {
+      "vague": "Environment lighting visuals.",
+      "implicit": "Celestial bodies in the sky.",
+      "explicit": "The daytime light source and the nighttime light source.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxj0paqmeth": {
+      "vague": "Avatar customization.",
+      "implicit": "Items worn on the body.",
+      "explicit": "The upper body garment and the lower body garment.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxj27ti6mxx": {
+      "vague": "User interface components.",
+      "implicit": "Objects used to build menus.",
+      "explicit": "The container box and the text display area.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxj383zaxyl": {
+      "vague": "Visual lighting enhancements.",
+      "implicit": "Post-processing effects.",
+      "explicit": "The glow effect and the light shaft effect.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxj4ogmpkx2": {
+      "vague": "Player perspective settings.",
+      "implicit": "How the camera behaves.",
+      "explicit": "The traditional view and the character-tracking view.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxj56s5xe4w": {
+      "vague": "Physics-based connections.",
+      "implicit": "Mechanical links for movement.",
+      "explicit": "The pivot-based joint and the elastic connection.",
+      "updatedAt": "2026-12-09T06:24:41.713Z"
+    },
+    "mxbklxj76zj3zel": {
+      "vague": "Popular game categories.",
+      "implicit": "Common types of experiences.",
+      "explicit": "The obstacle course and the business simulation.",
+      "updatedAt": "2026-12-09T06:24:41.714Z"
+    },
+    "mxbklxj7gpwyhyy": {
+      "vague": "Account protection.",
+      "implicit": "Ways to secure an account.",
+      "explicit": "The code-based verification and the electronic contact method.",
+      "updatedAt": "2026-12-09T06:24:41.714Z"
+    },
+    "mxbklxj8jxgywvh": {
+      "vague": "Script execution environments.",
+      "implicit": "Where the code runs.",
+      "explicit": "The backend process and the client-side process.",
+      "updatedAt": "2026-12-09T06:24:41.714Z"
+    },
+    "mxbklxj9eiikeit": {
+      "vague": "Avatar anatomy.",
+      "implicit": "Primary segments of the character.",
+      "explicit": "The top segment and the central trunk segment.",
+      "updatedAt": "2026-12-09T06:24:41.714Z"
     }
   }
 }
