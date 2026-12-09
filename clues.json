@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:02:44.041Z",
+  "publishedAt": "2026-12-09T06:03:05.051Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -28640,6 +28640,150 @@
       "implicit": "These are commonly used in Mexican and Southwestern cooking.",
       "explicit": "One is a medium-heat green variety, the other is a mild, dark-skinned variety.",
       "updatedAt": "2026-12-09T06:02:43.773Z"
+    },
+    "mxbk2eb7ht4z0et": {
+      "vague": "Consider the botanical classification of common garden produce.",
+      "implicit": "Many items colloquially called by this name do not meet the scientific definition.",
+      "explicit": "The definition requires a single ovary from one flower, which excludes this specific red fruit.",
+      "updatedAt": "2026-12-09T06:03:04.803Z"
+    },
+    "mxbk2eb8yrilfk5": {
+      "vague": "Look toward the forest floor for these non-plant organisms.",
+      "implicit": "These are often prized by foragers and chefs for their savory, earthy flavor profiles.",
+      "explicit": "One variety is known for its honeycomb cap, while the other is often bright orange and trumpet-shaped.",
+      "updatedAt": "2026-12-09T06:03:04.803Z"
+    },
+    "mxbk2eb99swv2u5": {
+      "vague": "Consider the sugar composition of common natural sweeteners.",
+      "implicit": "Both sweeteners are high in simple sugars, but their ratios are distinct.",
+      "explicit": "The liquid derived from a succulent plant actually contains a higher percentage of the specific sugar found in fruit than the product made by bees.",
+      "updatedAt": "2026-12-09T06:03:04.803Z"
+    },
+    "mxbk2eb9bw8z4ct": {
+      "vague": "Think of common orchard fruits with a distinct bulbous shape.",
+      "implicit": "These are popular pome fruits often found in grocery stores.",
+      "explicit": "Common varieties include one named after a person, one named after a French region, and one named after a Bosque region.",
+      "updatedAt": "2026-12-09T06:03:04.804Z"
+    },
+    "mxbk2eba5j0lp87": {
+      "vague": "Think of fruits that grow in hot, humid climates.",
+      "implicit": "These are known for their unique textures and strong, sometimes polarizing, sensory profiles.",
+      "explicit": "One is infamous for its pungent smell, while the other is often called the queen of its category with a thick purple rind.",
+      "updatedAt": "2026-12-09T06:03:04.804Z"
+    },
+    "mxbk2eba9iu8q8h": {
+      "vague": "Consider the taxonomic family of common garden crops.",
+      "implicit": "This starchy tuber shares a botanical lineage with tomatoes and eggplants.",
+      "explicit": "The plant belongs to the Solanaceae family, which includes several toxic species.",
+      "updatedAt": "2026-12-09T06:03:04.804Z"
+    },
+    "mxbk2hinm929o79": {
+      "vague": "Think of a popular Mexican dip.",
+      "implicit": "The base is a creamy green fruit mixed with fresh aromatics.",
+      "explicit": "Key components include a mashed green fruit, a tart citrus juice, and a pungent green herb.",
+      "updatedAt": "2026-12-09T06:03:04.804Z"
+    },
+    "mxbk2hit0yrtvdw": {
+      "vague": "Think of staple grain-based dishes.",
+      "implicit": "These are common in Italian cuisine and come in various shapes.",
+      "explicit": "One is long and thin, while the other is short, tubular, and often slanted at the ends.",
+      "updatedAt": "2026-12-09T06:03:04.805Z"
+    },
+    "mxbk2hiwizr57nd": {
+      "vague": "Consider products derived from animal lactation.",
+      "implicit": "These are foundational items in the refrigerated section.",
+      "explicit": "One is a liquid beverage, and the other is a solid or semi-solid fermented product.",
+      "updatedAt": "2026-12-09T06:03:04.806Z"
+    },
+    "mxbk2hiyc8pjp51": {
+      "vague": "Think of small, colorful, fleshy fruits.",
+      "implicit": "These are often used in desserts and are typically harvested from low-growing plants.",
+      "explicit": "One has seeds on its exterior, while the other is a small, round, indigo-colored fruit.",
+      "updatedAt": "2026-12-09T06:03:04.807Z"
+    },
+    "mxbk2hj0k00wk1u": {
+      "vague": "Consider common sources of animal protein.",
+      "implicit": "These are staples of many diets worldwide.",
+      "explicit": "One comes from a cow, while the other is a common type of poultry.",
+      "updatedAt": "2026-12-09T06:03:04.807Z"
+    },
+    "mxbk2hj2pvcsehs": {
+      "vague": "Think of edible plant parts that grow underground.",
+      "implicit": "These are dense, starchy, or crunchy vegetables.",
+      "explicit": "One is orange and tapered, while the other is a round, starchy tuber.",
+      "updatedAt": "2026-12-09T06:03:04.807Z"
+    },
+    "mxbk2hj5s7rpsio": {
+      "vague": "Consider dark, nutrient-dense garden plants.",
+      "implicit": "These are often used as the base for salads.",
+      "explicit": "One has broad, crinkled leaves, while the other has curly, firm leaves.",
+      "updatedAt": "2026-12-09T06:03:04.807Z"
+    },
+    "mxbk2hj7d9ktay9": {
+      "vague": "Think of large, sweet, fleshy fruits.",
+      "implicit": "These are members of the gourd family and are enjoyed in summer.",
+      "explicit": "One has a green rind and red flesh, while the other has a tan, netted rind and orange flesh.",
+      "updatedAt": "2026-12-09T06:03:04.807Z"
+    },
+    "mxbk2hj9rsmdl0z": {
+      "vague": "Consider fruits with a single hard pit inside.",
+      "implicit": "These are popular summer fruits with smooth or fuzzy skin.",
+      "explicit": "One is fuzzy and sweet, while the other is smooth-skinned and often purple or red.",
+      "updatedAt": "2026-12-09T06:03:04.807Z"
+    },
+    "mxbk2hjbudl8wfp": {
+      "vague": "Think of a portable meal consisting of layers.",
+      "implicit": "It typically involves a starch-based exterior and various fillings.",
+      "explicit": "The standard assembly includes two slices of grain-based product, a protein slice, and a dairy slice.",
+      "updatedAt": "2026-12-09T06:03:04.808Z"
+    },
+    "mxbk2hjdrxmz0bq": {
+      "vague": "Consider varieties of edible gourds.",
+      "implicit": "These are often harvested in late summer or autumn.",
+      "explicit": "One is long and green, while the other is tan, bell-shaped, and has sweet orange flesh.",
+      "updatedAt": "2026-12-09T06:03:04.808Z"
+    },
+    "mxbk2hjdnbxg2qu": {
+      "vague": "Think of plants that produce seeds in pods.",
+      "implicit": "These are excellent sources of plant-based protein.",
+      "explicit": "One is small, lens-shaped, and often used in soup, while the other is a round, beige bean used in hummus.",
+      "updatedAt": "2026-12-09T06:03:04.808Z"
+    },
+    "mxbk2hje6w4yss5": {
+      "vague": "Consider edible fungi cultivated for culinary use.",
+      "implicit": "These are commonly found in stir-fries and pasta dishes.",
+      "explicit": "One is known for its dark, umbrella-shaped cap, while the other is a small, brown, common variety.",
+      "updatedAt": "2026-12-09T06:03:04.808Z"
+    },
+    "mxbk2hjf5i4agie": {
+      "vague": "Think of vegetables in the Brassicaceae family.",
+      "implicit": "These are known for their dense clusters of florets.",
+      "explicit": "One is green and tree-like, while the other is similar but white.",
+      "updatedAt": "2026-12-09T06:03:04.808Z"
+    },
+    "mxbk2hjgekuv49y": {
+      "vague": "Consider crunchy, oil-rich seeds encased in shells.",
+      "implicit": "These are popular snacks and baking ingredients.",
+      "explicit": "One is elongated and thin, while the other is round and brain-like.",
+      "updatedAt": "2026-12-09T06:03:04.808Z"
+    },
+    "mxbk2hjg2b4irfo": {
+      "vague": "Think of fruits often used as vegetables.",
+      "implicit": "These range from mild and sweet to intensely spicy.",
+      "explicit": "One is large, mild, and colorful, while the other is small, green, and packs a spicy punch.",
+      "updatedAt": "2026-12-09T06:03:04.808Z"
+    },
+    "mxbk2hjh71u0m5z": {
+      "vague": "Consider aquatic invertebrates used as food.",
+      "implicit": "These are harvested from oceans and rivers.",
+      "explicit": "One is long and often pink when cooked, while the other has a hard shell and pincers.",
+      "updatedAt": "2026-12-09T06:03:04.808Z"
+    },
+    "mxbk2hjiueffzcx": {
+      "vague": "Think of pungent bulb vegetables.",
+      "implicit": "These are essential aromatics in many savory recipes.",
+      "explicit": "One is a common purple-skinned variety, while the other is small, elongated, and milder.",
+      "updatedAt": "2026-12-09T06:03:04.809Z"
     }
   }
 }
