@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:40:18.510Z",
+  "publishedAt": "2026-12-09T05:40:38.456Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -18206,6 +18206,156 @@
       "implicit": "It is situated at the head of a large fjord.",
       "explicit": "It is the host city of the Nobel Peace Prize ceremony.",
       "updatedAt": "2026-12-09T05:40:18.190Z"
+    },
+    "mxbjenxld3uzxr6": {
+      "vague": "This nation is located in South America.",
+      "implicit": "It is the largest country on its continent.",
+      "explicit": "It is famous for the Amazon rainforest and carnival celebrations.",
+      "updatedAt": "2026-12-09T05:40:38.111Z"
+    },
+    "mxbjenxmqm5ndt2": {
+      "vague": "This is a Northern European city.",
+      "implicit": "It serves as the seat of government for a Scandinavian monarchy.",
+      "explicit": "It is built across fourteen islands connected by over fifty bridges.",
+      "updatedAt": "2026-12-09T05:40:38.111Z"
+    },
+    "mxbjenxmcov3kkn": {
+      "vague": "This body of water is located between Europe and Asia.",
+      "implicit": "It is an inland basin that is technically landlocked.",
+      "explicit": "Despite its name, it is a saline lake rather than an ocean.",
+      "updatedAt": "2026-12-09T05:40:38.111Z"
+    },
+    "mxbjenxmu0u43bd": {
+      "vague": "This is a major North American metropolis.",
+      "implicit": "It is the largest city in a Spanish-speaking country.",
+      "explicit": "It was built on the ruins of the Aztec capital, Tenochtitlan.",
+      "updatedAt": "2026-12-09T05:40:38.111Z"
+    },
+    "mxbjesz0jd2fu5c": {
+      "vague": "This landmass is home to many diverse cultures.",
+      "implicit": "It is the second-largest continent by both area and population.",
+      "explicit": "This region contains the Nile River and the world's largest hot desert.",
+      "updatedAt": "2026-12-09T05:40:38.111Z"
+    },
+    "mxbjesz2mgj5pad": {
+      "vague": "This body of water covers more than 30% of the Earth's surface.",
+      "implicit": "It is located between Asia, Australia, and the Americas.",
+      "explicit": "It is the deepest and widest of the five major oceanic divisions.",
+      "updatedAt": "2026-12-09T05:40:38.111Z"
+    },
+    "mxbjesz59i3lrps": {
+      "vague": "This nation is located in South Asia.",
+      "implicit": "It recently surpassed its neighbor to become the most populous state.",
+      "explicit": "It is the seventh-largest country by land area and home to the Taj Mahal.",
+      "updatedAt": "2026-12-09T05:40:38.111Z"
+    },
+    "mxbjeszbwa09sft": {
+      "vague": "This is a country that is also a continent.",
+      "implicit": "It is located in the Southern Hemisphere.",
+      "explicit": "It is famous for unique wildlife like kangaroos and koalas.",
+      "updatedAt": "2026-12-09T05:40:38.112Z"
+    },
+    "mxbjeszdbjqjmr8": {
+      "vague": "This is a massive polar region.",
+      "implicit": "It is located at the southernmost point of the globe.",
+      "explicit": "It is a frozen wasteland that covers an entire continent.",
+      "updatedAt": "2026-12-09T05:40:38.112Z"
+    },
+    "mxbjeszio69ald8": {
+      "vague": "This nation spans two continents.",
+      "implicit": "It is the largest country by landmass globally.",
+      "explicit": "It stretches from Eastern Europe across the entirety of Northern Asia.",
+      "updatedAt": "2026-12-09T05:40:38.112Z"
+    },
+    "mxbjeszkjad6y79": {
+      "vague": "This is a northernmost state in the US.",
+      "implicit": "It is separated from the contiguous states by Canada.",
+      "explicit": "It is known for its vast wilderness, glaciers, and extreme cold.",
+      "updatedAt": "2026-12-09T05:40:38.112Z"
+    },
+    "mxbjeszkfenf5j3": {
+      "vague": "This nation is located in Northern Europe.",
+      "implicit": "It is a Scandinavian country with a vast coastline.",
+      "explicit": "It holds the world record for the highest number of islands within its borders.",
+      "updatedAt": "2026-12-09T05:40:38.112Z"
+    },
+    "mxbjeszm9nxbtou": {
+      "vague": "This nation acts as a bridge between two continents.",
+      "implicit": "Its largest city sits on the Bosphorus Strait.",
+      "explicit": "It is a transcontinental republic bordering the Black Sea and the Mediterranean.",
+      "updatedAt": "2026-12-09T05:40:38.112Z"
+    },
+    "mxbjesznswxinkc": {
+      "vague": "This is an imaginary geographic marker.",
+      "implicit": "It circles the middle of the planet.",
+      "explicit": "It represents zero degrees latitude.",
+      "updatedAt": "2026-12-09T05:40:38.112Z"
+    },
+    "mxbjeszosk6xvlj": {
+      "vague": "This is a major city in Southwestern Europe.",
+      "implicit": "It is located near the geographic center of the Iberian Peninsula.",
+      "explicit": "It is the seat of the Spanish monarchy and government.",
+      "updatedAt": "2026-12-09T05:40:38.112Z"
+    },
+    "mxbjeszom12omlb": {
+      "vague": "This is a massive landmass in the North Atlantic.",
+      "implicit": "It is geographically part of North America but politically associated with Europe.",
+      "explicit": "It is covered mostly by a permanent ice sheet.",
+      "updatedAt": "2026-12-09T05:40:38.113Z"
+    },
+    "mxbjeszp12tpx8g": {
+      "vague": "This waterway flows through Western Russia.",
+      "implicit": "It empties into the Caspian Sea.",
+      "explicit": "It is the longest river in Europe by a significant margin.",
+      "updatedAt": "2026-12-09T05:40:38.113Z"
+    },
+    "mxbjeszqkj3diwk": {
+      "vague": "This is an island nation in the North Atlantic.",
+      "implicit": "It is known for its lush, green landscape.",
+      "explicit": "It is often associated with St. Patrick and folklore about leprechauns.",
+      "updatedAt": "2026-12-09T05:40:38.113Z"
+    },
+    "mxbjeszropnxi1t": {
+      "vague": "This nation lies to the north of the United States.",
+      "implicit": "It is the second-largest country in the world by area.",
+      "explicit": "It shares the longest international border in the world with the US.",
+      "updatedAt": "2026-12-09T05:40:38.113Z"
+    },
+    "mxbjeszr0g0iqcb": {
+      "vague": "This is a coastal capital in Western Europe.",
+      "implicit": "It sits on the Atlantic coast of the Iberian Peninsula.",
+      "explicit": "It is the westernmost capital city on the European mainland.",
+      "updatedAt": "2026-12-09T05:40:38.113Z"
+    },
+    "mxbjeszs1223l5n": {
+      "vague": "This is a sovereign microstate.",
+      "implicit": "It is entirely enclosed within a major European city.",
+      "explicit": "It is the smallest independent state in the world by both area and population.",
+      "updatedAt": "2026-12-09T05:40:38.113Z"
+    },
+    "mxbjeszsergj2dw": {
+      "vague": "This continent has a high number of independent states.",
+      "implicit": "It is the second-largest continent in terms of land area.",
+      "explicit": "It contains more sovereign nations than any other continent.",
+      "updatedAt": "2026-12-09T05:40:38.113Z"
+    },
+    "mxbjet0261065a8": {
+      "vague": "This South American nation is a top agricultural exporter.",
+      "implicit": "It is the primary global source for a popular caffeinated bean.",
+      "explicit": "It produces more of this commodity than any other country in the world.",
+      "updatedAt": "2026-12-09T05:40:38.113Z"
+    },
+    "mxbjet03yv97x2i": {
+      "vague": "This is a famous desert region.",
+      "implicit": "It is located along the western coast of South America.",
+      "explicit": "It is known as the driest non-polar place on Earth.",
+      "updatedAt": "2026-12-09T05:40:38.114Z"
+    },
+    "mxbjet04ks6vjk0": {
+      "vague": "This country is located in the Southern Hemisphere.",
+      "implicit": "It is famous for its vast marine biodiversity.",
+      "explicit": "It is home to the world's largest coral reef system.",
+      "updatedAt": "2026-12-09T05:40:38.114Z"
     }
   }
 }
