@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:09:10.982Z",
+  "publishedAt": "2026-12-09T05:09:17.979Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -152,6 +152,156 @@
       "implicit": "It describes lacking power or force.",
       "explicit": "It is the opposite of having great physical strength.",
       "updatedAt": "2026-12-09T05:09:10.629Z"
+    },
+    "mxbaaemdwlafjwv": {
+      "vague": "Consider sentence structure.",
+      "implicit": "Think about how to organize a series of items in a sentence.",
+      "explicit": "It is a small curved mark used to separate words or clauses.",
+      "updatedAt": "2026-12-09T05:09:16.954Z"
+    },
+    "mxbaaemdt3bjs41": {
+      "vague": "Think about time-based actions.",
+      "implicit": "It describes the action of using one's eyes in the past.",
+      "explicit": "It rhymes with law.",
+      "updatedAt": "2026-12-09T05:09:16.954Z"
+    },
+    "mxbaaemdajpu9mn": {
+      "vague": "Consider parts of speech.",
+      "implicit": "It refers to a general person rather than a specific individual.",
+      "explicit": "It represents someone who works in a school.",
+      "updatedAt": "2026-12-09T05:09:16.954Z"
+    },
+    "mxbaaemdouy7sz8": {
+      "vague": "Think about sound levels.",
+      "implicit": "It describes a state of low or no noise.",
+      "explicit": "It is the opposite of loud.",
+      "updatedAt": "2026-12-09T05:09:16.954Z"
+    },
+    "mxbaaemdiajhvzk": {
+      "vague": "Consider pronouns.",
+      "implicit": "It indicates ownership belonging to the speaker.",
+      "explicit": "It is a single-syllable word used to claim something for oneself.",
+      "updatedAt": "2026-12-09T05:09:16.954Z"
+    },
+    "mxbaaemdpwp4io7": {
+      "vague": "Consider pluralization rules.",
+      "implicit": "Words ending in 'f' often change their ending to 'ves'.",
+      "explicit": "This is what you see on trees in the autumn.",
+      "updatedAt": "2026-12-09T05:09:16.972Z"
+    },
+    "mxbaaemdcwdawgg": {
+      "vague": "Consider parts of speech.",
+      "implicit": "It is a word used to express sudden emotion.",
+      "explicit": "It is often used when someone is surprised by something impressive.",
+      "updatedAt": "2026-12-09T05:09:16.972Z"
+    },
+    "mxbaaemdzkefu4l": {
+      "vague": "Think about past actions.",
+      "implicit": "It describes the act of purchasing something in the past.",
+      "explicit": "It rhymes with caught.",
+      "updatedAt": "2026-12-09T05:09:16.972Z"
+    },
+    "mxbaaemdzrg18fy": {
+      "vague": "Think about synonyms.",
+      "implicit": "It is the initial phase of any activity.",
+      "explicit": "It is the opposite of finish.",
+      "updatedAt": "2026-12-09T05:09:16.972Z"
+    },
+    "mxbaaemdpcdeuv7": {
+      "vague": "Consider dimensions.",
+      "implicit": "It describes something with significant breadth.",
+      "explicit": "It is the opposite of narrow.",
+      "updatedAt": "2026-12-09T05:09:16.972Z"
+    },
+    "mxbaaemdf6rfgqx": {
+      "vague": "Think about verb types.",
+      "implicit": "It is often used to form perfect tenses.",
+      "explicit": "It is a common verb used to indicate possession or experience.",
+      "updatedAt": "2026-12-09T05:09:16.972Z"
+    },
+    "mxbaaemdkmez4xw": {
+      "vague": "Consider irregular plurals.",
+      "implicit": "It refers to more than one adult female.",
+      "explicit": "The word changes its vowel sound to indicate plurality.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaemde4jatt7": {
+      "vague": "Consider sentence types.",
+      "implicit": "It is a sentence that gives an instruction.",
+      "explicit": "It tells someone to perform an action regarding an entryway.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaemdyqyjino": {
+      "vague": "Think about time periods.",
+      "implicit": "It refers to something current or recent.",
+      "explicit": "It is the opposite of ancient.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaeme0ufjed2": {
+      "vague": "Consider orthography.",
+      "implicit": "It describes someone or something pleasing to the eye.",
+      "explicit": "It starts with 'B' and ends with 'ful'.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaeme9la8hn2": {
+      "vague": "Think about past actions.",
+      "implicit": "It describes the act of consuming liquid in the past.",
+      "explicit": "It rhymes with rank.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaemeow183gs": {
+      "vague": "Consider nouns.",
+      "implicit": "It refers to a group of people working together.",
+      "explicit": "It is a common term for a group of athletes.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaemebcw273y": {
+      "vague": "Think about antonyms.",
+      "implicit": "It means to refuse or decline something.",
+      "explicit": "It starts with 'R' and is the opposite of accept.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaeme2fkaqlj": {
+      "vague": "Consider pronouns.",
+      "implicit": "It points to a group of things further away.",
+      "explicit": "It starts with 'T' and refers to multiple items.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaemeaywdnhk": {
+      "vague": "Consider pluralization rules.",
+      "implicit": "Words ending in 'fe' often change to 'ves'.",
+      "explicit": "These are sharp tools used in the kitchen.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaeme0kaqu4v": {
+      "vague": "Consider sentence types.",
+      "implicit": "It conveys strong emotion or surprise.",
+      "explicit": "It ends with a specific punctuation mark used for emphasis.",
+      "updatedAt": "2026-12-09T05:09:16.978Z"
+    },
+    "mxbaaemenpcnqmj": {
+      "vague": "Think about outcomes.",
+      "implicit": "It describes the result of losing a contest.",
+      "explicit": "It is the opposite of victory.",
+      "updatedAt": "2026-12-09T05:09:16.984Z"
+    },
+    "mxbaaemek7yypvz": {
+      "vague": "Think about past actions.",
+      "implicit": "It describes the act of instructing someone in the past.",
+      "explicit": "It rhymes with brought.",
+      "updatedAt": "2026-12-09T05:09:16.984Z"
+    },
+    "mxbaaeme1h4c9hc": {
+      "vague": "Consider synonyms.",
+      "implicit": "It describes something of limited size.",
+      "explicit": "It is the opposite of huge.",
+      "updatedAt": "2026-12-09T05:09:16.984Z"
+    },
+    "mxbaaemecpjah2u": {
+      "vague": "Consider grammar rules.",
+      "implicit": "The verb must match the singular subject.",
+      "explicit": "It describes a person performing a daily action on foot.",
+      "updatedAt": "2026-12-09T05:09:16.984Z"
     }
   }
 }
