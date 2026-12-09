@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:16:21.022Z",
+  "publishedAt": "2026-12-09T06:16:41.891Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -32948,6 +32948,132 @@
       "implicit": "These are common errors in quantum computing systems.",
       "explicit": "One involves the loss of phase coherence, the other involves the loss of state purity.",
       "updatedAt": "2026-12-09T06:16:20.778Z"
+    },
+    "mxbk9mccpjid1qz": {
+      "vague": "Consider the behavior of particles under exchange.",
+      "implicit": "Relates to the permutation of identical particles.",
+      "explicit": "Refers to the parity of the state when two particles are swapped.",
+      "updatedAt": "2026-12-09T06:16:41.559Z"
+    },
+    "mxbk9mcdw3t1gqb": {
+      "vague": "Concerns how angular momenta interact.",
+      "implicit": "Involves the coupling of orbital and spin angular momentum.",
+      "explicit": "Distinguishes based on whether individual or total angular momenta are summed first.",
+      "updatedAt": "2026-12-09T06:16:41.559Z"
+    },
+    "mxbk9mcej045jm7": {
+      "vague": "Methods for extracting information from a system.",
+      "implicit": "Distinguishes between collapsing a state and extracting minimal information.",
+      "explicit": "One involves a collapse to an eigenstate, the other involves minimal disturbance.",
+      "updatedAt": "2026-12-09T06:16:41.559Z"
+    },
+    "mxbk9mcekacqknm": {
+      "vague": "Processes of light generation.",
+      "implicit": "Relates to the role of external photons in the emission process.",
+      "explicit": "One occurs naturally without external influence, the other is triggered by a photon.",
+      "updatedAt": "2026-12-09T06:16:41.560Z"
+    },
+    "mxbk9mcfb1jsg93": {
+      "vague": "Fields involving light and quantum states.",
+      "implicit": "Focuses on states that defy classical descriptions.",
+      "explicit": "Includes states with reduced noise in one quadrature and those outside classical bounds.",
+      "updatedAt": "2026-12-09T06:16:41.560Z"
+    },
+    "mxbk9mcgn1gxn0c": {
+      "vague": "Classifications of fundamental fields.",
+      "implicit": "Based on the transformation properties under rotation.",
+      "explicit": "Distinguishes between fields with zero intrinsic angular momentum and those with half-integer values.",
+      "updatedAt": "2026-12-09T06:16:41.560Z"
+    },
+    "mxbk9mcgu7xdgua": {
+      "vague": "Methods for preserving quantum information.",
+      "implicit": "Involves encoding logical qubits into physical ones.",
+      "explicit": "Includes a grid-based approach and one named after a specific physicist.",
+      "updatedAt": "2026-12-09T06:16:41.560Z"
+    },
+    "mxbk9mch4hatzzp": {
+      "vague": "Transferring quantum states across distances.",
+      "implicit": "Refers to the basic protocol versus multi-step processes.",
+      "explicit": "One is the foundational protocol, the other involves an intermediate step between nodes.",
+      "updatedAt": "2026-12-09T06:16:41.561Z"
+    },
+    "mxbk9mciezx1b7f": {
+      "vague": "Changes in state of matter at zero temperature.",
+      "implicit": "Categorized by the behavior of the derivative of ground state energy.",
+      "explicit": "One involves a discontinuity in the first derivative, the other in the second.",
+      "updatedAt": "2026-12-09T06:16:41.561Z"
+    },
+    "mxbk9mcj3hnehf0": {
+      "vague": "Nanoscale semiconductor structures.",
+      "implicit": "Refers to the method of fabrication.",
+      "explicit": "One is made via chemical synthesis, the other via crystal growth on a substrate.",
+      "updatedAt": "2026-12-09T06:16:41.562Z"
+    },
+    "mxbk9mck681utjr": {
+      "vague": "Tests for non-local correlations.",
+      "implicit": "Named after the authors of the respective papers.",
+      "explicit": "One involves four measurement settings, the other involves three or more parties.",
+      "updatedAt": "2026-12-09T06:16:41.562Z"
+    },
+    "mxbk9mckf6o4st3": {
+      "vague": "Theories attempting to unify fundamental forces.",
+      "implicit": "One focuses on one-dimensional objects, the other on quantized spacetime geometry.",
+      "explicit": "One uses vibrating strings, the other uses a spin network approach.",
+      "updatedAt": "2026-12-09T06:16:41.562Z"
+    },
+    "mxbk9mcllf3k3jw": {
+      "vague": "Systems interacting with a quantum environment.",
+      "implicit": "Refers to the memory effects of the environment.",
+      "explicit": "One assumes no memory of past states, the other relates to heat exchange.",
+      "updatedAt": "2026-12-09T06:16:41.563Z"
+    },
+    "mxbk9mcorsk773o": {
+      "vague": "Phases of matter with global properties.",
+      "implicit": "Related to the Hall effect and long-range entanglement.",
+      "explicit": "One is observed in 2D electron gases, the other is defined by non-local patterns.",
+      "updatedAt": "2026-12-09T06:16:41.563Z"
+    },
+    "mxbk9mcp8lt89b3": {
+      "vague": "Quasiparticles in lower-dimensional systems.",
+      "implicit": "Refers to the effect of exchanging particle positions.",
+      "explicit": "One type returns to the original state, the other picks up a complex phase.",
+      "updatedAt": "2026-12-09T06:16:41.563Z"
+    },
+    "mxbk9mcqpkuvci2": {
+      "vague": "Geometric phases in quantum evolution.",
+      "implicit": "Relates to adiabatic versus non-adiabatic cycles.",
+      "explicit": "One is named after the discoverer of the adiabatic phase, the other for general cycles.",
+      "updatedAt": "2026-12-09T06:16:41.564Z"
+    },
+    "mxbk9mcriiw5wa3": {
+      "vague": "Quantum signatures of classically chaotic systems.",
+      "implicit": "Involves energy levels and correlation functions.",
+      "explicit": "One looks at level statistics, the other looks at out-of-time-order correlators.",
+      "updatedAt": "2026-12-09T06:16:41.564Z"
+    },
+    "mxbk9mcsbjdggkw": {
+      "vague": "Symmetry breaking in quantum field theory.",
+      "implicit": "Relates to the conservation of currents.",
+      "explicit": "One involves the violation of symmetry in fermions, the other in scale invariance.",
+      "updatedAt": "2026-12-09T06:16:41.564Z"
+    },
+    "mxbk9mcvgdnrzvu": {
+      "vague": "Limits on the speed of quantum state evolution.",
+      "implicit": "Determined by energy uncertainty or average energy.",
+      "explicit": "One is named after two physicists for energy uncertainty, the other for average energy.",
+      "updatedAt": "2026-12-09T06:16:41.564Z"
+    },
+    "mxbk9mcx3j55p1d": {
+      "vague": "Quantifying the presence of superposition.",
+      "implicit": "Refers to the mathematical tools used to measure it.",
+      "explicit": "One uses the sum of absolute values of off-diagonal elements, the other uses distance to diagonal states.",
+      "updatedAt": "2026-12-09T06:16:41.564Z"
+    },
+    "mxbk9pe2jm4u7hr": {
+      "vague": "The basis of binary quantum information.",
+      "implicit": "These are the computational basis vectors.",
+      "explicit": "Represented as the two symbols used in binary logic.",
+      "updatedAt": "2026-12-09T06:16:41.565Z"
     }
   }
 }
