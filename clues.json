@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:27:31.504Z",
+  "publishedAt": "2026-12-09T06:27:41.102Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -39080,6 +39080,156 @@
       "implicit": "Think about something with a small opening.",
       "explicit": "It is the tool used for threading a needle.",
       "updatedAt": "2026-12-09T06:27:31.248Z"
+    },
+    "mxbkreit3iw1itb": {
+      "vague": "Think about intangible concepts.",
+      "implicit": "It is something that ceases to exist upon verbalization.",
+      "explicit": "Consider the state of absolute quietude.",
+      "updatedAt": "2026-12-09T06:27:40.824Z"
+    },
+    "mxbkreiugn80o50": {
+      "vague": "Focus on inanimate objects.",
+      "implicit": "Think of common household furniture.",
+      "explicit": "Consider the support structures of a dining surface.",
+      "updatedAt": "2026-12-09T06:27:40.824Z"
+    },
+    "mxbkreix30mj3rx": {
+      "vague": "Consider the source of the flame.",
+      "implicit": "Think about what is needed to ignite the other items.",
+      "explicit": "Focus on the tool used to create fire.",
+      "updatedAt": "2026-12-09T06:27:40.824Z"
+    },
+    "mxbkreiyg14t5r2": {
+      "vague": "Consider personal identity.",
+      "implicit": "It is something unique to you that others address you by.",
+      "explicit": "Think of the label used to identify you in conversation.",
+      "updatedAt": "2026-12-09T06:27:40.824Z"
+    },
+    "mxbkreizq8npsjz": {
+      "vague": "Focus on a physical object containing information.",
+      "implicit": "Think about a delivery system for written messages.",
+      "explicit": "Consider the contents of a standard envelope.",
+      "updatedAt": "2026-12-09T06:27:40.824Z"
+    },
+    "mxbkrej00f66vix": {
+      "vague": "Focus on the state of being.",
+      "implicit": "Consider a condition that is currently occurring.",
+      "explicit": "Think about asking someone if they are currently asleep.",
+      "updatedAt": "2026-12-09T06:27:40.825Z"
+    },
+    "mxbkrej1k5uns80": {
+      "vague": "Think about a fuel source.",
+      "implicit": "Consider something used for outdoor cooking.",
+      "explicit": "Think of the lifecycle of charcoal.",
+      "updatedAt": "2026-12-09T06:27:40.825Z"
+    },
+    "mxbkrej26k5itu5": {
+      "vague": "Focus on social interactions.",
+      "implicit": "It is an intangible social gesture.",
+      "explicit": "Consider what you offer when you are being polite or kind.",
+      "updatedAt": "2026-12-09T06:27:40.825Z"
+    },
+    "mxbkrej4ghrjuyj": {
+      "vague": "Think about a biological structure.",
+      "implicit": "Consider a place where life begins.",
+      "explicit": "Think of the interior of a fungal growth.",
+      "updatedAt": "2026-12-09T06:27:40.826Z"
+    },
+    "mxbkrej66ysq4mk": {
+      "vague": "Look at the spelling.",
+      "implicit": "Focus on the sequence of characters.",
+      "explicit": "Observe the character located between the two months.",
+      "updatedAt": "2026-12-09T06:27:40.826Z"
+    },
+    "mxbkrej722ugvuz": {
+      "vague": "Think about internal actions.",
+      "implicit": "It is a physical expression of emotion.",
+      "explicit": "Consider the facial reaction to something funny.",
+      "updatedAt": "2026-12-09T06:27:40.826Z"
+    },
+    "mxbkrej8hjlxbw5": {
+      "vague": "Consider family roles.",
+      "implicit": "Think about gender and sibling relationships.",
+      "explicit": "Analyze the biological impossibility of the specific kinship.",
+      "updatedAt": "2026-12-09T06:27:40.826Z"
+    },
+    "mxbkri9s2h3l60x": {
+      "vague": "Consider the act of possession.",
+      "implicit": "Focus on what you physically hold after the action.",
+      "explicit": "If you take two items, those are the ones in your possession.",
+      "updatedAt": "2026-12-09T06:27:40.826Z"
+    },
+    "mxbkria30fqjgvd": {
+      "vague": "Think about historical leadership.",
+      "implicit": "Consider the mid-20th century.",
+      "explicit": "Verify the specific individual serving in that role during that year.",
+      "updatedAt": "2026-12-09T06:27:40.826Z"
+    },
+    "mxbkriaa9th60km": {
+      "vague": "Think about the mechanics of overtaking.",
+      "implicit": "Consider the position of the person you just surpassed.",
+      "explicit": "If you replace the person in that specific rank, you take their spot.",
+      "updatedAt": "2026-12-09T06:27:40.826Z"
+    },
+    "mxbkriaediqfc5t": {
+      "vague": "Consider the calendar.",
+      "implicit": "Think about the leap year phenomenon.",
+      "explicit": "Check if the length of the second month is constant.",
+      "updatedAt": "2026-12-09T06:27:40.827Z"
+    },
+    "mxbkriagpjhmm8i": {
+      "vague": "Focus on the quantity you physically hold.",
+      "implicit": "The action defines your possession.",
+      "explicit": "The number you removed is the number you now have.",
+      "updatedAt": "2026-12-09T06:27:40.827Z"
+    },
+    "mxbkriajgnu0nth": {
+      "vague": "Consider global calendars.",
+      "implicit": "Think about whether a date exists in all nations.",
+      "explicit": "Every country has the same calendar dates.",
+      "updatedAt": "2026-12-09T06:27:40.827Z"
+    },
+    "mxbkriamw0rn96m": {
+      "vague": "Consider the rules of the sport.",
+      "implicit": "Think about the standard number of outs per half-inning.",
+      "explicit": "Verify the regulation count for a baseball half-inning.",
+      "updatedAt": "2026-12-09T06:27:40.827Z"
+    },
+    "mxbkrian5bv8eem": {
+      "vague": "Consider mechanical timepieces.",
+      "implicit": "Think about how a grandfather clock functions.",
+      "explicit": "Consider a clock that is broken or malfunctioning.",
+      "updatedAt": "2026-12-09T06:27:40.827Z"
+    },
+    "mxbkriapd6inq3v": {
+      "vague": "Focus on the beginning of the scenario.",
+      "implicit": "Think about who is operating the vehicle.",
+      "explicit": "The prompt identifies the operator at the start.",
+      "updatedAt": "2026-12-09T06:27:40.827Z"
+    },
+    "mxbkriaqhn1u9q1": {
+      "vague": "Consider units of measurement.",
+      "implicit": "Think about the definition of weight.",
+      "explicit": "Compare the mass of two identical quantities.",
+      "updatedAt": "2026-12-09T06:27:40.827Z"
+    },
+    "mxbkriarlfo4oij": {
+      "vague": "Consider the source of light.",
+      "implicit": "Think about the tool used to ignite the others.",
+      "explicit": "You cannot light anything without the ignition source.",
+      "updatedAt": "2026-12-09T06:27:40.827Z"
+    },
+    "mxbkriav29vdmmk": {
+      "vague": "Look at the word itself.",
+      "implicit": "Think about the spelling of the city.",
+      "explicit": "Check the first letter of the city name.",
+      "updatedAt": "2026-12-09T06:27:40.828Z"
+    },
+    "mxbkriax1sjmqjw": {
+      "vague": "Consider professional attire.",
+      "implicit": "Think about hygiene standards in food preparation.",
+      "explicit": "Consider the standard uniform for those handling raw meat.",
+      "updatedAt": "2026-12-09T06:27:40.828Z"
     }
   }
 }
