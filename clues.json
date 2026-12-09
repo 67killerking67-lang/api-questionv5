@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:57:19.472Z",
+  "publishedAt": "2026-12-09T05:57:33.678Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -26282,6 +26282,156 @@
       "implicit": "It is a flowing body of water.",
       "explicit": "The sides of this water feature are called by a financial term.",
       "updatedAt": "2026-12-09T05:57:19.207Z"
+    },
+    "mxbjwundfh6e00h": {
+      "vague": "Look toward the sky.",
+      "implicit": "These are celestial objects with icy cores.",
+      "explicit": "They leave a glowing trail behind them as they orbit the sun.",
+      "updatedAt": "2026-12-09T05:57:33.424Z"
+    },
+    "mxbjwunepzw61r4": {
+      "vague": "Consider protective outer layers.",
+      "implicit": "One is a hard-cased plant product, the other is a slow-moving reptile.",
+      "explicit": "Think of a hard-cased seed and a creature that carries its home on its back.",
+      "updatedAt": "2026-12-09T05:57:33.424Z"
+    },
+    "mxbjwunf34mr3b0": {
+      "vague": "Think about items with a flexible flap.",
+      "implicit": "One is worn on the foot, the other is a child's toy for pulling.",
+      "explicit": "One helps you walk, the other helps you transport items.",
+      "updatedAt": "2026-12-09T05:57:33.424Z"
+    },
+    "mxbjwung8x5jakm": {
+      "vague": "Think about geological events.",
+      "implicit": "These are mountains that erupt with molten material.",
+      "explicit": "They release ash and gas high into the atmosphere.",
+      "updatedAt": "2026-12-09T05:57:33.425Z"
+    },
+    "mxbjwunhdak1e9r": {
+      "vague": "Think about food items.",
+      "implicit": "One is harvested from trees, the other is a processed meat product.",
+      "explicit": "One grows on a branch, the other is encased in a synthetic or natural casing.",
+      "updatedAt": "2026-12-09T05:57:33.425Z"
+    },
+    "mxbjwunk32ku397": {
+      "vague": "Consider things that cover surfaces.",
+      "implicit": "Think about home improvement supplies.",
+      "explicit": "It is a liquid applied to walls to change their color.",
+      "updatedAt": "2026-12-09T05:57:33.425Z"
+    },
+    "mxbjwunmcjtw9ba": {
+      "vague": "Consider things that provide lift or structure.",
+      "implicit": "One travels through the air, the other houses people.",
+      "explicit": "One is a vehicle for flight, the other is a section of a large structure.",
+      "updatedAt": "2026-12-09T05:57:33.425Z"
+    },
+    "mxbjwunohueo2hy": {
+      "vague": "Think about the bottom of things.",
+      "implicit": "One is worn on a foot, the other lives in water.",
+      "explicit": "One is footwear, the other is an aquatic vertebrate.",
+      "updatedAt": "2026-12-09T05:57:33.425Z"
+    },
+    "mxbjwunp4daes08": {
+      "vague": "Think about anatomy.",
+      "implicit": "It is the central part of a visual organ.",
+      "explicit": "It is the dark circular opening in the center of the iris.",
+      "updatedAt": "2026-12-09T05:57:33.425Z"
+    },
+    "mxbjwunpejyy1dd": {
+      "vague": "Think about household structures.",
+      "implicit": "These are openings in a wall.",
+      "explicit": "One allows light and air in, the other allows you to enter a room.",
+      "updatedAt": "2026-12-09T05:57:33.425Z"
+    },
+    "mxbjwunqgoo7jfs": {
+      "vague": "Think about tools.",
+      "implicit": "It is a handheld device used for making holes.",
+      "explicit": "It is a rotating tool used for boring into wood or metal.",
+      "updatedAt": "2026-12-09T05:57:33.425Z"
+    },
+    "mxbjwunrilhhbkq": {
+      "vague": "Think about things that are thin and flat.",
+      "implicit": "One is used for writing, the other is a spectral entity.",
+      "explicit": "One is made of wood pulp, the other is a legendary apparition.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjwunsgbllwx5": {
+      "vague": "Think about sharp objects.",
+      "implicit": "One is used for fishing, the other is a projectile.",
+      "explicit": "One is a curved metal piece, the other is a pointed weapon.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjwuntikqhtd7": {
+      "vague": "Think about measuring instruments.",
+      "implicit": "One shows direction, the other shows time.",
+      "explicit": "One points north, the other has hands moving in a circle.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjwunu2x0phvh": {
+      "vague": "Think about sticky or competitive things.",
+      "implicit": "One is a thick black substance, the other is a sport.",
+      "explicit": "One is used for paving roads, the other involves a ball and a mound.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjwunv5uyesas": {
+      "vague": "Think about connection points.",
+      "implicit": "One is digital, the other is a beverage.",
+      "explicit": "One is a physical socket for electronics, the other is a fortified liquid.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjz6d55snp373": {
+      "vague": "Think about common yellow snacks.",
+      "implicit": "It is a long, curved fruit.",
+      "explicit": "It grows in bunches and is peeled before eating.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjz6d733firwy": {
+      "vague": "Think about Mediterranean dips.",
+      "implicit": "It is a legume-based spread.",
+      "explicit": "It is made from mashed beans and tahini.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjz6d9d42bknt": {
+      "vague": "Think about expensive seasonings.",
+      "implicit": "It comes from a specific purple flower.",
+      "explicit": "It is the dried stigma of a flower and is very costly.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjz6dbt2my87e": {
+      "vague": "Think about Italian cuisine.",
+      "implicit": "The name literally translates to small ears.",
+      "explicit": "A small, bowl-shaped pasta variety from Puglia.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjz6dc7pn6znj": {
+      "vague": "Think about melted toppings.",
+      "implicit": "It is a soft, white Italian cheese.",
+      "explicit": "It is the classic stretchy cheese used on most pies.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjz6de9704j8i": {
+      "vague": "Think about green produce.",
+      "implicit": "It is a creamy fruit used in Mexican cuisine.",
+      "explicit": "It has a large pit and is the base for a popular dip.",
+      "updatedAt": "2026-12-09T05:57:33.426Z"
+    },
+    "mxbjz6dfsh3dhpd": {
+      "vague": "Think about baking ingredients.",
+      "implicit": "It is a common tree nut.",
+      "explicit": "It is a sweet, nutty paste used in confections.",
+      "updatedAt": "2026-12-09T05:57:33.427Z"
+    },
+    "mxbjz6dg0tdg8vb": {
+      "vague": "Think about extreme heat.",
+      "implicit": "It is a modern hybrid chili.",
+      "explicit": "It is currently recognized as the record holder for heat.",
+      "updatedAt": "2026-12-09T05:57:33.427Z"
+    },
+    "mxbjz6dhvr0cwcf": {
+      "vague": "Think about Japanese drinks.",
+      "implicit": "It is a fermented grain beverage.",
+      "explicit": "It is brewed using a specific cereal grain.",
+      "updatedAt": "2026-12-09T05:57:33.427Z"
     }
   }
 }
