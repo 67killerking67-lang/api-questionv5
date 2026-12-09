@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:19:12.030Z",
+  "publishedAt": "2026-12-09T06:19:31.595Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -34106,6 +34106,156 @@
       "implicit": "The system for converting virtual earnings to real money.",
       "explicit": "The shorthand name for the developer exchange program.",
       "updatedAt": "2026-12-09T06:19:11.784Z"
+    },
+    "mxbkj7kst3a91ps": {
+      "vague": "Relates to the economy of the site.",
+      "implicit": "A centralized hub for creators to list their virtual creations.",
+      "explicit": "The formal term for the digital bazaar where users browse and acquire assets.",
+      "updatedAt": "2026-12-09T06:19:31.368Z"
+    },
+    "mxbkj7kt15zj8ix": {
+      "vague": "Relates to server access controls.",
+      "implicit": "Used to describe exclusive or restricted server instances.",
+      "explicit": "Often associated with high-status or paid access settings.",
+      "updatedAt": "2026-12-09T06:19:31.368Z"
+    },
+    "mxbkj7kv7t06nt7": {
+      "vague": "A fundamental server-side event.",
+      "implicit": "Occurs when a user successfully enters a session.",
+      "explicit": "The specific signal triggered by the Players service upon entry.",
+      "updatedAt": "2026-12-09T06:19:31.369Z"
+    },
+    "mxbkj7kwvetwg7j": {
+      "vague": "A protective layer for the engine.",
+      "implicit": "Designed to prevent unauthorized software manipulation.",
+      "explicit": "Named after a figure from Greek mythology associated with the sun.",
+      "updatedAt": "2026-12-09T06:19:31.369Z"
+    },
+    "mxbkj7kx3qj2rsm": {
+      "vague": "A method for monetization.",
+      "implicit": "Allows creators to offer special abilities or items to users.",
+      "explicit": "A digital ticket or permit bought within a specific experience.",
+      "updatedAt": "2026-12-09T06:19:31.369Z"
+    },
+    "mxbkj7ky328eeiy": {
+      "vague": "Relates to character anatomy.",
+      "implicit": "Refers to the number of joints in a standard avatar.",
+      "explicit": "The modern standard for character articulation replacing the legacy version.",
+      "updatedAt": "2026-12-09T06:19:31.369Z"
+    },
+    "mxbkj7kzly1pecg": {
+      "vague": "Relates to the platform's history.",
+      "implicit": "The year the public first gained access to the site.",
+      "explicit": "Occurred in the mid-2000s, specifically the year following 2005.",
+      "updatedAt": "2026-12-09T06:19:31.369Z"
+    },
+    "mxbkjc51dr8ltem": {
+      "vague": "A specialized programming tool.",
+      "implicit": "A derivative of a popular Brazilian-named language.",
+      "explicit": "The custom-built language optimized for performance within the engine.",
+      "updatedAt": "2026-12-09T06:19:31.369Z"
+    },
+    "mxbkjc55oqndbx4": {
+      "vague": "The entity behind the platform.",
+      "implicit": "The business organization that manages the site.",
+      "explicit": "The formal name of the company based in San Mateo.",
+      "updatedAt": "2026-12-09T06:19:31.369Z"
+    },
+    "mxbkjc58vbeadrn": {
+      "vague": "The primary medium of exchange.",
+      "implicit": "Used to purchase catalog items and developer products.",
+      "explicit": "A portmanteau of the platform name and a unit of money.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc5cgq1565y": {
+      "vague": "The software for creation.",
+      "implicit": "The integrated environment where developers build worlds.",
+      "explicit": "The official desktop application used for editing and publishing.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc5sjpydd7i": {
+      "vague": "A standard keyboard input.",
+      "implicit": "The longest key on the keyboard.",
+      "explicit": "The bottom-most, horizontal key used for vertical movement.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc5v9h7mprg": {
+      "vague": "A highly popular social experience.",
+      "implicit": "Focuses on raising virtual pets.",
+      "explicit": "A title featuring a verb and an exclamation mark.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc5xq99ded6": {
+      "vague": "Where users customize their appearance.",
+      "implicit": "The section of the site for managing character assets.",
+      "explicit": "The dedicated area for browsing and equipping catalog items.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc5y8xr4c8p": {
+      "vague": "A fundamental building block.",
+      "implicit": "The most basic geometric primitive in the engine.",
+      "explicit": "The primary object type used to construct 3D environments.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc60kh5pwt4": {
+      "vague": "A technical file format.",
+      "implicit": "Used to save local project files.",
+      "explicit": "A four-letter extension starting with a dot.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc61gacwjkh": {
+      "vague": "The top executive.",
+      "implicit": "A co-founder of the platform.",
+      "explicit": "Known for being the original creator of the underlying engine.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc62ssxux30": {
+      "vague": "A numerical constraint.",
+      "implicit": "The maximum length allowed for a community name.",
+      "explicit": "Half of a hundred.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc64kxk8iwm": {
+      "vague": "A backend service.",
+      "implicit": "Used to save player progress across sessions.",
+      "explicit": "The API responsible for persistent storage.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc664j4v5n2": {
+      "vague": "A basic coding command.",
+      "implicit": "Used to output text for debugging.",
+      "explicit": "The standard function followed by parentheses.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc67fmxmp5i": {
+      "vague": "A recurring payment plan.",
+      "implicit": "Provides monthly currency and extra benefits.",
+      "explicit": "The paid membership tier for dedicated users.",
+      "updatedAt": "2026-12-09T06:19:31.370Z"
+    },
+    "mxbkjc68yde0qt5": {
+      "vague": "A measurement of scale.",
+      "implicit": "The length of one side of the default workspace floor.",
+      "explicit": "A power of two, specifically two to the eleventh power.",
+      "updatedAt": "2026-12-09T06:19:31.371Z"
+    },
+    "mxbkjc69c6j3u38": {
+      "vague": "A server-side notification.",
+      "implicit": "Signals that a new client has connected.",
+      "explicit": "The specific event name within the Players service.",
+      "updatedAt": "2026-12-09T06:19:31.371Z"
+    },
+    "mxbkjc6abb4zmsu": {
+      "vague": "A social limit.",
+      "implicit": "The maximum number of connections one user can have.",
+      "explicit": "Double the amount of one hundred.",
+      "updatedAt": "2026-12-09T06:19:31.371Z"
+    },
+    "mxbkjc6fzshcjdv": {
+      "vague": "A mechanical connection.",
+      "implicit": "Allows parts to rotate around an axis.",
+      "explicit": "A specific type of joint used in physics-based movement.",
+      "updatedAt": "2026-12-09T06:19:31.371Z"
     }
   }
 }
