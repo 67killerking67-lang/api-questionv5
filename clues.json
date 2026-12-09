@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:02:28.649Z",
+  "publishedAt": "2026-12-09T06:02:44.041Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -28502,6 +28502,144 @@
       "implicit": "Consider the gourd family.",
       "explicit": "These are all varieties of edible gourds with thick skins and fleshy interiors.",
       "updatedAt": "2026-12-09T06:02:28.382Z"
+    },
+    "mxbk2eauht6d0mj": {
+      "vague": "Common plant-based snacks.",
+      "implicit": "Hard-shelled kernels often found in trail mix.",
+      "explicit": "One is often associated with marzipan, the other with a brain-like appearance.",
+      "updatedAt": "2026-12-09T06:02:43.770Z"
+    },
+    "mxbk2eavpiar8cx": {
+      "vague": "Consider the biological classification of this earthy ingredient.",
+      "implicit": "It is a subterranean organism that reproduces via spores.",
+      "explicit": "It belongs to the kingdom that includes mushrooms and molds.",
+      "updatedAt": "2026-12-09T06:02:43.770Z"
+    },
+    "mxbk2eav8ais97p": {
+      "vague": "Common garden produce with varying heat levels.",
+      "implicit": "These range from sweet and mild to extremely spicy.",
+      "explicit": "Includes a mild variety often stuffed and two popular spicy varieties used in salsas.",
+      "updatedAt": "2026-12-09T06:02:43.771Z"
+    },
+    "mxbk2eav74gnd3j": {
+      "vague": "Plant-based sources of protein.",
+      "implicit": "These grow in pods and are staples in many global diets.",
+      "explicit": "One is small and disk-shaped, the other is a key ingredient in hummus.",
+      "updatedAt": "2026-12-09T06:02:43.771Z"
+    },
+    "mxbk2eawhox2ecy": {
+      "vague": "Consider the nutritional profile of this grain-like seed.",
+      "implicit": "It contains all nine essential amino acids.",
+      "explicit": "It is a rare plant source that provides a complete amino acid profile.",
+      "updatedAt": "2026-12-09T06:02:43.771Z"
+    },
+    "mxbk2eawuff6s8w": {
+      "vague": "Common allium vegetables used for flavoring.",
+      "implicit": "These are members of the onion family with long green stalks.",
+      "explicit": "Includes a mild bulb variety, a long stalk variety, and a thin green-topped variety.",
+      "updatedAt": "2026-12-09T06:02:43.771Z"
+    },
+    "mxbk2eaxdexb4fx": {
+      "vague": "Staple crops harvested from grasses.",
+      "implicit": "These are foundational ingredients for bread and beer.",
+      "explicit": "One is the most common flour source, the other is widely used in brewing.",
+      "updatedAt": "2026-12-09T06:02:43.771Z"
+    },
+    "mxbk2eay491y7pl": {
+      "vague": "Popular steeped beverages.",
+      "implicit": "These are derived from the leaves of a specific shrub.",
+      "explicit": "Includes a partially oxidized variety, a powdered green version, and a bergamot-scented classic.",
+      "updatedAt": "2026-12-09T06:02:43.771Z"
+    },
+    "mxbk2eazj6zfzfl": {
+      "vague": "Common orchard fruits.",
+      "implicit": "These are popular, crunchy, round snacks often found in lunchboxes.",
+      "explicit": "One is a red-skinned variety named for a festival, the other is a popular Japanese-developed variety.",
+      "updatedAt": "2026-12-09T06:02:43.771Z"
+    },
+    "mxbk2eazc4wi8oh": {
+      "vague": "Consider the origin of this green condiment.",
+      "implicit": "The authentic version is rare and expensive to cultivate.",
+      "explicit": "Most commercial green paste is actually dyed root of a different plant.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb0kiyb0ty": {
+      "vague": "Dairy products produced from curdled milk.",
+      "implicit": "These range from soft and creamy to hard and aged.",
+      "explicit": "Includes a Dutch classic, a soft French variety, and a creamy Danish favorite.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb07l19zj5": {
+      "vague": "Plants that are both decorative and edible.",
+      "implicit": "These are often used as garnishes or in salads for color.",
+      "explicit": "One is a peppery-tasting bloom, the other is a tropical plant used for tea.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb102deut3": {
+      "vague": "Consider the source of this aromatic flavoring.",
+      "implicit": "It does not grow on a vine or tree in the traditional sense.",
+      "explicit": "It is the fruit of a tropical flowering plant in the orchid family.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb2e5dqalw": {
+      "vague": "Acidic liquids used for cooking and preservation.",
+      "implicit": "These are made through the fermentation of various liquids.",
+      "explicit": "Includes a dark Italian specialty, a Spanish fortified wine variety, and a fruit-based pantry staple.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb2g98v98w": {
+      "vague": "Marine animals known for heart-healthy fats.",
+      "implicit": "These are often found in cold waters.",
+      "explicit": "One is a popular pink-fleshed fish, the other is a small, oily, striped fish.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb3nolh8tq": {
+      "vague": "Consider the ingredients required to be classified as chocolate.",
+      "implicit": "It lacks the primary solid component derived from the cacao bean.",
+      "explicit": "It is composed primarily of cocoa butter, sugar, and milk solids without the cocoa mass.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb39u8oqsb": {
+      "vague": "Small, pitted stone fruits.",
+      "implicit": "They are often associated with summer harvests.",
+      "explicit": "One is a dark, sweet variety, the other is a yellow-red bicolor variety.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb4po4h6em": {
+      "vague": "Small, pungent ingredients used for condiments.",
+      "implicit": "These are harvested from a specific type of plant and ground into a paste.",
+      "explicit": "One is the standard bright variety, the other is a darker, earthier variety.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb562a0iki": {
+      "vague": "Edible marine vegetation.",
+      "implicit": "These are staples in East Asian cuisine.",
+      "explicit": "Includes a thin sheet variety, a leafy salad variety, and a thick kelp variety.",
+      "updatedAt": "2026-12-09T06:02:43.772Z"
+    },
+    "mxbk2eb5ms0xgxz": {
+      "vague": "Crops that have remained unchanged for millennia.",
+      "implicit": "These are often marketed for their high nutritional value.",
+      "explicit": "One is a colorful, tiny seed-like grain, the other is a nutty, chewy wheat variety.",
+      "updatedAt": "2026-12-09T06:02:43.773Z"
+    },
+    "mxbk2eb68exggu9": {
+      "vague": "Consider the botanical definition of this common salad vegetable.",
+      "implicit": "It develops from a single ovary and has seeds embedded in the flesh.",
+      "explicit": "Despite culinary usage, it fits the scientific criteria for a berry.",
+      "updatedAt": "2026-12-09T06:02:43.773Z"
+    },
+    "mxbk2eb6og69bkv": {
+      "vague": "Fruits known for their acidic, pulpy segments.",
+      "implicit": "These are often categorized by their thick rinds and fragrant oils.",
+      "explicit": "Includes a Japanese variety, a very large variety, and a tiny, peel-and-eat variety.",
+      "updatedAt": "2026-12-09T06:02:43.773Z"
+    },
+    "mxbk2eb7em7u7pt": {
+      "vague": "Plants known for their spicy heat.",
+      "implicit": "These are commonly used in Mexican and Southwestern cooking.",
+      "explicit": "One is a medium-heat green variety, the other is a mild, dark-skinned variety.",
+      "updatedAt": "2026-12-09T06:02:43.773Z"
     }
   }
 }
