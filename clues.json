@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:18:18.963Z",
+  "publishedAt": "2026-12-09T06:18:37.662Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -33662,6 +33662,156 @@
       "implicit": "It is the same as the maximum server player capacity.",
       "explicit": "It is two centuries worth of people.",
       "updatedAt": "2026-12-09T06:18:18.742Z"
+    },
+    "mxbkj2c2mc8fhv6": {
+      "vague": "Think about the platform's history.",
+      "implicit": "It is a personification of the platform creator's role.",
+      "explicit": "The name implies someone who constructs.",
+      "updatedAt": "2026-12-09T06:18:37.404Z"
+    },
+    "mxbkj2c3q3nqc23": {
+      "vague": "Consider who manages the platform's currency.",
+      "implicit": "It is the central organization behind the platform.",
+      "explicit": "The entity shares the same name as the platform itself.",
+      "updatedAt": "2026-12-09T06:18:37.404Z"
+    },
+    "mxbkj2c3h5vm8f3": {
+      "vague": "It relates to the physics engine settings.",
+      "implicit": "It is a specific numerical value used for downward force.",
+      "explicit": "It is exactly twenty times the standard Earth acceleration value.",
+      "updatedAt": "2026-12-09T06:18:37.404Z"
+    },
+    "mxbkj2c4qoctmc2": {
+      "vague": "Think about the capacity of the old account system.",
+      "implicit": "There was no upper limit on how many people could use this feature.",
+      "explicit": "The amount was infinite.",
+      "updatedAt": "2026-12-09T06:18:37.404Z"
+    },
+    "mxbkj2c4fmp3o3w": {
+      "vague": "It involves an early testing project.",
+      "implicit": "The title refers to a projectile-based combat setting.",
+      "explicit": "It features a classic launcher weapon in its name.",
+      "updatedAt": "2026-12-09T06:18:37.404Z"
+    },
+    "mxbkj2c5lwpz76m": {
+      "vague": "It is a modern content creation initiative.",
+      "implicit": "It allows independent creators to publish assets for the marketplace.",
+      "explicit": "The acronym stands for User Generated Content.",
+      "updatedAt": "2026-12-09T06:18:37.404Z"
+    },
+    "mxbkj2c6wt0ap7i": {
+      "vague": "It is a lightweight programming language.",
+      "implicit": "It is a common scripting language used in game engines.",
+      "explicit": "The name is a Portuguese word for moon.",
+      "updatedAt": "2026-12-09T06:18:37.405Z"
+    },
+    "mxbkj2c6sk3yure": {
+      "vague": "It is a financial program for creators.",
+      "implicit": "It is an abbreviation for a developer exchange system.",
+      "explicit": "It allows converting virtual currency to real-world funds.",
+      "updatedAt": "2026-12-09T06:18:37.405Z"
+    },
+    "mxbkj2c7xtyyoqw": {
+      "vague": "It is a hub for community discussion.",
+      "implicit": "It is the official site for those who build on the platform.",
+      "explicit": "The name combines a shortened word for builder and a meeting place.",
+      "updatedAt": "2026-12-09T06:18:37.405Z"
+    },
+    "mxbkj2c8c2hkqx0": {
+      "vague": "It refers to the dimensions of a standard foundation piece.",
+      "implicit": "The value is a power of two.",
+      "explicit": "It is the result of squaring 32 and doubling it twice.",
+      "updatedAt": "2026-12-09T06:18:37.405Z"
+    },
+    "mxbkj2c994x93mk": {
+      "vague": "It is a limit on vertical scaling.",
+      "implicit": "It matches the standard baseplate dimension.",
+      "explicit": "The number is two to the eleventh power.",
+      "updatedAt": "2026-12-09T06:18:37.406Z"
+    },
+    "mxbkj2c975fpvq0": {
+      "vague": "It is a basic manipulation tool.",
+      "implicit": "It is used to change an object's position in 3D space.",
+      "explicit": "The name describes the action of shifting an object.",
+      "updatedAt": "2026-12-09T06:18:37.406Z"
+    },
+    "mxbkj2cafc431tf": {
+      "vague": "It is a function used in the command line.",
+      "implicit": "It causes a humanoid to lose all health.",
+      "explicit": "It is a standard function name followed by empty parentheses.",
+      "updatedAt": "2026-12-09T06:18:37.406Z"
+    },
+    "mxbkj2cb4n6s5j2": {
+      "vague": "It is a style of typography.",
+      "implicit": "It is a modern sans-serif typeface.",
+      "explicit": "It shares its name with a famous fictional city.",
+      "updatedAt": "2026-12-09T06:18:37.406Z"
+    },
+    "mxbkj2cbntxb4h9": {
+      "vague": "It is a backend programming utility.",
+      "implicit": "It handles moving characters between different places.",
+      "explicit": "The name includes the word for moving across distances.",
+      "updatedAt": "2026-12-09T06:18:37.406Z"
+    },
+    "mxbkj2ccdeuf7vy": {
+      "vague": "It was a major update to character rigs.",
+      "implicit": "It refers to the number of joints in the body model.",
+      "explicit": "It occurred during the mid-2010s.",
+      "updatedAt": "2026-12-09T06:18:37.406Z"
+    },
+    "mxbkj2cd3uklauq": {
+      "vague": "It is a constraint on naming.",
+      "implicit": "It is a round number limit for characters.",
+      "explicit": "The limit is half of one hundred.",
+      "updatedAt": "2026-12-09T06:18:37.406Z"
+    },
+    "mxbkj2cedz4ifm4": {
+      "vague": "It is a signal sent when health reaches zero.",
+      "implicit": "It is a standard signal in the humanoid class.",
+      "explicit": "The name is the past tense of the verb to expire.",
+      "updatedAt": "2026-12-09T06:18:37.407Z"
+    },
+    "mxbkj2cekt7whsd": {
+      "vague": "It is the primary software for accessing the platform.",
+      "implicit": "It is the standard application for PC users.",
+      "explicit": "The name is the platform brand followed by the word for a participant.",
+      "updatedAt": "2026-12-09T06:18:37.407Z"
+    },
+    "mxbkj2cf6mel9k3": {
+      "vague": "It is a limit on community participation.",
+      "implicit": "It is a triple-digit cap.",
+      "explicit": "It is exactly one century.",
+      "updatedAt": "2026-12-09T06:18:37.407Z"
+    },
+    "mxbkj2cgahpclua": {
+      "vague": "It is a legal requirement for financial transactions.",
+      "implicit": "It is the age of a teenager.",
+      "explicit": "It is the first age where one is officially a teenager.",
+      "updatedAt": "2026-12-09T06:18:37.407Z"
+    },
+    "mxbkj2cg2u69u6q": {
+      "vague": "It is a container for code.",
+      "implicit": "It is the most basic object for logic.",
+      "explicit": "The name is literally the word for a set of instructions.",
+      "updatedAt": "2026-12-09T06:18:37.407Z"
+    },
+    "mxbkj2chbe1gq1q": {
+      "vague": "It is a tool for connecting parts.",
+      "implicit": "It allows rotation on a single axis.",
+      "explicit": "The name refers to a common door hardware piece.",
+      "updatedAt": "2026-12-09T06:18:37.408Z"
+    },
+    "mxbkj2cioaxc7ob": {
+      "vague": "It is a keyboard shortcut.",
+      "implicit": "It is one of the function keys.",
+      "explicit": "It is the key between F8 and F10.",
+      "updatedAt": "2026-12-09T06:18:37.408Z"
+    },
+    "mxbkj2ci4c7ng4z": {
+      "vague": "It is a limit on collectible items.",
+      "implicit": "It is a high number in the thousands.",
+      "explicit": "It is two and a half times one thousand.",
+      "updatedAt": "2026-12-09T06:18:37.408Z"
     }
   }
 }
