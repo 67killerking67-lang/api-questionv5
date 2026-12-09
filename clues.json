@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:57:48.212Z",
+  "publishedAt": "2026-12-09T05:58:06.147Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -26582,6 +26582,150 @@
       "implicit": "A staple of Korean cuisine.",
       "explicit": "Usually made with a specific type of leafy green and chili.",
       "updatedAt": "2026-12-09T05:57:47.973Z"
+    },
+    "mxbjz6dx4rz4qbt": {
+      "vague": "A common component in Italian green sauces.",
+      "implicit": "A seed harvested from specific conifer trees.",
+      "explicit": "The small, edible kernel found inside a cone.",
+      "updatedAt": "2026-12-09T05:58:05.910Z"
+    },
+    "mxbjz6dxx6r1oo9": {
+      "vague": "A light, airy dessert component.",
+      "implicit": "The clear portion of a common breakfast item.",
+      "explicit": "The protein-rich liquid separated from a yolk.",
+      "updatedAt": "2026-12-09T05:58:05.910Z"
+    },
+    "mxbjz6dy1j48y7p": {
+      "vague": "A popular aromatic used in baking.",
+      "implicit": "Harvested from the outer layer of a tropical tree.",
+      "explicit": "A woody, rolled quill harvested from a Cinnamomum tree.",
+      "updatedAt": "2026-12-09T05:58:05.910Z"
+    },
+    "mxbjz6dzkhuygmb": {
+      "vague": "A staple starch used in Northern Italy.",
+      "implicit": "Made from ground yellow cereal grains.",
+      "explicit": "A porridge made from boiled, milled maize.",
+      "updatedAt": "2026-12-09T05:58:05.910Z"
+    },
+    "mxbjz6dzdm9yio1": {
+      "vague": "A tropical produce item with a very distinct aroma.",
+      "implicit": "Known for its spiky exterior and strong scent.",
+      "explicit": "A large Southeast Asian fruit often banned from public transport due to its pungent smell.",
+      "updatedAt": "2026-12-09T05:58:05.911Z"
+    },
+    "mxbjz6e09hd7x3v": {
+      "vague": "A classic sweet confection.",
+      "implicit": "Requires a high concentration of a crystalline sweetener.",
+      "explicit": "A dense treat made by heating sucrose to a specific soft-ball stage.",
+      "updatedAt": "2026-12-09T05:58:05.911Z"
+    },
+    "mxbjz6e0zhzfykn": {
+      "vague": "A common base ingredient in many savory dishes.",
+      "implicit": "Grows underground as a layered, pungent structure.",
+      "explicit": "A pungent Allium that makes you cry when sliced.",
+      "updatedAt": "2026-12-09T05:58:05.911Z"
+    },
+    "mxbjz6e00kzmlv8": {
+      "vague": "A fundamental element of Japanese cuisine.",
+      "implicit": "A type of sea vegetable used for flavoring broth.",
+      "explicit": "Dried kelp used to create the base for traditional soup stocks.",
+      "updatedAt": "2026-12-09T05:58:05.911Z"
+    },
+    "mxbjz6e1hv19ss9": {
+      "vague": "A highly aromatic pantry staple.",
+      "implicit": "Harvested from a tropical evergreen tree before it blooms.",
+      "explicit": "A small, dark, nail-shaped spice often used in holiday baking.",
+      "updatedAt": "2026-12-09T05:58:05.911Z"
+    },
+    "mxbjz6e2utwoep1": {
+      "vague": "A smooth coating for desserts.",
+      "implicit": "Created by emulsifying a solid cocoa product with cream.",
+      "explicit": "A mixture of heavy cream and a dark, solid confection derived from cacao beans.",
+      "updatedAt": "2026-12-09T05:58:05.911Z"
+    },
+    "mxbjz6e256dsqvj": {
+      "vague": "A common orchard crop.",
+      "implicit": "Used to produce wine before it is aged into vinegar.",
+      "explicit": "A small, vine-growing berry used to make the traditional Italian condiment from Modena.",
+      "updatedAt": "2026-12-09T05:58:05.912Z"
+    },
+    "mxbjz6e3emi5mr8": {
+      "vague": "A traditional meat preparation.",
+      "implicit": "A thin cut of young bovine meat.",
+      "explicit": "The specific type of tender, young beef used in the classic breaded cutlet dish.",
+      "updatedAt": "2026-12-09T05:58:05.912Z"
+    },
+    "mxbjz6e3fbzgdi2": {
+      "vague": "A highly prized aromatic ingredient.",
+      "implicit": "Often used in Indian and Middle Eastern cooking.",
+      "explicit": "A green, pod-encased seed known for its complex, floral, and citrus-like flavor.",
+      "updatedAt": "2026-12-09T05:58:05.912Z"
+    },
+    "mxbjz6e4ncmekap": {
+      "vague": "A cooling Mediterranean dip.",
+      "implicit": "A fermented dairy product is the base.",
+      "explicit": "A thick, strained fermented milk product combined with cucumbers and garlic.",
+      "updatedAt": "2026-12-09T05:58:05.912Z"
+    },
+    "mxbjz6e4smtp4ne": {
+      "vague": "A crunchy garden produce.",
+      "implicit": "Often preserved in a brine or vinegar solution.",
+      "explicit": "A long, green, watery vegetable frequently turned into a salty snack.",
+      "updatedAt": "2026-12-09T05:58:05.912Z"
+    },
+    "mxbjzadgk080jo4": {
+      "vague": "A specific variety of cereal crop.",
+      "implicit": "Known for its high starch content and creamy texture when cooked.",
+      "explicit": "A short-grain Italian variety prized for its ability to absorb liquid.",
+      "updatedAt": "2026-12-09T05:58:05.912Z"
+    },
+    "mxbjzadj12bq7u4": {
+      "vague": "A popular Middle Eastern dip.",
+      "implicit": "A legume-based paste.",
+      "explicit": "A creamy spread made primarily from blended garbanzo beans.",
+      "updatedAt": "2026-12-09T05:58:05.913Z"
+    },
+    "mxbjzadlu92wgs1": {
+      "vague": "One of the most expensive ingredients by weight.",
+      "implicit": "Harvested from the stigma of a specific purple flower.",
+      "explicit": "A vibrant red spice derived from the Autumn Crocus.",
+      "updatedAt": "2026-12-09T05:58:05.913Z"
+    },
+    "mxbjzadpsaj28er": {
+      "vague": "A classic Italian dairy product.",
+      "implicit": "Known for its soft, melting quality.",
+      "explicit": "A fresh, white, semi-soft cheese traditionally made from buffalo or cow milk.",
+      "updatedAt": "2026-12-09T05:58:05.913Z"
+    },
+    "mxbjzadrtlldvvt": {
+      "vague": "A famous Japanese culinary export.",
+      "implicit": "The name refers to the seasoning of the starch, not the fish.",
+      "explicit": "A dish consisting of vinegared rice combined with various ingredients.",
+      "updatedAt": "2026-12-09T05:58:05.913Z"
+    },
+    "mxbjzaduf4hjn8w": {
+      "vague": "A warm, steeped infusion.",
+      "implicit": "Leaves from a specific plant are used.",
+      "explicit": "A drink made by steeping the dried leaves of Camellia sinensis in hot water.",
+      "updatedAt": "2026-12-09T05:58:05.913Z"
+    },
+    "mxbjzadw4dftudz": {
+      "vague": "A summer squash variety.",
+      "implicit": "Long, green, and often grilled or sautéed.",
+      "explicit": "A common green vegetable often referred to by its Italian name in many English-speaking regions.",
+      "updatedAt": "2026-12-09T05:58:05.914Z"
+    },
+    "mxbjzadx6oinv6i": {
+      "vague": "A technique for creating flaky pastry layers.",
+      "implicit": "Requires folding butter into dough repeatedly.",
+      "explicit": "A method of creating thin, alternating layers of fat and dough.",
+      "updatedAt": "2026-12-09T05:58:05.914Z"
+    },
+    "mxbjzadzmpvtepc": {
+      "vague": "A country famous for its culinary heritage.",
+      "implicit": "Located in North America.",
+      "explicit": "The nation where the folded tortilla dish originated.",
+      "updatedAt": "2026-12-09T05:58:05.914Z"
     }
   }
 }
