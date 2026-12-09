@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:23:39.571Z",
+  "publishedAt": "2026-12-09T05:23:51.710Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -8138,6 +8138,156 @@
       "implicit": "The total rotation around a central point.",
       "explicit": "The number of degrees in one full revolution.",
       "updatedAt": "2026-12-09T05:23:39.317Z"
+    },
+    "mxbidzig7byrd3h": {
+      "vague": "This involves basic arithmetic multiplication.",
+      "implicit": "It is the product of a dozen and a quarter of a dozen, or three times twenty.",
+      "explicit": "The result is exactly half of a gross.",
+      "updatedAt": "2026-12-09T05:23:51.514Z"
+    },
+    "mxbidzihne2j3y3": {
+      "vague": "This is a power of two calculation.",
+      "implicit": "It is the result of multiplying the first two-digit prime number by itself.",
+      "explicit": "The value is one more than twelve tens.",
+      "updatedAt": "2026-12-09T05:23:51.514Z"
+    },
+    "mxbidziiuc56mim": {
+      "vague": "This is a basic algebraic equation.",
+      "implicit": "The variable represents the difference between ten and five.",
+      "explicit": "Adding this value to five yields a perfect decade.",
+      "updatedAt": "2026-12-09T05:23:51.515Z"
+    },
+    "mxbidziiclf9lja": {
+      "vague": "This involves solving for a variable.",
+      "implicit": "The variable is half of the total provided.",
+      "explicit": "This is the number of items in a standard dozen.",
+      "updatedAt": "2026-12-09T05:23:51.515Z"
+    },
+    "mxbidzijhdddh0p": {
+      "vague": "This is a geometry question about polygons.",
+      "implicit": "The name of this shape shares a prefix with the number of days in a week.",
+      "explicit": "This polygon has one more side than a hexagon.",
+      "updatedAt": "2026-12-09T05:23:51.515Z"
+    },
+    "mxbidzij0qoir1z": {
+      "vague": "This is a calculation involving the product of all positive integers up to ten.",
+      "implicit": "It is the result of 10 times 9 times 8 times 7 times 6 times 5 times 4 times 3 times 2 times 1.",
+      "explicit": "The value is three million, six hundred twenty-eight thousand, eight hundred.",
+      "updatedAt": "2026-12-09T05:23:51.515Z"
+    },
+    "mxbidzika9avcbn": {
+      "vague": "A standard multiplication table fact.",
+      "implicit": "The product is between fifty and sixty.",
+      "explicit": "It is the result of multiplying the number of days in a week by the number of octaves in a piano.",
+      "updatedAt": "2026-12-09T05:23:51.515Z"
+    },
+    "mxbidzikinif1mr": {
+      "vague": "This concerns the geometry of lines on a coordinate plane.",
+      "implicit": "A line that does not rise or fall has no change in vertical position.",
+      "explicit": "The rate of change for a line parallel to the x-axis is neutral.",
+      "updatedAt": "2026-12-09T05:23:51.515Z"
+    },
+    "mxbidziklhlkbde": {
+      "vague": "A simple linear equation.",
+      "implicit": "The variable multiplied by three equals nine.",
+      "explicit": "The value is the square root of nine.",
+      "updatedAt": "2026-12-09T05:23:51.515Z"
+    },
+    "mxbidzilht45se3": {
+      "vague": "This is a fundamental calculus operation.",
+      "implicit": "Integrating a constant value with respect to a variable results in a linear term plus an unknown constant.",
+      "explicit": "The antiderivative of the unit value is the variable itself plus an integration constant.",
+      "updatedAt": "2026-12-09T05:23:51.515Z"
+    },
+    "mxbidzil9ojn07b": {
+      "vague": "This is a logarithmic operation.",
+      "implicit": "It asks for the exponent to which the base ten must be raised to get one hundred.",
+      "explicit": "The power is equivalent to the number of zeros in one hundred.",
+      "updatedAt": "2026-12-09T05:23:51.516Z"
+    },
+    "mxbidzil08d220o": {
+      "vague": "This is a question about a 3D geometric solid.",
+      "implicit": "The shape has the same number of faces as there are months in a year.",
+      "explicit": "It is a Platonic solid with pentagonal faces.",
+      "updatedAt": "2026-12-09T05:23:51.516Z"
+    },
+    "mxbidzildcx0c1z": {
+      "vague": "This relates to the properties of right-angled triangles.",
+      "implicit": "It describes the relationship between the lengths of the two shorter sides and the longest side.",
+      "explicit": "The sum of the squares of the legs equals the square of the hypotenuse.",
+      "updatedAt": "2026-12-09T05:23:51.516Z"
+    },
+    "mxbidzimg2g4vle": {
+      "vague": "A trigonometric function value.",
+      "implicit": "At this specific angle, the vertical coordinate on the unit circle is at its maximum.",
+      "explicit": "The value represents the peak of the sine wave.",
+      "updatedAt": "2026-12-09T05:23:51.517Z"
+    },
+    "mxbidzimu5gaz24": {
+      "vague": "A trigonometric function value.",
+      "implicit": "At this angle, the horizontal coordinate on the unit circle is at its maximum.",
+      "explicit": "The value is the same as the sine of ninety degrees.",
+      "updatedAt": "2026-12-09T05:23:51.517Z"
+    },
+    "mxbidzim8dagp5n": {
+      "vague": "A calculation of a portion of a whole.",
+      "implicit": "It is equivalent to one-tenth plus half of that tenth.",
+      "explicit": "Take one-tenth of sixty and add half of that amount.",
+      "updatedAt": "2026-12-09T05:23:51.517Z"
+    },
+    "mxbidzim8mmsksd": {
+      "vague": "This is a concept from calculus regarding approaching infinity.",
+      "implicit": "As the denominator grows larger without bound, the fraction becomes increasingly smaller.",
+      "explicit": "The value approaches the additive identity.",
+      "updatedAt": "2026-12-09T05:23:51.517Z"
+    },
+    "mxbidzinjdgz6qu": {
+      "vague": "This involves the definition of the imaginary unit.",
+      "implicit": "By definition, this value is the square root of negative one.",
+      "explicit": "Multiplying the imaginary unit by itself results in the negative of the multiplicative identity.",
+      "updatedAt": "2026-12-09T05:23:51.517Z"
+    },
+    "mxbidziovyg8w49": {
+      "vague": "This is a calculus operation on a trigonometric function.",
+      "implicit": "The rate of change of the wave function is another wave function shifted by ninety degrees.",
+      "explicit": "The result is the co-function of the original sine input.",
+      "updatedAt": "2026-12-09T05:23:51.517Z"
+    },
+    "mxbidzippqz2kuh": {
+      "vague": "This is a logarithmic property.",
+      "implicit": "The logarithm of the multiplicative identity is always this value, regardless of the base.",
+      "explicit": "The power to which any base must be raised to equal one is the additive identity.",
+      "updatedAt": "2026-12-09T05:23:51.517Z"
+    },
+    "mxbidzipjuzu763": {
+      "vague": "This is a special case in combinatorics and sequences.",
+      "implicit": "While intuition might suggest otherwise, this value is the multiplicative identity.",
+      "explicit": "It is the result of the empty product.",
+      "updatedAt": "2026-12-09T05:23:51.518Z"
+    },
+    "mxbidzipvdeg0vo": {
+      "vague": "This is an arithmetic series sum.",
+      "implicit": "It is the sum of integers from one to ten.",
+      "explicit": "The total is five times eleven.",
+      "updatedAt": "2026-12-09T05:23:51.518Z"
+    },
+    "mxbie3p468ewr7q": {
+      "vague": "This is an arithmetic operation involving powers.",
+      "implicit": "It is the number that, when multiplied by itself, equals eighty-one.",
+      "explicit": "The result is one less than ten.",
+      "updatedAt": "2026-12-09T05:23:51.518Z"
+    },
+    "mxbie3p91aa1mmk": {
+      "vague": "A basic subtraction problem.",
+      "implicit": "The result is the number of legs on a spider.",
+      "explicit": "It is the difference between fifteen and seven.",
+      "updatedAt": "2026-12-09T05:23:51.518Z"
+    },
+    "mxbie3pbz9ugkx2": {
+      "vague": "This is a measurement of an angle.",
+      "implicit": "It represents a quarter of a full circle.",
+      "explicit": "It is the measure of the corner of a square.",
+      "updatedAt": "2026-12-09T05:23:51.518Z"
     }
   }
 }
