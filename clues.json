@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:21:15.642Z",
+  "publishedAt": "2026-12-09T05:21:29.500Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -6680,6 +6680,156 @@
       "implicit": "Military engagements involving the Swedish army.",
       "explicit": "Both occurred in the Holy Roman Empire and were decisive for the Protestant cause.",
       "updatedAt": "2026-12-09T05:21:15.344Z"
+    },
+    "mxbi8puw4jasfnc": {
+      "vague": "Consider groups from early European history.",
+      "implicit": "These populations migrated during the late Roman period.",
+      "explicit": "Think of the groups that famously sacked Rome or settled in Gaul and Britain.",
+      "updatedAt": "2026-12-09T05:21:29.255Z"
+    },
+    "mxbi8puw9ekxr3t": {
+      "vague": "Think about South American geography.",
+      "implicit": "These societies thrived in mountainous regions long before colonial arrival.",
+      "explicit": "One is known for early artistic pottery, the other for complex irrigation and desert geoglyphs.",
+      "updatedAt": "2026-12-09T05:21:29.255Z"
+    },
+    "mxbi8puxxnezitl": {
+      "vague": "Focus on a 19th-century North American conflict.",
+      "implicit": "One engagement occurred near the end of the conflict, the other involved a waterway.",
+      "explicit": "The final major engagement took place in Louisiana; the other shares its name with a river in Ontario.",
+      "updatedAt": "2026-12-09T05:21:29.255Z"
+    },
+    "mxbi8puxv2gog5l": {
+      "vague": "Look at the Southern Hemisphere.",
+      "implicit": "These are three of the most populous or largest nations in the region.",
+      "explicit": "One is the largest Portuguese-speaking nation, one is famous for tango, and one is a long, thin coastal country.",
+      "updatedAt": "2026-12-09T05:21:29.255Z"
+    },
+    "mxbi8puzwk2acv5": {
+      "vague": "Consider the 18th-century intellectual movement.",
+      "implicit": "These thinkers focused on reason, liberty, and social contracts.",
+      "explicit": "One is a French satirist, the other an English philosopher who influenced the concept of natural rights.",
+      "updatedAt": "2026-12-09T05:21:29.256Z"
+    },
+    "mxbi8puzxl4wj54": {
+      "vague": "Think of medieval religious conflicts.",
+      "implicit": "These involve the struggle for a specific holy city and a major turning point in the Levant.",
+      "explicit": "One involved the capture of a key city in 1099, the other was a decisive victory for Saladin.",
+      "updatedAt": "2026-12-09T05:21:29.256Z"
+    },
+    "mxbi8pv0oog49ki": {
+      "vague": "Consider major powers in the Islamic world.",
+      "implicit": "These three dynasties dominated the region between the 14th and 19th centuries.",
+      "explicit": "One was based in Anatolia, one in Persia, and one in India.",
+      "updatedAt": "2026-12-09T05:21:29.256Z"
+    },
+    "mxbi8pv0d1v33n9": {
+      "vague": "Consider a 20th-century European internal conflict.",
+      "implicit": "These locations are associated with significant aerial bombardment and a long-standing siege.",
+      "explicit": "One is a city famously bombed by the Condor Legion, the other was the national capital under siege.",
+      "updatedAt": "2026-12-09T05:21:29.256Z"
+    },
+    "mxbi8pv1nn4xkbr": {
+      "vague": "Think about the era of steam and machinery.",
+      "implicit": "These individuals were pivotal in refining power sources and transportation.",
+      "explicit": "One improved the steam engine, the other is known as the father of the locomotive.",
+      "updatedAt": "2026-12-09T05:21:29.256Z"
+    },
+    "mxbi8pv2uo3yub3": {
+      "vague": "Think of the Golden Age of Athens.",
+      "implicit": "These authors are the pillars of classical tragedy.",
+      "explicit": "One wrote about Oedipus, one about Medea, and one is the earliest of the three.",
+      "updatedAt": "2026-12-09T05:21:29.256Z"
+    },
+    "mxbi8pv225pejv7": {
+      "vague": "Consider a mid-20th-century Asian conflict.",
+      "implicit": "One was a massive coordinated offensive, the other a long-standing siege of a base.",
+      "explicit": "One shares its name with a lunar new year, the other is a remote mountain base.",
+      "updatedAt": "2026-12-09T05:21:29.257Z"
+    },
+    "mxbi8ssnehn5q45": {
+      "vague": "Think of the major powers in the Second World War.",
+      "implicit": "These nations formed the primary alliance against the Allies.",
+      "explicit": "One is in Central Europe, one is a Mediterranean peninsula, and one is an East Asian island nation.",
+      "updatedAt": "2026-12-09T05:21:29.257Z"
+    },
+    "mxbi8sso6eql16h": {
+      "vague": "Consider ancient architectural marvels.",
+      "implicit": "These are among the original seven structures listed by ancient historians.",
+      "explicit": "One is in Egypt, one was a giant statue in Greece, and one was a famous beacon in Alexandria.",
+      "updatedAt": "2026-12-09T05:21:29.258Z"
+    },
+    "mxbi8sso5mlqabn": {
+      "vague": "Look at the early British settlements in North America.",
+      "implicit": "These are among the first thirteen territories that formed the original union.",
+      "explicit": "One is named after a queen, one after a duke, one after a king, and one is the Quaker state.",
+      "updatedAt": "2026-12-09T05:21:29.258Z"
+    },
+    "mxbi8ssorg06twn": {
+      "vague": "Think of the cradles of civilization.",
+      "implicit": "These waterways were essential for the development of early agriculture in the Near East and Africa.",
+      "explicit": "Two flow through Mesopotamia, and the third is the lifeblood of Egypt.",
+      "updatedAt": "2026-12-09T05:21:29.258Z"
+    },
+    "mxbi8sspwo5gixf": {
+      "vague": "Think of the colors found on the American banner.",
+      "implicit": "These are the three hues that make up the stripes and the field.",
+      "explicit": "The color of blood, the color of purity, and the color of the sky.",
+      "updatedAt": "2026-12-09T05:21:29.258Z"
+    },
+    "mxbi8ssp7xtrd4b": {
+      "vague": "Consider a tragic Roman natural disaster.",
+      "implicit": "These settlements were buried by volcanic ash in 79 AD.",
+      "explicit": "One is the most famous site near the volcano, the other was a coastal resort town.",
+      "updatedAt": "2026-12-09T05:21:29.258Z"
+    },
+    "mxbi8ssqvrm147t": {
+      "vague": "Consider the world's leading industrialized economies.",
+      "implicit": "These nations are part of an exclusive political forum.",
+      "explicit": "One is a North American country, two are major Western European powers.",
+      "updatedAt": "2026-12-09T05:21:29.258Z"
+    },
+    "mxbi8ssrch24ar1": {
+      "vague": "Think of the long-lasting imperial eras of East Asia.",
+      "implicit": "These periods are known for cultural, artistic, and territorial expansion.",
+      "explicit": "One is the namesake of the ethnic majority, one is a golden age of poetry, one is known for porcelain, and one is the last great native dynasty.",
+      "updatedAt": "2026-12-09T05:21:29.259Z"
+    },
+    "mxbi8ssrpedfq6t": {
+      "vague": "Think of the early 20th-century race to the bottom of the world.",
+      "implicit": "These men led the most famous expeditions to the geographic South Pole.",
+      "explicit": "One was a Norwegian who arrived first, the other was a British officer who arrived shortly after.",
+      "updatedAt": "2026-12-09T05:21:29.259Z"
+    },
+    "mxbi8sssua7ptq6": {
+      "vague": "Consider the English civil conflict of the 15th century.",
+      "implicit": "These are the two noble families that fought for the throne.",
+      "explicit": "Their respective symbols were a red flower and a white flower.",
+      "updatedAt": "2026-12-09T05:21:29.259Z"
+    },
+    "mxbi8sssg1xlg55": {
+      "vague": "Think of the geopolitical shifts following the Great War.",
+      "implicit": "These three multi-ethnic entities dissolved due to the conflict.",
+      "explicit": "One was based in Istanbul, one in Vienna, and one in Saint Petersburg.",
+      "updatedAt": "2026-12-09T05:21:29.259Z"
+    },
+    "mxbi8ssthutyvap": {
+      "vague": "Consider the early Roman Empire.",
+      "implicit": "These are the first four rulers following the transition from Republic to Empire.",
+      "explicit": "The first was the founder, the second was his stepson, the third was known for madness, and the fourth conquered Britain.",
+      "updatedAt": "2026-12-09T05:21:29.259Z"
+    },
+    "mxbi8sstq0e6579": {
+      "vague": "Think of the New Kingdom of Ancient Egypt.",
+      "implicit": "These rulers were part of a powerful dynasty during the 15th and 14th centuries BC.",
+      "explicit": "One is often called the Napoleon of Egypt, the other is known for his religious revolution.",
+      "updatedAt": "2026-12-09T05:21:29.260Z"
+    },
+    "mxbi8sst6k8mpp2": {
+      "vague": "Look at the region bordering the eastern sea in Northern Europe.",
+      "implicit": "These three nations regained independence after the collapse of the Soviet Union.",
+      "explicit": "Moving from north to south, they are the neighbors of Finland, Russia, and Belarus.",
+      "updatedAt": "2026-12-09T05:21:29.260Z"
     }
   }
 }
