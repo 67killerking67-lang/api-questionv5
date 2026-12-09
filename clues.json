@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:50:27.963Z",
+  "publishedAt": "2026-12-09T05:50:42.231Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -22478,6 +22478,150 @@
       "implicit": "Consider the late 19th-century patent holder for voice transmission.",
       "explicit": "The individual credited with the first successful voice transmission patent is often referred to by his full three-part name.",
       "updatedAt": "2026-12-09T05:50:27.632Z"
+    },
+    "mxbjk6l2vr0ogo0": {
+      "vague": "Consider marine geography.",
+      "implicit": "Think about the deepest oceanic depression.",
+      "explicit": "It is located in the western Pacific near a specific island chain.",
+      "updatedAt": "2026-12-09T05:50:41.976Z"
+    },
+    "mxbjk6l3ibevnqs": {
+      "vague": "Think about the periodic table.",
+      "implicit": "Consider the very first element listed.",
+      "explicit": "This gas is inert and follows hydrogen.",
+      "updatedAt": "2026-12-09T05:50:41.976Z"
+    },
+    "mxbjk6l38tu1nnc": {
+      "vague": "Consider ancient Egyptian monuments.",
+      "implicit": "Think about the creature depicted in the statue.",
+      "explicit": "The monument features a human face on a feline body.",
+      "updatedAt": "2026-12-09T05:50:41.976Z"
+    },
+    "mxbjk6l5v8v9ec2": {
+      "vague": "Think about musical instruments.",
+      "implicit": "Consider the standard keyboard layout.",
+      "explicit": "It consists of fifty-two white and thirty-six black keys.",
+      "updatedAt": "2026-12-09T05:50:41.976Z"
+    },
+    "mxbjk6l612bu5cc": {
+      "vague": "Consider ancient Roman architecture.",
+      "implicit": "Think about the location of this famous amphitheater.",
+      "explicit": "It is situated in the capital of Italy.",
+      "updatedAt": "2026-12-09T05:50:41.976Z"
+    },
+    "mxbjk6l6dahthl5": {
+      "vague": "Think about human anatomy.",
+      "implicit": "Consider the digestive process.",
+      "explicit": "A highly corrosive substance is required to break down food.",
+      "updatedAt": "2026-12-09T05:50:41.976Z"
+    },
+    "mxbjk6l7zdpgizv": {
+      "vague": "Consider physics and construction.",
+      "implicit": "Think about how metal reacts to heat.",
+      "explicit": "The iron structure increases in height during warmer months.",
+      "updatedAt": "2026-12-09T05:50:41.976Z"
+    },
+    "mxbjk6l8cfy13db": {
+      "vague": "Consider American history.",
+      "implicit": "Think about the founding of the nation.",
+      "explicit": "This event occurred in the late 18th century.",
+      "updatedAt": "2026-12-09T05:50:41.976Z"
+    },
+    "mxbjk6l8ndwxna4": {
+      "vague": "Consider military history.",
+      "implicit": "Think about a conflict between two island nations.",
+      "explicit": "The confrontation ended in less than an hour.",
+      "updatedAt": "2026-12-09T05:50:41.977Z"
+    },
+    "mxbjk6l90cknf8v": {
+      "vague": "Consider typography.",
+      "implicit": "Think about the small mark above certain letters.",
+      "explicit": "It is the specific name for the dot on a lowercase vertical stroke.",
+      "updatedAt": "2026-12-09T05:50:41.977Z"
+    },
+    "mxbjk6lbgnnm4bo": {
+      "vague": "Consider etymology.",
+      "implicit": "Think about the origin of color names.",
+      "explicit": "The name for this hue was borrowed from a citrus fruit.",
+      "updatedAt": "2026-12-09T05:50:41.977Z"
+    },
+    "mxbjk9plnokj617": {
+      "vague": "Consider marine biology.",
+      "implicit": "Think about the anatomy of cephalopods.",
+      "explicit": "This creature requires multiple pumps for its circulatory system.",
+      "updatedAt": "2026-12-09T05:50:41.977Z"
+    },
+    "mxbjk9pr8zutn9h": {
+      "vague": "Consider human anatomy.",
+      "implicit": "Think about respiratory organs.",
+      "explicit": "Humans possess a pair of these organs, not four.",
+      "updatedAt": "2026-12-09T05:50:41.977Z"
+    },
+    "mxbjk9pwdu9k6hd": {
+      "vague": "Consider the calendar.",
+      "implicit": "Think about the extra day added periodically.",
+      "explicit": "This occurs every four years to align with the solar cycle.",
+      "updatedAt": "2026-12-09T05:50:41.977Z"
+    },
+    "mxbjk9pyuqu6gh0": {
+      "vague": "Consider chemical formulas.",
+      "implicit": "Think about the composition of a common liquid.",
+      "explicit": "The formula consists of two hydrogen atoms and one oxygen atom.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q0yqfqrup": {
+      "vague": "Consider geometry.",
+      "implicit": "Think about the number of sides on a four-sided polygon.",
+      "explicit": "A quadrilateral has exactly four equal sides.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q1qrtji65": {
+      "vague": "Consider Asian geography.",
+      "implicit": "Think about the modern seat of government.",
+      "explicit": "The current capital is the most populous city in the country.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q1wkz8wwl": {
+      "vague": "Consider mineralogy.",
+      "implicit": "Think about the hardest natural substance.",
+      "explicit": "It is an allotrope of a common non-metal element.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q2hbj2emo": {
+      "vague": "Consider polar wildlife.",
+      "implicit": "Think about the southern hemisphere.",
+      "explicit": "These flightless birds are endemic to the Antarctic region.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q3vxjzlo0": {
+      "vague": "Consider astronomy.",
+      "implicit": "Think about the center of our solar system.",
+      "explicit": "Our planet revolves around a massive star.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q3rwlgoca": {
+      "vague": "Consider human anatomy.",
+      "implicit": "Think about the skeletal structure of a mature person.",
+      "explicit": "The count is over two hundred but under two hundred and ten.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q42z7ebwl": {
+      "vague": "Consider celestial bodies.",
+      "implicit": "Think about how the night sky is illuminated.",
+      "explicit": "It reflects light from a star rather than producing its own.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q50g122vt": {
+      "vague": "Consider global geography.",
+      "implicit": "Think about the largest hot desert.",
+      "explicit": "The Antarctic is technically larger than the one in North Africa.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
+    },
+    "mxbjk9q6sy3x5z4": {
+      "vague": "Consider insect capabilities.",
+      "implicit": "Think about proportional strength.",
+      "explicit": "These small creatures can carry significantly more than their own mass.",
+      "updatedAt": "2026-12-09T05:50:41.978Z"
     }
   }
 }
