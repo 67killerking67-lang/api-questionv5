@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:28:51.908Z",
+  "publishedAt": "2026-12-09T05:29:02.448Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -12146,6 +12146,156 @@
       "implicit": "They produce their own food using sunlight.",
       "explicit": "They are organisms that synthesize organic compounds from inorganic sources.",
       "updatedAt": "2026-12-09T05:28:51.680Z"
+    },
+    "mxbj60e0xyrzf7j": {
+      "vague": "Consider the physical state of elements at standard conditions.",
+      "implicit": "Think about the only metallic element that flows at room temperature.",
+      "explicit": "It is the element used in old-fashioned thermometers.",
+      "updatedAt": "2026-12-09T05:29:02.194Z"
+    },
+    "mxbj60e0rmn48bi": {
+      "vague": "Consider the numerical scale used to measure acidity.",
+      "implicit": "Values below seven indicate a specific chemical property.",
+      "explicit": "Substances with high concentrations of hydronium ions fall on the lower end of the scale.",
+      "updatedAt": "2026-12-09T05:29:02.195Z"
+    },
+    "mxbj60e0l73ncj2": {
+      "vague": "Consider the four fundamental interactions of physics.",
+      "implicit": "It is the weakest of the forces that govern the universe.",
+      "explicit": "It is the force responsible for keeping planets in orbit despite its low relative strength.",
+      "updatedAt": "2026-12-09T05:29:02.195Z"
+    },
+    "mxbj60e2d9dpero": {
+      "vague": "Think about the structure of an atom.",
+      "implicit": "Consider the model where smaller particles circle a central dense core.",
+      "explicit": "This is the classic Bohr model representation of subatomic motion.",
+      "updatedAt": "2026-12-09T05:29:02.195Z"
+    },
+    "mxbj60e3afat2cw": {
+      "vague": "Think about the internal composition of our planet.",
+      "implicit": "Consider the state of matter at the center of the Earth.",
+      "explicit": "Seismic waves reveal that the inner region is molten metal.",
+      "updatedAt": "2026-12-09T05:29:02.195Z"
+    },
+    "mxbj60e3t7eexgs": {
+      "vague": "Consider the periodic table of elements.",
+      "implicit": "It belongs to the group of elements that are chemically inert.",
+      "explicit": "It is the lightest element in the group located in the far right column.",
+      "updatedAt": "2026-12-09T05:29:02.196Z"
+    },
+    "mxbj60e4mnn7ioe": {
+      "vague": "Consider the biological definition of life.",
+      "implicit": "These entities require a host cell to replicate.",
+      "explicit": "They lack independent metabolism and cellular structure.",
+      "updatedAt": "2026-12-09T05:29:02.196Z"
+    },
+    "mxbj60e55d4qd77": {
+      "vague": "Think about the second law of thermodynamics.",
+      "implicit": "This concept relates to the dispersal of energy in a system.",
+      "explicit": "It measures the degree of disorder or randomness in a closed system.",
+      "updatedAt": "2026-12-09T05:29:02.196Z"
+    },
+    "mxbj60e5t84r51b": {
+      "vague": "Consider the allotropes of a common element.",
+      "implicit": "It is a pure form of an element found in the fourth group of the periodic table.",
+      "explicit": "It is the hardest naturally occurring substance known, composed entirely of one element.",
+      "updatedAt": "2026-12-09T05:29:02.196Z"
+    },
+    "mxbj60e6uw638d0": {
+      "vague": "Consider the medium required for mechanical waves.",
+      "implicit": "Think about what is needed for vibrations to propagate.",
+      "explicit": "In the absence of a medium, these mechanical vibrations cannot be transmitted.",
+      "updatedAt": "2026-12-09T05:29:02.196Z"
+    },
+    "mxbj60e70yjy80f": {
+      "vague": "Consider the classification of subatomic particles.",
+      "implicit": "It is a force-carrying particle with integer spin.",
+      "explicit": "This particle is the quantum of the electromagnetic field.",
+      "updatedAt": "2026-12-09T05:29:02.197Z"
+    },
+    "mxbj60e7w396xrn": {
+      "vague": "Consider the geological definition of naturally occurring solids.",
+      "implicit": "It is a common silicate compound with a specific crystal structure.",
+      "explicit": "It is the second most abundant material in the Earth's continental crust.",
+      "updatedAt": "2026-12-09T05:29:02.197Z"
+    },
+    "mxbj60e8appxrwv": {
+      "vague": "Consider the principles of special relativity.",
+      "implicit": "As an object approaches the speed of light, its energy increases.",
+      "explicit": "Relativistic effects show that energy and inertia are linked to velocity.",
+      "updatedAt": "2026-12-09T05:29:02.198Z"
+    },
+    "mxbj60e804gvl6h": {
+      "vague": "Think about the evolution of the cosmos.",
+      "implicit": "Observations show that galaxies are moving away from each other.",
+      "explicit": "The expansion of space contradicts the idea of a fixed, unchanging cosmos.",
+      "updatedAt": "2026-12-09T05:29:02.198Z"
+    },
+    "mxbj60e9x37p54d": {
+      "vague": "Consider the building blocks of matter.",
+      "implicit": "These are the constituents that make up protons and neutrons.",
+      "explicit": "They are considered elementary particles that cannot be broken down further.",
+      "updatedAt": "2026-12-09T05:29:02.198Z"
+    },
+    "mxbj64jc73sslkg": {
+      "vague": "Think about the process of photosynthesis.",
+      "implicit": "Plants take in this byproduct of human respiration.",
+      "explicit": "It is a greenhouse gas consisting of one atom of carbon and two of oxygen.",
+      "updatedAt": "2026-12-09T05:29:02.198Z"
+    },
+    "mxbj64jiqphnuvr": {
+      "vague": "Consider our solar system's hierarchy.",
+      "implicit": "This gas giant is the largest object orbiting our star.",
+      "explicit": "It is known for its Great Red Spot and numerous moons.",
+      "updatedAt": "2026-12-09T05:29:02.198Z"
+    },
+    "mxbj64jk4684hmj": {
+      "vague": "Think about what sustains life on our planet.",
+      "implicit": "It is the massive star at the center of our system.",
+      "explicit": "It provides the light and heat necessary for biological processes.",
+      "updatedAt": "2026-12-09T05:29:02.198Z"
+    },
+    "mxbj64jnj98az78": {
+      "vague": "Consider the thermal properties of common substances.",
+      "implicit": "This is the point where liquid transitions to solid.",
+      "explicit": "It is the baseline value on the metric scale for thermal measurement.",
+      "updatedAt": "2026-12-09T05:29:02.198Z"
+    },
+    "mxbj64jqx5orp8i": {
+      "vague": "Think about biological blueprints.",
+      "implicit": "This molecule resides in the nucleus of cells.",
+      "explicit": "It is a double-helix structure containing hereditary information.",
+      "updatedAt": "2026-12-09T05:29:02.199Z"
+    },
+    "mxbj64jrtqq4l9g": {
+      "vague": "Consider the interaction between celestial bodies.",
+      "implicit": "The ocean levels rise and fall due to the pull of a nearby satellite.",
+      "explicit": "It is caused by the gravitational influence of the Earth's natural companion.",
+      "updatedAt": "2026-12-09T05:29:02.199Z"
+    },
+    "mxbj64jt694kbcm": {
+      "vague": "Think about floral resources.",
+      "implicit": "Bees gather this sugary liquid from flowers.",
+      "explicit": "It is the primary ingredient bees process into a sweet, golden substance.",
+      "updatedAt": "2026-12-09T05:29:02.199Z"
+    },
+    "mxbj64juraj7gyi": {
+      "vague": "Consider the simplest element.",
+      "implicit": "This element sits at the very start of the periodic table.",
+      "explicit": "It consists of one proton and one electron.",
+      "updatedAt": "2026-12-09T05:29:02.199Z"
+    },
+    "mxbj64jvv3u0b6v": {
+      "vague": "Think about our position in space.",
+      "implicit": "We reside in a massive spiral collection of stars.",
+      "explicit": "It is the name of the band of light visible in the night sky.",
+      "updatedAt": "2026-12-09T05:29:02.199Z"
+    },
+    "mxbj64jwh80lvug": {
+      "vague": "Consider the composition of stars.",
+      "implicit": "It is the lightest and most common element in existence.",
+      "explicit": "It makes up the vast majority of the matter in the observable universe.",
+      "updatedAt": "2026-12-09T05:29:02.199Z"
     }
   }
 }
