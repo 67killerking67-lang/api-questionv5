@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:03:05.051Z",
+  "publishedAt": "2026-12-09T06:03:25.845Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -28784,6 +28784,150 @@
       "implicit": "These are essential aromatics in many savory recipes.",
       "explicit": "One is a common purple-skinned variety, while the other is small, elongated, and milder.",
       "updatedAt": "2026-12-09T06:03:04.809Z"
+    },
+    "mxbk2hjijonpfur": {
+      "vague": "Common orchard produce.",
+      "implicit": "Popular snack fruit often found in school lunches.",
+      "explicit": "One is known for its tart green skin, the other for its sweet red variety.",
+      "updatedAt": "2026-12-09T06:03:25.542Z"
+    },
+    "mxbk2hjjtw9q7am": {
+      "vague": "Dairy products from a European nation.",
+      "implicit": "Often used in pasta, pizza, or as a table cheese.",
+      "explicit": "Includes a soft fresh curd, a hard grating variety, and a creamy whey-based option.",
+      "updatedAt": "2026-12-09T06:03:25.543Z"
+    },
+    "mxbk2hjk5uac4l7": {
+      "vague": "Popular brewed beverages.",
+      "implicit": "Leaves steeped in hot water.",
+      "explicit": "One is unoxidized and vegetal, the other is partially oxidized.",
+      "updatedAt": "2026-12-09T06:03:25.543Z"
+    },
+    "mxbk2hjkn9r647v": {
+      "vague": "Staple agricultural crops.",
+      "implicit": "Used as a base for many meals or side dishes.",
+      "explicit": "One is an ancient Andean seed, the other is a common cereal used in brewing.",
+      "updatedAt": "2026-12-09T06:03:25.543Z"
+    },
+    "mxbk2hjlrqsoy8g": {
+      "vague": "Exotic produce.",
+      "implicit": "Grown in warm, sunny climates.",
+      "explicit": "One is orange-fleshed and sweet, the other is soft and often used in smoothies.",
+      "updatedAt": "2026-12-09T06:03:25.543Z"
+    },
+    "mxbk2hjmxak1qc4": {
+      "vague": "Preserved produce.",
+      "implicit": "Water removed to extend shelf life.",
+      "explicit": "One is a shriveled grape, the other is a sweet fruit from a palm tree.",
+      "updatedAt": "2026-12-09T06:03:25.544Z"
+    },
+    "mxbk2hjmfnfmfdv": {
+      "vague": "Green plant additions.",
+      "implicit": "Used to brighten flavors in cooking.",
+      "explicit": "One has large, rounded leaves for pesto; the other has curly or flat leaves for garnishing.",
+      "updatedAt": "2026-12-09T06:03:25.544Z"
+    },
+    "mxbk2hjno85b2mr": {
+      "vague": "Acidic liquid condiments.",
+      "implicit": "Used for dressings and marinades.",
+      "explicit": "One is dark and aged from Italy, the other is made from fermented fruit juice.",
+      "updatedAt": "2026-12-09T06:03:25.544Z"
+    },
+    "mxbk2hjofsjzkry": {
+      "vague": "Kitchen pantry staples.",
+      "implicit": "Used for frying or sautéing.",
+      "explicit": "One comes from a Mediterranean fruit, the other is extracted from a yellow-flowered crop.",
+      "updatedAt": "2026-12-09T06:03:25.544Z"
+    },
+    "mxbk2hjpnxf64mo": {
+      "vague": "Marine life used in raw preparations.",
+      "implicit": "Popular staples in Japanese cuisine.",
+      "explicit": "One is a large, meaty red fish; the other is a pink-fleshed fish often imported from cold waters.",
+      "updatedAt": "2026-12-09T06:03:25.546Z"
+    },
+    "mxbk2hjqpbyxafj": {
+      "vague": "Components of a classic Italian sauce.",
+      "implicit": "Blended into a vibrant green paste.",
+      "explicit": "Requires a specific fragrant leaf, a crunchy nut, and a pungent bulb.",
+      "updatedAt": "2026-12-09T06:03:25.546Z"
+    },
+    "mxbk2hjr8x2egh8": {
+      "vague": "Foundational culinary liquids.",
+      "implicit": "Part of the five mother sauces.",
+      "explicit": "One is a white roux-based sauce, the other is an emulsified butter and egg yolk sauce.",
+      "updatedAt": "2026-12-09T06:03:25.546Z"
+    },
+    "mxbk2hjsurr54ye": {
+      "vague": "Baking components.",
+      "implicit": "Cultured mixtures for bread.",
+      "explicit": "One is named after a cereal grain, the other is named after the most common bread flour.",
+      "updatedAt": "2026-12-09T06:03:25.546Z"
+    },
+    "mxbk2hjsc0vr6xm": {
+      "vague": "Preserved garden produce.",
+      "implicit": "Tangy foods made through bacterial action.",
+      "explicit": "One is a spicy Korean staple, the other is a classic German cabbage dish.",
+      "updatedAt": "2026-12-09T06:03:25.546Z"
+    },
+    "mxbk2hjtzjug7f1": {
+      "vague": "Orchard fruits.",
+      "implicit": "Popular for eating raw or baking.",
+      "explicit": "One is a bell-shaped summer fruit, the other is a soft-fleshed winter variety.",
+      "updatedAt": "2026-12-09T06:03:25.547Z"
+    },
+    "mxbk2hjukxpv3xp": {
+      "vague": "Botanical items used in food.",
+      "implicit": "Often used for garnish or salads.",
+      "explicit": "One has a peppery taste, the other is often used in teas and drinks.",
+      "updatedAt": "2026-12-09T06:03:25.547Z"
+    },
+    "mxbk2hjxmhsqx4e": {
+      "vague": "Non-commercial garden produce.",
+      "implicit": "Varieties prized for flavor over appearance.",
+      "explicit": "One is a large, ribbed variety; the other is named after a Native American tribe.",
+      "updatedAt": "2026-12-09T06:03:25.547Z"
+    },
+    "mxbk2hjywl9fw87": {
+      "vague": "Hard-skinned garden produce.",
+      "implicit": "Commonly prepared in the autumn.",
+      "explicit": "One is shaped like a small nut, the other is a small, striped, elongated variety.",
+      "updatedAt": "2026-12-09T06:03:25.547Z"
+    },
+    "mxbk2hjzw83hnyy": {
+      "vague": "Spicy botanical additions.",
+      "implicit": "Measured by their intensity.",
+      "explicit": "One is notoriously fiery, the other is a medium-heat staple in many salsas.",
+      "updatedAt": "2026-12-09T06:03:25.547Z"
+    },
+    "mxbk2hk0g6u522x": {
+      "vague": "Fungal delicacies.",
+      "implicit": "Highly prized underground growth.",
+      "explicit": "Categorized by their color, one is dark and the other is pale.",
+      "updatedAt": "2026-12-09T06:03:25.547Z"
+    },
+    "mxbk2hk02wl4i25": {
+      "vague": "Fermented soybean pastes.",
+      "implicit": "Essential for Japanese soups.",
+      "explicit": "Includes a dark variety, a light variety, and a blend of both.",
+      "updatedAt": "2026-12-09T06:03:25.548Z"
+    },
+    "mxbk2hk1612cc17": {
+      "vague": "Specialty agricultural products.",
+      "implicit": "High-end varieties for enthusiasts.",
+      "explicit": "One is a highly sought-after Ethiopian variety, the other is a classic cultivar.",
+      "updatedAt": "2026-12-09T06:03:25.548Z"
+    },
+    "mxbk2hk17gjkzci": {
+      "vague": "Pre-modern agricultural crops.",
+      "implicit": "Grains that have remained unchanged for millennia.",
+      "explicit": "One is a colorful seed, the other is a wheat-like grain often used in salads.",
+      "updatedAt": "2026-12-09T06:03:25.548Z"
+    },
+    "mxbk2hk2ri62vf1": {
+      "vague": "Biological agents used in food production.",
+      "implicit": "Essential for specific cheese aging.",
+      "explicit": "One is the genus for noble rot, the other is the specific species used for blue-veined cheese.",
+      "updatedAt": "2026-12-09T06:03:25.548Z"
     }
   }
 }
