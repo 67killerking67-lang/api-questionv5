@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:03:25.845Z",
+  "publishedAt": "2026-12-09T06:03:51.170Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -28928,6 +28928,150 @@
       "implicit": "Essential for specific cheese aging.",
       "explicit": "One is the genus for noble rot, the other is the specific species used for blue-veined cheese.",
       "updatedAt": "2026-12-09T06:03:25.548Z"
+    },
+    "mxbk2hk3wdxbthg": {
+      "vague": "Consider mineral seasonings harvested from unique environments.",
+      "implicit": "One variety is associated with volcanic islands, the other with mountain ranges.",
+      "explicit": "Think of volcanic island shores and the high-altitude peaks of the Himalayas.",
+      "updatedAt": "2026-12-09T06:03:50.888Z"
+    },
+    "mxbk2hk3tuvp4rw": {
+      "vague": "Think of luxury aquatic delicacies.",
+      "implicit": "These are harvested from sturgeon species.",
+      "explicit": "One is named after the largest sturgeon, the other after a specific Caspian Sea species.",
+      "updatedAt": "2026-12-09T06:03:50.889Z"
+    },
+    "mxbk2hk4o5mbbcw": {
+      "vague": "Consider specialty sweeteners produced by bees.",
+      "implicit": "These are sourced from specific regional flora.",
+      "explicit": "One hails from New Zealand shrubs, the other from a tree in the Southern United States.",
+      "updatedAt": "2026-12-09T06:03:50.889Z"
+    },
+    "mxbk2hk42luskpp": {
+      "vague": "Consider the flavor profile of a popular clear spirit.",
+      "implicit": "These ingredients provide the signature piney and earthy aromatic notes.",
+      "explicit": "One is a conifer berry, the other is a common culinary seed.",
+      "updatedAt": "2026-12-09T06:03:50.889Z"
+    },
+    "mxbk2hk5qmkuu58": {
+      "vague": "Think about the raw materials for chocolate.",
+      "implicit": "These refer to the primary botanical varieties of the plant.",
+      "explicit": "One is known for high quality and rarity, the other for being the most widely cultivated.",
+      "updatedAt": "2026-12-09T06:03:50.889Z"
+    },
+    "mxbk2hk6l7qwoak": {
+      "vague": "Consider a premium Italian condiment.",
+      "implicit": "These are classified by their production methods and aging duration.",
+      "explicit": "One refers to the traditional, long-aged version, the other to a common culinary grade.",
+      "updatedAt": "2026-12-09T06:03:50.889Z"
+    },
+    "mxbk2krkomzlbcs": {
+      "vague": "Consider the biological classification of garden produce.",
+      "implicit": "Think about whether it develops from a flower and contains seeds.",
+      "explicit": "Botanically, anything with seeds that develops from a flower is categorized this way.",
+      "updatedAt": "2026-12-09T06:03:50.890Z"
+    },
+    "mxbk2krnjv1bak2": {
+      "vague": "Think of common flour-based staples.",
+      "implicit": "One is long and thin, the other is a hollow cylinder.",
+      "explicit": "One is a long, slender strand, the other is a tube-shaped piece.",
+      "updatedAt": "2026-12-09T06:03:50.890Z"
+    },
+    "mxbk2krrzkyl0pv": {
+      "vague": "Consider a stone fruit.",
+      "implicit": "This fruit has a single hard pit inside a fleshy exterior.",
+      "explicit": "It is a fuzzy-skinned fruit with a central stone.",
+      "updatedAt": "2026-12-09T06:03:50.890Z"
+    },
+    "mxbk2krxxnraqbe": {
+      "vague": "Consider the origin of this sweet substance.",
+      "implicit": "Think about whether it is a byproduct of animal labor.",
+      "explicit": "It is produced by insects, which excludes it from strict dietary guidelines.",
+      "updatedAt": "2026-12-09T06:03:50.890Z"
+    },
+    "mxbk2ks0pssmaaf": {
+      "vague": "Think of savory items added to a baked dough base.",
+      "implicit": "One is a cured meat, the other is a fungus.",
+      "explicit": "One is a spicy cured sausage, the other is a common edible fungi.",
+      "updatedAt": "2026-12-09T06:03:50.890Z"
+    },
+    "mxbk2ks2zlcmoyh": {
+      "vague": "Think of a popular Middle Eastern dip.",
+      "implicit": "It is made from a specific type of legume.",
+      "explicit": "The main component is a round, beige legume often used in salads.",
+      "updatedAt": "2026-12-09T06:03:50.890Z"
+    },
+    "mxbk2ks52c9fog1": {
+      "vague": "Think of colorful garden vegetables.",
+      "implicit": "These are often found in salads and stir-fries.",
+      "explicit": "One is the color of a stop sign, the other is the color of grass.",
+      "updatedAt": "2026-12-09T06:03:50.891Z"
+    },
+    "mxbk2ks6jn95188": {
+      "vague": "Consider the dehydration process of fruit.",
+      "implicit": "Think about the original state of this dried snack.",
+      "explicit": "They are simply a specific fruit that has been shriveled by sun or heat.",
+      "updatedAt": "2026-12-09T06:03:50.891Z"
+    },
+    "mxbk2ks70oi1f6f": {
+      "vague": "Consider products derived from animal milk.",
+      "implicit": "This item is fermented and often eaten with a spoon.",
+      "explicit": "It is a cultured product made by bacterial fermentation of milk.",
+      "updatedAt": "2026-12-09T06:03:50.891Z"
+    },
+    "mxbk2ks8e2ko3oa": {
+      "vague": "Think of healthy, dark-colored vegetables.",
+      "implicit": "These are often used in salads or smoothies.",
+      "explicit": "One is a soft-leafed plant, the other is a sturdy, curly-leafed plant.",
+      "updatedAt": "2026-12-09T06:03:50.891Z"
+    },
+    "mxbk2ks8d5hbvay": {
+      "vague": "Consider the growth habit of this snack.",
+      "implicit": "Think about whether it grows on a tree or underground.",
+      "explicit": "It is a legume that grows in the soil, not on a tree.",
+      "updatedAt": "2026-12-09T06:03:50.891Z"
+    },
+    "mxbk2ks9m5y784w": {
+      "vague": "Think of large, fleshy fruits.",
+      "implicit": "These have a high water content and seeds in the center.",
+      "explicit": "One has a green rind and red inside, the other has a netted skin.",
+      "updatedAt": "2026-12-09T06:03:50.891Z"
+    },
+    "mxbk2ksa3b98jud": {
+      "vague": "Consider the specific starch used for creamy Italian dishes.",
+      "implicit": "This variety is known for its high starch content.",
+      "explicit": "It is a short-grain variety essential for creating a creamy texture.",
+      "updatedAt": "2026-12-09T06:03:50.891Z"
+    },
+    "mxbk2ksapfmhyas": {
+      "vague": "Think of the basic emulsion for salad dressing.",
+      "implicit": "These are the two fundamental liquid components.",
+      "explicit": "One is a fat, the other is an acidic liquid.",
+      "updatedAt": "2026-12-09T06:03:50.892Z"
+    },
+    "mxbk2ksbe411ddc": {
+      "vague": "Consider the definition of this Japanese dish.",
+      "implicit": "Think about whether cooking methods are ever involved.",
+      "explicit": "The term refers to the seasoned rice, not the state of the protein.",
+      "updatedAt": "2026-12-09T06:03:50.892Z"
+    },
+    "mxbk2kscxy8afv6": {
+      "vague": "Think of aged dairy products.",
+      "implicit": "These have a firm texture and are often grated.",
+      "explicit": "One is a famous Italian variety, the other is a common sharp yellow variety.",
+      "updatedAt": "2026-12-09T06:03:50.892Z"
+    },
+    "mxbk2kscnaj0upl": {
+      "vague": "Consider the vibrant yellow pigment in seasoning blends.",
+      "implicit": "This root provides the characteristic color.",
+      "explicit": "It is a bright orange-yellow root related to ginger.",
+      "updatedAt": "2026-12-09T06:03:50.892Z"
+    },
+    "mxbk2kse15xdq1k": {
+      "vague": "Consider the biological classification of this purple produce.",
+      "implicit": "Think about whether it grows from a flowering plant.",
+      "explicit": "It is botanically a berry, despite being treated as a vegetable in cooking.",
+      "updatedAt": "2026-12-09T06:03:50.892Z"
     }
   }
 }
