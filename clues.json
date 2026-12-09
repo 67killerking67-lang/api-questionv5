@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:30:54.546Z",
+  "publishedAt": "2026-12-09T05:31:09.536Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -13640,6 +13640,156 @@
       "implicit": "These are organic compounds required in small quantities.",
       "explicit": "Think of the ones found in citrus fruits or sunlight exposure.",
       "updatedAt": "2026-12-09T05:30:54.247Z"
+    },
+    "mxbj8za6a32xe4k": {
+      "vague": "Biological reproduction methods.",
+      "implicit": "Processes involving only one parent.",
+      "explicit": "Includes growth from a parent outgrowth and splitting a single cell into two.",
+      "updatedAt": "2026-12-09T05:31:09.281Z"
+    },
+    "mxbj8za74tyokqu": {
+      "vague": "Elements in the periodic table.",
+      "implicit": "Highly reactive metals in the first column.",
+      "explicit": "Commonly stored in oil to prevent reaction with air or water.",
+      "updatedAt": "2026-12-09T05:31:09.282Z"
+    },
+    "mxbj8za8k2u4oqe": {
+      "vague": "Atomic interactions.",
+      "implicit": "How atoms hold together in compounds.",
+      "explicit": "One involves electron sharing, the other involves electrostatic attraction between ions.",
+      "updatedAt": "2026-12-09T05:31:09.282Z"
+    },
+    "mxbj8za8cpcznkh": {
+      "vague": "Large-scale cosmic structures.",
+      "implicit": "Classifications based on galactic shape.",
+      "explicit": "One is defined by a flattened disk with arms, the other by a smooth, featureless profile.",
+      "updatedAt": "2026-12-09T05:31:09.282Z"
+    },
+    "mxbj8za93xix4il": {
+      "vague": "Geological activity zones.",
+      "implicit": "Where Earth's lithospheric sections meet.",
+      "explicit": "One involves plates moving apart, the other involves plates colliding.",
+      "updatedAt": "2026-12-09T05:31:09.282Z"
+    },
+    "mxbj8za963etigq": {
+      "vague": "Central nervous system components.",
+      "implicit": "Major anatomical divisions of the organ.",
+      "explicit": "One handles higher cognitive functions, the other coordinates balance and motor control.",
+      "updatedAt": "2026-12-09T05:31:09.283Z"
+    },
+    "mxbj8zaa9jmnojp": {
+      "vague": "Internal plant transport systems.",
+      "implicit": "Tissues responsible for distributing nutrients and water.",
+      "explicit": "One moves water upward, the other moves sugars downward.",
+      "updatedAt": "2026-12-09T05:31:09.283Z"
+    },
+    "mxbj8zaa1e9it4b": {
+      "vague": "Stellar groupings.",
+      "implicit": "Classifications based on density and age.",
+      "explicit": "One is a tightly packed spherical collection, the other is a loose, irregular collection.",
+      "updatedAt": "2026-12-09T05:31:09.283Z"
+    },
+    "mxbj8zabpwmkuo4": {
+      "vague": "Biological interactions between species.",
+      "implicit": "Long-term relationships where organisms live together.",
+      "explicit": "One is mutually beneficial, the other benefits one at the expense of another.",
+      "updatedAt": "2026-12-09T05:31:09.283Z"
+    },
+    "mxbj8zabb947s8k": {
+      "vague": "Geological formations.",
+      "implicit": "Structures formed by volcanic activity.",
+      "explicit": "One has a broad, gentle slope, the other is steep and layered.",
+      "updatedAt": "2026-12-09T05:31:09.283Z"
+    },
+    "mxbj8zackkl9q5g": {
+      "vague": "Genetic code alterations.",
+      "implicit": "Changes occurring in DNA sequences.",
+      "explicit": "One involves a single nucleotide substitution, the other shifts the entire reading frame.",
+      "updatedAt": "2026-12-09T05:31:09.285Z"
+    },
+    "mxbj8zac77rnei8": {
+      "vague": "Rock classification.",
+      "implicit": "Rocks formed from cooling magma or lava.",
+      "explicit": "One is fine-grained and volcanic, the other is coarse-grained and intrusive.",
+      "updatedAt": "2026-12-09T05:31:09.285Z"
+    },
+    "mxbj8zaco881wy7": {
+      "vague": "Nucleic acid molecules.",
+      "implicit": "Varieties of genetic transcript molecules.",
+      "explicit": "One carries the code for protein synthesis, the other delivers specific amino acids.",
+      "updatedAt": "2026-12-09T05:31:09.285Z"
+    },
+    "mxbj8zad4fig1z3": {
+      "vague": "Components of the immune system.",
+      "implicit": "Types of defensive cells in the blood.",
+      "explicit": "One is a common phagocyte, the other is vital for adaptive immunity.",
+      "updatedAt": "2026-12-09T05:31:09.285Z"
+    },
+    "mxbj8zadn73tqk7": {
+      "vague": "Geological rock types.",
+      "implicit": "Rocks changed by heat and pressure.",
+      "explicit": "One is a carbonate derivative, the other is a foliated sedimentary derivative.",
+      "updatedAt": "2026-12-09T05:31:09.285Z"
+    },
+    "mxbj8zae19n9kvc": {
+      "vague": "Earthquake energy transmission.",
+      "implicit": "Categories of waves generated by seismic events.",
+      "explicit": "One is a compressional wave, the other is a shear wave.",
+      "updatedAt": "2026-12-09T05:31:09.285Z"
+    },
+    "mxbj8zae70oz2w7": {
+      "vague": "Nervous system cells.",
+      "implicit": "Functional classifications of nerve cells.",
+      "explicit": "One transmits signals toward the brain, the other transmits signals toward muscles.",
+      "updatedAt": "2026-12-09T05:31:09.286Z"
+    },
+    "mxbj8zafg93fk4r": {
+      "vague": "Nuclear physics phenomena.",
+      "implicit": "Ways unstable nuclei release energy.",
+      "explicit": "One releases a helium nucleus, the other releases an electron or positron.",
+      "updatedAt": "2026-12-09T05:31:09.286Z"
+    },
+    "mxbj8zafsmgppof": {
+      "vague": "Protein architecture.",
+      "implicit": "Patterns of polypeptide folding.",
+      "explicit": "One is a coiled shape, the other is a flat, pleated arrangement.",
+      "updatedAt": "2026-12-09T05:31:09.286Z"
+    },
+    "mxbj8zafw3jnhih": {
+      "vague": "Body tissue types.",
+      "implicit": "Categories of contractile tissue.",
+      "explicit": "One is found in the heart, the other is attached to bones.",
+      "updatedAt": "2026-12-09T05:31:09.286Z"
+    },
+    "mxbj8zagdsg4kva": {
+      "vague": "Chemical messengers in plants.",
+      "implicit": "Organic compounds regulating plant growth.",
+      "explicit": "One promotes cell elongation, the other stimulates stem growth and germination.",
+      "updatedAt": "2026-12-09T05:31:09.286Z"
+    },
+    "mxbj8zagii9q3z7": {
+      "vague": "Fundamental particles.",
+      "implicit": "Constituents of protons and neutrons.",
+      "explicit": "These are the two lightest flavors of these elementary particles.",
+      "updatedAt": "2026-12-09T05:31:09.286Z"
+    },
+    "mxbj8zagk5sd8v9": {
+      "vague": "Subatomic particles.",
+      "implicit": "Elementary particles that do not undergo strong interactions.",
+      "explicit": "One is a common orbital particle, the other is a nearly massless, neutral particle.",
+      "updatedAt": "2026-12-09T05:31:09.286Z"
+    },
+    "mxbj8zahwcbx5dc": {
+      "vague": "Stellar explosions.",
+      "implicit": "Ways massive stars end their lives.",
+      "explicit": "One involves a white dwarf exceeding a mass limit, the other involves core collapse.",
+      "updatedAt": "2026-12-09T05:31:09.286Z"
+    },
+    "mxbj8zah1ww9izj": {
+      "vague": "Mineral geometry.",
+      "implicit": "Ways to classify crystal lattice shapes.",
+      "explicit": "One has equal axes at right angles, the other has two equal axes and one different length.",
+      "updatedAt": "2026-12-09T05:31:09.286Z"
     }
   }
 }
