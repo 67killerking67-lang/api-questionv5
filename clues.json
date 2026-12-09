@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:21:29.500Z",
+  "publishedAt": "2026-12-09T05:21:38.621Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -6830,6 +6830,150 @@
       "implicit": "These three nations regained independence after the collapse of the Soviet Union.",
       "explicit": "Moving from north to south, they are the neighbors of Finland, Russia, and Belarus.",
       "updatedAt": "2026-12-09T05:21:29.260Z"
+    },
+    "mxbi8ssu637ab15": {
+      "vague": "Think of the Fertile Crescent.",
+      "implicit": "These locations are associated with the cradle of civilization between two rivers.",
+      "explicit": "One is known for a ziggurat, the other for a famous code of laws.",
+      "updatedAt": "2026-12-09T05:21:38.386Z"
+    },
+    "mxbi8ssuyp0gwqi": {
+      "vague": "Look at the era of global maritime expansion.",
+      "implicit": "These individuals sailed across the Atlantic or Pacific to find new routes.",
+      "explicit": "One sailed for Spain, one circumnavigated the globe, and one reached India by sea.",
+      "updatedAt": "2026-12-09T05:21:38.387Z"
+    },
+    "mxbi8ssubepyvqi": {
+      "vague": "Consider the birth of a new nation in the late 18th century.",
+      "implicit": "These figures were instrumental in drafting the Declaration of Independence or the Constitution.",
+      "explicit": "Think of the first president, the second president, the primary author of the Declaration, and the famous inventor/statesman.",
+      "updatedAt": "2026-12-09T05:21:38.387Z"
+    },
+    "mxbi8ssuert8u64": {
+      "vague": "Focus on the 20th-century superpower.",
+      "implicit": "These men held the highest office during the early and middle stages of the state's existence.",
+      "explicit": "One led the revolution in 1917, and the other presided over the industrialization and the second global conflict.",
+      "updatedAt": "2026-12-09T05:21:38.387Z"
+    },
+    "mxbi8ssvos2c3ud": {
+      "vague": "Look at the continent south of Panama.",
+      "implicit": "These nations are located on the same landmass.",
+      "explicit": "One is the largest nation on the continent, one is famous for the tango, and one is a long, thin coastal country.",
+      "updatedAt": "2026-12-09T05:21:38.387Z"
+    },
+    "mxbi8sswwtbstqp": {
+      "vague": "Think of the mid-19th century conflict in North America.",
+      "implicit": "These were pivotal clashes that changed the momentum of the war.",
+      "explicit": "One took place in Pennsylvania in 1863, and the other was the bloodiest single day in Maryland.",
+      "updatedAt": "2026-12-09T05:21:38.388Z"
+    },
+    "mxbi8sswh5lpviw": {
+      "vague": "Consider Western Europe.",
+      "implicit": "These nations share a land border with a country known for its capital in Paris.",
+      "explicit": "Think of the nations to the southwest, southeast, and northeast of that country.",
+      "updatedAt": "2026-12-09T05:21:38.388Z"
+    },
+    "mxbi8ssxaf642kb": {
+      "vague": "Focus on the Cold War era in Eastern Europe.",
+      "implicit": "These nations were signatories to a mutual defense treaty led by the Soviet Union.",
+      "explicit": "Think of four countries located in the Eastern Bloc during the 20th century.",
+      "updatedAt": "2026-12-09T05:21:38.388Z"
+    },
+    "mxbi8ssxnfib7o6": {
+      "vague": "Think of the English royal line in the 16th century.",
+      "implicit": "These rulers were part of a family that oversaw the English Reformation.",
+      "explicit": "One was the king with six wives, and the other was his daughter, the Virgin Queen.",
+      "updatedAt": "2026-12-09T05:21:38.388Z"
+    },
+    "mxbi8ssyqk3guyn": {
+      "vague": "Consider a Mediterranean nation's national banner.",
+      "implicit": "The flag uses a vertical tricolor pattern.",
+      "explicit": "The colors represent the landscape and national virtues, starting with a verdant hue.",
+      "updatedAt": "2026-12-09T05:21:38.389Z"
+    },
+    "mxbi8ssyhyaig6v": {
+      "vague": "Think of the Classical period of Mediterranean history.",
+      "implicit": "These were two of the most powerful and distinct political entities in the region.",
+      "explicit": "One is known for democracy and philosophy, the other for its militaristic society.",
+      "updatedAt": "2026-12-09T05:21:38.389Z"
+    },
+    "mxbi8sszighkehs": {
+      "vague": "Think of a massive granite sculpture in South Dakota.",
+      "implicit": "This monument features the faces of four significant political leaders.",
+      "explicit": "It includes the first president, the author of the Declaration, the Civil War president, and the leader during the Great Depression.",
+      "updatedAt": "2026-12-09T05:21:38.390Z"
+    },
+    "mxbi8sszbabevk2": {
+      "vague": "Consider the largest contiguous empire in history.",
+      "implicit": "These rulers were part of the family that expanded the territory across Asia.",
+      "explicit": "The first founded the empire, and the second established the Yuan dynasty in China.",
+      "updatedAt": "2026-12-09T05:21:38.390Z"
+    },
+    "mxbi8st0al8y58o": {
+      "vague": "Consider the major landmasses of the Earth.",
+      "implicit": "These are three of the seven traditional major land divisions.",
+      "explicit": "One is the largest, one is the second largest, and one is known for its many peninsulas and history.",
+      "updatedAt": "2026-12-09T05:21:38.390Z"
+    },
+    "mxbi8st0qoau9wc": {
+      "vague": "Look at the mythology of the Nile valley.",
+      "implicit": "These deities were central to the religious life of the pharaohs.",
+      "explicit": "One is the sun deity, and the other is the god of the afterlife and resurrection.",
+      "updatedAt": "2026-12-09T05:21:38.390Z"
+    },
+    "mxbi8st1mhomva5": {
+      "vague": "Consider the political and economic union in Western and Central Europe.",
+      "implicit": "These are three of the most influential founding or large member states.",
+      "explicit": "Think of the three largest economies within the bloc.",
+      "updatedAt": "2026-12-09T05:21:38.390Z"
+    },
+    "mxbi8st1r6ti6uo": {
+      "vague": "Look at the archipelago off the coast of East Asia.",
+      "implicit": "These are the four primary landmasses that make up the nation.",
+      "explicit": "Include the largest, the northernmost, the southernmost, and the smallest of the four main islands.",
+      "updatedAt": "2026-12-09T05:21:38.391Z"
+    },
+    "mxbi8st2ey4hjph": {
+      "vague": "Think of the construction of the famous temple on the Athenian Acropolis.",
+      "implicit": "These two men were the primary designers of the structure in the 5th century BCE.",
+      "explicit": "Their names are often linked together as the master builders of the Periclean project.",
+      "updatedAt": "2026-12-09T05:21:38.391Z"
+    },
+    "mxbi8st2ip7ovgf": {
+      "vague": "Consider the major belief systems that emerged from the East.",
+      "implicit": "These faiths have shaped the cultures of India and the Middle East for millennia.",
+      "explicit": "One focuses on the Four Noble Truths, one on Dharma/Karma, and one on the Five Pillars.",
+      "updatedAt": "2026-12-09T05:21:38.391Z"
+    },
+    "mxbi8st3v72xryx": {
+      "vague": "Think of the global conflicts of the last century.",
+      "implicit": "These two events involved nearly all the world's major powers.",
+      "explicit": "One occurred from 1914-1918, and the other from 1939-1945.",
+      "updatedAt": "2026-12-09T05:21:38.391Z"
+    },
+    "mxbi8st390w9qnz": {
+      "vague": "Look at the body of water between Europe and Asia.",
+      "implicit": "These countries have coastlines along this specific inland sea.",
+      "explicit": "Think of the nations to the north, south, and west of this maritime border.",
+      "updatedAt": "2026-12-09T05:21:38.391Z"
+    },
+    "mxbi8st3p8rk2i2": {
+      "vague": "Consider the literary giants of 19th-century Britain.",
+      "implicit": "These authors are defining figures of the era of the long-reigning queen.",
+      "explicit": "One wrote about Oliver Twist, one wrote Wuthering Heights, one wrote Tess of the d'Urbervilles, and one wrote Middlemarch.",
+      "updatedAt": "2026-12-09T05:21:38.391Z"
+    },
+    "mxbi8st4f8n4van": {
+      "vague": "Think of the political alliances in the late Roman Republic.",
+      "implicit": "These individuals were part of a three-man pact to control the government.",
+      "explicit": "One was the general who crossed the Rubicon, and the other was his main rival who fled to Egypt.",
+      "updatedAt": "2026-12-09T05:21:38.391Z"
+    },
+    "mxbi8st48rn84xp": {
+      "vague": "Consider the vast bodies of saltwater covering the planet.",
+      "implicit": "These are three of the five major divisions of the world's water.",
+      "explicit": "Think of the largest, the second largest, and the one bordering India.",
+      "updatedAt": "2026-12-09T05:21:38.391Z"
     }
   }
 }
