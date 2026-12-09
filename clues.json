@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:26:59.172Z",
+  "publishedAt": "2026-12-09T06:27:12.235Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -38636,6 +38636,150 @@
       "implicit": "Consider which gender of the species lays eggs.",
       "explicit": "The animal mentioned is male and therefore incapable of laying eggs.",
       "updatedAt": "2026-12-09T06:26:58.884Z"
+    },
+    "mxbkr6p9xwtrusf": {
+      "vague": "Consider the standard English alphabet.",
+      "implicit": "Look at the final letter of the affirmative term.",
+      "explicit": "The term ends with an 's', not the final letter of the alphabet.",
+      "updatedAt": "2026-12-09T06:27:11.946Z"
+    },
+    "mxbkr6pau6tn0g9": {
+      "vague": "Think about human anatomy and optics.",
+      "implicit": "Reflection is required for this specific visual task.",
+      "explicit": "Direct vision of one's own facial features is physically impossible without a reflective surface.",
+      "updatedAt": "2026-12-09T06:27:11.946Z"
+    },
+    "mxbkr6pbu2oleh6": {
+      "vague": "Think about the composition of celestial bodies.",
+      "implicit": "Consider the geological makeup of our natural satellite.",
+      "explicit": "It is composed of rock and dust, not dairy products.",
+      "updatedAt": "2026-12-09T06:27:11.946Z"
+    },
+    "mxbkr6pdsjerjd3": {
+      "vague": "Consider the nature of human vision.",
+      "implicit": "Vision requires the presence of photons.",
+      "explicit": "Without an external source of illumination, the human eye cannot perceive surroundings.",
+      "updatedAt": "2026-12-09T06:27:11.946Z"
+    },
+    "mxbkr6pe0sqd0wg": {
+      "vague": "Think about standard arithmetic rules.",
+      "implicit": "Consider the difference between concatenation and addition.",
+      "explicit": "The sum of two units results in a value of two, not a double-digit representation.",
+      "updatedAt": "2026-12-09T06:27:11.946Z"
+    },
+    "mxbkr6pfgwar11i": {
+      "vague": "Consider the scale of the universe.",
+      "implicit": "Think about the number of galaxies versus terrestrial geography.",
+      "explicit": "Astronomical estimates confirm that stellar bodies vastly outnumber individual grains of terrestrial sediment.",
+      "updatedAt": "2026-12-09T06:27:11.947Z"
+    },
+    "mxbkr6pgbelwyru": {
+      "vague": "Consider the physical properties of fluids.",
+      "implicit": "Think about surface tension and human density.",
+      "explicit": "Human physiology prevents standing on liquid surfaces without mechanical assistance.",
+      "updatedAt": "2026-12-09T06:27:11.947Z"
+    },
+    "mxbkr6pgnfuka5k": {
+      "vague": "Consider common spelling patterns in English.",
+      "implicit": "Think about the letter that almost always follows a specific consonant.",
+      "explicit": "The seventeenth letter of the alphabet is linguistically paired with the twenty-first in the vast majority of instances.",
+      "updatedAt": "2026-12-09T06:27:11.947Z"
+    },
+    "mxbkr6ph6qguzmi": {
+      "vague": "Think about the function of timekeeping devices.",
+      "implicit": "Consider the direction of hands on a standard dial.",
+      "explicit": "The indicators move in a clockwise direction, never the reverse.",
+      "updatedAt": "2026-12-09T06:27:11.947Z"
+    },
+    "mxbkr6piimnfbxv": {
+      "vague": "Think about possession and accumulation.",
+      "implicit": "Consider the act of acquiring an additional item.",
+      "explicit": "If you currently hold one item, adding another results in a total of two.",
+      "updatedAt": "2026-12-09T06:27:11.947Z"
+    },
+    "mxbkr6pjnhg7gwl": {
+      "vague": "Think about geographical mapping.",
+      "implicit": "Consider whether imaginary lines have a physical presence.",
+      "explicit": "This is a conceptual boundary used for navigation, not a physical barrier on the terrain.",
+      "updatedAt": "2026-12-09T06:27:11.947Z"
+    },
+    "mxbkr6pkpu8fks6": {
+      "vague": "Think about the mechanics of speech.",
+      "implicit": "Consider what is required to produce specific sounds.",
+      "explicit": "The pronunciation of this specific word requires the lips to touch.",
+      "updatedAt": "2026-12-09T06:27:11.947Z"
+    },
+    "mxbkrbekp5lco1z": {
+      "vague": "Observe the spelling of the word.",
+      "implicit": "Look at the final character of the two-letter word.",
+      "explicit": "The final character is indeed the twentieth letter of the alphabet.",
+      "updatedAt": "2026-12-09T06:27:11.947Z"
+    },
+    "mxbkrbeosstjd3x": {
+      "vague": "Think about biology.",
+      "implicit": "Consider which gender of the species produces offspring.",
+      "explicit": "Male members of this avian species do not produce eggs.",
+      "updatedAt": "2026-12-09T06:27:11.948Z"
+    },
+    "mxbkrbetsgihgo1": {
+      "vague": "Think about the sequence of actions.",
+      "implicit": "Consider what must be illuminated first.",
+      "explicit": "You must ignite the source of fire before you can illuminate the lamp.",
+      "updatedAt": "2026-12-09T06:27:11.948Z"
+    },
+    "mxbkrbew3btgqby": {
+      "vague": "Think about the name of the animal.",
+      "implicit": "Consider the name of the creature being ridden.",
+      "explicit": "The animal's name is the day of the week, which explains the timeline.",
+      "updatedAt": "2026-12-09T06:27:11.948Z"
+    },
+    "mxbkrbf0qfop08u": {
+      "vague": "Look closely at the names provided.",
+      "implicit": "The answer is hidden within the text of the question.",
+      "explicit": "The question explicitly names the father, so the fifth daughter's name is the subject of the sentence.",
+      "updatedAt": "2026-12-09T06:27:11.948Z"
+    },
+    "mxbkrbf3lnlhpvi": {
+      "vague": "Think about anatomy.",
+      "implicit": "Consider what is physically attached to your body.",
+      "explicit": "You cannot hold your own right elbow with your right hand.",
+      "updatedAt": "2026-12-09T06:27:11.948Z"
+    },
+    "mxbkrbf5d55xztj": {
+      "vague": "Think about the status of the people.",
+      "implicit": "Consider the definition of the word used in the question.",
+      "explicit": "You do not bury people who are still alive.",
+      "updatedAt": "2026-12-09T06:27:11.948Z"
+    },
+    "mxbkrbf6zvktrai": {
+      "vague": "Think about the lifespan of a human.",
+      "implicit": "Consider the frequency of the event.",
+      "explicit": "An individual only has one day of birth; all subsequent annual celebrations are anniversaries.",
+      "updatedAt": "2026-12-09T06:27:11.948Z"
+    },
+    "mxbkrbf8ulgofu8": {
+      "vague": "Think about the mechanics of a race.",
+      "implicit": "Consider what happens when you overtake a specific position.",
+      "explicit": "By taking the place of the person in the second position, you assume that rank.",
+      "updatedAt": "2026-12-09T06:27:11.948Z"
+    },
+    "mxbkrbf9yhnmu2t": {
+      "vague": "Think about units of measurement.",
+      "implicit": "Consider the weight specified for both items.",
+      "explicit": "Both quantities are defined as exactly one pound, making them equal in weight.",
+      "updatedAt": "2026-12-09T06:27:11.949Z"
+    },
+    "mxbkrbfe3uobrda": {
+      "vague": "Think about the passage of time.",
+      "implicit": "Consider the duration between the two times mentioned.",
+      "explicit": "Thirteen hours is a standard duration for a sleep cycle, which is easily achieved with an alarm.",
+      "updatedAt": "2026-12-09T06:27:11.949Z"
+    },
+    "mxbkrbffamneda0": {
+      "vague": "Think about the nature of physical reality.",
+      "implicit": "Consider whether existence depends on human observation.",
+      "explicit": "The height of a natural formation is an objective fact regardless of whether it has been mapped.",
+      "updatedAt": "2026-12-09T06:27:11.949Z"
     }
   }
 }
