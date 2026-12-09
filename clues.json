@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:16:24.676Z",
+  "publishedAt": "2026-12-09T05:16:33.759Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -3998,6 +3998,156 @@
       "implicit": "It limited the power of the English monarchy.",
       "explicit": "The year King John sealed this charter at Runnymede.",
       "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbem2bgq0iapoe": {
+      "vague": "A historical female figure.",
+      "implicit": "A military leader during the Hundred Years' War.",
+      "explicit": "A French saint burned at the stake.",
+      "updatedAt": "2026-12-09T05:16:33.534Z"
+    },
+    "mxbem2bgkssbbly": {
+      "vague": "A vast historical territory.",
+      "implicit": "A nomadic power originating from the Central Asian steppes.",
+      "explicit": "A massive land-based power founded by a leader whose name starts with G.",
+      "updatedAt": "2026-12-09T05:16:33.534Z"
+    },
+    "mxbem2bho9qvmpm": {
+      "vague": "A major event in the late 20th century.",
+      "implicit": "The collapse of a physical barrier dividing a German city.",
+      "explicit": "The year the Iron Curtain began to crumble in East Germany.",
+      "updatedAt": "2026-12-09T05:16:33.535Z"
+    },
+    "mxbem2bh3h0umdx": {
+      "vague": "A founding father of the United States.",
+      "implicit": "The third president of the United States.",
+      "explicit": "The Virginian who drafted the document declaring independence from Britain.",
+      "updatedAt": "2026-12-09T05:16:33.535Z"
+    },
+    "mxbem2bjo8wdm03": {
+      "vague": "A long-standing medieval conflict.",
+      "implicit": "A struggle between two neighboring Western European powers.",
+      "explicit": "A series of battles between the Plantagenets and the Valois.",
+      "updatedAt": "2026-12-09T05:16:33.535Z"
+    },
+    "mxbem2bj7qasrcl": {
+      "vague": "A legendary maritime vessel.",
+      "implicit": "Transported religious separatists to the New World.",
+      "explicit": "A 17th-century ship that landed at Plymouth Rock.",
+      "updatedAt": "2026-12-09T05:16:33.535Z"
+    },
+    "mxbem2bkr9ak6sp": {
+      "vague": "A royal burial site discovery.",
+      "implicit": "An Egyptian ruler from the 18th Dynasty.",
+      "explicit": "A young boy king whose golden mask is world-famous.",
+      "updatedAt": "2026-12-09T05:16:33.535Z"
+    },
+    "mxbem2bk8lhccf2": {
+      "vague": "An ancient Mediterranean tongue.",
+      "implicit": "The language of the Eastern Roman Empire.",
+      "explicit": "The language of the New Testament and Homeric epics.",
+      "updatedAt": "2026-12-09T05:16:33.535Z"
+    },
+    "mxbem2blhvehi4s": {
+      "vague": "A famous 19th-century military defeat.",
+      "implicit": "The final downfall of Napoleon Bonaparte.",
+      "explicit": "The year of the battle in Belgium that ended the Napoleonic Wars.",
+      "updatedAt": "2026-12-09T05:16:33.535Z"
+    },
+    "mxbem2blfixyxoh": {
+      "vague": "A long-lasting imperial era.",
+      "implicit": "An ancient period in East Asian history.",
+      "explicit": "The period that spanned over 700 years before the rise of the Qin.",
+      "updatedAt": "2026-12-09T05:16:33.535Z"
+    },
+    "mxbem2bmyd17ld9": {
+      "vague": "An ancient set of rules.",
+      "implicit": "A Mesopotamian legal legacy.",
+      "explicit": "A Babylonian ruler's stone pillar inscribed with laws.",
+      "updatedAt": "2026-12-09T05:16:33.536Z"
+    },
+    "mxbem2bn24gcxhx": {
+      "vague": "A pioneering scientific figure.",
+      "implicit": "A researcher known for work on radioactivity.",
+      "explicit": "The only person to win Nobel Prizes in two different scientific fields.",
+      "updatedAt": "2026-12-09T05:16:33.536Z"
+    },
+    "mxbem2bn67plf3c": {
+      "vague": "A massive architectural feat.",
+      "implicit": "A defensive structure built across northern borders.",
+      "explicit": "A series of fortifications spanning thousands of miles in East Asia.",
+      "updatedAt": "2026-12-09T05:16:33.536Z"
+    },
+    "mxbem2bozlvykaf": {
+      "vague": "A dynastic struggle in England.",
+      "implicit": "The final conflict between the houses of York and Lancaster.",
+      "explicit": "The 1485 battle that brought the Tudor line to the throne.",
+      "updatedAt": "2026-12-09T05:16:33.536Z"
+    },
+    "mxbem2boq4aajkf": {
+      "vague": "A wartime world leader.",
+      "implicit": "The head of the USSR during the mid-20th century.",
+      "explicit": "The successor to Lenin who led the Soviet Union throughout World War II.",
+      "updatedAt": "2026-12-09T05:16:33.536Z"
+    },
+    "mxbem2bpol5fwxj": {
+      "vague": "A scientific field of study.",
+      "implicit": "Focuses on human history through physical remains.",
+      "explicit": "The discipline that involves excavating sites to find ancient objects.",
+      "updatedAt": "2026-12-09T05:16:33.536Z"
+    },
+    "mxbem2bqgke06z5": {
+      "vague": "A Southeast Asian nation.",
+      "implicit": "A country that suffered under a radical communist regime in the 1970s.",
+      "explicit": "The nation home to the Angkor Wat temple complex.",
+      "updatedAt": "2026-12-09T05:16:33.536Z"
+    },
+    "mxbem2bqgyig75l": {
+      "vague": "A milestone in aviation history.",
+      "implicit": "The first powered, controlled, heavier-than-air flight.",
+      "explicit": "The name of the aircraft used by the brothers from Ohio in 1903.",
+      "updatedAt": "2026-12-09T05:16:33.537Z"
+    },
+    "mxbem2btrwu6esb": {
+      "vague": "A major socio-political upheaval.",
+      "implicit": "A financial crisis combined with Enlightenment ideals.",
+      "explicit": "The fiscal instability and debt that triggered the 1789 uprising.",
+      "updatedAt": "2026-12-09T05:16:33.537Z"
+    },
+    "mxbem2bta3zrw22": {
+      "vague": "A major city in the American South.",
+      "implicit": "The seat of government for a secessionist state.",
+      "explicit": "The Virginian city that served as the capital of the Confederate States.",
+      "updatedAt": "2026-12-09T05:16:33.537Z"
+    },
+    "mxbem2bt2ujhdzj": {
+      "vague": "A historical conqueror.",
+      "implicit": "The founder of the largest contiguous land empire.",
+      "explicit": "The leader who unified the nomadic tribes of the Asian steppe.",
+      "updatedAt": "2026-12-09T05:16:33.537Z"
+    },
+    "mxbem2buw92mms2": {
+      "vague": "A famous ancient monarch.",
+      "implicit": "The last active ruler of the Ptolemaic Kingdom.",
+      "explicit": "The Egyptian queen associated with Julius Caesar and Mark Antony.",
+      "updatedAt": "2026-12-09T05:16:33.537Z"
+    },
+    "mxbem2buc6cq87q": {
+      "vague": "A medieval administrative document.",
+      "implicit": "A comprehensive record of land ownership in a specific kingdom.",
+      "explicit": "The 1086 manuscript commissioned by William the Conqueror.",
+      "updatedAt": "2026-12-09T05:16:33.538Z"
+    },
+    "mxbem2bujv1z7iq": {
+      "vague": "A historical maritime explorer.",
+      "implicit": "Led the expedition that proved the world was round.",
+      "explicit": "The Portuguese navigator whose fleet completed the first global voyage.",
+      "updatedAt": "2026-12-09T05:16:33.538Z"
+    },
+    "mxbem2bvub2cf2n": {
+      "vague": "A transformative era in history.",
+      "implicit": "The birthplace of steam-powered manufacturing.",
+      "explicit": "The island nation that led the shift from agrarian to mechanical production.",
+      "updatedAt": "2026-12-09T05:16:33.538Z"
     }
   }
 }
