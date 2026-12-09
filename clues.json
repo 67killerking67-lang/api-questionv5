@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:52:32.392Z",
+  "publishedAt": "2026-12-09T05:52:45.315Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -23642,6 +23642,144 @@
       "implicit": "These are vital parts located inside the torso.",
       "explicit": "Identify two major biological structures housed within the body cavity.",
       "updatedAt": "2026-12-09T05:52:32.070Z"
+    },
+    "mxbjkzf6qdne859": {
+      "vague": "Look at the American West.",
+      "implicit": "Think about the neighbors of the most populous state.",
+      "explicit": "Identify the landlocked neighbors to the east and the coastal neighbor to the north.",
+      "updatedAt": "2026-12-09T05:52:45.052Z"
+    },
+    "mxbjkzf7dp4jgi0": {
+      "vague": "Consider an insect colony.",
+      "implicit": "Think about the social hierarchy within a hive.",
+      "explicit": "Name the ruler and the laborer roles.",
+      "updatedAt": "2026-12-09T05:52:45.052Z"
+    },
+    "mxbjkzf860ynhcb": {
+      "vague": "Think about nature and forests.",
+      "implicit": "Consider common types of vegetation found in a park.",
+      "explicit": "Name one broadleaf and one coniferous variety.",
+      "updatedAt": "2026-12-09T05:52:45.052Z"
+    },
+    "mxbjkzf9j2ckx9w": {
+      "vague": "Consider how light creates images on a display.",
+      "implicit": "Think about the additive color model used in electronics.",
+      "explicit": "Name the trio of light hues that combine to create white.",
+      "updatedAt": "2026-12-09T05:52:45.052Z"
+    },
+    "mxbjkzf9mqvbb6c": {
+      "vague": "Think about large marine mammals.",
+      "implicit": "Consider the largest animal ever and a famous black-and-white predator.",
+      "explicit": "Identify the giant filter-feeder and the apex pack hunter.",
+      "updatedAt": "2026-12-09T05:52:45.052Z"
+    },
+    "mxbjkzfaiowdi1f": {
+      "vague": "Think about Italian cuisine.",
+      "implicit": "Consider popular wheat-based dough shapes.",
+      "explicit": "Name a long strand, a hollow tube, and a spiral variety.",
+      "updatedAt": "2026-12-09T05:52:45.053Z"
+    },
+    "mxbjkzfb4wdl029": {
+      "vague": "Look toward the outer solar system.",
+      "implicit": "Consider gas giants with prominent orbiting debris.",
+      "explicit": "Name the two largest gas giants known for their distinct circular features.",
+      "updatedAt": "2026-12-09T05:52:45.053Z"
+    },
+    "mxbjkzfc2vby8eq": {
+      "vague": "Think about how software is built.",
+      "implicit": "Consider tools used by developers to write code.",
+      "explicit": "Name a popular snake-named language, a coffee-named one, and a C-based successor.",
+      "updatedAt": "2026-12-09T05:52:45.053Z"
+    },
+    "mxbjkzfce4pdbnl": {
+      "vague": "Consider apex predators of the ocean.",
+      "implicit": "Think about cartilaginous fish with distinct head shapes.",
+      "explicit": "Name the one known for its large size and the one known for its wide, flat head.",
+      "updatedAt": "2026-12-09T05:52:45.054Z"
+    },
+    "mxbjkzfd54mawzk": {
+      "vague": "Look at the night sky.",
+      "implicit": "Think about the lunar cycle's progression.",
+      "explicit": "Name the starting point, the peak, and the two transition stages.",
+      "updatedAt": "2026-12-09T05:52:45.054Z"
+    },
+    "mxbjkzfgh8p5xg5": {
+      "vague": "Think about geological activity.",
+      "implicit": "Consider different shapes and origins of mountains that erupt.",
+      "explicit": "Name the broad, gently sloping type, the layered cone type, and the small pile type.",
+      "updatedAt": "2026-12-09T05:52:45.055Z"
+    },
+    "mxbjkzfhv4bwwod": {
+      "vague": "Think about prehistoric life.",
+      "implicit": "Consider famous creatures from the Mesozoic Era.",
+      "explicit": "Name the iconic bipedal predator and the three-horned herbivore.",
+      "updatedAt": "2026-12-09T05:52:45.055Z"
+    },
+    "mxbjkzfijoim6ov": {
+      "vague": "Think about the laws of thermodynamics.",
+      "implicit": "Consider different states and manifestations of work.",
+      "explicit": "Name the energy of motion, stored energy, and heat energy.",
+      "updatedAt": "2026-12-09T05:52:45.056Z"
+    },
+    "mxbjl3c98ohzrn0": {
+      "vague": "Think about the American political system.",
+      "implicit": "Consider the two dominant organizations in US elections.",
+      "explicit": "Name the group associated with the donkey and the one associated with the elephant.",
+      "updatedAt": "2026-12-09T05:52:45.056Z"
+    },
+    "mxbjl3cc2u2sxx9": {
+      "vague": "Consider the major bodies of water on Earth.",
+      "implicit": "Think about the four largest global basins.",
+      "explicit": "Name the largest, the one between the Americas and Europe, the one near India, and the one at the North Pole.",
+      "updatedAt": "2026-12-09T05:52:45.056Z"
+    },
+    "mxbjl3cdwq3pnxi": {
+      "vague": "Think about biology at the microscopic level.",
+      "implicit": "Consider the classification based on the presence of a nucleus.",
+      "explicit": "Name the type lacking a nucleus and the type containing one.",
+      "updatedAt": "2026-12-09T05:52:45.056Z"
+    },
+    "mxbjl3cepl9jikk": {
+      "vague": "Think about human anatomy.",
+      "implicit": "Consider the tiny structures inside the middle ear.",
+      "explicit": "Name the hammer, the anvil, and the stirrup.",
+      "updatedAt": "2026-12-09T05:52:45.057Z"
+    },
+    "mxbjl3cftsn5st5": {
+      "vague": "Think about the periodic table.",
+      "implicit": "Consider the elements in the final column.",
+      "explicit": "Name the first four elements of the group known for being chemically inert.",
+      "updatedAt": "2026-12-09T05:52:45.057Z"
+    },
+    "mxbjl3ck8f7xhli": {
+      "vague": "Think about classic French literature.",
+      "implicit": "Consider the trio of heroes in Dumas's famous novel.",
+      "explicit": "Name two of the three men who serve the King alongside D'Artagnan.",
+      "updatedAt": "2026-12-09T05:52:45.057Z"
+    },
+    "mxbjl3cnufh82ps": {
+      "vague": "Think about how the universe functions.",
+      "implicit": "Consider the interactions that govern all matter.",
+      "explicit": "Name the force of attraction, the electromagnetic force, and the two nuclear forces.",
+      "updatedAt": "2026-12-09T05:52:45.058Z"
+    },
+    "mxbjl3cpzc6i8og": {
+      "vague": "Think about the solar system.",
+      "implicit": "Consider the most massive objects orbiting the sun.",
+      "explicit": "Name the largest gas giant, the second largest, and the eighth planet from the sun.",
+      "updatedAt": "2026-12-09T05:52:45.058Z"
+    },
+    "mxbjl3cr33ht9b7": {
+      "vague": "Think about the visible spectrum.",
+      "implicit": "Consider the additive primaries used in physics.",
+      "explicit": "Name the color of a stop sign and the color of grass.",
+      "updatedAt": "2026-12-09T05:52:45.058Z"
+    },
+    "mxbjl3cvwm9ampn": {
+      "vague": "Think about botany.",
+      "implicit": "Consider the main structural components of a vascular plant.",
+      "explicit": "Name the part that anchors the plant and the part that supports the leaves.",
+      "updatedAt": "2026-12-09T05:52:45.058Z"
     }
   }
 }
