@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:47:43.632Z",
+  "publishedAt": "2026-12-09T05:47:57.758Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -21128,6 +21128,156 @@
       "implicit": "This planet is the fourth from the Sun.",
       "explicit": "Identify the celestial body known for its distinct iron-oxide surface.",
       "updatedAt": "2026-12-09T05:47:43.388Z"
+    },
+    "mxbjiy2guic5ja6": {
+      "vague": "Consider the anatomy of an arachnid.",
+      "implicit": "These creatures typically have more appendages than insects.",
+      "explicit": "The total count of walking limbs on this creature is one less than nine.",
+      "updatedAt": "2026-12-09T05:47:57.522Z"
+    },
+    "mxbjiy2ipwig6zt": {
+      "vague": "Think about global geography.",
+      "implicit": "This body of water covers more surface area than any other.",
+      "explicit": "It is the massive basin located between the Americas and Asia.",
+      "updatedAt": "2026-12-09T05:47:57.522Z"
+    },
+    "mxbjiy2k6bb2iax": {
+      "vague": "Consider biological processes.",
+      "implicit": "Vegetation requires this substance for photosynthesis.",
+      "explicit": "It is the byproduct of human exhalation that plants intake.",
+      "updatedAt": "2026-12-09T05:47:57.522Z"
+    },
+    "mxbjiy2m0yy9i0b": {
+      "vague": "Think about the periodic table.",
+      "implicit": "This is a precious, dense yellow metal.",
+      "explicit": "Its symbol is derived from the Latin word for dawn, aurum.",
+      "updatedAt": "2026-12-09T05:47:57.522Z"
+    },
+    "mxbjiy2nswuyqyn": {
+      "vague": "Consider Renaissance art.",
+      "implicit": "This portrait is housed in the Louvre Museum.",
+      "explicit": "The creator was a famous Italian polymath known for his notebooks.",
+      "updatedAt": "2026-12-09T05:47:57.522Z"
+    },
+    "mxbjiy2pq4mj78i": {
+      "vague": "Think about extreme elevations.",
+      "implicit": "It is located in the Himalayas.",
+      "explicit": "This peak is the highest point above sea level on the planet.",
+      "updatedAt": "2026-12-09T05:47:57.522Z"
+    },
+    "mxbjiy2rg9y2xac": {
+      "vague": "Consider mineral hardness scales.",
+      "implicit": "This gemstone is formed under extreme pressure deep underground.",
+      "explicit": "It is the standard for a 10 on the Mohs scale.",
+      "updatedAt": "2026-12-09T05:47:57.522Z"
+    },
+    "mxbjiy2rdz4hwum": {
+      "vague": "Think about global landmasses.",
+      "implicit": "This is the total number of major tectonic regions recognized by most schools.",
+      "explicit": "It is one more than the number of days in a week.",
+      "updatedAt": "2026-12-09T05:47:57.522Z"
+    },
+    "mxbjiy2skh45fi5": {
+      "vague": "Consider East Asian economies.",
+      "implicit": "This unit is used in the Land of the Rising Sun.",
+      "explicit": "It is a short, one-syllable term for the legal tender used in Tokyo.",
+      "updatedAt": "2026-12-09T05:47:57.522Z"
+    },
+    "mxbjiy2spiaz88d": {
+      "vague": "Think about the start of the periodic table.",
+      "implicit": "It is the simplest and lightest element.",
+      "explicit": "This element consists of a single proton and a single electron.",
+      "updatedAt": "2026-12-09T05:47:57.523Z"
+    },
+    "mxbjiy2sqbyz2xb": {
+      "vague": "Consider marine life.",
+      "implicit": "This creature is much larger than any land animal.",
+      "explicit": "It is a massive aquatic filter-feeder known for its distinct skin tone.",
+      "updatedAt": "2026-12-09T05:47:57.523Z"
+    },
+    "mxbjiy2tcgez3c8": {
+      "vague": "Think about early 20th-century history.",
+      "implicit": "This maritime disaster occurred on its maiden voyage across the Atlantic.",
+      "explicit": "The year is exactly twelve years after the turn of the century.",
+      "updatedAt": "2026-12-09T05:47:57.523Z"
+    },
+    "mxbjiy2trykz5di": {
+      "vague": "Consider sovereign states.",
+      "implicit": "This is an independent enclave located entirely within a major European city.",
+      "explicit": "It is the smallest internationally recognized state by both area and population.",
+      "updatedAt": "2026-12-09T05:47:57.523Z"
+    },
+    "mxbjiy2tm386cl7": {
+      "vague": "Think about human anatomy.",
+      "implicit": "This muscular organ is central to the circulatory system.",
+      "explicit": "It is the rhythmic thumping organ located in the chest cavity.",
+      "updatedAt": "2026-12-09T05:47:57.523Z"
+    },
+    "mxbjiy2ut7r0psd": {
+      "vague": "Consider South American linguistics.",
+      "implicit": "This nation was a former colony of a European country on the Iberian Peninsula.",
+      "explicit": "The official tongue is shared with the nation of Portugal.",
+      "updatedAt": "2026-12-09T05:47:57.523Z"
+    },
+    "mxbjiy2uurr60xd": {
+      "vague": "Think about classic theater.",
+      "implicit": "This famous tragedy is set in Verona.",
+      "explicit": "The playwright is the legendary Bard of Avon.",
+      "updatedAt": "2026-12-09T05:47:57.523Z"
+    },
+    "mxbjiy2ul30ljxz": {
+      "vague": "Consider national capitals.",
+      "implicit": "This city was chosen as a compromise between two larger rival cities.",
+      "explicit": "It is the inland administrative center of the country down under.",
+      "updatedAt": "2026-12-09T05:47:57.523Z"
+    },
+    "mxbjiy2v1rc3rzj": {
+      "vague": "Think about our solar system.",
+      "implicit": "This world is the closest to the star at the center.",
+      "explicit": "It is named after the swift messenger god of Roman mythology.",
+      "updatedAt": "2026-12-09T05:47:57.524Z"
+    },
+    "mxbjiy2vadv02r0": {
+      "vague": "Consider phase changes.",
+      "implicit": "This is the temperature at which liquid turns to vapor at sea level.",
+      "explicit": "It is the number of years in a century.",
+      "updatedAt": "2026-12-09T05:47:57.524Z"
+    },
+    "mxbjiy2v81cuht9": {
+      "vague": "Think about the air we breathe.",
+      "implicit": "Most of the atmosphere is not oxygen.",
+      "explicit": "This inert gas constitutes nearly 78 percent of the air.",
+      "updatedAt": "2026-12-09T05:47:57.524Z"
+    },
+    "mxbjiy2wymcndqw": {
+      "vague": "Consider major waterways.",
+      "implicit": "This river is vital to the civilization of Egypt.",
+      "explicit": "It flows northward through northeastern Africa.",
+      "updatedAt": "2026-12-09T05:47:57.524Z"
+    },
+    "mxbjiy2wv89yvzz": {
+      "vague": "Think about medical history.",
+      "implicit": "This breakthrough changed how we treat bacterial infections.",
+      "explicit": "The scientist observed mold inhibiting bacteria in a petri dish.",
+      "updatedAt": "2026-12-09T05:47:57.524Z"
+    },
+    "mxbjiy2xv7d1ofe": {
+      "vague": "Consider basic arithmetic.",
+      "implicit": "This is the result of multiplying a dozen by itself.",
+      "explicit": "The value is one less than thirteen.",
+      "updatedAt": "2026-12-09T05:47:57.524Z"
+    },
+    "mxbjiy2x83kwcx5": {
+      "vague": "Think about the periodic table's oddities.",
+      "implicit": "This element is a metal that remains fluid at standard ambient temperatures.",
+      "explicit": "It was historically used in thermometers and is also known as quicksilver.",
+      "updatedAt": "2026-12-09T05:47:57.524Z"
+    },
+    "mxbjiy2xhwjlzl5": {
+      "vague": "Consider extreme environments.",
+      "implicit": "A desert is defined by low precipitation, not just heat.",
+      "explicit": "The largest icy landmass at the bottom of the globe qualifies as the biggest desert.",
+      "updatedAt": "2026-12-09T05:47:57.524Z"
     }
   }
 }
