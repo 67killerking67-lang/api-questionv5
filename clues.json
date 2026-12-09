@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:38:59.322Z",
+  "publishedAt": "2026-12-09T05:39:22.830Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -17618,6 +17618,150 @@
       "implicit": "The protagonist is a domesticated animal that returns to its wild roots.",
       "explicit": "The main character is a dog named Buck.",
       "updatedAt": "2026-12-09T05:38:59.102Z"
+    },
+    "mxbjcstpaao9s2c": {
+      "vague": "A prominent Canadian writer.",
+      "implicit": "Known for speculative fiction and feminist themes.",
+      "explicit": "Famous for a dystopian story set in the Republic of Gilead.",
+      "updatedAt": "2026-12-09T05:39:22.546Z"
+    },
+    "mxbjcstp3e7blmf": {
+      "vague": "A Polish-British novelist.",
+      "implicit": "His work often explores the darkness of the human psyche during colonial expansion.",
+      "explicit": "Wrote about a journey up the Congo River to find a man named Kurtz.",
+      "updatedAt": "2026-12-09T05:39:22.546Z"
+    },
+    "mxbjcstqio8gkze": {
+      "vague": "A major American Southern Gothic writer.",
+      "implicit": "Known for complex narrative techniques and stream of consciousness.",
+      "explicit": "Wrote about the decline of the Compson family in Mississippi.",
+      "updatedAt": "2026-12-09T05:39:22.546Z"
+    },
+    "mxbjcstrabjlf5q": {
+      "vague": "An American novelist of the Gilded Age.",
+      "implicit": "Frequently wrote about the social constraints of New York high society.",
+      "explicit": "Wrote about the struggle between social duty and personal desire in 1870s New York.",
+      "updatedAt": "2026-12-09T05:39:22.546Z"
+    },
+    "mxbjcstrk28pl8k": {
+      "vague": "A 20th-century Soviet writer.",
+      "implicit": "His most famous work features a visit by the devil to atheistic Moscow.",
+      "explicit": "Wrote a satirical fantasy involving a giant talking cat.",
+      "updatedAt": "2026-12-09T05:39:22.547Z"
+    },
+    "mxbjcstsvt9a3eb": {
+      "vague": "A foundational figure in modern African literature.",
+      "implicit": "His work examines the impact of colonialism on traditional Igbo society.",
+      "explicit": "Wrote about Okonkwo, a leader in Umuofia.",
+      "updatedAt": "2026-12-09T05:39:22.547Z"
+    },
+    "mxbjcstso712519": {
+      "vague": "An influential 20th-century American author.",
+      "implicit": "His work deals with racial identity and social alienation.",
+      "explicit": "The protagonist lives in a basement and describes his life as an unnamed narrator.",
+      "updatedAt": "2026-12-09T05:39:22.547Z"
+    },
+    "mxbjcsttz1p0kb0": {
+      "vague": "A French philosopher and novelist.",
+      "implicit": "Associated with the philosophy of the absurd.",
+      "explicit": "Wrote about Meursault, a man who feels indifferent at his mother's funeral.",
+      "updatedAt": "2026-12-09T05:39:22.547Z"
+    },
+    "mxbjcsttpi945k8": {
+      "vague": "An Italian academic and semiotician.",
+      "implicit": "His fiction often incorporates medieval history and mystery.",
+      "explicit": "Set in a 14th-century Italian monastery where monks are dying under mysterious circumstances.",
+      "updatedAt": "2026-12-09T05:39:22.547Z"
+    },
+    "mxbjcstvf4fom0c": {
+      "vague": "A Nobel Prize-winning Colombian author.",
+      "implicit": "A master of the magical realism genre.",
+      "explicit": "Chronicles the multi-generational history of the Buendia family in Macondo.",
+      "updatedAt": "2026-12-09T05:39:22.547Z"
+    },
+    "mxbjcstvl2mq85m": {
+      "vague": "A medieval English poet.",
+      "implicit": "Often called the father of English literature.",
+      "explicit": "Wrote a series of stories told by pilgrims traveling to a shrine.",
+      "updatedAt": "2026-12-09T05:39:22.548Z"
+    },
+    "mxbjcstw9agsdgo": {
+      "vague": "A 17th-century English poet.",
+      "implicit": "Known for his epic blank verse.",
+      "explicit": "Wrote an epic poem concerning the fall of man and the temptation of Adam and Eve.",
+      "updatedAt": "2026-12-09T05:39:22.548Z"
+    },
+    "mxbjcstxlrvqagj": {
+      "vague": "An Elizabethan poet.",
+      "implicit": "Dedicated his major work to Queen Elizabeth I.",
+      "explicit": "An allegorical epic poem celebrating the virtues of knights.",
+      "updatedAt": "2026-12-09T05:39:22.548Z"
+    },
+    "mxbjcstyyzqbt0e": {
+      "vague": "A 16th-century French Renaissance writer.",
+      "implicit": "Known for his bawdy and satirical humor.",
+      "explicit": "Wrote about two giants, a father and his son.",
+      "updatedAt": "2026-12-09T05:39:22.548Z"
+    },
+    "mxbjcstypkoi9yy": {
+      "vague": "A 14th-century Italian writer.",
+      "implicit": "His work consists of a collection of novellas.",
+      "explicit": "Features ten young people hiding in a villa to escape the Black Death.",
+      "updatedAt": "2026-12-09T05:39:22.549Z"
+    },
+    "mxbjcstzu6k3kxt": {
+      "vague": "An 11th-century Japanese noblewoman.",
+      "implicit": "Wrote what is often considered the world's first novel.",
+      "explicit": "Follows the life and romances of a prince in the Heian court.",
+      "updatedAt": "2026-12-09T05:39:22.549Z"
+    },
+    "mxbjcstzu37u4a7": {
+      "vague": "A 16th-century Portuguese poet.",
+      "implicit": "His work is the national epic of Portugal.",
+      "explicit": "Celebrates the voyages of discovery by Vasco da Gama.",
+      "updatedAt": "2026-12-09T05:39:22.549Z"
+    },
+    "mxbjcsu0wgdk4jc": {
+      "vague": "A 17th-century Spanish novelist.",
+      "implicit": "Created a character who tilts at windmills.",
+      "explicit": "Wrote the story of a man who loses his sanity from reading too many chivalric romances.",
+      "updatedAt": "2026-12-09T05:39:22.549Z"
+    },
+    "mxbjcsu0thg28kp": {
+      "vague": "An 18th-century English writer.",
+      "implicit": "Wrote one of the earliest examples of the English novel.",
+      "explicit": "Tells the story of a man stranded on a deserted island for decades.",
+      "updatedAt": "2026-12-09T05:39:22.549Z"
+    },
+    "mxbjcsu1ac9rleb": {
+      "vague": "An 18th-century Anglo-Irish satirist.",
+      "implicit": "Also known for A Modest Proposal.",
+      "explicit": "Follows a traveler who visits lands like Lilliput and Brobdingnag.",
+      "updatedAt": "2026-12-09T05:39:22.549Z"
+    },
+    "mxbjcwe1y0hdlir": {
+      "vague": "The most famous playwright of the Elizabethan era.",
+      "implicit": "Wrote numerous tragedies and comedies performed at the Globe Theatre.",
+      "explicit": "Think of plays involving Danish princes, Scottish kings, or Venetian Moors.",
+      "updatedAt": "2026-12-09T05:39:22.550Z"
+    },
+    "mxbjcwe4cdad5sd": {
+      "vague": "A quintessential Victorian novelist.",
+      "implicit": "His stories often highlight social inequality and the plight of the poor in London.",
+      "explicit": "Think of stories about an orphan boy in a workhouse or a young woman named Estella.",
+      "updatedAt": "2026-12-09T05:39:22.550Z"
+    },
+    "mxbjcwe9l9p073j": {
+      "vague": "A famous 19th-century literary family.",
+      "implicit": "Three sisters who all achieved literary fame under pseudonyms.",
+      "explicit": "Think of the authors of Jane Eyre and Wuthering Heights.",
+      "updatedAt": "2026-12-09T05:39:22.550Z"
+    },
+    "mxbjcweclh1ocgh": {
+      "vague": "A high fantasy epic by J.R.R. Tolkien.",
+      "implicit": "The story follows a journey to destroy a powerful ring.",
+      "explicit": "The middle and final parts of the trilogy that concludes the quest.",
+      "updatedAt": "2026-12-09T05:39:22.550Z"
     }
   }
 }
