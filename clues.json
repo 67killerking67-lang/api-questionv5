@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:43:12.597Z",
+  "publishedAt": "2026-12-09T05:43:27.365Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -19256,6 +19256,156 @@
       "implicit": "This river originates in the Tibetan Plateau and flows south.",
       "explicit": "It traverses countries including China, Myanmar, Laos, Thailand, Cambodia, and Vietnam.",
       "updatedAt": "2026-12-09T05:43:12.341Z"
+    },
+    "mxbjg3rm1b73ynh": {
+      "vague": "Consider West African administrative centers.",
+      "implicit": "The current seat of government was moved inland in 1991.",
+      "explicit": "The coastal city mentioned was replaced by a planned city in the center of the country.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3rmmndyk2n": {
+      "vague": "Think about continental borders.",
+      "implicit": "This range runs north-to-south through a massive transcontinental nation.",
+      "explicit": "Geographers traditionally use this specific Russian mountain range to separate the two eastern and western landmasses.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3rnhj1hyk4": {
+      "vague": "Consider South American geography.",
+      "implicit": "It is a high-altitude plateau located west of the Andes.",
+      "explicit": "This arid region is situated between the Pacific coast and the mountains, known for extreme lack of precipitation.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3rninqqfy8": {
+      "vague": "Think about South American administrative hubs.",
+      "implicit": "The seat of government was moved to a purpose-built city in the interior during the 1960s.",
+      "explicit": "The coastal city mentioned was the former seat of power until the inauguration of a planned inland capital.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3robjquakd": {
+      "vague": "Consider African political geography.",
+      "implicit": "This is a small mountainous nation entirely contained within another country's borders.",
+      "explicit": "It is one of only three sovereign states globally that are completely enclosed by the territory of a single neighbor.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3rohjn1ywd": {
+      "vague": "Think about Oceania's administrative centers.",
+      "implicit": "The seat of government is located on the North Island but is not the most populous city.",
+      "explicit": "The actual seat of power is a harbor city at the southern end of the North Island, not the northern metropolis mentioned.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3rp810pxs2": {
+      "vague": "Consider European waterways.",
+      "implicit": "This major waterway traverses Central and Eastern Europe.",
+      "explicit": "It holds the record for the highest number of sovereign states touched by its path from source to mouth.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3rptz73v4d": {
+      "vague": "Consider East African administrative centers.",
+      "implicit": "The city is a major hub near the Rift Valley.",
+      "explicit": "It is the primary urban center and seat of government for this East African nation.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3rqatga48z": {
+      "vague": "Think about the geography of the South Pacific.",
+      "implicit": "This large island is a state belonging to the nation located across the Tasman Sea.",
+      "explicit": "It is the southernmost state of the country that also includes the mainland continent.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3rqqa5l07n": {
+      "vague": "Consider Southern African administrative centers.",
+      "implicit": "This nation has three different cities serving as branches of government.",
+      "explicit": "The legislative branch is in the city mentioned, but the executive and administrative branches are elsewhere.",
+      "updatedAt": "2026-12-09T05:43:27.073Z"
+    },
+    "mxbjg3rr76pbtl9": {
+      "vague": "Think about political history in the British Isles.",
+      "implicit": "This nation gained independence from its neighbor in the early 20th century.",
+      "explicit": "It is a sovereign state that occupies most of its island, distinct from the political union to the north.",
+      "updatedAt": "2026-12-09T05:43:27.074Z"
+    },
+    "mxbjg3rs0m88q6x": {
+      "vague": "Consider Southwestern European capitals.",
+      "implicit": "It is a coastal city on the Iberian Peninsula.",
+      "explicit": "This city serves as the primary seat of government for the nation sharing the peninsula with Spain.",
+      "updatedAt": "2026-12-09T05:43:27.074Z"
+    },
+    "mxbjg6z85wjidj4": {
+      "vague": "Think about East Asian administrative centers.",
+      "implicit": "It is the most populous metropolitan area in the world.",
+      "explicit": "This city serves as the seat of the Emperor and the government of the island nation.",
+      "updatedAt": "2026-12-09T05:43:27.074Z"
+    },
+    "mxbjg6zba9h7cpt": {
+      "vague": "Consider global desert locations.",
+      "implicit": "This massive arid region covers much of the northern part of its continent.",
+      "explicit": "It is the largest hot desert in the world, located on the African continent.",
+      "updatedAt": "2026-12-09T05:43:27.074Z"
+    },
+    "mxbjg6zekvkxqi7": {
+      "vague": "Think about South American ecosystems.",
+      "implicit": "This vast basin is known as the lungs of the planet.",
+      "explicit": "The majority of this massive tropical forest lies within the borders of the largest South American country.",
+      "updatedAt": "2026-12-09T05:43:27.074Z"
+    },
+    "mxbjg6zh6qr2k3g": {
+      "vague": "Consider common space-related myths.",
+      "implicit": "The scale of the structure is often exaggerated regarding visibility from orbit.",
+      "explicit": "Astronauts have confirmed that this human-made structure is generally not distinguishable from the lunar surface without aid.",
+      "updatedAt": "2026-12-09T05:43:27.074Z"
+    },
+    "mxbjg6zq7sw75l0": {
+      "vague": "Think about global maritime geography.",
+      "implicit": "It is the second-largest body of water on the planet.",
+      "explicit": "The largest body of water on Earth is located between the Americas and Asia, not the one bordering Europe and Africa.",
+      "updatedAt": "2026-12-09T05:43:27.075Z"
+    },
+    "mxbjg6zxm7gtvc6": {
+      "vague": "Consider European geography.",
+      "implicit": "The country is a peninsula extending into the Mediterranean Sea.",
+      "explicit": "Its distinct geographic outline is frequently compared to footwear.",
+      "updatedAt": "2026-12-09T05:43:27.075Z"
+    },
+    "mxbjg6zztyix9l6": {
+      "vague": "Think about North American drainage basins.",
+      "implicit": "This major waterway empties into a gulf rather than an ocean on the west coast.",
+      "explicit": "It terminates in the Gulf of Mexico, which is part of the Atlantic drainage system.",
+      "updatedAt": "2026-12-09T05:43:27.075Z"
+    },
+    "mxbjg703muz5jrn": {
+      "vague": "Consider Asian arid regions.",
+      "implicit": "It is a large rain-shadow desert situated in the northern part of the continent.",
+      "explicit": "This desert is located in the region between northern China and southern Mongolia.",
+      "updatedAt": "2026-12-09T05:43:27.075Z"
+    },
+    "mxbjg70626tgvaz": {
+      "vague": "Think about continental mountain ranges.",
+      "implicit": "This range runs along the western edge of a different continent than the one mentioned.",
+      "explicit": "It is the longest continental mountain range in the world, located in South America.",
+      "updatedAt": "2026-12-09T05:43:27.075Z"
+    },
+    "mxbjg708irm1crp": {
+      "vague": "Consider island geography in the Indian Ocean.",
+      "implicit": "It is the fourth-largest island in the world.",
+      "explicit": "Located off the southeastern coast of Africa, it is the largest island in that specific ocean.",
+      "updatedAt": "2026-12-09T05:43:27.075Z"
+    },
+    "mxbjg70c4z9j0w2": {
+      "vague": "Think about Southeast Asian administrative centers.",
+      "implicit": "It is the largest city in the world's most populous island nation.",
+      "explicit": "The seat of government is located on the island of Java.",
+      "updatedAt": "2026-12-09T05:43:27.076Z"
+    },
+    "mxbjg70dn96d227": {
+      "vague": "Consider continental boundaries.",
+      "implicit": "This range is the traditional divider between two major landmasses.",
+      "explicit": "The range runs through Russia and is accepted as the border between the European and Asian continents.",
+      "updatedAt": "2026-12-09T05:43:27.076Z"
+    },
+    "mxbjg70dtp8la86": {
+      "vague": "Think about Central Asian geography.",
+      "implicit": "It is a vast, landlocked nation that was formerly part of the Soviet Union.",
+      "explicit": "It holds the record for the largest area of any country that lacks direct access to the world's oceans.",
+      "updatedAt": "2026-12-09T05:43:27.076Z"
     }
   }
 }
