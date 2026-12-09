@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:12:13.123Z",
+  "publishedAt": "2026-12-09T05:12:27.680Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -1778,6 +1778,144 @@
       "implicit": "They link two words or phrases of equal importance.",
       "explicit": "One is for addition, the other is for contrast.",
       "updatedAt": "2026-12-09T05:12:12.818Z"
+    },
+    "mxbe3eb79gaf9e3": {
+      "vague": "Words used in place of names.",
+      "implicit": "Refers to specific gendered individuals.",
+      "explicit": "The third-person singular forms for a male and a female.",
+      "updatedAt": "2026-12-09T05:12:27.471Z"
+    },
+    "mxbe3eb730mex56": {
+      "vague": "Fundamental building blocks of syllables.",
+      "implicit": "The first three letters of the alphabet sequence.",
+      "explicit": "The trio of letters that start the alphabet's vowel list.",
+      "updatedAt": "2026-12-09T05:12:27.472Z"
+    },
+    "mxbe3eb7kjy963l": {
+      "vague": "Symbols used to organize written language.",
+      "implicit": "Used to stop a thought or separate items in a list.",
+      "explicit": "One stops a sentence, the other pauses it.",
+      "updatedAt": "2026-12-09T05:12:27.472Z"
+    },
+    "mxbe3eb7n70poom": {
+      "vague": "Actions that do not follow standard suffix rules.",
+      "implicit": "High-frequency movement words.",
+      "explicit": "One describes rapid movement, the other describes travel.",
+      "updatedAt": "2026-12-09T05:12:27.472Z"
+    },
+    "mxbe3eb84t52xue": {
+      "vague": "Words that show spatial relationships.",
+      "implicit": "Often indicate location relative to an object.",
+      "explicit": "One indicates being inside, the other indicates being on top.",
+      "updatedAt": "2026-12-09T05:12:27.472Z"
+    },
+    "mxbe3eb8b6dvmvd": {
+      "vague": "Categories of word function.",
+      "implicit": "The fundamental building blocks of a sentence.",
+      "explicit": "One names a person or thing, the other names an action.",
+      "updatedAt": "2026-12-09T05:12:27.473Z"
+    },
+    "mxbe3eb8dy863jk": {
+      "vague": "Ways to compare qualities.",
+      "implicit": "A hierarchy of intensity.",
+      "explicit": "The base form, the comparison of two, and the comparison of three or more.",
+      "updatedAt": "2026-12-09T05:12:27.473Z"
+    },
+    "mxbe3eb8aquj2zk": {
+      "vague": "Verb-based constructions.",
+      "implicit": "Functions as a noun or a modifier.",
+      "explicit": "One ends in -ing, the other starts with 'to'.",
+      "updatedAt": "2026-12-09T05:12:27.473Z"
+    },
+    "mxbe3eb81q6pq6l": {
+      "vague": "Words that express possibility or necessity.",
+      "implicit": "Used to modify the mood of a main verb.",
+      "explicit": "One expresses ability, the other is its past tense form.",
+      "updatedAt": "2026-12-09T05:12:27.474Z"
+    },
+    "mxbe3eb8tmapvab": {
+      "vague": "Words that link clauses.",
+      "implicit": "Classified by how they connect ideas.",
+      "explicit": "One joins equals, the other makes one part dependent.",
+      "updatedAt": "2026-12-09T05:12:27.474Z"
+    },
+    "mxbe3eb8nx7rkwd": {
+      "vague": "The relationship between the subject and the action.",
+      "implicit": "Focuses on who performs the action versus who receives it.",
+      "explicit": "One highlights the doer, the other highlights the receiver.",
+      "updatedAt": "2026-12-09T05:12:27.474Z"
+    },
+    "mxbe3eb84fpo1p7": {
+      "vague": "Ways to categorize sentences.",
+      "implicit": "Based on the intent of the speaker.",
+      "explicit": "Statements, questions, commands, and exclamations.",
+      "updatedAt": "2026-12-09T05:12:27.474Z"
+    },
+    "mxbe3eb84biwn33": {
+      "vague": "Words derived from verbs.",
+      "implicit": "They function as other parts of speech.",
+      "explicit": "The -ing form, the -ed/-en form, and the 'to' form.",
+      "updatedAt": "2026-12-09T05:12:27.475Z"
+    },
+    "mxbe3eb91nj0qsq": {
+      "vague": "Categories of words replacing nouns.",
+      "implicit": "Classified by their specific function in a sentence.",
+      "explicit": "Refers to specific people, ownership, or connections.",
+      "updatedAt": "2026-12-09T05:12:27.475Z"
+    },
+    "mxbe3eb9bznr585": {
+      "vague": "Time frames for actions.",
+      "implicit": "The three main temporal divisions.",
+      "explicit": "The time that has passed, the time now, and the time to come.",
+      "updatedAt": "2026-12-09T05:12:27.475Z"
+    },
+    "mxbe3eb9zzv56c1": {
+      "vague": "Grammatical roles of nouns.",
+      "implicit": "Determined by how a noun functions in a clause.",
+      "explicit": "The naming, receiving, possessive, and addressing roles.",
+      "updatedAt": "2026-12-09T05:12:27.475Z"
+    },
+    "mxbe3gitsdolx9g": {
+      "vague": "Small words introducing nouns.",
+      "implicit": "Determiners that specify or generalize.",
+      "explicit": "The specific one and the non-specific one.",
+      "updatedAt": "2026-12-09T05:12:27.475Z"
+    },
+    "mxbe3giuejukjv1": {
+      "vague": "Words used to join independent clauses.",
+      "implicit": "Part of the 'FANBOYS' acronym.",
+      "explicit": "The most common additive and the most common contrastive.",
+      "updatedAt": "2026-12-09T05:12:27.476Z"
+    },
+    "mxbe3giuu8wk5yn": {
+      "vague": "How pronouns change based on their role.",
+      "implicit": "Determined by whether they perform or receive the action.",
+      "explicit": "The nominative role versus the accusative role.",
+      "updatedAt": "2026-12-09T05:12:27.476Z"
+    },
+    "mxbe3giuu5ls3ui": {
+      "vague": "Quantities of nouns.",
+      "implicit": "Distinguishes between one and more than one.",
+      "explicit": "The count of one versus the count of many.",
+      "updatedAt": "2026-12-09T05:12:27.476Z"
+    },
+    "mxbe3givj57pvd2": {
+      "vague": "Symbols used at the end of sentences.",
+      "implicit": "One is for statements, the other for inquiries.",
+      "explicit": "The dot and the hook-shaped symbol.",
+      "updatedAt": "2026-12-09T05:12:27.476Z"
+    },
+    "mxbe3give7r1ze0": {
+      "vague": "Verb forms acting as other parts of speech.",
+      "implicit": "One acts as a noun, the other often as an adjective.",
+      "explicit": "The -ing form and the -ed/-en form.",
+      "updatedAt": "2026-12-09T05:12:27.476Z"
+    },
+    "mxbe3giv01w3mty": {
+      "vague": "The two main components of a clause.",
+      "implicit": "The actor and the action.",
+      "explicit": "The naming part and the telling part.",
+      "updatedAt": "2026-12-09T05:12:27.476Z"
     }
   }
 }
