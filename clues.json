@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:32:47.689Z",
+  "publishedAt": "2026-12-09T06:32:58.528Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -41822,6 +41822,114 @@
       "implicit": "Is the subject doing the action or receiving it?",
       "explicit": "The two ways to frame the grammatical focus of an action.",
       "updatedAt": "2026-12-09T06:32:47.418Z"
+    },
+    "mxe691luuebp19r": {
+      "vague": "Look at categories of words that replace nouns.",
+      "implicit": "These words function in ways other than identifying the speaker or the person being addressed.",
+      "explicit": "Consider words that point to things, introduce clauses, or refer back to the subject.",
+      "updatedAt": "2026-12-09T06:32:58.271Z"
+    },
+    "mxe691m2v4ow34t": {
+      "vague": "Think about how people spoke hundreds of years ago.",
+      "implicit": "These were common in the works of Shakespeare.",
+      "explicit": "Focus on the second-person singular forms used before modern English standardized.",
+      "updatedAt": "2026-12-09T06:32:58.271Z"
+    },
+    "mxe691m35e7pse8": {
+      "vague": "Consider the smallest units of meaning in language.",
+      "implicit": "Some can stand alone, while others must be attached to another unit.",
+      "explicit": "Think of the classification based on whether they can exist as a word by themselves.",
+      "updatedAt": "2026-12-09T06:32:58.272Z"
+    },
+    "mxe691m4pfc1pj9": {
+      "vague": "Consider ways to make writing more descriptive.",
+      "implicit": "These devices rely on equating one thing with another to highlight traits.",
+      "explicit": "Think of techniques that use 'like' or 'as', assign human traits, or draw direct parallels.",
+      "updatedAt": "2026-12-09T06:32:58.272Z"
+    },
+    "mxe691m529obct3": {
+      "vague": "Think about small words that precede nouns.",
+      "implicit": "These specify whether a noun is general or specific.",
+      "explicit": "Think of the two categories that include 'the' versus 'a' or 'an'.",
+      "updatedAt": "2026-12-09T06:32:58.272Z"
+    },
+    "mxe691m6jdn90pt": {
+      "vague": "Consider the conjugation of a specific action verb.",
+      "implicit": "This verb relates to horizontal positioning and is notoriously difficult to conjugate.",
+      "explicit": "Provide the present, past, and past participle forms for the action of resting on a surface.",
+      "updatedAt": "2026-12-09T06:32:58.272Z"
+    },
+    "mxe691m7kfulpb4": {
+      "vague": "Think about the study of speech sounds.",
+      "implicit": "These categories cover how sounds are made, how they travel, and how they are perceived.",
+      "explicit": "Focus on the physical production, the physical properties of sound waves, and the biological reception of sound.",
+      "updatedAt": "2026-12-09T06:32:58.273Z"
+    },
+    "mxe691m9ckqj164": {
+      "vague": "Think about the rhythmic structure of verse.",
+      "implicit": "These are patterns of stressed and unstressed syllables.",
+      "explicit": "Identify the names for specific rhythmic units like those consisting of short-long or long-short patterns.",
+      "updatedAt": "2026-12-09T06:32:58.274Z"
+    },
+    "mxe691mabrg6bt2": {
+      "vague": "Consider how poets use the sound of words.",
+      "implicit": "These techniques rely on repeating or mimicking auditory patterns.",
+      "explicit": "Think of devices involving repeating initial sounds, vowel sounds, consonant sounds, or mimicking natural noises.",
+      "updatedAt": "2026-12-09T06:32:58.274Z"
+    },
+    "mxethmz69m11d9i": {
+      "vague": "Think about how verbs express the timing or completion of an action.",
+      "implicit": "These categories describe whether an action is ongoing or finished.",
+      "explicit": "Identify the two labels for actions that are in progress versus those that are completed.",
+      "updatedAt": "2026-12-09T06:32:58.274Z"
+    },
+    "mxethmzbovg2bbr": {
+      "vague": "Consider the relationship between the subject and the action.",
+      "implicit": "This concept determines if the subject performs or receives the action.",
+      "explicit": "Identify the two labels describing whether the subject acts or is acted upon.",
+      "updatedAt": "2026-12-09T06:32:58.274Z"
+    },
+    "mxethmzi8nepxq3": {
+      "vague": "Consider words that define the scope of a noun.",
+      "implicit": "These are used to specify whether a noun is known or unknown.",
+      "explicit": "Think of the two categories that include the specific versus the non-specific.",
+      "updatedAt": "2026-12-09T06:32:58.275Z"
+    },
+    "mxethmzko2j6j9u": {
+      "vague": "Think about words that link phrases or clauses.",
+      "implicit": "These are categorized by how they connect elements of equal or unequal importance.",
+      "explicit": "Name the types that connect equal parts, connect dependent parts, or work in pairs.",
+      "updatedAt": "2026-12-09T06:32:58.275Z"
+    },
+    "mxethmzm199gh3w": {
+      "vague": "Consider how questions are structured.",
+      "implicit": "These are classified by whether they require a yes/no answer or specific information.",
+      "explicit": "Identify the labels for yes/no questions versus those starting with 'wh-' words.",
+      "updatedAt": "2026-12-09T06:32:58.275Z"
+    },
+    "mxethmzouxmvpsu": {
+      "vague": "Think about words that replace nouns.",
+      "implicit": "These are categorized by their specific function in a sentence.",
+      "explicit": "Identify the categories that include those representing people, those pointing at objects, and those connecting clauses.",
+      "updatedAt": "2026-12-09T06:32:58.275Z"
+    },
+    "mxethn025fcaftm": {
+      "vague": "Consider the main categories of verbs in a sentence.",
+      "implicit": "These are divided into those that carry meaning and those that support structure.",
+      "explicit": "Identify the terms for main action words versus those that help form tenses or moods.",
+      "updatedAt": "2026-12-09T06:32:58.276Z"
+    },
+    "mxethn05khr4jy5": {
+      "vague": "Think about words that modify verbs.",
+      "implicit": "These are categorized by the information they add to an action.",
+      "explicit": "Identify the labels for modifiers describing how, where, or when an action occurs.",
+      "updatedAt": "2026-12-09T06:32:58.276Z"
+    },
+    "mxethn07wl0baa8": {
+      "vague": "Consider how nouns are categorized based on quantity.",
+      "implicit": "This distinction is about whether you can count individual items.",
+      "explicit": "Identify the labels for items that can be enumerated versus those that represent a mass or abstract concept.",
+      "updatedAt": "2026-12-09T06:32:58.276Z"
     }
   }
 }
