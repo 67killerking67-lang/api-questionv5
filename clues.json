@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:21:36.412Z",
+  "publishedAt": "2026-12-09T06:21:59.478Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -35150,6 +35150,156 @@
       "implicit": "Consider how you find specific types of games.",
       "explicit": "Does the site allow you to browse experiences categorized by themes like horror or roleplay?",
       "updatedAt": "2026-12-09T06:21:36.117Z"
+    },
+    "mxbkkcnz1d57byy": {
+      "vague": "Consider the accessibility of the platform.",
+      "implicit": "Think about the variety of hardware supported by the application.",
+      "explicit": "The software operates on mobile devices and consoles as well as computers.",
+      "updatedAt": "2026-12-09T06:21:59.201Z"
+    },
+    "mxbkkco0y4bq8gc": {
+      "vague": "Think about the underlying technology running the simulation.",
+      "implicit": "Consider the name of the proprietary software that handles movement and collisions.",
+      "explicit": "The simulation software shares its name with the platform itself.",
+      "updatedAt": "2026-12-09T06:21:59.201Z"
+    },
+    "mxbkkco1tutwl9g": {
+      "vague": "Consider the visual appearance of new accounts.",
+      "implicit": "Think about the iconic yellow-skinned character style.",
+      "explicit": "This specific aesthetic is automatically assigned to users who have not customized their appearance.",
+      "updatedAt": "2026-12-09T06:21:59.201Z"
+    },
+    "mxbkkco2llgg5mu": {
+      "vague": "Think about the economy of the platform.",
+      "implicit": "Consider the currency used for premium purchases.",
+      "explicit": "A specific virtual currency was retired years ago and cannot be used for current store transactions.",
+      "updatedAt": "2026-12-09T06:21:59.202Z"
+    },
+    "mxbkkco365j0pg3": {
+      "vague": "Consider how creators earn money.",
+      "implicit": "Think about the conversion process for platform earnings.",
+      "explicit": "The program allows verified creators to exchange their virtual balance for real-world currency.",
+      "updatedAt": "2026-12-09T06:21:59.202Z"
+    },
+    "mxbkkco4fxn8hjc": {
+      "vague": "Think about social interaction features.",
+      "implicit": "Consider the ability to form communities within the platform.",
+      "explicit": "Users have the capability to establish and manage their own player-run organizations.",
+      "updatedAt": "2026-12-09T06:21:59.202Z"
+    },
+    "mxbkkco5q7jrbxl": {
+      "vague": "Consider the constraints on social organization membership.",
+      "implicit": "Think about whether a player can join an infinite number of communities.",
+      "explicit": "There is a hard numerical cap on how many player-run organizations a single account can belong to simultaneously.",
+      "updatedAt": "2026-12-09T06:21:59.202Z"
+    },
+    "mxbkkco6vx0hnlk": {
+      "vague": "Think about the company's origins.",
+      "implicit": "Consider the location of the headquarters in the United States.",
+      "explicit": "The company was established in a major West Coast state known for its tech industry.",
+      "updatedAt": "2026-12-09T06:21:59.202Z"
+    },
+    "mxbkkco6qzlx9lp": {
+      "vague": "Consider the tools available to creators.",
+      "implicit": "Think about the interface design capabilities within the development suite.",
+      "explicit": "The software allows developers to code custom visual overlays and menus.",
+      "updatedAt": "2026-12-09T06:21:59.202Z"
+    },
+    "mxbkkco7bd3cpd9": {
+      "vague": "Think about the history of platform currencies.",
+      "implicit": "Consider the timeline of the secondary currency removal.",
+      "explicit": "A specific virtual currency was permanently disabled during the spring of that year.",
+      "updatedAt": "2026-12-09T06:21:59.202Z"
+    },
+    "mxbkkco8qpa8bj9": {
+      "vague": "Consider the evolution of account types.",
+      "implicit": "Think about the status of unauthenticated or temporary accounts.",
+      "explicit": "The feature that allowed users to play without creating an account was removed years ago.",
+      "updatedAt": "2026-12-09T06:21:59.203Z"
+    },
+    "mxbkkco8bdg2geh": {
+      "vague": "Consider the programming language used for game logic.",
+      "implicit": "Think about the language specifically designed for this platform's environment.",
+      "explicit": "The primary language is a derivative of a lightweight, embeddable scripting language, not the one mentioned.",
+      "updatedAt": "2026-12-09T06:21:59.204Z"
+    },
+    "mxbkkco9hxb8qyg": {
+      "vague": "Think about the earliest days of the platform.",
+      "implicit": "Consider the actual name of the first demonstration project.",
+      "explicit": "The initial test project had a different name than the one suggested.",
+      "updatedAt": "2026-12-09T06:21:59.204Z"
+    },
+    "mxbkkco9ef4krx2": {
+      "vague": "Think about environmental physics settings.",
+      "implicit": "Consider the ability to manipulate the world's physical constants via code.",
+      "explicit": "Developers can programmatically adjust the downward force applied to objects.",
+      "updatedAt": "2026-12-09T06:21:59.204Z"
+    },
+    "mxbkkcoas5swja5": {
+      "vague": "Think about the chronological order of platform releases.",
+      "implicit": "Consider which platform had the software first.",
+      "explicit": "The software was available on personal computers long before it reached handheld devices.",
+      "updatedAt": "2026-12-09T06:21:59.204Z"
+    },
+    "mxbkkcob4c9a3tq": {
+      "vague": "Consider the source of virtual items.",
+      "implicit": "Think about the user-generated content model.",
+      "explicit": "The vast majority of items available for purchase are created by the community, not the company staff.",
+      "updatedAt": "2026-12-09T06:21:59.204Z"
+    },
+    "mxbkkcob72l3ol7": {
+      "vague": "Think about the development environment hierarchy.",
+      "implicit": "Consider where physical objects are placed in the editor.",
+      "explicit": "This is the primary container for all objects that exist within the game world.",
+      "updatedAt": "2026-12-09T06:21:59.204Z"
+    },
+    "mxbkkcock9w3bwr": {
+      "vague": "Think about safety features in social spaces.",
+      "implicit": "Consider the automated tools that monitor communication.",
+      "explicit": "The platform employs an automated filter to prevent inappropriate language in text chat.",
+      "updatedAt": "2026-12-09T06:21:59.204Z"
+    },
+    "mxbkkcocr6jcxf2": {
+      "vague": "Think about the nature of the primary corporate account.",
+      "implicit": "Consider if the account represents a human player.",
+      "explicit": "The account is a system-controlled entity used for official purposes, not a regular user.",
+      "updatedAt": "2026-12-09T06:21:59.204Z"
+    },
+    "mxbkkcodl6ww6c8": {
+      "vague": "Think about character construction standards.",
+      "implicit": "Consider the naming convention for body part counts.",
+      "explicit": "The standard character rig types are defined by the number of limbs and joints they possess.",
+      "updatedAt": "2026-12-09T06:21:59.205Z"
+    },
+    "mxbkkcodntmx2dw": {
+      "vague": "Think about the scripting language evolution.",
+      "implicit": "Consider the platform's specific, optimized version of a common scripting language.",
+      "explicit": "The current scripting language is a custom, high-performance variant of the original language.",
+      "updatedAt": "2026-12-09T06:21:59.205Z"
+    },
+    "mxbkkcoe2433rze": {
+      "vague": "Think about security in multiplayer games.",
+      "implicit": "Consider if network security settings are optional for developers.",
+      "explicit": "This security feature is mandatory for all modern games to ensure proper server-side validation.",
+      "updatedAt": "2026-12-09T06:21:59.205Z"
+    },
+    "mxbkkcofi7lfvfj": {
+      "vague": "Think about the platform's early development phase.",
+      "implicit": "Consider the name used during the initial prototype stage.",
+      "explicit": "The project was known by a name related to building blocks before its official branding.",
+      "updatedAt": "2026-12-09T06:21:59.205Z"
+    },
+    "mxbkkcofngjlxf7": {
+      "vague": "Think about the history of rare items.",
+      "implicit": "Consider the first item to reach a high-value status.",
+      "explicit": "The item mentioned was a later release, not the very first limited item introduced.",
+      "updatedAt": "2026-12-09T06:21:59.205Z"
+    },
+    "mxbkkcogzd26dqy": {
+      "vague": "Think about script execution performance.",
+      "implicit": "Consider how the engine handles multiple tasks simultaneously.",
+      "explicit": "The scripting environment does not support true parallel execution for all game logic.",
+      "updatedAt": "2026-12-09T06:21:59.205Z"
     }
   }
 }
