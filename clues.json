@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:29:33.196Z",
+  "publishedAt": "2026-12-09T05:29:42.888Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -12740,6 +12740,156 @@
       "implicit": "Think about the organ that processes signals.",
       "explicit": "It is the primary organ of the system responsible for sensory processing and motor control.",
       "updatedAt": "2026-12-09T05:29:32.912Z"
+    },
+    "mxbj8et58kd7udc": {
+      "vague": "Consider how we measure vast cosmic distances.",
+      "implicit": "Think about what is being quantified when we talk about reaching distant stars.",
+      "explicit": "This term measures spatial distance, not the duration of an event.",
+      "updatedAt": "2026-12-09T05:29:42.637Z"
+    },
+    "mxbj8et6o8sokda": {
+      "vague": "Consider the fundamental components of an atom.",
+      "implicit": "Think about the subatomic particles orbiting the nucleus.",
+      "explicit": "These particles possess a negative electrical polarity.",
+      "updatedAt": "2026-12-09T05:29:42.637Z"
+    },
+    "mxbj8et6l4wa7rv": {
+      "vague": "Think about planetary geophysical properties.",
+      "implicit": "Consider the internal structure and core composition of Earth's natural satellite.",
+      "explicit": "This celestial body lacks a global internal dynamo to generate a magnetic field.",
+      "updatedAt": "2026-12-09T05:29:42.637Z"
+    },
+    "mxbj8et6skcpgbm": {
+      "vague": "Consider the planetary neighbors of Earth.",
+      "implicit": "Think about the small, rocky world often associated with the color red.",
+      "explicit": "This planet is orbited by a pair of small, irregularly shaped satellites.",
+      "updatedAt": "2026-12-09T05:29:42.637Z"
+    },
+    "mxbj8et760zle6n": {
+      "vague": "Think about plant metabolic processes.",
+      "implicit": "Consider what plants consume versus what they emit during the day.",
+      "explicit": "Plants primarily release this gas as a byproduct of photosynthesis, not respiration.",
+      "updatedAt": "2026-12-09T05:29:42.638Z"
+    },
+    "mxbj8et7s6njr72": {
+      "vague": "Consider the relationship between pressure and phase changes.",
+      "implicit": "Think about how atmospheric conditions change as you move upward.",
+      "explicit": "Lower atmospheric pressure makes it easier for molecules to escape into a gaseous state.",
+      "updatedAt": "2026-12-09T05:29:42.638Z"
+    },
+    "mxbj8et7z4jp2hj": {
+      "vague": "Consider the behavior of light passing through different media.",
+      "implicit": "Think about how glass geometry affects visible wavelengths.",
+      "explicit": "Refraction through a triangular glass shape causes dispersion of white light.",
+      "updatedAt": "2026-12-09T05:29:42.638Z"
+    },
+    "mxbj8et83n0ulkl": {
+      "vague": "Think about human anatomy and sensory perception.",
+      "implicit": "Consider the structures located within the middle ear.",
+      "explicit": "This tiny ossicle is shaped like a stirrup and transmits vibrations to the inner ear.",
+      "updatedAt": "2026-12-09T05:29:42.638Z"
+    },
+    "mxbj8et8usosk1p": {
+      "vague": "Consider the physical properties of waves.",
+      "implicit": "Think about how density and elasticity affect wave propagation.",
+      "explicit": "The velocity of this wave varies significantly between solids, liquids, and gases.",
+      "updatedAt": "2026-12-09T05:29:42.638Z"
+    },
+    "mxbj8et823exzp5": {
+      "vague": "Consider the components of an atomic nucleus.",
+      "implicit": "Think about the particle that balances the charge of protons.",
+      "explicit": "This particle has a mass similar to a proton but lacks any electrical charge.",
+      "updatedAt": "2026-12-09T05:29:42.638Z"
+    },
+    "mxbj8et9hhf25md": {
+      "vague": "Consider the chemical makeup of the cosmos.",
+      "implicit": "Think about the lightest elements formed during the Big Bang.",
+      "explicit": "Only hydrogen is more prevalent in the observable universe.",
+      "updatedAt": "2026-12-09T05:29:42.639Z"
+    },
+    "mxbj8et9l9bmgwu": {
+      "vague": "Think about the human endocrine system.",
+      "implicit": "Consider the location of the organ responsible for metabolism regulation.",
+      "explicit": "This gland is situated in the neck, near the base of the throat.",
+      "updatedAt": "2026-12-09T05:29:42.639Z"
+    },
+    "mxbj8etap4ax52p": {
+      "vague": "Consider the definition of atomic variants.",
+      "implicit": "Think about what remains constant and what changes between different versions of an element.",
+      "explicit": "These variants differ specifically in the number of particles found in the nucleus that have no charge.",
+      "updatedAt": "2026-12-09T05:29:42.639Z"
+    },
+    "mxbj8etbqtfnawd": {
+      "vague": "Consider chemical bonding mechanisms.",
+      "implicit": "Think about how atoms interact to achieve stability.",
+      "explicit": "This type of bond involves the sharing of electrons rather than a complete transfer.",
+      "updatedAt": "2026-12-09T05:29:42.639Z"
+    },
+    "mxbj8etb1yhdbg1": {
+      "vague": "Consider the interior composition of our planet.",
+      "implicit": "Think about the materials that create a planetary magnetic field.",
+      "explicit": "The innermost part of the Earth is a dense metallic alloy.",
+      "updatedAt": "2026-12-09T05:29:42.639Z"
+    },
+    "mxbj8etct9ghoqu": {
+      "vague": "Consider the role of substances in chemical kinetics.",
+      "implicit": "Think about how reaction speed is modified.",
+      "explicit": "This substance facilitates a reaction by providing an alternative pathway with a lower energy barrier.",
+      "updatedAt": "2026-12-09T05:29:42.640Z"
+    },
+    "mxbj8etcatodsjv": {
+      "vague": "Consider biological classification.",
+      "implicit": "Think about organisms that obtain nutrients through absorption rather than photosynthesis.",
+      "explicit": "These organisms belong to their own distinct kingdom, separate from the photosynthetic group.",
+      "updatedAt": "2026-12-09T05:29:42.640Z"
+    },
+    "mxbj8etcawyuwn6": {
+      "vague": "Consider the fundamental laws of physics.",
+      "implicit": "Think about the speed at which electromagnetic waves travel in empty space.",
+      "explicit": "This value remains constant regardless of the motion of the source or observer.",
+      "updatedAt": "2026-12-09T05:29:42.640Z"
+    },
+    "mxbj8etd1welwzs": {
+      "vague": "Consider the building blocks of matter.",
+      "implicit": "Think about the components that make up protons and neutrons.",
+      "explicit": "These are considered fundamental constituents that cannot be broken down further.",
+      "updatedAt": "2026-12-09T05:29:42.640Z"
+    },
+    "mxbj8etda89zla0": {
+      "vague": "Consider the laws of thermodynamics.",
+      "implicit": "Think about the tendency of systems to move toward disorder.",
+      "explicit": "The measure of disorder in a closed system generally trends upward over time.",
+      "updatedAt": "2026-12-09T05:29:42.640Z"
+    },
+    "mxbj8etdlow784r": {
+      "vague": "Consider quantum mechanics.",
+      "implicit": "Think about the limitations on measuring physical variables simultaneously.",
+      "explicit": "It is impossible to precisely determine both the location and the velocity of a particle at once.",
+      "updatedAt": "2026-12-09T05:29:42.640Z"
+    },
+    "mxbj8etenpmg3kz": {
+      "vague": "Consider the properties of light particles.",
+      "implicit": "Think about what happens to an object's mass when it reaches the speed of light.",
+      "explicit": "These particles are massless and travel at the maximum possible speed in a vacuum.",
+      "updatedAt": "2026-12-09T05:29:42.640Z"
+    },
+    "mxbj8etes6kr00z": {
+      "vague": "Consider theoretical physics.",
+      "implicit": "Think about particles that defy standard causality.",
+      "explicit": "These hypothetical entities are defined by their ability to always exceed the universal speed limit.",
+      "updatedAt": "2026-12-09T05:29:42.641Z"
+    },
+    "mxbj8eteg652bb1": {
+      "vague": "Consider nuclear physics.",
+      "implicit": "Think about the predictable decay of unstable isotopes.",
+      "explicit": "The time required for half of a radioactive sample to decay is an inherent property of that isotope.",
+      "updatedAt": "2026-12-09T05:29:42.641Z"
+    },
+    "mxbj8etft1n41uv": {
+      "vague": "Consider subatomic particle statistics.",
+      "implicit": "Think about the difference between particles that follow Fermi-Dirac and Bose-Einstein statistics.",
+      "explicit": "These particles, which mediate forces, possess integer spin values.",
+      "updatedAt": "2026-12-09T05:29:42.641Z"
     }
   }
 }
