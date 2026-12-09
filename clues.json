@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:21:38.621Z",
+  "publishedAt": "2026-12-09T05:21:55.830Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -6974,6 +6974,144 @@
       "implicit": "These are three of the five major divisions of the world's water.",
       "explicit": "Think of the largest, the second largest, and the one bordering India.",
       "updatedAt": "2026-12-09T05:21:38.391Z"
+    },
+    "mxbi8st4c1sai65": {
+      "vague": "Think of East Asian geography.",
+      "implicit": "These bodies of water are essential to the nation's agricultural history.",
+      "explicit": "One is named after a color, the other is the longest in the continent.",
+      "updatedAt": "2026-12-09T05:21:55.587Z"
+    },
+    "mxbi8st5u7j0oak": {
+      "vague": "Consider the northern portion of the Western Hemisphere.",
+      "implicit": "These three nations make up the majority of the landmass in this region.",
+      "explicit": "They include the northernmost, the central, and the southernmost countries of the continent block.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8st5o8tc5tu": {
+      "vague": "Think of former colonies of the British Empire.",
+      "implicit": "These nations are located across four different continents.",
+      "explicit": "They include a South Asian nation, two African nations, and a large island country in Oceania.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8st5tnwxexu": {
+      "vague": "Consider the foundations of Western thought.",
+      "implicit": "These individuals lived in the city-state of Athens during its intellectual peak.",
+      "explicit": "One was the teacher of the other, and both are central to the dialogues of the era.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8st6b2qsc7e": {
+      "vague": "Look towards the region between the Mediterranean and South Asia.",
+      "implicit": "These countries are major oil producers in the Gulf region.",
+      "explicit": "They include the two largest nations in the Persian Gulf area and their neighbor to the west.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8st61w5q1s5": {
+      "vague": "Consider the classical period of the Mediterranean.",
+      "implicit": "These were the most powerful and influential centers of power in the region.",
+      "explicit": "One is famous for its democracy and philosophy, the other for its trade and architecture.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8st65vk1tcl": {
+      "vague": "Think of the largest nation in South America.",
+      "implicit": "These countries share land borders with the largest nation on the continent.",
+      "explicit": "They are located to the south, west, and northwest of the country in question.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8st6ytk22te": {
+      "vague": "Consider the major powers during the mid-20th century global conflict.",
+      "implicit": "These nations formed the core of the coalition against the Axis powers.",
+      "explicit": "They include the primary Western powers and the largest socialist state of the time.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8st7x56ilxt": {
+      "vague": "Think of the religious shift in 16th-century Europe.",
+      "implicit": "These men were key figures in challenging the established church hierarchy.",
+      "explicit": "One was a German monk, the other a French theologian who established a movement in Geneva.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vuehca0avc": {
+      "vague": "Think of the national emblem of a major Western European republic.",
+      "implicit": "These three shades represent the motto of liberty, equality, and fraternity.",
+      "explicit": "The vertical stripes consist of the color of the sky, the color of purity, and the color of passion.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vuf0gcnggd": {
+      "vague": "Consider the structure of the American federal system.",
+      "implicit": "These three entities ensure a system of checks and balances.",
+      "explicit": "They consist of the law-making body, the body that carries out laws, and the body that interprets them.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vufe3rsiq6": {
+      "vague": "Think of the primary antagonists in the mid-20th century global war.",
+      "implicit": "These two nations were the main aggressors in Europe and the Pacific respectively.",
+      "explicit": "One is a central European nation, the other is an island nation in East Asia.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vugen9d1dk": {
+      "vague": "Consider the earliest leaders of the American republic.",
+      "implicit": "These men served consecutively at the very beginning of the nation's history.",
+      "explicit": "The first was the commander of the Continental Army, the second was his vice president.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vughqkumid": {
+      "vague": "Think of rulers from the Nile Valley civilization.",
+      "implicit": "These individuals are among the most famous monarchs of the ancient era.",
+      "explicit": "One is known for his nearly intact tomb, the other for his long reign and monumental building projects.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vugfvddga4": {
+      "vague": "Consider the major nations that opposed the Axis powers.",
+      "implicit": "These two nations were essential to the victory of the grand coalition.",
+      "explicit": "One is the island nation of Western Europe, the other is the vast Eurasian power that fought on the Eastern Front.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vugyavw96o": {
+      "vague": "Think of the water bodies that flank the American continents.",
+      "implicit": "These two vast basins define the maritime boundaries of the Western Hemisphere.",
+      "explicit": "One lies to the east of the Americas, the other lies to the west.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vuh2dxh4ok": {
+      "vague": "Think of the two most dominant powers in ancient Greek history.",
+      "implicit": "These rivals represent two very different ways of life and governance.",
+      "explicit": "One is known for its democratic culture, the other for its militaristic society.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vuh0280f8q": {
+      "vague": "Consider the figures who led the movement for independence from Britain.",
+      "implicit": "These men were instrumental in the founding documents of the new nation.",
+      "explicit": "The first was the military leader, the second was the primary author of the Declaration of Independence.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vuib8wlghw": {
+      "vague": "Think of the northern region of Europe.",
+      "implicit": "These three nations share linguistic and cultural ties in the northern peninsula.",
+      "explicit": "They are the three monarchies that make up the central part of the northern region.",
+      "updatedAt": "2026-12-09T05:21:55.588Z"
+    },
+    "mxbi8vuiw4u93m0": {
+      "vague": "Think of the pre-colonial civilizations of the Americas.",
+      "implicit": "These were the most powerful and expansive societies in the southern and central regions.",
+      "explicit": "One built a vast mountain empire in the Andes, the other was a dominant force in the Mexican basin.",
+      "updatedAt": "2026-12-09T05:21:55.589Z"
+    },
+    "mxbi8vuj382ub6t": {
+      "vague": "Consider the rulers of the ancient Mediterranean superpower.",
+      "implicit": "These individuals were among the most infamous or famous leaders of the imperial era.",
+      "explicit": "One is the first ruler of the empire, the other is known for his erratic behavior and the fire of the capital.",
+      "updatedAt": "2026-12-09T05:21:55.589Z"
+    },
+    "mxbi8vuki3plcel": {
+      "vague": "Think of the major belief systems that emerged in the Indian subcontinent.",
+      "implicit": "These two faiths have had a profound impact on the culture and history of Asia.",
+      "explicit": "One is the oldest continuously practiced religion in the region, the other was founded by a prince who achieved enlightenment.",
+      "updatedAt": "2026-12-09T05:21:55.589Z"
+    },
+    "mxbi8vukcazlqyt": {
+      "vague": "Consider the central European nation that shares many borders.",
+      "implicit": "These three countries are located to the west, east, and south of this central nation.",
+      "explicit": "They include a major Western European power, a large Central European nation, and a smaller alpine neighbor.",
+      "updatedAt": "2026-12-09T05:21:55.589Z"
     }
   }
 }
