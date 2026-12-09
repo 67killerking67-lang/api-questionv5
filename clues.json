@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:33:22.804Z",
+  "publishedAt": "2026-12-09T06:33:37.262Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -42182,6 +42182,132 @@
       "implicit": "Relates to the historical kingdoms of Anglo-Saxon England.",
       "explicit": "Includes the four distinct regional dialects of the pre-Middle English period.",
       "updatedAt": "2026-12-09T06:33:22.561Z"
+    },
+    "mxetixrag0brzwb": {
+      "vague": "Think about how verbs function when they stop acting like actions.",
+      "implicit": "Consider verb forms that act as nouns or adjectives.",
+      "explicit": "These are the three non-finite verb categories.",
+      "updatedAt": "2026-12-09T06:33:36.968Z"
+    },
+    "mxetixrfistopa1": {
+      "vague": "These are the building blocks of studying language.",
+      "implicit": "They range from the smallest sound units to the meaning of whole sentences.",
+      "explicit": "The hierarchy covers sound, word formation, sentence structure, and meaning.",
+      "updatedAt": "2026-12-09T06:33:36.969Z"
+    },
+    "mxetixrhdvtp3dn": {
+      "vague": "These words replace nouns to avoid repetition.",
+      "implicit": "They are categorized by their specific function in a sentence, such as pointing or asking.",
+      "explicit": "The list includes categories for specific people, pointing, asking, connecting, and non-specific entities.",
+      "updatedAt": "2026-12-09T06:33:36.969Z"
+    },
+    "mxetixrkpde5801": {
+      "vague": "How do we classify sentences based on what they do?",
+      "implicit": "Think about whether a sentence states, asks, commands, or expresses strong emotion.",
+      "explicit": "The four categories are defined by their communicative intent.",
+      "updatedAt": "2026-12-09T06:33:36.969Z"
+    },
+    "mxetixrqpubtnuz": {
+      "vague": "This field studies the physical properties of speech sounds.",
+      "implicit": "It breaks down how sounds are produced, heard, and measured.",
+      "explicit": "The branches cover production, sound waves, perception, medical application, and research methods.",
+      "updatedAt": "2026-12-09T06:33:36.969Z"
+    },
+    "mxetixrtoo53i9q": {
+      "vague": "These are fundamental categories for nouns and pronouns.",
+      "implicit": "They describe who is involved, how many there are, their biological or grammatical category, and their role in a sentence.",
+      "explicit": "The four terms are the grammatical standard for noun inflection.",
+      "updatedAt": "2026-12-09T06:33:36.969Z"
+    },
+    "mxetixrwub6e74q": {
+      "vague": "These clauses describe hypothetical situations.",
+      "implicit": "They depend on whether the condition is possible, impossible, or a combination of times.",
+      "explicit": "The types are categorized by the likelihood or temporal relationship of the condition.",
+      "updatedAt": "2026-12-09T06:33:36.970Z"
+    },
+    "mxetjcdeq3f2jmt": {
+      "vague": "These were the ways nouns changed form to show their role in an Old English sentence.",
+      "implicit": "They indicated the subject, direct object, indirect object, and possession.",
+      "explicit": "These four terms describe the syntactic roles of nouns in early Germanic-based English.",
+      "updatedAt": "2026-12-09T06:33:36.970Z"
+    },
+    "mxetjcdgujtxvb4": {
+      "vague": "Think about the regional variations of the English language during the 12th to 15th centuries.",
+      "implicit": "They are defined by their geographical location within the British Isles.",
+      "explicit": "The three groups represent the top, middle, and bottom regions of the country.",
+      "updatedAt": "2026-12-09T06:33:36.970Z"
+    },
+    "mxetjcdjy5z3t0e": {
+      "vague": "These are short, unstressed words that attach to other words.",
+      "implicit": "They are classified by where they attach relative to the host word.",
+      "explicit": "The four types describe attachment to the front, back, or middle of a word.",
+      "updatedAt": "2026-12-09T06:33:36.970Z"
+    },
+    "mxetjcdl1ukwg7q": {
+      "vague": "These auxiliary verbs express necessity, possibility, or ability.",
+      "implicit": "They are categorized by the timeframe they refer to.",
+      "explicit": "The three categories correspond to the three main temporal states.",
+      "updatedAt": "2026-12-09T06:33:36.970Z"
+    },
+    "mxetjcdoehe4y5t": {
+      "vague": "These are clauses that cannot stand alone as a sentence.",
+      "implicit": "They function as nouns, adjectives, or modifiers within a larger structure.",
+      "explicit": "The types are defined by their grammatical role: naming, describing time/place, relating, or measuring.",
+      "updatedAt": "2026-12-09T06:33:36.970Z"
+    },
+    "mxetjcdtmdmgef2": {
+      "vague": "This refers to how words or phrases are linked together.",
+      "implicit": "Think about the presence or absence of conjunctions.",
+      "explicit": "The four types include using conjunctions, omitting them, repeating them, or pairing them.",
+      "updatedAt": "2026-12-09T06:33:36.970Z"
+    },
+    "mxetjcdwywi3qve": {
+      "vague": "These words specify nouns.",
+      "implicit": "They are categorized by their position relative to the noun phrase.",
+      "explicit": "The three categories are based on whether they come before, in the middle, or after the main determiner.",
+      "updatedAt": "2026-12-09T06:33:36.970Z"
+    },
+    "mxetjcdyclwewrt": {
+      "vague": "These are the main building blocks of vocabulary.",
+      "implicit": "They provide the core content of a sentence.",
+      "explicit": "The four classes represent things, actions, and their descriptors.",
+      "updatedAt": "2026-12-09T06:33:36.971Z"
+    },
+    "mxetjce1wz37ufa": {
+      "vague": "These categories classify nouns based on biological or arbitrary groupings.",
+      "implicit": "They are traditional categories for people, things, and inanimate objects.",
+      "explicit": "The three terms are the standard classifications for grammatical sex.",
+      "updatedAt": "2026-12-09T06:33:36.971Z"
+    },
+    "mxetjce3pzqsbhe": {
+      "vague": "These are the fundamental layers of studying how language works.",
+      "implicit": "They progress from sounds to word structure to sentence structure to meaning.",
+      "explicit": "The four levels are the standard framework for linguistic analysis.",
+      "updatedAt": "2026-12-09T06:33:36.971Z"
+    },
+    "mxetjce9uttvmk8": {
+      "vague": "This is the process of adding parts to a root word.",
+      "implicit": "Think about where these parts are attached.",
+      "explicit": "The four types involve adding parts to the beginning, end, middle, or both ends of a root.",
+      "updatedAt": "2026-12-09T06:33:36.971Z"
+    },
+    "mxetk04gtjfnw4l": {
+      "vague": "These words join two equal parts of a sentence.",
+      "implicit": "There is a famous acronym often used to remember these seven words.",
+      "explicit": "They are the seven simple words used to connect independent clauses.",
+      "updatedAt": "2026-12-09T06:33:36.971Z"
+    },
+    "mxetk04sgm3qsd1": {
+      "vague": "Identify the vowels in this specific word.",
+      "implicit": "Look at the spelling of the word provided.",
+      "explicit": "Extract the five distinct vowel letters from the word.",
+      "updatedAt": "2026-12-09T06:33:36.971Z"
+    },
+    "mxetk050agxf4mx": {
+      "vague": "These are auxiliary verbs that do not change form.",
+      "implicit": "They are often called defective because they lack certain forms.",
+      "explicit": "These six words express ability, permission, possibility, or obligation.",
+      "updatedAt": "2026-12-09T06:33:36.972Z"
     }
   }
 }
