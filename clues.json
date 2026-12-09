@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:49:09.028Z",
+  "publishedAt": "2026-12-09T05:49:24.859Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -21728,6 +21728,156 @@
       "implicit": "It is the only metal that is liquid at standard room temperature.",
       "explicit": "It was historically used in thermometers.",
       "updatedAt": "2026-12-09T05:49:08.799Z"
+    },
+    "mxbjjfqvaf9x9gf": {
+      "vague": "A scientific pioneer.",
+      "implicit": "Associated with radioactivity research.",
+      "explicit": "A two-time Nobel laureate known for discovering polonium and radium.",
+      "updatedAt": "2026-12-09T05:49:24.565Z"
+    },
+    "mxbjjfqw8amstw5": {
+      "vague": "A famous 19th-century artist.",
+      "implicit": "Known for Post-Impressionist works like Starry Night.",
+      "explicit": "A Dutch painter who suffered from severe mental health struggles.",
+      "updatedAt": "2026-12-09T05:49:24.565Z"
+    },
+    "mxbjjfqy00adedm": {
+      "vague": "A pivotal moment in late 20th-century history.",
+      "implicit": "Signaled the end of the Cold War division in Germany.",
+      "explicit": "Occurred one year before German reunification.",
+      "updatedAt": "2026-12-09T05:49:24.565Z"
+    },
+    "mxbjjfqz7zf64o0": {
+      "vague": "A rare biological classification.",
+      "implicit": "Contains both A and B antigens but lacks the Rh protein.",
+      "explicit": "Less than one percent of the global population possesses this specific Rh-negative combination.",
+      "updatedAt": "2026-12-09T05:49:24.565Z"
+    },
+    "mxbjjfqze79u3za": {
+      "vague": "A mythical creature.",
+      "implicit": "Often depicted as a horse with a single spiraled horn.",
+      "explicit": "Heraldic symbol associated with Scottish royalty since the 12th century.",
+      "updatedAt": "2026-12-09T05:49:24.566Z"
+    },
+    "mxbjjfr05st1ux3": {
+      "vague": "A major waterway in the East.",
+      "implicit": "Flows entirely within China.",
+      "explicit": "It is the third-longest river globally, following the Nile and Amazon.",
+      "updatedAt": "2026-12-09T05:49:24.566Z"
+    },
+    "mxbjjfr13twxg48": {
+      "vague": "An underwater invertebrate.",
+      "implicit": "Known for having eight limbs.",
+      "explicit": "Two pump blood to the gills, while one circulates it to the rest of the body.",
+      "updatedAt": "2026-12-09T05:49:24.566Z"
+    },
+    "mxbjjfr10na8laf": {
+      "vague": "A tiny anatomical structure.",
+      "implicit": "Located within the middle ear.",
+      "explicit": "It is shaped like a stirrup and transmits sound vibrations.",
+      "updatedAt": "2026-12-09T05:49:24.566Z"
+    },
+    "mxbjjfr2ndeu489": {
+      "vague": "An inert chemical substance.",
+      "implicit": "Used to prevent the filament from burning out.",
+      "explicit": "A noble gas that makes up about one percent of the Earth's atmosphere.",
+      "updatedAt": "2026-12-09T05:49:24.566Z"
+    },
+    "mxbjjfr2nsbk7um": {
+      "vague": "A city in the Balkans.",
+      "implicit": "The largest city in its nation.",
+      "explicit": "Formerly known as Titograd.",
+      "updatedAt": "2026-12-09T05:49:24.566Z"
+    },
+    "mxbjjfr3asfaole": {
+      "vague": "A classic 19th-century novel.",
+      "implicit": "Chronicles the French invasion of Russia.",
+      "explicit": "Written by a famous Russian novelist who also penned Anna Karenina.",
+      "updatedAt": "2026-12-09T05:49:24.567Z"
+    },
+    "mxbjjjvu6o2rrzc": {
+      "vague": "A massive marine creature.",
+      "implicit": "A filter feeder that is not a fish.",
+      "explicit": "The largest animal known to have ever existed on Earth.",
+      "updatedAt": "2026-12-09T05:49:24.567Z"
+    },
+    "mxbjjjvvp1q427l": {
+      "vague": "A unit of exchange.",
+      "implicit": "Used in a major European island nation.",
+      "explicit": "Sterling is the official name for this denomination.",
+      "updatedAt": "2026-12-09T05:49:24.567Z"
+    },
+    "mxbjjjvxrclh18x": {
+      "vague": "A historic space mission participant.",
+      "implicit": "Represented the United States in the 1969 lunar landing.",
+      "explicit": "Famous for the phrase regarding a small step for man.",
+      "updatedAt": "2026-12-09T05:49:24.567Z"
+    },
+    "mxbjjjvzpvn1twc": {
+      "vague": "A vast transcontinental nation.",
+      "implicit": "Spans both Eastern Europe and Northern Asia.",
+      "explicit": "It covers more than one-eighth of the Earth's inhabited land area.",
+      "updatedAt": "2026-12-09T05:49:24.567Z"
+    },
+    "mxbjjjw01b9f3jt": {
+      "vague": "A sovereign city-state.",
+      "implicit": "Enclosed entirely within Rome.",
+      "explicit": "The headquarters of the Roman Catholic Church.",
+      "updatedAt": "2026-12-09T05:49:24.567Z"
+    },
+    "mxbjjjw16u40ujf": {
+      "vague": "A body of water.",
+      "implicit": "Located between Africa and the Arabian Peninsula.",
+      "explicit": "Connected to the Mediterranean by the Suez Canal.",
+      "updatedAt": "2026-12-09T05:49:24.567Z"
+    },
+    "mxbjjjw27nesnna": {
+      "vague": "A peak in the Himalayas.",
+      "implicit": "Located on the border between Nepal and China.",
+      "explicit": "Reaches the highest altitude above sea level on the planet.",
+      "updatedAt": "2026-12-09T05:49:24.567Z"
+    },
+    "mxbjjjw3iqm1cqb": {
+      "vague": "A vital organ in the abdomen.",
+      "implicit": "Responsible for filtering blood and detoxification.",
+      "explicit": "The largest glandular organ in the human body.",
+      "updatedAt": "2026-12-09T05:49:24.568Z"
+    },
+    "mxbjjjw4pvb32dr": {
+      "vague": "A global conflict era.",
+      "implicit": "Triggered by events in Sarajevo.",
+      "explicit": "The year the Archduke was assassinated, initiating the Great War.",
+      "updatedAt": "2026-12-09T05:49:24.568Z"
+    },
+    "mxbjjjw5ffc2qhh": {
+      "vague": "A major Southeast Asian metropolis.",
+      "implicit": "Known for its ornate shrines and vibrant street life.",
+      "explicit": "The primary hub of the kingdom formerly known as Siam.",
+      "updatedAt": "2026-12-09T05:49:24.568Z"
+    },
+    "mxbjjjw647c6a75": {
+      "vague": "A metallic element.",
+      "implicit": "The primary component of steel alloys.",
+      "explicit": "It is the most common element on Earth by mass, forming much of the core.",
+      "updatedAt": "2026-12-09T05:49:24.568Z"
+    },
+    "mxbjjjw7i9sonpw": {
+      "vague": "A giant marine predator.",
+      "implicit": "Despite its name, it is a filter-feeding fish.",
+      "explicit": "It possesses a distinct spotted pattern on its skin.",
+      "updatedAt": "2026-12-09T05:49:24.568Z"
+    },
+    "mxbjjjw71ujo08h": {
+      "vague": "A widely spoken Asian tongue.",
+      "implicit": "Uses a logographic writing system.",
+      "explicit": "The most populous language family in the world, primarily spoken in China.",
+      "updatedAt": "2026-12-09T05:49:24.568Z"
+    },
+    "mxbjjjwcuaz9jyc": {
+      "vague": "A deep oceanic region.",
+      "implicit": "Located in the western Pacific.",
+      "explicit": "Contains the Challenger Deep, the lowest point on the Earth's seabed.",
+      "updatedAt": "2026-12-09T05:49:24.568Z"
     }
   }
 }
