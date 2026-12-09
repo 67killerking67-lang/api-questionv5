@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:15:56.752Z",
+  "publishedAt": "2026-12-09T05:16:06.708Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -3554,6 +3554,156 @@
       "implicit": "He moved the capital and changed the state religion.",
       "explicit": "He changed his birth name to reflect his devotion to the sun disk deity.",
       "updatedAt": "2026-12-09T05:15:56.467Z"
+    },
+    "mxbek26lk1cqm6m": {
+      "vague": "Look toward the early 18th-century British political landscape.",
+      "implicit": "This individual served under King George I and is often considered the first to hold this specific executive title.",
+      "explicit": "He was a long-serving Whig statesman who resided at 10 Downing Street.",
+      "updatedAt": "2026-12-09T05:16:06.401Z"
+    },
+    "mxbek26le67fjwm": {
+      "vague": "Consider the era of early maritime exploration and colonial expansion.",
+      "implicit": "A line of demarcation was drawn in the Atlantic to settle land disputes between two Iberian powers.",
+      "explicit": "Named after the Spanish town where the agreement was signed in 1494.",
+      "updatedAt": "2026-12-09T05:16:06.401Z"
+    },
+    "mxbek26lrkdbjva": {
+      "vague": "Think about the largest contiguous land empire in history.",
+      "implicit": "He unified nomadic tribes in the early 13th century.",
+      "explicit": "Originally named Temujin, he was declared the universal ruler of the steppe.",
+      "updatedAt": "2026-12-09T05:16:06.401Z"
+    },
+    "mxbek26lplrnw2a": {
+      "vague": "Focus on the late Roman Empire's restructuring efforts.",
+      "implicit": "This leader divided the empire into four distinct administrative regions.",
+      "explicit": "He rose from humble origins to become the emperor who retired to a palace in modern-day Split.",
+      "updatedAt": "2026-12-09T05:16:06.401Z"
+    },
+    "mxbek8f4gb1sw6q": {
+      "vague": "Think of a major civilization in pre-Columbian Mesoamerica.",
+      "implicit": "Their capital was built on an island in Lake Texcoco.",
+      "explicit": "This ruler was the leader at the time of the Spanish arrival in Tenochtitlan.",
+      "updatedAt": "2026-12-09T05:16:06.402Z"
+    },
+    "mxbek8f42jb1vr7": {
+      "vague": "Consider the primary authors of 19th-century socialist theory.",
+      "implicit": "He was a German industrialist and philosopher who collaborated closely with his more famous partner.",
+      "explicit": "He edited the later volumes of 'Das Kapital' after his co-author passed away.",
+      "updatedAt": "2026-12-09T05:16:06.402Z"
+    },
+    "mxbek8f4o4kcp5w": {
+      "vague": "Think of a long-standing medieval conflict over land and succession.",
+      "implicit": "The conflict spanned generations and involved the Plantagenet and Valois dynasties.",
+      "explicit": "The struggle was primarily fought on the soil of the nation that Joan of Arc defended.",
+      "updatedAt": "2026-12-09T05:16:06.402Z"
+    },
+    "mxbek8f4m73ntbm": {
+      "vague": "Consider the diplomatic conclusion to the Great War.",
+      "implicit": "It was signed in a famous royal palace outside of Paris.",
+      "explicit": "The document is notorious for the harsh reparations imposed on Germany.",
+      "updatedAt": "2026-12-09T05:16:06.402Z"
+    },
+    "mxbek8f4gw3aigm": {
+      "vague": "Think of a major military expedition into North Africa.",
+      "implicit": "This leader sought to expand his influence across the Mediterranean during the late 18th century.",
+      "explicit": "The artifact was found by soldiers serving under the future French Emperor.",
+      "updatedAt": "2026-12-09T05:16:06.402Z"
+    },
+    "mxbek8f46q7txug": {
+      "vague": "Look to the Eastern Roman Empire's golden age.",
+      "implicit": "He sought to restore the glory of the Roman Empire and commissioned the Hagia Sophia.",
+      "explicit": "He is famous for the Corpus Juris Civilis, a foundational legal text.",
+      "updatedAt": "2026-12-09T05:16:06.403Z"
+    },
+    "mxbek8f4h1yw73i": {
+      "vague": "Think of the medieval period when the Church split into two.",
+      "implicit": "It marked the formal separation between the Roman Catholic and Eastern Orthodox churches.",
+      "explicit": "The year occurs exactly halfway through the 11th century.",
+      "updatedAt": "2026-12-09T05:16:06.403Z"
+    },
+    "mxbek8f5qiieoga": {
+      "vague": "Consider the defense of Western Europe against external expansion.",
+      "implicit": "A Frankish leader defeated an invading force that had crossed the Pyrenees.",
+      "explicit": "The conflict involved the forces of the Islamic caliphate that succeeded the Rashidun.",
+      "updatedAt": "2026-12-09T05:16:06.403Z"
+    },
+    "mxbek8f5yy658l0": {
+      "vague": "Think of the massive Allied invasion of occupied Europe.",
+      "implicit": "It involved a large-scale amphibious assault on the beaches of Normandy.",
+      "explicit": "The name implies a supreme command over the entire European theater.",
+      "updatedAt": "2026-12-09T05:16:06.404Z"
+    },
+    "mxbek8f5g5trxxf": {
+      "vague": "Consider the diplomatic end of a massive religious and political war in the Holy Roman Empire.",
+      "implicit": "It established the principle of state sovereignty and religious freedom for princes.",
+      "explicit": "Named after the region in Germany where the negotiations took place.",
+      "updatedAt": "2026-12-09T05:16:06.404Z"
+    },
+    "mxbek8f55d6svq3": {
+      "vague": "Think of the Second Punic War's final confrontation.",
+      "implicit": "The general was known for crossing the Alps with elephants.",
+      "explicit": "He was the primary adversary of Scipio Africanus.",
+      "updatedAt": "2026-12-09T05:16:06.404Z"
+    },
+    "mxbek8f5nyh3ok7": {
+      "vague": "Look toward the ancient Near East.",
+      "implicit": "This city was the final great center of a Mesopotamian power known for its military prowess.",
+      "explicit": "The city is famously mentioned in the biblical Book of Jonah.",
+      "updatedAt": "2026-12-09T05:16:06.404Z"
+    },
+    "mxbek8f53b6y6fk": {
+      "vague": "Consider the last active ruler of the Ptolemaic Kingdom.",
+      "implicit": "She was known for her political alliances with powerful Roman leaders.",
+      "explicit": "She is famously associated with an intimate relationship with Julius Caesar and a Roman general.",
+      "updatedAt": "2026-12-09T05:16:06.404Z"
+    },
+    "mxbek8f5jr78iaf": {
+      "vague": "Think of the nation that experienced a revolution in 1789.",
+      "implicit": "This country shared the ideals of liberty and republicanism with the young United States.",
+      "explicit": "The monument was designed by Frédéric Auguste Bartholdi and built by Gustave Eiffel.",
+      "updatedAt": "2026-12-09T05:16:06.405Z"
+    },
+    "mxbek8f5pb9t88n": {
+      "vague": "Think of the post-war global order established to prevent future conflicts.",
+      "implicit": "It replaced an ineffective predecessor created after the First World War.",
+      "explicit": "Headquartered in New York City, it includes a Security Council.",
+      "updatedAt": "2026-12-09T05:16:06.405Z"
+    },
+    "mxbek8f5izxohjm": {
+      "vague": "Consider the mid-19th century in North America.",
+      "implicit": "The conflict began shortly after the election of Abraham Lincoln.",
+      "explicit": "The decade is the same as the start of the Emancipation Proclamation era.",
+      "updatedAt": "2026-12-09T05:16:06.405Z"
+    },
+    "mxbek8f5sg4rcht": {
+      "vague": "Think of the end of the Roman Republic.",
+      "implicit": "The act was committed by a group of politicians fearing his absolute power.",
+      "explicit": "The conspirators acted within the theater of Pompey on the Ides of March.",
+      "updatedAt": "2026-12-09T05:16:06.405Z"
+    },
+    "mxbek8f624l7zrx": {
+      "vague": "Look to the Age of Discovery.",
+      "implicit": "He was a Portuguese navigator who successfully bypassed the African coast.",
+      "explicit": "His arrival in Calicut opened the maritime spice route to Asia.",
+      "updatedAt": "2026-12-09T05:16:06.405Z"
+    },
+    "mxbek8f6xb8imob": {
+      "vague": "Think of the symbolic start of the French Revolution.",
+      "implicit": "The building was a medieval fortress used as a state prison in Paris.",
+      "explicit": "The event occurred on July 14, 1789.",
+      "updatedAt": "2026-12-09T05:16:06.405Z"
+    },
+    "mxbek8f6kil9wcr": {
+      "vague": "Consider the pioneers of early 20th-century aviation.",
+      "implicit": "She disappeared during an attempt to circumnavigate the globe.",
+      "explicit": "She is the most famous female aviator in history.",
+      "updatedAt": "2026-12-09T05:16:06.405Z"
+    },
+    "mxbek8f619elga1": {
+      "vague": "Think of a major civilization in the Andes mountains.",
+      "implicit": "They built an extensive road network and a famous citadel in the clouds.",
+      "explicit": "Their empire was centered in Cusco before the Spanish conquest.",
+      "updatedAt": "2026-12-09T05:16:06.406Z"
     }
   }
 }
