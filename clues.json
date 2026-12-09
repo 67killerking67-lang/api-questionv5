@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:19:07.913Z",
+  "publishedAt": "2026-12-09T05:19:17.617Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -5186,6 +5186,156 @@
       "implicit": "Think about the era of the New Kingdom versus the earlier periods.",
       "explicit": "Identify the historical period associated with the 18th Dynasty.",
       "updatedAt": "2026-12-09T05:19:07.621Z"
+    },
+    "mxbi1n2cfw344e1": {
+      "vague": "Consider the timeline of American colonial unrest.",
+      "implicit": "Think about the events leading up to the American Revolution.",
+      "explicit": "Focus on the specific year associated with the harbor protest involving crates of tea.",
+      "updatedAt": "2026-12-09T05:19:17.388Z"
+    },
+    "mxbi1n2d9ffrreb": {
+      "vague": "Think about East Asian history.",
+      "implicit": "Consider the cultural origins of this specific warrior caste.",
+      "explicit": "These warriors are famously associated with the island nation of the rising sun.",
+      "updatedAt": "2026-12-09T05:19:17.388Z"
+    },
+    "mxbi1n2dvmiudmu": {
+      "vague": "Reflect on the conclusion of major global conflicts.",
+      "implicit": "Consider the geopolitical landscape after the first major global conflict of the 20th century.",
+      "explicit": "This document was signed in the Hall of Mirrors to conclude the Great War.",
+      "updatedAt": "2026-12-09T05:19:17.388Z"
+    },
+    "mxbi1n2dwfm0fuy": {
+      "vague": "Consider architectural wonders of the Mughal era.",
+      "implicit": "Think about the purpose behind grand monuments built for loved ones.",
+      "explicit": "It is a white marble mausoleum located in Agra.",
+      "updatedAt": "2026-12-09T05:19:17.388Z"
+    },
+    "mxbi1n2ee2v3wqd": {
+      "vague": "Consider early trans-Atlantic exploration.",
+      "implicit": "Think about seafaring people from Scandinavia.",
+      "explicit": "Leif Erikson is credited with reaching the western landmass long before the Genoese explorer.",
+      "updatedAt": "2026-12-09T05:19:17.388Z"
+    },
+    "mxbi1n2ewmgw61n": {
+      "vague": "Consider the legal status of individuals during the American Civil War.",
+      "implicit": "Think about the scope of the executive order issued by Abraham Lincoln.",
+      "explicit": "The order only applied to areas currently in rebellion, excluding border states.",
+      "updatedAt": "2026-12-09T05:19:17.388Z"
+    },
+    "mxbi1n2eggp9qjd": {
+      "vague": "Consider the sequence of dynasties in imperial history.",
+      "implicit": "Think about the transition from Mongol rule to the subsequent native governance.",
+      "explicit": "The era following the collapse of the Mongol-established regime saw the rise of the Forbidden City builders.",
+      "updatedAt": "2026-12-09T05:19:17.388Z"
+    },
+    "mxbi1n2fmuahtls": {
+      "vague": "Think about the conflict between science and religious authority.",
+      "implicit": "Consider the astronomer who supported the sun-centered model.",
+      "explicit": "He was famously put under house arrest for his defense of the Copernican system.",
+      "updatedAt": "2026-12-09T05:19:17.389Z"
+    },
+    "mxbi1n2f35ld6qn": {
+      "vague": "Consider the ethical standards of feudal warriors.",
+      "implicit": "Think about the moral guidelines followed by the Japanese noble warrior class.",
+      "explicit": "The term translates to 'the way of the warrior'.",
+      "updatedAt": "2026-12-09T05:19:17.389Z"
+    },
+    "mxbi1n2f1tpgbli": {
+      "vague": "Consider the race to reach the southernmost point of the globe.",
+      "implicit": "Think about the Norwegian explorer who led the first successful expedition.",
+      "explicit": "He beat his British rival to the geographic pole in 1911.",
+      "updatedAt": "2026-12-09T05:19:17.389Z"
+    },
+    "mxbi1n2g7adtu3z": {
+      "vague": "Think about power struggles in ancient Greece.",
+      "implicit": "Consider the two most dominant city-states of the classical period.",
+      "explicit": "The conflict pitted the naval power of the Attica region against the land-based military might of the Peloponnese.",
+      "updatedAt": "2026-12-09T05:19:17.389Z"
+    },
+    "mxbi1n2gssbnhi8": {
+      "vague": "Consider the Hundred Years' War.",
+      "implicit": "Think about the French heroine who led troops to victory.",
+      "explicit": "She was captured and burned at the stake in Rouen by her enemies.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2h3xtg04c": {
+      "vague": "Consider the collapse of the Romanov dynasty.",
+      "implicit": "Think about the transition from monarchy to a socialist state.",
+      "explicit": "This seismic political shift occurred during the final stages of the First World War.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2hzw6eswv": {
+      "vague": "Consider the discovery of a key to deciphering ancient scripts.",
+      "implicit": "Think about where the artifact was actually recovered.",
+      "explicit": "The artifact was found in the Nile Delta, not the Mediterranean peninsula known for its philosophers.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2idfgbd9x": {
+      "vague": "Consider the longevity of major empires.",
+      "implicit": "Think about the state that collapsed following the First World War.",
+      "explicit": "The 'Sick Man of Europe' finally dissolved after centuries of rule over the Middle East and Balkans.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2ifdsx79p": {
+      "vague": "Consider the history of constitutional documents.",
+      "implicit": "Think about the era of the signing versus the era of the Tudor monarchs.",
+      "explicit": "The document was sealed by King John at Runnymede, centuries before the Reformation.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2jipb9hii": {
+      "vague": "Consider the history of Southeast Asia.",
+      "implicit": "Think about the civilization responsible for the massive temple complex of Angkor Wat.",
+      "explicit": "The heartland of this civilization is the nation bordering Thailand and Vietnam.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2kmimyg9u": {
+      "vague": "Consider medieval administrative records.",
+      "implicit": "Think about the survey commissioned by William the Conqueror.",
+      "explicit": "It was a comprehensive survey of landholdings in England completed in 1086.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2koccc3ow": {
+      "vague": "Consider the record-keeping methods of Andean civilizations.",
+      "implicit": "Think about the empire that ruled the Andes without a written alphabet.",
+      "explicit": "They used a complex system of colored, knotted cords for accounting.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2kpkfocdx": {
+      "vague": "Consider the structure of feudal Japan.",
+      "implicit": "Think about the military dictator who held actual power over the Emperor.",
+      "explicit": "The office was held by a military commander-in-chief.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2lnwdo9di": {
+      "vague": "Consider the late 19th-century anti-colonial movements.",
+      "implicit": "Think about the location of the uprising against foreign influence.",
+      "explicit": "The uprising occurred in the Qing Empire, not the island nation across the sea.",
+      "updatedAt": "2026-12-09T05:19:17.390Z"
+    },
+    "mxbi1n2lmqn9hat": {
+      "vague": "Consider religious tolerance in early modern France.",
+      "implicit": "Think about the decree issued by Henry IV.",
+      "explicit": "It provided civil rights and religious freedom to French Protestants.",
+      "updatedAt": "2026-12-09T05:19:17.391Z"
+    },
+    "mxbi1uwp4ij1hrb": {
+      "vague": "Consider the timeline of medieval English history.",
+      "implicit": "Think about the gap between the Norman Conquest and the signing of the charter.",
+      "explicit": "The document was signed in the 13th century, long after the Battle of Hastings.",
+      "updatedAt": "2026-12-09T05:19:17.391Z"
+    },
+    "mxbi1uwpa6gjswr": {
+      "vague": "Consider the end of the Roman Republic.",
+      "implicit": "Think about the dictator who was betrayed by his own senators.",
+      "explicit": "He was stabbed to death on the 15th of March in 44 BCE.",
+      "updatedAt": "2026-12-09T05:19:17.391Z"
+    },
+    "mxbi1uwrzpx456a": {
+      "vague": "Consider the final ruler of the Hellenistic period in Egypt.",
+      "implicit": "Think about the famous queen involved with Mark Antony.",
+      "explicit": "She was the last member of the dynasty founded by a general of Alexander the Great.",
+      "updatedAt": "2026-12-09T05:19:17.391Z"
     }
   }
 }
