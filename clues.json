@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:23:45.840Z",
+  "publishedAt": "2026-12-09T06:23:58.365Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -36326,6 +36326,144 @@
       "implicit": "Used for adding music or effects to games.",
       "explicit": "The repository where creators find and import sound assets.",
       "updatedAt": "2026-12-09T06:23:45.498Z"
+    },
+    "mxbkllan5crb7se": {
+      "vague": "Think about social limitations.",
+      "implicit": "Consider the cap on your personal network.",
+      "explicit": "It is a round number often associated with a century doubled.",
+      "updatedAt": "2026-12-09T06:23:58.098Z"
+    },
+    "mxbkllaorx6j18u": {
+      "vague": "Think about rule-breaking behavior.",
+      "implicit": "Refers to someone who uses unauthorized tools to gain an advantage.",
+      "explicit": "Often used interchangeably with someone who compromises security.",
+      "updatedAt": "2026-12-09T06:23:58.098Z"
+    },
+    "mxbkllap1fips2w": {
+      "vague": "Think about keeping your profile secure.",
+      "implicit": "A method to prevent unauthorized access beyond just a password.",
+      "explicit": "Involves a numerical code or a secondary verification step.",
+      "updatedAt": "2026-12-09T06:23:58.098Z"
+    },
+    "mxbkllaqjyik1ip": {
+      "vague": "Think about how you start the software.",
+      "implicit": "The primary executable file used to enter experiences.",
+      "explicit": "It shares its name with the platform itself followed by a common software term.",
+      "updatedAt": "2026-12-09T06:23:58.098Z"
+    },
+    "mxbkllar6or4ccs": {
+      "vague": "Consider the financial ecosystem of the platform.",
+      "implicit": "Think about the Developer Exchange program.",
+      "explicit": "There is a specific process that allows creators to cash out their earnings.",
+      "updatedAt": "2026-12-09T06:23:58.099Z"
+    },
+    "mxbkllasjl4gpby": {
+      "vague": "Think about a generic character template.",
+      "implicit": "A basic, uncustomized figure used for testing.",
+      "explicit": "It is a term often used for a non-sentient or inanimate representation of a person.",
+      "updatedAt": "2026-12-09T06:23:58.099Z"
+    },
+    "mxbkllas4ux3ksi": {
+      "vague": "Think about the interface for code.",
+      "implicit": "The set of commands developers use to interact with the engine.",
+      "explicit": "It is the formal name for the programming interface provided by the platform.",
+      "updatedAt": "2026-12-09T06:23:58.099Z"
+    },
+    "mxbkllattkifbvj": {
+      "vague": "Think about where creators find help.",
+      "implicit": "The central repository for technical information.",
+      "explicit": "A site dedicated to manuals, guides, and reference material for builders.",
+      "updatedAt": "2026-12-09T06:23:58.099Z"
+    },
+    "mxbklpri8mtyio7": {
+      "vague": "Think about the base forms for characters.",
+      "implicit": "The standard shapes provided for new accounts.",
+      "explicit": "These represent the four traditional gender-based starter looks.",
+      "updatedAt": "2026-12-09T06:23:58.100Z"
+    },
+    "mxbklprmxo32s9i": {
+      "vague": "Think about the platform's economy.",
+      "implicit": "One is the current primary unit, the other is a retired legacy unit.",
+      "explicit": "One sounds like a precious metal, the other is a paper slip for entry.",
+      "updatedAt": "2026-12-09T06:23:58.100Z"
+    },
+    "mxbklprplt3ucqh": {
+      "vague": "Think about popular ways to play.",
+      "implicit": "Common categories like building empires or obstacle courses.",
+      "explicit": "Includes terms for navigating complex jumps and managing virtual businesses.",
+      "updatedAt": "2026-12-09T06:23:58.101Z"
+    },
+    "mxbklprsh48ql25": {
+      "vague": "Think about building blocks in the engine.",
+      "implicit": "Basic textures applied to 3D objects.",
+      "explicit": "Includes common substances like a synthetic polymer and a natural organic material.",
+      "updatedAt": "2026-12-09T06:23:58.101Z"
+    },
+    "mxbklpruaewtyq3": {
+      "vague": "Think about how parts connect.",
+      "implicit": "Mechanical links that allow for movement or rigidity.",
+      "explicit": "Includes terms for a permanent bond and a pivot point.",
+      "updatedAt": "2026-12-09T06:23:58.102Z"
+    },
+    "mxbklprxsvlxwuc": {
+      "vague": "Think about where you can run the software.",
+      "implicit": "The hardware devices used to access the platform.",
+      "explicit": "Includes the standard desktop setup and handheld devices.",
+      "updatedAt": "2026-12-09T06:23:58.102Z"
+    },
+    "mxbklps15wvrkzv": {
+      "vague": "Think about screen overlays.",
+      "implicit": "Components used to build a heads-up display.",
+      "explicit": "Includes a container for other elements and a clickable image.",
+      "updatedAt": "2026-12-09T06:23:58.102Z"
+    },
+    "mxbklps3hkuemc2": {
+      "vague": "Think about code execution locations.",
+      "implicit": "Where the logic runs in the engine.",
+      "explicit": "Includes files that run on the server and those that run on the client.",
+      "updatedAt": "2026-12-09T06:23:58.102Z"
+    },
+    "mxbklps3aoju9xt": {
+      "vague": "Think about reasons for reports.",
+      "implicit": "Violations of community standards.",
+      "explicit": "Includes unwanted repetitive messaging and aggressive verbal behavior.",
+      "updatedAt": "2026-12-09T06:23:58.103Z"
+    },
+    "mxbklps4wrp3i0g": {
+      "vague": "Think about the anatomy of a character.",
+      "implicit": "The main segments of the default rig.",
+      "explicit": "Includes the top-most part and the central trunk.",
+      "updatedAt": "2026-12-09T06:23:58.103Z"
+    },
+    "mxbklps5c1olb8o": {
+      "vague": "Think about protecting your profile.",
+      "implicit": "Methods to verify your identity.",
+      "explicit": "Includes a multi-step verification code and a numeric lock.",
+      "updatedAt": "2026-12-09T06:23:58.103Z"
+    },
+    "mxbklps6z1b7wgt": {
+      "vague": "Think about utilities for creators.",
+      "implicit": "Tools found within the building environment.",
+      "explicit": "Includes the feature for shaping the landscape and the window for writing code.",
+      "updatedAt": "2026-12-09T06:23:58.103Z"
+    },
+    "mxbklps7kama6mq": {
+      "vague": "Think about where the company posts news.",
+      "implicit": "External platforms used for community engagement.",
+      "explicit": "Includes a popular microblogging site and a video-sharing platform.",
+      "updatedAt": "2026-12-09T06:23:58.103Z"
+    },
+    "mxbklps7ogctg2l": {
+      "vague": "Think about store items.",
+      "implicit": "Purchasable benefits within a specific experience.",
+      "explicit": "Includes items that last forever and those that are used up.",
+      "updatedAt": "2026-12-09T06:23:58.103Z"
+    },
+    "mxbklps80enoq26": {
+      "vague": "Think about character customization.",
+      "implicit": "Things you wear on your digital persona.",
+      "explicit": "Includes items for your head and clothing for your torso.",
+      "updatedAt": "2026-12-09T06:23:58.104Z"
     }
   }
 }
