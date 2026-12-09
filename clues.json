@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:20:45.978Z",
+  "publishedAt": "2026-12-09T05:20:55.650Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -6236,6 +6236,156 @@
       "implicit": "Consider the failed invasion attempt by a major Catholic power.",
       "explicit": "The fleet was scattered by storms and English fire ships.",
       "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5g3q9j1l6": {
+      "vague": "Consider the transition from Republic to Empire.",
+      "implicit": "Think about the successor to Julius Caesar.",
+      "explicit": "He was the grand-nephew of Caesar and the first to hold the title of Princeps.",
+      "updatedAt": "2026-12-09T05:20:55.372Z"
+    },
+    "mxbi2j7nks00p4z": {
+      "vague": "Think about historical accuracy in media depictions.",
+      "implicit": "Archaeological evidence does not support this common warrior accessory.",
+      "explicit": "This iconic headgear image is largely a 19th-century operatic invention.",
+      "updatedAt": "2026-12-09T05:20:55.372Z"
+    },
+    "mxbi2j7ojn2wy5a": {
+      "vague": "Think about the end of the 18th century.",
+      "implicit": "This event marked the fall of the Bastille.",
+      "explicit": "The storming of the royal fortress occurred in the late 1780s.",
+      "updatedAt": "2026-12-09T05:20:55.372Z"
+    },
+    "mxbi2j7ocg1c14g": {
+      "vague": "Consider the history of indigenous populations.",
+      "implicit": "He arrived in a land already inhabited by millions.",
+      "explicit": "He reached Caribbean islands, not the mainland of the northern continent.",
+      "updatedAt": "2026-12-09T05:20:55.372Z"
+    },
+    "mxbi2j7pzkn4r63": {
+      "vague": "Consider the labor force of ancient monumental projects.",
+      "implicit": "Recent archaeological findings suggest a different social status for the workers.",
+      "explicit": "Evidence points to paid laborers who were well-fed and respected.",
+      "updatedAt": "2026-12-09T05:20:55.372Z"
+    },
+    "mxbi2j7q96zre28": {
+      "vague": "Consider the attribution of famous historical quotes.",
+      "implicit": "This phrase appeared in literature before the queen's reign.",
+      "explicit": "It is a misattributed anecdote often linked to the French monarchy.",
+      "updatedAt": "2026-12-09T05:20:55.373Z"
+    },
+    "mxbi2j7rr1zrazf": {
+      "vague": "Think about the evolution of legal rights in England.",
+      "implicit": "A document signed at Runnymede changed royal authority.",
+      "explicit": "It established that the sovereign is subject to the law.",
+      "updatedAt": "2026-12-09T05:20:55.373Z"
+    },
+    "mxbi2j7snoa1rtn": {
+      "vague": "Think about the end of a famous medieval figure.",
+      "implicit": "She was condemned by an ecclesiastical court.",
+      "explicit": "Her death occurred in Rouen after a trial for heresy.",
+      "updatedAt": "2026-12-09T05:20:55.373Z"
+    },
+    "mxbi2j7vp9bk1v4": {
+      "vague": "Think about the nature of the tension between superpowers.",
+      "implicit": "It was defined by proxy battles and ideological rivalry.",
+      "explicit": "The two main powers never engaged in direct combat against each other.",
+      "updatedAt": "2026-12-09T05:20:55.373Z"
+    },
+    "mxbi2j7wwlgmcuq": {
+      "vague": "Think about the study of ancient languages.",
+      "implicit": "A stone slab provided the key to unlocking Egyptian scripts.",
+      "explicit": "It contained the same decree written in three different scripts.",
+      "updatedAt": "2026-12-09T05:20:55.373Z"
+    },
+    "mxbi2j7wwkl6ewl": {
+      "vague": "Consider global organizations formed after major conflicts.",
+      "implicit": "It replaced the failed League of Nations.",
+      "explicit": "It was founded in 1945 to maintain international peace.",
+      "updatedAt": "2026-12-09T05:20:55.374Z"
+    },
+    "mxbi2j7wdievplt": {
+      "vague": "Think about religious institutions in the Middle Ages.",
+      "implicit": "This body was tasked with identifying and punishing heresy.",
+      "explicit": "It functioned as a judicial department within the church hierarchy.",
+      "updatedAt": "2026-12-09T05:20:55.374Z"
+    },
+    "mxbi2j7w6fqpqhj": {
+      "vague": "Think about the warrior class of feudal societies.",
+      "implicit": "They followed a code known as Bushido.",
+      "explicit": "They served the daimyo and the shogun in pre-modern Japan.",
+      "updatedAt": "2026-12-09T05:20:55.374Z"
+    },
+    "mxbi2j7wch4pf6i": {
+      "vague": "Consider naval history in the late 16th century.",
+      "implicit": "The weather played a significant role in the outcome.",
+      "explicit": "The English fleet successfully repelled the invasion attempt.",
+      "updatedAt": "2026-12-09T05:20:55.374Z"
+    },
+    "mxbi2j7x5483xlr": {
+      "vague": "Think about the expansion of the Macedonian Empire.",
+      "implicit": "The ruler of the East fell to a young conqueror.",
+      "explicit": "The Battle of Gaugamela ended the reign of the Achaemenid dynasty.",
+      "updatedAt": "2026-12-09T05:20:55.375Z"
+    },
+    "mxbi2j7xdw85chh": {
+      "vague": "Think about the Tudor dynasty.",
+      "implicit": "This monarch is famous for his marital history.",
+      "explicit": "He is remembered for his search for an heir and multiple spouses.",
+      "updatedAt": "2026-12-09T05:20:55.375Z"
+    },
+    "mxbi2j7x95h3fdq": {
+      "vague": "Consider the metaphor used to describe political division.",
+      "implicit": "It was a conceptual boundary, not a wall.",
+      "explicit": "It represented the ideological split between East and West.",
+      "updatedAt": "2026-12-09T05:20:55.375Z"
+    },
+    "mxbi2j7ylvpqyju": {
+      "vague": "Consider the geography of ancient Mesoamerican cultures.",
+      "implicit": "They were based in jungles and lowlands, not high mountain ranges.",
+      "explicit": "The civilization flourished in the Yucatan Peninsula.",
+      "updatedAt": "2026-12-09T05:20:55.375Z"
+    },
+    "mxbi2j7yhf0rch8": {
+      "vague": "Think about the events leading to American independence.",
+      "implicit": "A protest occurred in a harbor over taxation.",
+      "explicit": "The event took place in a Massachusetts port city.",
+      "updatedAt": "2026-12-09T05:20:55.375Z"
+    },
+    "mxbi2m266ai44fl": {
+      "vague": "Consider the duration of long-standing conflicts.",
+      "implicit": "The name is a rounded estimate of a much longer struggle.",
+      "explicit": "It spanned over a century, specifically 116 years.",
+      "updatedAt": "2026-12-09T05:20:55.375Z"
+    },
+    "mxbi2m29qwyifm4": {
+      "vague": "Think about the history of national governance documents.",
+      "implicit": "It was drafted in the late 18th century.",
+      "explicit": "It remains the oldest active supreme law of a nation.",
+      "updatedAt": "2026-12-09T05:20:55.376Z"
+    },
+    "mxbi2m29w2b2hld": {
+      "vague": "Consider where the first major technological shifts occurred.",
+      "implicit": "It began in the country that led the textile industry.",
+      "explicit": "It started in the British Isles, not on the continent.",
+      "updatedAt": "2026-12-09T05:20:55.376Z"
+    },
+    "mxbi2m2ahv5fxpu": {
+      "vague": "Think about the end of the 20th century.",
+      "implicit": "A major superpower dissolved during this year.",
+      "explicit": "The final days of the Cold War era saw this state break apart.",
+      "updatedAt": "2026-12-09T05:20:55.376Z"
+    },
+    "mxbi2m2bmnqbay6": {
+      "vague": "Consider the fate of the French monarchy during the revolution.",
+      "implicit": "The device used was a symbol of the Terror.",
+      "explicit": "She met her end via the falling blade.",
+      "updatedAt": "2026-12-09T05:20:55.376Z"
+    },
+    "mxbi2m2b9pklqli": {
+      "vague": "Consider the combatants of the early 19th-century conflict.",
+      "implicit": "The conflict involved the former colonial power and its former colony.",
+      "explicit": "It was fought between the United States and Great Britain.",
+      "updatedAt": "2026-12-09T05:20:55.376Z"
     }
   }
 }
