@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:46:50.819Z",
+  "publishedAt": "2026-12-09T05:47:43.632Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -20984,6 +20984,150 @@
       "implicit": "Consider the countries that dominate the global land surface.",
       "explicit": "Include the largest nation, the two North American giants, the most populous Asian nation, and the largest South American nation.",
       "updatedAt": "2026-12-09T05:46:50.558Z"
+    },
+    "mxbjh6xt9gxi2hg": {
+      "vague": "Look at the largest rainforest in the Western Hemisphere.",
+      "implicit": "It spans across multiple South American nations.",
+      "explicit": "Consider the primary nations involved in the Amazon basin territory.",
+      "updatedAt": "2026-12-09T05:47:43.384Z"
+    },
+    "mxbjh6xxfqok9pf": {
+      "vague": "Focus on a narrow waterway separating two major European powers.",
+      "implicit": "This body of water connects the Atlantic to the North Sea.",
+      "explicit": "Identify the nations on the opposite coasts of this famous maritime passage.",
+      "updatedAt": "2026-12-09T05:47:43.384Z"
+    },
+    "mxbjh6xzkh8d6cj": {
+      "vague": "Think about a hypersaline lake in the Middle East.",
+      "implicit": "It is located at the lowest elevation on land.",
+      "explicit": "Name the two nations that share the shoreline of this inland sea.",
+      "updatedAt": "2026-12-09T05:47:43.384Z"
+    },
+    "mxbjh6y0szr115o": {
+      "vague": "Think about navigation tools.",
+      "implicit": "These are the primary directions used for orientation.",
+      "explicit": "Name the four fundamental points found on a standard magnetic dial.",
+      "updatedAt": "2026-12-09T05:47:43.384Z"
+    },
+    "mxbjh6y1dz1g6k7": {
+      "vague": "Look at the northern coast of a major sea in Eurasia.",
+      "implicit": "These nations are situated directly above the water body.",
+      "explicit": "Identify the two large states bordering the northern shore of this specific sea.",
+      "updatedAt": "2026-12-09T05:47:43.385Z"
+    },
+    "mxbjh6y3ukn3hh7": {
+      "vague": "Consider a landlocked country in Central Europe.",
+      "implicit": "It is surrounded by several neighbors in the heart of the continent.",
+      "explicit": "Name the nations that share a land border with this Alpine country.",
+      "updatedAt": "2026-12-09T05:47:43.385Z"
+    },
+    "mxbjh6y4u4ssgps": {
+      "vague": "Focus on a large island in the North Atlantic.",
+      "implicit": "The landmass is divided between two distinct political entities.",
+      "explicit": "Name the sovereign state and the part of the UK located on this island.",
+      "updatedAt": "2026-12-09T05:47:43.385Z"
+    },
+    "mxbjh6y57v3g7yd": {
+      "vague": "Think about a mountain range forming a natural border in Europe.",
+      "implicit": "These mountains separate the Iberian Peninsula from the rest of the continent.",
+      "explicit": "Identify the two large nations and the microstate nestled within these mountains.",
+      "updatedAt": "2026-12-09T05:47:43.385Z"
+    },
+    "mxbjh6y6aa33dhk": {
+      "vague": "Focus on a major river system in Southeast Asia.",
+      "implicit": "The river ends in a vast wetland area before reaching the sea.",
+      "explicit": "Name the nations that share the terminal region of this river's flow.",
+      "updatedAt": "2026-12-09T05:47:43.385Z"
+    },
+    "mxbjh6y76ro3hvd": {
+      "vague": "Look at the African Great Lakes region.",
+      "implicit": "This is one of the deepest freshwater lakes in the world.",
+      "explicit": "Identify the four nations that share the coastline of this elongated lake.",
+      "updatedAt": "2026-12-09T05:47:43.386Z"
+    },
+    "mxbjh6y8zbxma0z": {
+      "vague": "Think about a land bridge between Africa and Asia.",
+      "implicit": "It is a triangular peninsula.",
+      "explicit": "Name the nation that governs this territory.",
+      "updatedAt": "2026-12-09T05:47:43.386Z"
+    },
+    "mxbjh6y9dsjbghm": {
+      "vague": "Look at a sea in Northern Europe.",
+      "implicit": "It is surrounded by several countries in the Nordic and Baltic regions.",
+      "explicit": "List the nations that have coastlines along this specific sea.",
+      "updatedAt": "2026-12-09T05:47:43.386Z"
+    },
+    "mxbjh6yavt9dbe9": {
+      "vague": "Consider a sea located between the Italian and Balkan peninsulas.",
+      "implicit": "It is an arm of the Mediterranean.",
+      "explicit": "Identify the nations that hold territory along this coastal region.",
+      "updatedAt": "2026-12-09T05:47:43.387Z"
+    },
+    "mxbjh6ycyx07yz4": {
+      "vague": "Focus on a major mountain range in Central Europe.",
+      "implicit": "Many countries share the slopes of these peaks.",
+      "explicit": "Name the nations that contain portions of this mountain system.",
+      "updatedAt": "2026-12-09T05:47:43.387Z"
+    },
+    "mxbjh6ydd2qtps3": {
+      "vague": "Look at the narrow passage connecting the Mediterranean to the Atlantic.",
+      "implicit": "It separates Europe from Africa.",
+      "explicit": "Identify the two countries on either side of this waterway.",
+      "updatedAt": "2026-12-09T05:47:43.387Z"
+    },
+    "mxbjh6yeb4lvrta": {
+      "vague": "Think about a region between the Black Sea and the Caspian Sea.",
+      "implicit": "It is a mountainous area known for its diverse cultures.",
+      "explicit": "Name the three sovereign states located in this specific mountain region.",
+      "updatedAt": "2026-12-09T05:47:43.387Z"
+    },
+    "mxbjh6yf46i05c6": {
+      "vague": "Focus on the waterway between Asia and North America.",
+      "implicit": "It connects the Arctic and Pacific Oceans.",
+      "explicit": "Identify the two nations that share the coastlines of this strait.",
+      "updatedAt": "2026-12-09T05:47:43.387Z"
+    },
+    "mxbjh6ygroysoj2": {
+      "vague": "Look at the longest river system in Africa.",
+      "implicit": "The river flows through many nations across the continent.",
+      "explicit": "Identify the countries that share the drainage basin of this major river.",
+      "updatedAt": "2026-12-09T05:47:43.388Z"
+    },
+    "mxbjh6yhdx1q57v": {
+      "vague": "Think about a northern extension of the Red Sea.",
+      "implicit": "It is located between the Sinai Peninsula and the Arabian Peninsula.",
+      "explicit": "Name the nations that have ports on this specific gulf.",
+      "updatedAt": "2026-12-09T05:47:43.388Z"
+    },
+    "mxbjh6yixj6kf8x": {
+      "vague": "Focus on a famous meeting point of three South American nations.",
+      "implicit": "It is located at the confluence of two major rivers.",
+      "explicit": "Name the three countries that meet at this specific border junction.",
+      "updatedAt": "2026-12-09T05:47:43.388Z"
+    },
+    "mxbjh6yl4iyi8s8": {
+      "vague": "Look at the sea between Great Britain and mainland Europe.",
+      "implicit": "It is a busy shipping lane for several nations.",
+      "explicit": "List the countries that have coastlines along this major sea.",
+      "updatedAt": "2026-12-09T05:47:43.388Z"
+    },
+    "mxbjh6yms9c960x": {
+      "vague": "Consider an island in the Caribbean.",
+      "implicit": "The island is divided between two sovereign states.",
+      "explicit": "Name the two nations that occupy this specific island.",
+      "updatedAt": "2026-12-09T05:47:43.388Z"
+    },
+    "mxbjiy2cj1qvel1": {
+      "vague": "Think of a European nation known for its art and history.",
+      "implicit": "The capital is famous for a tall iron tower.",
+      "explicit": "Identify the city that serves as the central hub of this country.",
+      "updatedAt": "2026-12-09T05:47:43.388Z"
+    },
+    "mxbjiy2ehkfmrwj": {
+      "vague": "Look toward the solar system.",
+      "implicit": "This planet is the fourth from the Sun.",
+      "explicit": "Identify the celestial body known for its distinct iron-oxide surface.",
+      "updatedAt": "2026-12-09T05:47:43.388Z"
     }
   }
 }
