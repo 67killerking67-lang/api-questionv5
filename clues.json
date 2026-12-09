@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:32:33.459Z",
+  "publishedAt": "2026-12-09T05:32:43.612Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -14792,6 +14792,156 @@
       "implicit": "He was known for his wit and his only novel.",
       "explicit": "The story is about a man whose portrait ages while he remains young.",
       "updatedAt": "2026-12-09T05:32:33.246Z"
+    },
+    "mxbja3c1rht6b9q": {
+      "vague": "Consider a common English surname.",
+      "implicit": "The character lives in a dystopian surveillance state.",
+      "explicit": "He is the everyman figure working at the Ministry of Truth.",
+      "updatedAt": "2026-12-09T05:32:43.279Z"
+    },
+    "mxbja3c2kru23z1": {
+      "vague": "Think of a 20th-century American author.",
+      "implicit": "This writer is famous for a single, highly acclaimed novel set in the South.",
+      "explicit": "She was a close friend of Truman Capote and hailed from Monroeville, Alabama.",
+      "updatedAt": "2026-12-09T05:32:43.279Z"
+    },
+    "mxbja3c2g8oc394": {
+      "vague": "The title character is the focus.",
+      "implicit": "She is a governess who finds love at Thornfield Hall.",
+      "explicit": "The narrative follows her life from a harsh childhood to her employment by Edward Rochester.",
+      "updatedAt": "2026-12-09T05:32:43.279Z"
+    },
+    "mxbja3c3rjvbooz": {
+      "vague": "It is a classic American novel.",
+      "implicit": "The story deals with racial injustice in the Deep South.",
+      "explicit": "The central figure is a lawyer defending a man falsely accused of a crime.",
+      "updatedAt": "2026-12-09T05:32:43.279Z"
+    },
+    "mxbja3c3kwc8zc2": {
+      "vague": "It is a remote, uninhabited location.",
+      "implicit": "The setting is where a group of schoolboys becomes stranded.",
+      "explicit": "The narrative never assigns a specific geographic label to the landmass where the boys crash.",
+      "updatedAt": "2026-12-09T05:32:43.279Z"
+    },
+    "mxbja3c30skhfr1": {
+      "vague": "Think of a writer associated with existential dread.",
+      "implicit": "He was a German-speaking author from Prague.",
+      "explicit": "He is known for works exploring bureaucracy and alienation, such as the story of Gregor Samsa.",
+      "updatedAt": "2026-12-09T05:32:43.280Z"
+    },
+    "mxbja3c44v5exjl": {
+      "vague": "He is a brooding, romantic figure.",
+      "implicit": "He is the foster brother and lifelong obsession of Catherine Earnshaw.",
+      "explicit": "He is the dark, vengeful orphan raised at the titular estate.",
+      "updatedAt": "2026-12-09T05:32:43.280Z"
+    },
+    "mxbja3c4homg82f": {
+      "vague": "The author is a Nobel Prize winner from California.",
+      "implicit": "He wrote extensively about the struggles of migrant workers during the Great Depression.",
+      "explicit": "He also penned Of Mice and Men.",
+      "updatedAt": "2026-12-09T05:32:43.280Z"
+    },
+    "mxbja3c4rzmahum": {
+      "vague": "It is a place of agricultural production.",
+      "implicit": "The location is renamed after a revolution occurs.",
+      "explicit": "It is the original name of the property before the animals took control.",
+      "updatedAt": "2026-12-09T05:32:43.280Z"
+    },
+    "mxbja3c4u0ot0hr": {
+      "vague": "Consider a prominent 20th-century visionary writer.",
+      "implicit": "He explored themes of genetic engineering and psychological conditioning.",
+      "explicit": "He is the English author who imagined a future controlled by the World State.",
+      "updatedAt": "2026-12-09T05:32:43.280Z"
+    },
+    "mxbja3c5d1gmk7l": {
+      "vague": "It is a tragedy by William Shakespeare.",
+      "implicit": "The plot centers on a Moorish general and his jealous ensign.",
+      "explicit": "The antagonist manipulates the protagonist into believing his wife is unfaithful.",
+      "updatedAt": "2026-12-09T05:32:43.281Z"
+    },
+    "mxbja3c5bxavc6g": {
+      "vague": "He is a giant of Southern Gothic literature.",
+      "implicit": "He is famous for creating the fictional Yoknapatawpha County.",
+      "explicit": "He utilized stream-of-consciousness techniques in his complex family sagas.",
+      "updatedAt": "2026-12-09T05:32:43.281Z"
+    },
+    "mxbja3c5tx1jp8v": {
+      "vague": "It is a vessel used for hunting.",
+      "implicit": "The ship is named after a specific type of indigenous boat.",
+      "explicit": "It is the vessel commanded by a man obsessed with a white whale.",
+      "updatedAt": "2026-12-09T05:32:43.281Z"
+    },
+    "mxbja3c6kriyr8a": {
+      "vague": "He is a titan of Russian literature.",
+      "implicit": "His works are deeply philosophical and psychological.",
+      "explicit": "He wrote about the complex dynamics between three siblings and their father.",
+      "updatedAt": "2026-12-09T05:32:43.281Z"
+    },
+    "mxbja3c632o5tpw": {
+      "vague": "He is a neighbor of the main character.",
+      "implicit": "He moves to West Egg and observes the lifestyle of the wealthy.",
+      "explicit": "He is the cousin of Daisy Buchanan and the observer of the titular millionaire.",
+      "updatedAt": "2026-12-09T05:32:43.281Z"
+    },
+    "mxbja3c64vergcq": {
+      "vague": "The author was a Polish-born British writer.",
+      "implicit": "The story follows a journey deep into the Congo.",
+      "explicit": "He also wrote Lord Jim and is known for his nautical themes.",
+      "updatedAt": "2026-12-09T05:32:43.281Z"
+    },
+    "mxbja3c8tkzgv27": {
+      "vague": "He is a troubled student in St. Petersburg.",
+      "implicit": "He commits a murder to test a philosophical theory.",
+      "explicit": "He is the man who suffers immense guilt after killing a pawnbroker.",
+      "updatedAt": "2026-12-09T05:32:43.282Z"
+    },
+    "mxbja3c9yft70k8": {
+      "vague": "It is a seminal feminist essay.",
+      "implicit": "The author was a central figure in the Bloomsbury Group.",
+      "explicit": "She argued that a woman must have money and a private space to write.",
+      "updatedAt": "2026-12-09T05:32:43.282Z"
+    },
+    "mxbja3c9cprae6g": {
+      "vague": "It is a work of speculative fiction.",
+      "implicit": "The author is a prominent Canadian writer.",
+      "explicit": "The story depicts a near-future theocracy where women are forced into reproductive servitude.",
+      "updatedAt": "2026-12-09T05:32:43.282Z"
+    },
+    "mxbja3can0uy0oz": {
+      "vague": "It is a monstrous antagonist.",
+      "implicit": "He terrorizes a mead hall for twelve years.",
+      "explicit": "He is the descendant of Cain who battles the hero in an epic poem.",
+      "updatedAt": "2026-12-09T05:32:43.282Z"
+    },
+    "mxbja3canzf59a4": {
+      "vague": "He is a French-Algerian philosopher.",
+      "implicit": "He is associated with the philosophy of the absurd.",
+      "explicit": "He wrote about a man who feels indifferent at his mother's funeral.",
+      "updatedAt": "2026-12-09T05:32:43.282Z"
+    },
+    "mxbja3caa9sc2ag": {
+      "vague": "He is an Irish modernist.",
+      "implicit": "He is famous for his complex linguistic style.",
+      "explicit": "He wrote a novel that parallels Homer's Odyssey, set in a single day in Dublin.",
+      "updatedAt": "2026-12-09T05:32:43.282Z"
+    },
+    "mxbja3ca98pm6f6": {
+      "vague": "It is a fictional settlement in South America.",
+      "implicit": "It is the setting for a multi-generational family saga.",
+      "explicit": "It is the isolated village founded by the Buendía family.",
+      "updatedAt": "2026-12-09T05:32:43.282Z"
+    },
+    "mxbja3cbs3u80a0": {
+      "vague": "It is a landmark novel about the Black experience in America.",
+      "implicit": "The narrator lives in a basement and feels unseen by society.",
+      "explicit": "The author was a key figure in mid-20th-century African American literature.",
+      "updatedAt": "2026-12-09T05:32:43.282Z"
+    },
+    "mxbja3cbqkumyt1": {
+      "vague": "He is a middle-aged academic.",
+      "implicit": "He is obsessed with a young girl.",
+      "explicit": "He is the unreliable narrator who calls his young companion by a pet name.",
+      "updatedAt": "2026-12-09T05:32:43.283Z"
     }
   }
 }
