@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:46:17.622Z",
+  "publishedAt": "2026-12-09T05:46:50.819Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -20834,6 +20834,156 @@
       "implicit": "They are ranked by their total area.",
       "explicit": "The list includes the largest island in the sea, the second largest, the third largest, and the fourth largest.",
       "updatedAt": "2026-12-09T05:46:17.384Z"
+    },
+    "mxbjh2m9otxp2hh": {
+      "vague": "Look up at the sky.",
+      "implicit": "Consider classifications based on altitude and appearance.",
+      "explicit": "Think of wispy, heap-like, and layered formations.",
+      "updatedAt": "2026-12-09T05:46:50.551Z"
+    },
+    "mxbjh2m9b3zp35b": {
+      "vague": "These nations have extensive maritime borders.",
+      "implicit": "They are scattered across different continents and hemispheres.",
+      "explicit": "Include the largest nation in the world and an archipelago-heavy nation in Southeast Asia.",
+      "updatedAt": "2026-12-09T05:46:50.552Z"
+    },
+    "mxbjh2ma9h407zk": {
+      "vague": "Focus on the region between the Black and Caspian Seas.",
+      "implicit": "These nations are located at the intersection of Eastern Europe and Western Asia.",
+      "explicit": "Look for the three sovereign states situated south of the Greater Caucasus mountain range.",
+      "updatedAt": "2026-12-09T05:46:50.552Z"
+    },
+    "mxbjh2mcxmkb9w4": {
+      "vague": "These are the most expansive territories in the southern continent.",
+      "implicit": "Consider the nations occupying the largest portions of the landmass.",
+      "explicit": "The list includes the largest Portuguese-speaking nation and three Spanish-speaking neighbors.",
+      "updatedAt": "2026-12-09T05:46:50.552Z"
+    },
+    "mxbjh2mcpsewegr": {
+      "vague": "Consider the primary drainage systems of the continent.",
+      "implicit": "These waterways are vital to the continent's ecosystem and geography.",
+      "explicit": "One is the world's largest by volume, another flows through the Rio de la Plata basin, and the third is in the north.",
+      "updatedAt": "2026-12-09T05:46:50.553Z"
+    },
+    "mxbjh2mdhn60fpv": {
+      "vague": "Focus on a specific linguistic group.",
+      "implicit": "These nations are scattered across Europe, South America, and Africa.",
+      "explicit": "Include the European origin country and its largest former colony.",
+      "updatedAt": "2026-12-09T05:46:50.553Z"
+    },
+    "mxbjh2me7y0o18w": {
+      "vague": "Consider the major landmasses near the British Isles.",
+      "implicit": "Think about the primary islands that compose the sovereign state and its immediate neighbors.",
+      "explicit": "Include the largest island, the island shared with a neighbor, and the smaller island off the southern coast.",
+      "updatedAt": "2026-12-09T05:46:50.554Z"
+    },
+    "mxbjh6wootfg3es": {
+      "vague": "These are the immediate neighbors of a North American superpower.",
+      "implicit": "One is to the north, and one is to the south.",
+      "explicit": "Think of the two nations that share a land border with the USA.",
+      "updatedAt": "2026-12-09T05:46:50.554Z"
+    },
+    "mxbjh6wxkso0ps9": {
+      "vague": "Look at the northeastern coast of Europe.",
+      "implicit": "These three nations lie along the eastern shore of a specific northern sea.",
+      "explicit": "They gained independence following the collapse of the Soviet Union and are located between Russia and the sea.",
+      "updatedAt": "2026-12-09T05:46:50.554Z"
+    },
+    "mxbjh6wz60gcbnj": {
+      "vague": "Focus on a sovereign state in Northwestern Europe.",
+      "implicit": "This entity is a collection of four distinct historical nations.",
+      "explicit": "Think of the home nations including the one with London and the one with Edinburgh.",
+      "updatedAt": "2026-12-09T05:46:50.554Z"
+    },
+    "mxbjh6x2saf7lic": {
+      "vague": "These are low-lying nations in Western Europe.",
+      "implicit": "The name is a portmanteau of the three involved countries.",
+      "explicit": "Think of the nations between France and Germany.",
+      "updatedAt": "2026-12-09T05:46:50.555Z"
+    },
+    "mxbjh6x4i45smvf": {
+      "vague": "Focus on the southwestern corner of Europe.",
+      "implicit": "These nations occupy the landmass separated from the rest of Europe by the Pyrenees.",
+      "explicit": "Include the two major coastal nations and the small microstate in the mountains.",
+      "updatedAt": "2026-12-09T05:46:50.555Z"
+    },
+    "mxbjh6x50afo7t5": {
+      "vague": "Consider the major administrative divisions of the world's smallest continent.",
+      "implicit": "There are six primary political entities that comprise this landmass.",
+      "explicit": "Think of the regions containing Sydney, Melbourne, Brisbane, and Perth.",
+      "updatedAt": "2026-12-09T05:46:50.556Z"
+    },
+    "mxbjh6x6qlzqe97": {
+      "vague": "Consider a large island in the Malay Archipelago.",
+      "implicit": "The territory is divided among three different political entities.",
+      "explicit": "One is a massive archipelago nation, one is a federation, and one is a tiny oil-rich sultanate.",
+      "updatedAt": "2026-12-09T05:46:50.556Z"
+    },
+    "mxbjh6x7jposhan": {
+      "vague": "Look at the northernmost part of Europe.",
+      "implicit": "These nations share cultural and historical ties in the northern region.",
+      "explicit": "Include the three mainland kingdoms and the island nation to the west.",
+      "updatedAt": "2026-12-09T05:46:50.556Z"
+    },
+    "mxbjh6x7jrjtt1z": {
+      "vague": "These nations lie south of a landlocked Alpine country.",
+      "implicit": "They are major European powers bordering the central mountain region.",
+      "explicit": "Think of the countries sharing the southern border with the nation famous for neutrality.",
+      "updatedAt": "2026-12-09T05:46:50.556Z"
+    },
+    "mxbjh6xck4jpmuj": {
+      "vague": "Focus on the region between the Caspian Sea and China.",
+      "implicit": "These nations share a common linguistic and historical suffix.",
+      "explicit": "Think of the five former Soviet republics in this region.",
+      "updatedAt": "2026-12-09T05:46:50.557Z"
+    },
+    "mxbjh6xdg2ksf2f": {
+      "vague": "Consider the largest lake in Africa.",
+      "implicit": "The shoreline is shared by three sovereign states in the Great Lakes region.",
+      "explicit": "The countries include the ones containing the lake's northern, southern, and eastern shores.",
+      "updatedAt": "2026-12-09T05:46:50.557Z"
+    },
+    "mxbjh6xe6umnda6": {
+      "vague": "Think of a central European flag.",
+      "implicit": "The flag consists of three horizontal bands.",
+      "explicit": "The colors represent the traditional colors of the Holy Roman Empire.",
+      "updatedAt": "2026-12-09T05:46:50.557Z"
+    },
+    "mxbjh6xfa73ao6k": {
+      "vague": "Consider the smallest independent state in the world.",
+      "implicit": "It is an enclave located entirely within a single European country.",
+      "explicit": "The entire border is shared with one specific nation.",
+      "updatedAt": "2026-12-09T05:46:50.557Z"
+    },
+    "mxbjh6xgadgibx7": {
+      "vague": "Think of the largest landmasses surrounded by water.",
+      "implicit": "Exclude continental landmasses like Australia or Antarctica.",
+      "explicit": "Include the massive Arctic island and three large islands near the equator.",
+      "updatedAt": "2026-12-09T05:46:50.558Z"
+    },
+    "mxbjh6xg60x0n41": {
+      "vague": "These countries are located in Northwest Africa.",
+      "implicit": "They share a coastline along the Mediterranean and the Atlantic.",
+      "explicit": "Think of the three states west of Libya.",
+      "updatedAt": "2026-12-09T05:46:50.558Z"
+    },
+    "mxbjh6xh0yom6bs": {
+      "vague": "Think of a Western European flag.",
+      "implicit": "The flag features three vertical stripes.",
+      "explicit": "The colors are identical to the Dutch flag but arranged vertically.",
+      "updatedAt": "2026-12-09T05:46:50.558Z"
+    },
+    "mxbjh6xn2m3120h": {
+      "vague": "Consider a large island in the Caribbean.",
+      "implicit": "The island is split between two sovereign nations.",
+      "explicit": "One is a French-speaking nation, and the other is Spanish-speaking.",
+      "updatedAt": "2026-12-09T05:46:50.558Z"
+    },
+    "mxbjh6xpolrpkz0": {
+      "vague": "These are the largest nations by total territory.",
+      "implicit": "Consider the countries that dominate the global land surface.",
+      "explicit": "Include the largest nation, the two North American giants, the most populous Asian nation, and the largest South American nation.",
+      "updatedAt": "2026-12-09T05:46:50.558Z"
     }
   }
 }
