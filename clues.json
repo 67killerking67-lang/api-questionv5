@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:24:44.182Z",
+  "publishedAt": "2026-12-09T05:24:54.022Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -8888,6 +8888,144 @@
       "implicit": "Sum all four sides of equal length.",
       "explicit": "Multiply the side length of five by four.",
       "updatedAt": "2026-12-09T05:24:43.942Z"
+    },
+    "mxbier65442or3k": {
+      "vague": "Follow the standard order of operations.",
+      "implicit": "Perform the multiplication before the addition.",
+      "explicit": "Calculate six plus four.",
+      "updatedAt": "2026-12-09T05:24:53.795Z"
+    },
+    "mxbier66w4szz6j": {
+      "vague": "Isolate the variable.",
+      "implicit": "Divide the total by the coefficient.",
+      "explicit": "What number times three equals twenty-one?",
+      "updatedAt": "2026-12-09T05:24:53.795Z"
+    },
+    "mxbier679664q1u": {
+      "vague": "Apply order of operations rules.",
+      "implicit": "Perform multiplication prior to subtraction.",
+      "explicit": "Subtract six from ten.",
+      "updatedAt": "2026-12-09T05:24:53.796Z"
+    },
+    "mxbier68ge3q3hu": {
+      "vague": "Consider the calculus of a constant.",
+      "implicit": "This is the antiderivative of a unit value.",
+      "explicit": "The result is the independent variable plus a constant.",
+      "updatedAt": "2026-12-09T05:24:53.796Z"
+    },
+    "mxbier69b2sjcoa": {
+      "vague": "Isolate the squared term.",
+      "implicit": "Find the square root of the constant.",
+      "explicit": "Identify the two values that, when squared, equal nine.",
+      "updatedAt": "2026-12-09T05:24:53.796Z"
+    },
+    "mxbier69gsimsor": {
+      "vague": "Calculate the product of a sequence.",
+      "implicit": "Multiply all positive integers up to five.",
+      "explicit": "Five times four times three times two times one.",
+      "updatedAt": "2026-12-09T05:24:53.796Z"
+    },
+    "mxbier6a2z97hl7": {
+      "vague": "Identify the linear equation format.",
+      "implicit": "Look at the coefficient of the variable.",
+      "explicit": "The rate of change in y equals the coefficient of x.",
+      "updatedAt": "2026-12-09T05:24:53.796Z"
+    },
+    "mxbier6cngy14pg": {
+      "vague": "Consider base two powers.",
+      "implicit": "How many times must two be multiplied by itself to reach the target?",
+      "explicit": "Two raised to what power equals eight?",
+      "updatedAt": "2026-12-09T05:24:53.796Z"
+    },
+    "mxbier6hremklie": {
+      "vague": "Factor the quadratic expression.",
+      "implicit": "The expression is a perfect square trinomial.",
+      "explicit": "Find the value that makes the binomial squared equal zero.",
+      "updatedAt": "2026-12-09T05:24:53.796Z"
+    },
+    "mxbier6icwaoc5t": {
+      "vague": "Consider a convergent series.",
+      "implicit": "Each term is half the previous one.",
+      "explicit": "The sum of halves, quarters, eighths, and so on approaches this integer.",
+      "updatedAt": "2026-12-09T05:24:53.797Z"
+    },
+    "mxbier6jqhl7vvk": {
+      "vague": "Consider the natural logarithm.",
+      "implicit": "The base of the natural logarithm is e.",
+      "explicit": "The power to which e must be raised to get e.",
+      "updatedAt": "2026-12-09T05:24:53.797Z"
+    },
+    "mxbier6kkbxlue8": {
+      "vague": "Consider the imaginary unit.",
+      "implicit": "This is the definition of the imaginary unit squared.",
+      "explicit": "The value that results in negative one when multiplied by itself.",
+      "updatedAt": "2026-12-09T05:24:53.797Z"
+    },
+    "mxbier6lpwz9rdy": {
+      "vague": "Consider base ten logarithms.",
+      "implicit": "How many zeros follow the one?",
+      "explicit": "The power of ten required to reach one thousand.",
+      "updatedAt": "2026-12-09T05:24:53.797Z"
+    },
+    "mxbievl3xpvyn67": {
+      "vague": "Calculate the boundary length.",
+      "implicit": "Sum all four equal sides.",
+      "explicit": "Four times the length of one side.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
+    },
+    "mxbievl9vx2xb21": {
+      "vague": "Solve for the unknown.",
+      "implicit": "Subtract five from both sides, then divide by three.",
+      "explicit": "Fifteen divided by three.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
+    },
+    "mxbievlid6iz0wq": {
+      "vague": "Change the sign of the imaginary part.",
+      "implicit": "Keep the real part the same.",
+      "explicit": "The original expression with a minus sign between the real and imaginary parts.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
+    },
+    "mxbievljo38yx44": {
+      "vague": "A famous irrational number in geometry.",
+      "implicit": "Related to the proportions of a pentagram.",
+      "explicit": "The value starting with one point six.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
+    },
+    "mxbievlkg8fa7gs": {
+      "vague": "Find the number that cubed equals sixty-four.",
+      "implicit": "What times itself three times equals the target?",
+      "explicit": "The integer that, when multiplied by itself twice, results in sixty-four.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
+    },
+    "mxbif0kslbnnr50": {
+      "vague": "Find the total distance around the shape.",
+      "implicit": "Sum all edges of the quadrilateral.",
+      "explicit": "Four plus four plus four plus four.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
+    },
+    "mxbif0ku7b9z98i": {
+      "vague": "Perform division.",
+      "implicit": "How many eights are in one thousand?",
+      "explicit": "One thousand divided by eight.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
+    },
+    "mxbif0kxub6kxfh": {
+      "vague": "Consider a polygon with many sides.",
+      "implicit": "The name shares a prefix with the word decade.",
+      "explicit": "The number of years in a decade.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
+    },
+    "mxbif0l5qq5lvj2": {
+      "vague": "Consider trigonometric functions at the origin.",
+      "implicit": "The horizontal coordinate on the unit circle at zero degrees.",
+      "explicit": "The value of the x-coordinate on the unit circle at the start.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
+    },
+    "mxbif0l9cqx9pfj": {
+      "vague": "Follow the additive sequence.",
+      "implicit": "Each number is the sum of the two preceding ones.",
+      "explicit": "The tenth term in the sequence starting one, one, two, three, five, eight, thirteen, twenty-one, thirty-four.",
+      "updatedAt": "2026-12-09T05:24:53.798Z"
     }
   }
 }
