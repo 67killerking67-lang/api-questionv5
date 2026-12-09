@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:23:23.829Z",
+  "publishedAt": "2026-12-09T06:23:35.334Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -36044,6 +36044,150 @@
       "implicit": "Consider the version of the scripting language.",
       "explicit": "The engine uses a modified version of a popular lightweight scripting language.",
       "updatedAt": "2026-12-09T06:23:23.475Z"
+    },
+    "mxbkko4fjy6t43d": {
+      "vague": "Consider how arrays interact with functions.",
+      "implicit": "It involves expanding a sequence into individual parameters.",
+      "explicit": "Think of the native function that spreads a list into a call's arguments.",
+      "updatedAt": "2026-12-09T06:23:35.058Z"
+    },
+    "mxbkko4ghl1bdh5": {
+      "vague": "Think about structural programming paradigms.",
+      "implicit": "It involves custom behavior for tables via special keys.",
+      "explicit": "This mechanism allows for inheritance and custom operator overloading.",
+      "updatedAt": "2026-12-09T06:23:35.058Z"
+    },
+    "mxbkko4he3h4y80": {
+      "vague": "Consider performance optimization in the engine.",
+      "implicit": "One method is a cached lookup, the other is a direct path.",
+      "explicit": "The engine caches the result of the service retrieval, making it highly efficient.",
+      "updatedAt": "2026-12-09T06:23:35.058Z"
+    },
+    "mxbkko4i76zhlk6": {
+      "vague": "Look at concurrency in the environment.",
+      "implicit": "It relates to how the engine handles parallel execution.",
+      "explicit": "This function is the modern, preferred way to initiate a new execution context.",
+      "updatedAt": "2026-12-09T06:23:35.058Z"
+    },
+    "mxbkko4j1ex36rw": {
+      "vague": "Consider code sharing between environments.",
+      "implicit": "Think about where shared logic resides for both sides.",
+      "explicit": "These scripts are designed to be accessible by both client-side and server-side logic.",
+      "updatedAt": "2026-12-09T06:23:35.058Z"
+    },
+    "mxbkko4kr97j6av": {
+      "vague": "Think about spatial data types.",
+      "implicit": "It represents a coordinate system transformation.",
+      "explicit": "This type combines a Vector3 and a rotation matrix.",
+      "updatedAt": "2026-12-09T06:23:35.058Z"
+    },
+    "mxbkko4lfxlxjai": {
+      "vague": "Consider constant data structures.",
+      "implicit": "They represent fixed sets of predefined options.",
+      "explicit": "These are read-only collections that cannot be modified after initialization.",
+      "updatedAt": "2026-12-09T06:23:35.058Z"
+    },
+    "mxbkko4m8une8zh": {
+      "vague": "Think about visual transitions.",
+      "implicit": "It involves changing object properties over a duration.",
+      "explicit": "This service provides a way to interpolate values like position or size.",
+      "updatedAt": "2026-12-09T06:23:35.058Z"
+    },
+    "mxbkko4ofevh33z": {
+      "vague": "Consider how memory is reclaimed.",
+      "implicit": "It relates to automatic management of unused objects.",
+      "explicit": "The engine identifies and removes objects no longer referenced by the script.",
+      "updatedAt": "2026-12-09T06:23:35.059Z"
+    },
+    "mxbkll9dgwzmh4c": {
+      "vague": "Think about the primary coding tool.",
+      "implicit": "It is a dialect of a popular lightweight language.",
+      "explicit": "The language name starts with an L and is a derivative of Lua.",
+      "updatedAt": "2026-12-09T06:23:35.059Z"
+    },
+    "mxbkll9hziwq4pv": {
+      "vague": "Consider the entity behind the platform.",
+      "implicit": "It is the organization that maintains the software.",
+      "explicit": "The developer shares its name with the platform itself.",
+      "updatedAt": "2026-12-09T06:23:35.059Z"
+    },
+    "mxbkll9j0xb0rgo": {
+      "vague": "Think about the virtual economy.",
+      "implicit": "It is the medium of exchange for digital items.",
+      "explicit": "The name is a portmanteau of the platform name and a monetary unit.",
+      "updatedAt": "2026-12-09T06:23:35.059Z"
+    },
+    "mxbkll9lhbduqhb": {
+      "vague": "Consider the platform's early history.",
+      "implicit": "It was the project name before the public launch.",
+      "explicit": "The name combined the concept of physics with building blocks.",
+      "updatedAt": "2026-12-09T06:23:35.060Z"
+    },
+    "mxbkll9n4jgzzqh": {
+      "vague": "Think about the company's leadership.",
+      "implicit": "The person who founded the platform is still in charge.",
+      "explicit": "His first name is David and his last name starts with B.",
+      "updatedAt": "2026-12-09T06:23:35.060Z"
+    },
+    "mxbkll9pta2s45o": {
+      "vague": "Consider server capacity limits.",
+      "implicit": "It refers to the maximum number of concurrent users allowed.",
+      "explicit": "The number is a multiple of 10, often seen as a standard cap.",
+      "updatedAt": "2026-12-09T06:23:35.060Z"
+    },
+    "mxbkll9ruzkqvya": {
+      "vague": "Think about the building environment.",
+      "implicit": "It is the official software used for development.",
+      "explicit": "The application name includes the platform name followed by a professional term.",
+      "updatedAt": "2026-12-09T06:23:35.060Z"
+    },
+    "mxbkll9tdkwtjep": {
+      "vague": "Consider the platform's age.",
+      "implicit": "It has been around for nearly two decades.",
+      "explicit": "The year is in the mid-2000s.",
+      "updatedAt": "2026-12-09T06:23:35.060Z"
+    },
+    "mxbkll9v6bzf7ie": {
+      "vague": "Think about avatar structure.",
+      "implicit": "It refers to the number of joints in the character.",
+      "explicit": "The names are alphanumeric, representing the joint count.",
+      "updatedAt": "2026-12-09T06:23:35.060Z"
+    },
+    "mxbkll9zqxc2gg2": {
+      "vague": "Think about debugging tools.",
+      "implicit": "It is a function key used for diagnostics.",
+      "explicit": "It is the key between F8 and F10.",
+      "updatedAt": "2026-12-09T06:23:35.060Z"
+    },
+    "mxbklla04y3hnpb": {
+      "vague": "Consider the underlying physics system.",
+      "implicit": "It handles how objects collide and move.",
+      "explicit": "It is the system responsible for solving physical constraints.",
+      "updatedAt": "2026-12-09T06:23:35.061Z"
+    },
+    "mxbklla1mnn32cx": {
+      "vague": "Think about file extensions.",
+      "implicit": "These are the standard formats for saved objects.",
+      "explicit": "The extensions consist of four letters starting with rb.",
+      "updatedAt": "2026-12-09T06:23:35.061Z"
+    },
+    "mxbklla24x6fzqb": {
+      "vague": "Consider the standard unit of scale.",
+      "implicit": "It is the length of a single base unit.",
+      "explicit": "The term is a common word for a small metal fastener.",
+      "updatedAt": "2026-12-09T06:23:35.061Z"
+    },
+    "mxbklla3gpszf67": {
+      "vague": "Think about character customization.",
+      "implicit": "These are items worn on the avatar.",
+      "explicit": "They include items like hats, shirts, and equipment.",
+      "updatedAt": "2026-12-09T06:23:35.061Z"
+    },
+    "mxbklla4avb377m": {
+      "vague": "Consider the paid subscription model.",
+      "implicit": "It provides monthly benefits to users.",
+      "explicit": "The name is the platform name followed by a word for high-tier service.",
+      "updatedAt": "2026-12-09T06:23:35.061Z"
     }
   }
 }
