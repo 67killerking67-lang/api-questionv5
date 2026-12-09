@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:49:24.859Z",
+  "publishedAt": "2026-12-09T05:49:40.118Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -21878,6 +21878,156 @@
       "implicit": "Located in the western Pacific.",
       "explicit": "Contains the Challenger Deep, the lowest point on the Earth's seabed.",
       "updatedAt": "2026-12-09T05:49:24.568Z"
+    },
+    "mxbjjziahzlpb5a": {
+      "vague": "Consider a major European nation.",
+      "implicit": "Think of a famous city known for its fashion and landmarks.",
+      "explicit": "It is the seat of government for the country hosting the Eiffel Tower.",
+      "updatedAt": "2026-12-09T05:49:39.879Z"
+    },
+    "mxbjjzibgscpth2": {
+      "vague": "Think about planetary rotation.",
+      "implicit": "Consider the direction in which the day begins.",
+      "explicit": "The celestial body appears to emerge from the opposite side of the horizon.",
+      "updatedAt": "2026-12-09T05:49:39.879Z"
+    },
+    "mxbjjzidh9o86jt": {
+      "vague": "Think about phase changes in liquids.",
+      "implicit": "Consider the standard measurement for thermal energy at standard pressure.",
+      "explicit": "This is the point where a common liquid transitions into gas at standard atmospheric pressure.",
+      "updatedAt": "2026-12-09T05:49:39.879Z"
+    },
+    "mxbjjzieutyn976": {
+      "vague": "Consider common arachnids.",
+      "implicit": "Think about the number of appendages on this creature.",
+      "explicit": "These creatures possess four pairs of walking limbs.",
+      "updatedAt": "2026-12-09T05:49:39.879Z"
+    },
+    "mxbjjzif32osq8w": {
+      "vague": "Consider the shape of our home.",
+      "implicit": "Think about how ships disappear over the horizon.",
+      "explicit": "Satellite imagery confirms the planet is a sphere, not a plane.",
+      "updatedAt": "2026-12-09T05:49:39.879Z"
+    },
+    "mxbjjzih16cq219": {
+      "vague": "Think about human anatomy.",
+      "implicit": "Consider the organs responsible for blood circulation.",
+      "explicit": "The average person possesses only one organ for pumping blood.",
+      "updatedAt": "2026-12-09T05:49:39.880Z"
+    },
+    "mxbjjziilksunuu": {
+      "vague": "Think about materials found in nature.",
+      "implicit": "Consider the periodic table of elements.",
+      "explicit": "This shiny, dense metal is represented by the symbol Au.",
+      "updatedAt": "2026-12-09T05:49:39.880Z"
+    },
+    "mxbjjzijc117p2p": {
+      "vague": "Think about celestial mechanics.",
+      "implicit": "Consider the relationship between our planet and its natural satellite.",
+      "explicit": "The smaller body circles the larger one due to gravitational pull.",
+      "updatedAt": "2026-12-09T05:49:39.880Z"
+    },
+    "mxbjjzikme8fj5g": {
+      "vague": "Consider aquatic life.",
+      "implicit": "Think about how these creatures extract oxygen.",
+      "explicit": "These animals rely on gills rather than lungs to process dissolved oxygen.",
+      "updatedAt": "2026-12-09T05:49:39.880Z"
+    },
+    "mxbjjzilfz3sg6s": {
+      "vague": "Think about time measurement.",
+      "implicit": "Consider the prefix used for sets of ten.",
+      "explicit": "This period spans exactly ten annual cycles.",
+      "updatedAt": "2026-12-09T05:49:39.880Z"
+    },
+    "mxbjjzinqwwn8z4": {
+      "vague": "Think about global geography.",
+      "implicit": "Consider the largest body of saltwater on the planet.",
+      "explicit": "It is the massive expanse located between Asia and the Americas.",
+      "updatedAt": "2026-12-09T05:49:39.880Z"
+    },
+    "mxbjjzioag4g1s6": {
+      "vague": "Think about high-altitude geography.",
+      "implicit": "Consider the Himalayan range.",
+      "explicit": "This peak reaches the highest elevation above sea level on the planet.",
+      "updatedAt": "2026-12-09T05:49:39.881Z"
+    },
+    "mxbjjzio4oy72uy": {
+      "vague": "Think about arid regions.",
+      "implicit": "Consider the largest hot environment of its kind.",
+      "explicit": "While massive, it is smaller than the icy regions located at the poles.",
+      "updatedAt": "2026-12-09T05:49:39.881Z"
+    },
+    "mxbjjzip2oxuays": {
+      "vague": "Think about American historical monuments.",
+      "implicit": "Consider the nation that actually gifted this copper structure.",
+      "explicit": "The monument located in New York Harbor was a gift from France.",
+      "updatedAt": "2026-12-09T05:49:39.881Z"
+    },
+    "mxbjjzirlsks5hr": {
+      "vague": "Think about marine biology.",
+      "implicit": "Consider the classification of animals with gills.",
+      "explicit": "These creatures are cartilaginous fish, not warm-blooded nursing animals.",
+      "updatedAt": "2026-12-09T05:49:39.881Z"
+    },
+    "mxbjjzisjyoumeo": {
+      "vague": "Think about human-made structures.",
+      "implicit": "Consider the visibility of objects from space.",
+      "explicit": "Despite its length, the structure is too narrow to be seen from that distance without aid.",
+      "updatedAt": "2026-12-09T05:49:39.882Z"
+    },
+    "mxbjjzitm4idadq": {
+      "vague": "Think about our solar system.",
+      "implicit": "Consider the planet closest to the sun's neighbor.",
+      "explicit": "Its thick atmosphere traps heat, making it the highest temperature world among the planets.",
+      "updatedAt": "2026-12-09T05:49:39.882Z"
+    },
+    "mxbjjziukz9054y": {
+      "vague": "Think about human anatomy.",
+      "implicit": "Consider the skeletal system of a fully grown person.",
+      "explicit": "The adult frame consists of exactly this many individual structural components.",
+      "updatedAt": "2026-12-09T05:49:39.882Z"
+    },
+    "mxbjjzivr0oufsj": {
+      "vague": "Think about wave propagation.",
+      "implicit": "Consider the density of the medium.",
+      "explicit": "Vibrations travel significantly faster through denser materials like liquids than through gases.",
+      "updatedAt": "2026-12-09T05:49:39.882Z"
+    },
+    "mxbjjziwt4e3ykp": {
+      "vague": "Think about marine giants.",
+      "implicit": "Consider the largest creature known in history.",
+      "explicit": "This massive marine mammal far exceeds any dinosaur in total mass.",
+      "updatedAt": "2026-12-09T05:49:39.882Z"
+    },
+    "mxbjjziy7h2ztc6": {
+      "vague": "Think about chemistry.",
+      "implicit": "Consider the Latin root for this metallic element.",
+      "explicit": "The abbreviation is derived from the Latin word 'ferrum'.",
+      "updatedAt": "2026-12-09T05:49:39.883Z"
+    },
+    "mxbjjziztyxrgwf": {
+      "vague": "Think about major river systems.",
+      "implicit": "Consider the river that holds the record for volume.",
+      "explicit": "The African river flowing through Egypt is traditionally cited as the longest.",
+      "updatedAt": "2026-12-09T05:49:39.883Z"
+    },
+    "mxbjjzj12edaspu": {
+      "vague": "Think about physics constants.",
+      "implicit": "Consider the speed of electromagnetic radiation.",
+      "explicit": "This universal limit remains unchanged regardless of the observer's motion.",
+      "updatedAt": "2026-12-09T05:49:39.883Z"
+    },
+    "mxbjjzj2l6ykxmp": {
+      "vague": "Think about famous art history.",
+      "implicit": "Consider the Italian Renaissance.",
+      "explicit": "The portrait was created by a polymath of the 15th and 16th centuries.",
+      "updatedAt": "2026-12-09T05:49:39.883Z"
+    },
+    "mxbjjzj2sqeaxat": {
+      "vague": "Think about the calendar.",
+      "implicit": "Consider the adjustment for the solar year.",
+      "explicit": "An extra day is added to the second month periodically to align with the orbit.",
+      "updatedAt": "2026-12-09T05:49:39.883Z"
     }
   }
 }
