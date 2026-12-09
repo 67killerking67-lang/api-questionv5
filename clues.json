@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:40:38.456Z",
+  "publishedAt": "2026-12-09T05:40:52.136Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -18356,6 +18356,156 @@
       "implicit": "It is famous for its vast marine biodiversity.",
       "explicit": "It is home to the world's largest coral reef system.",
       "updatedAt": "2026-12-09T05:40:38.114Z"
+    },
+    "mxbjet058fkehlm": {
+      "vague": "A Nordic nation.",
+      "implicit": "Located on the Gulf of the same name.",
+      "explicit": "The largest urban area in the country, situated on the southern coast.",
+      "updatedAt": "2026-12-09T05:40:51.932Z"
+    },
+    "mxbjey9o8ca8y7k": {
+      "vague": "A celestial body in our solar system.",
+      "implicit": "The fourth rock from the sun.",
+      "explicit": "Named after the Roman god of war.",
+      "updatedAt": "2026-12-09T05:40:51.932Z"
+    },
+    "mxbjey9pnk6fon9": {
+      "vague": "A nation in North Africa.",
+      "implicit": "Famous for the Nile River and ancient pharaohs.",
+      "explicit": "Home to the Sphinx and the most famous ancient monumental tombs.",
+      "updatedAt": "2026-12-09T05:40:51.932Z"
+    },
+    "mxbjey9uj5p5rbf": {
+      "vague": "A major waterway in Western Europe.",
+      "implicit": "Flows through the capital of the United Kingdom.",
+      "explicit": "The iconic river that passes under the Tower Bridge.",
+      "updatedAt": "2026-12-09T05:40:51.932Z"
+    },
+    "mxbjey9yjo0twx1": {
+      "vague": "A northern territory of the United States.",
+      "implicit": "Not part of the contiguous lower forty-eight states.",
+      "explicit": "The largest state by landmass, purchased from Russia.",
+      "updatedAt": "2026-12-09T05:40:51.932Z"
+    },
+    "mxbjey9z1ig7tvy": {
+      "vague": "A South American nation.",
+      "implicit": "The only country on its continent with coastlines on two major oceans.",
+      "explicit": "Located at the northwest corner of the South American continent.",
+      "updatedAt": "2026-12-09T05:40:51.932Z"
+    },
+    "mxbjeya1neh5rb8": {
+      "vague": "A nation south of the Sahara.",
+      "implicit": "Contains more ancient burial structures than its northern neighbor.",
+      "explicit": "Located between the Red Sea and the Sahara Desert.",
+      "updatedAt": "2026-12-09T05:40:51.932Z"
+    },
+    "mxbjeya1f0oxzws": {
+      "vague": "A Central Asian country.",
+      "implicit": "The city was renamed in the early 21st century.",
+      "explicit": "The modern, planned administrative center of the country.",
+      "updatedAt": "2026-12-09T05:40:51.932Z"
+    },
+    "mxbjeya2citb6rl": {
+      "vague": "A narrow waterway between two continents.",
+      "implicit": "Separates Europe from Africa.",
+      "explicit": "Links the sea south of Europe to the ocean west of it.",
+      "updatedAt": "2026-12-09T05:40:51.933Z"
+    },
+    "mxbjeya46tdt75p": {
+      "vague": "A mountainous European nation.",
+      "implicit": "Famous for being neutral in international conflicts.",
+      "explicit": "Known for its banking sector, watches, and chocolate.",
+      "updatedAt": "2026-12-09T05:40:51.933Z"
+    },
+    "mxbjeya50989tbf": {
+      "vague": "A massive body of water in Siberia.",
+      "implicit": "Contains the largest volume of fresh water in the world.",
+      "explicit": "Known for its extreme age and clarity.",
+      "updatedAt": "2026-12-09T05:40:51.933Z"
+    },
+    "mxbjeya69aencc1": {
+      "vague": "A tiny island nation in the Pacific.",
+      "implicit": "It has no official capital city.",
+      "explicit": "The world's least populated sovereign island state.",
+      "updatedAt": "2026-12-09T05:40:51.933Z"
+    },
+    "mxbjeya7mxtxyvh": {
+      "vague": "A city in the far North.",
+      "implicit": "Located on the coast of a volcanic island nation.",
+      "explicit": "The world's northernmost sovereign capital.",
+      "updatedAt": "2026-12-09T05:40:51.933Z"
+    },
+    "mxbjeya81pnswke": {
+      "vague": "A massive river in South America.",
+      "implicit": "Flows through the world's largest rainforest.",
+      "explicit": "Contains the largest drainage basin on the planet.",
+      "updatedAt": "2026-12-09T05:40:51.933Z"
+    },
+    "mxbjeyab8sy052g": {
+      "vague": "A Central Asian hub.",
+      "implicit": "The most populous city in its region.",
+      "explicit": "An ancient Silk Road city that serves as the administrative center.",
+      "updatedAt": "2026-12-09T05:40:51.934Z"
+    },
+    "mxbjeyacswpnp1k": {
+      "vague": "A major East Asian metropolis.",
+      "implicit": "The center of the world's most populous metropolitan area.",
+      "explicit": "The capital city of Japan.",
+      "updatedAt": "2026-12-09T05:40:51.934Z"
+    },
+    "mxbjeyace2akpud": {
+      "vague": "A port city on the Arabian Peninsula.",
+      "implicit": "The largest city in its nation.",
+      "explicit": "Located on the Gulf of Oman.",
+      "updatedAt": "2026-12-09T05:40:51.934Z"
+    },
+    "mxbjeyad8rsyg0f": {
+      "vague": "A Southeast Asian kingdom.",
+      "implicit": "Known for its beaches and ornate temples.",
+      "explicit": "The only country in Southeast Asia that was never colonized by Europeans.",
+      "updatedAt": "2026-12-09T05:40:51.934Z"
+    },
+    "mxbjeyad3aeu1hd": {
+      "vague": "A high-altitude lake in the Andes.",
+      "implicit": "Straddles the border of two South American countries.",
+      "explicit": "Known as the highest navigable lake in the world.",
+      "updatedAt": "2026-12-09T05:40:51.934Z"
+    },
+    "mxbjeyaegykhxoz": {
+      "vague": "A Central Asian capital.",
+      "implicit": "Located in the Tian Shan mountain range.",
+      "explicit": "The largest city in its country, formerly known as Frunze.",
+      "updatedAt": "2026-12-09T05:40:51.934Z"
+    },
+    "mxbjeyafizf17lq": {
+      "vague": "A deep oceanic depression.",
+      "implicit": "Located in the western Pacific Ocean.",
+      "explicit": "Home to the Challenger Deep.",
+      "updatedAt": "2026-12-09T05:40:51.934Z"
+    },
+    "mxbjeyafawgiiy6": {
+      "vague": "An island nation in the Pacific.",
+      "implicit": "Its territory crosses the international date line.",
+      "explicit": "The only sovereign state located in all four quadrants of the Earth.",
+      "updatedAt": "2026-12-09T05:40:51.935Z"
+    },
+    "mxbjeyafg0utw0q": {
+      "vague": "A small European principality.",
+      "implicit": "Located between Switzerland and Austria.",
+      "explicit": "The name of the small town that serves as the seat of government.",
+      "updatedAt": "2026-12-09T05:40:51.935Z"
+    },
+    "mxbjeyagofywhty": {
+      "vague": "A massive peak in the Southern Hemisphere.",
+      "implicit": "The highest point in the Americas.",
+      "explicit": "Located in the Argentine Andes.",
+      "updatedAt": "2026-12-09T05:40:51.935Z"
+    },
+    "mxbjeyagp5x0n2o": {
+      "vague": "A port city in the Horn of Africa.",
+      "implicit": "The capital of the country that shares its name.",
+      "explicit": "Located at the entrance to the Gulf of Aden.",
+      "updatedAt": "2026-12-09T05:40:51.935Z"
     }
   }
 }
