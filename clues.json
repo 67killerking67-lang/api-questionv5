@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:22:12.101Z",
+  "publishedAt": "2026-12-09T05:22:26.856Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -7262,6 +7262,156 @@
       "implicit": "These two battles were decisive Swedish victories.",
       "explicit": "Both took place in Germany; one in 1631, the other in 1632.",
       "updatedAt": "2026-12-09T05:22:11.875Z"
+    },
+    "mxbi8vuwap0df8r": {
+      "vague": "Think about the early Islamic expansion period.",
+      "implicit": "Consider the administrative centers of a vast medieval empire spanning from Iberia to the Levant.",
+      "explicit": "Identify the capital of the first caliphate, the center of Al-Andalus, and a key North African strategic hub.",
+      "updatedAt": "2026-12-09T05:22:26.616Z"
+    },
+    "mxbi8vuwl25857b": {
+      "vague": "Look at medieval conflicts between England and France.",
+      "implicit": "Focus on 14th and 15th-century engagements involving longbowmen.",
+      "explicit": "Name the 1346 encounter and the 1415 victory of Henry V.",
+      "updatedAt": "2026-12-09T05:22:26.616Z"
+    },
+    "mxbi8vuxgzze9dk": {
+      "vague": "Consider the artistic and intellectual peak of 15th and 16th-century Italy.",
+      "implicit": "Think of the trio often associated with the High Renaissance period.",
+      "explicit": "Name the polymath, the sculptor of the David, and the painter of the School of Athens.",
+      "updatedAt": "2026-12-09T05:22:26.616Z"
+    },
+    "mxbi8vux1uat6s9": {
+      "vague": "Focus on mid-18th-century European warfare.",
+      "implicit": "Consider the military successes of Frederick the Great in Prussia.",
+      "explicit": "Identify the 1757 battles fought in Saxony and Silesia.",
+      "updatedAt": "2026-12-09T05:22:26.616Z"
+    },
+    "mxbi8vuxo1c7yqn": {
+      "vague": "Think about the modernization of 19th-century Japan.",
+      "implicit": "Consider the key figures behind the overthrow of the Shogunate.",
+      "explicit": "Name the samurai leader of the Satsuma Rebellion and the key political architect of the new government.",
+      "updatedAt": "2026-12-09T05:22:26.616Z"
+    },
+    "mxbi8z198vodm6f": {
+      "vague": "Think about how power is divided in the American political system.",
+      "implicit": "Consider the separation of powers into three distinct entities.",
+      "explicit": "Name the bodies that make, enforce, and interpret the laws.",
+      "updatedAt": "2026-12-09T05:22:26.616Z"
+    },
+    "mxbi8z1a708psje": {
+      "vague": "Reflect on the earliest settlements established by Britain in North America.",
+      "implicit": "Think of the coastal regions in the Northeast and Mid-Atlantic.",
+      "explicit": "Name the site of the first permanent settlement and the colony associated with the Mayflower.",
+      "updatedAt": "2026-12-09T05:22:26.617Z"
+    },
+    "mxbi8z1a4eioszt": {
+      "vague": "Consider the cradle of early human societies.",
+      "implicit": "Think of the regions defined by the Tigris-Euphrates and the Nile.",
+      "explicit": "Name the land between the rivers and the desert kingdom of the pharaohs.",
+      "updatedAt": "2026-12-09T05:22:26.617Z"
+    },
+    "mxbi8z1brgk77xv": {
+      "vague": "Identify the primary nations that formed a military alliance during the 1940s.",
+      "implicit": "Think of the three main powers that signed the Tripartite Pact.",
+      "explicit": "Name the central European power, the Mediterranean fascist state, and the East Asian empire.",
+      "updatedAt": "2026-12-09T05:22:26.617Z"
+    },
+    "mxbi8z1b3rprbuf": {
+      "vague": "Think about major 1860s conflicts in North America.",
+      "implicit": "Consider the turning point in Pennsylvania and the bloodiest single-day battle in Maryland.",
+      "explicit": "Name the 1863 clash in a small town and the 1862 encounter near Sharpsburg.",
+      "updatedAt": "2026-12-09T05:22:26.617Z"
+    },
+    "mxbi8z1ba3ivor4": {
+      "vague": "Consider the rulers of ancient Nile valley kingdoms.",
+      "implicit": "Think of famous monarchs from the New Kingdom and the Ptolemaic era.",
+      "explicit": "Name the builder of Abu Simbel, the boy king with the famous tomb, and the last active ruler of her dynasty.",
+      "updatedAt": "2026-12-09T05:22:26.618Z"
+    },
+    "mxbi8z1bxadq3y2": {
+      "vague": "Think about the Age of Discovery and the Spanish crown's support.",
+      "implicit": "Consider the mariners who sought new routes to the East.",
+      "explicit": "Name the Genoese sailor who crossed the Atlantic in 1492 and the captain who led the first circumnavigation.",
+      "updatedAt": "2026-12-09T05:22:26.618Z"
+    },
+    "mxbi8z1ccpw118m": {
+      "vague": "Think about the radical phase of the late 18th-century French political upheaval.",
+      "implicit": "Identify key figures associated with the Committee of Public Safety.",
+      "explicit": "Name the 'Incorruptible' lawyer, the orator of the Cordeliers, and the radical journalist assassinated in his bath.",
+      "updatedAt": "2026-12-09T05:22:26.618Z"
+    },
+    "mxbi8z1cgy99hlj": {
+      "vague": "Reflect on the earliest urban societies in the Fertile Crescent.",
+      "implicit": "Consider the civilizations preceding the Babylonians.",
+      "explicit": "Name the culture that invented cuneiform and the one founded by Sargon the Great.",
+      "updatedAt": "2026-12-09T05:22:26.619Z"
+    },
+    "mxbi8z1cr6w2rty": {
+      "vague": "Consider the major belief systems that emerged in the South Asian subcontinent.",
+      "implicit": "Think of the faiths that share roots in Vedic traditions and the teachings of a prince who attained enlightenment.",
+      "explicit": "Name the world's oldest major religion and the system founded by Siddhartha Gautama.",
+      "updatedAt": "2026-12-09T05:22:26.619Z"
+    },
+    "mxbi8z1dzxs7p7n": {
+      "vague": "Think about the two dominant superpowers during the mid-20th century.",
+      "implicit": "Consider the two nations that engaged in a geopolitical struggle from 1947 to 1991.",
+      "explicit": "Name the North American democracy and the former Eurasian socialist federation.",
+      "updatedAt": "2026-12-09T05:22:26.619Z"
+    },
+    "mxbi8z1dqtyrqjs": {
+      "vague": "Identify the primary leaders of the coalition against the Axis powers.",
+      "implicit": "Think of the heads of state for Britain and the United States during the global conflict.",
+      "explicit": "Name the British Prime Minister known for his 'V' sign and the American President who served through most of the war.",
+      "updatedAt": "2026-12-09T05:22:26.619Z"
+    },
+    "mxbi8z1d2m8dblu": {
+      "vague": "Consider the technological breakthroughs of the 18th and 19th centuries.",
+      "implicit": "Think of machines that transformed manufacturing and communication.",
+      "explicit": "Name the power source for factories, the device for weaving thread, and the invention for long-distance electrical messaging.",
+      "updatedAt": "2026-12-09T05:22:26.619Z"
+    },
+    "mxbi8z1e6g03ptk": {
+      "vague": "Think about the most prominent political centers in ancient Greece.",
+      "implicit": "Consider the two rivals known for their conflicting cultures of democracy and militarism.",
+      "explicit": "Name the city of philosophy and the city of the hoplite warriors.",
+      "updatedAt": "2026-12-09T05:22:26.619Z"
+    },
+    "mxbi8z1fw0smgua": {
+      "vague": "Think about the historical eras of military rule in Japan.",
+      "implicit": "Consider the periods spanning from the 12th to the 19th century.",
+      "explicit": "Name the 12th-century start, the 14th-century dynasty, and the final era before the Meiji Restoration.",
+      "updatedAt": "2026-12-09T05:22:26.619Z"
+    },
+    "mxbi8z1fqzspjag": {
+      "vague": "Consider the urban centers of the pre-Columbian Mexican empire.",
+      "implicit": "Think of the island capital and its neighboring market city.",
+      "explicit": "Name the capital built on Lake Texcoco and its sister city known for its massive market.",
+      "updatedAt": "2026-12-09T05:22:26.620Z"
+    },
+    "mxbi8z1gvz5q1sy": {
+      "vague": "Think about the specialized combatants in the Roman Colosseum.",
+      "implicit": "Consider the distinct equipment sets used by these arena fighters.",
+      "explicit": "Name the net-and-trident fighter and the armored swordsman who typically fought him.",
+      "updatedAt": "2026-12-09T05:22:26.620Z"
+    },
+    "mxbi8z1h67d5bv4": {
+      "vague": "Think about the European powers that dominated the 'Scramble for Africa'.",
+      "implicit": "Consider the two nations with the largest colonial holdings on the continent.",
+      "explicit": "Name the country of the Union Jack and the country of the Tricolour.",
+      "updatedAt": "2026-12-09T05:22:26.620Z"
+    },
+    "mxbi8z1ifx5g39p": {
+      "vague": "Focus on the major military turning points of the early 19th century.",
+      "implicit": "Consider the decisive battles involving the French Empire.",
+      "explicit": "Name the 1805 victory in Moravia, the 1815 final defeat, and the 1813 'Battle of the Nations'.",
+      "updatedAt": "2026-12-09T05:22:26.620Z"
+    },
+    "mxbi8z1jzf2b3de": {
+      "vague": "Consider the long-lasting imperial eras of ancient East Asia.",
+      "implicit": "Think of the periods that solidified the Chinese identity and the era of cosmopolitan culture.",
+      "explicit": "Name the dynasty that gave its name to the majority ethnic group and the one famous for its golden age of poetry.",
+      "updatedAt": "2026-12-09T05:22:26.620Z"
     }
   }
 }
