@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:29:41.346Z",
+  "publishedAt": "2026-12-09T06:29:55.341Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -40724,6 +40724,156 @@
       "implicit": "Think about the role of words that join clauses.",
       "explicit": "Is this term incorrectly defined as a word used to express sudden emotion?",
       "updatedAt": "2026-12-09T06:29:41.041Z"
+    },
+    "mxe631bxhe1w2j6": {
+      "vague": "Consider stylistic conventions.",
+      "implicit": "Think about regional differences in punctuation rules.",
+      "explicit": "British and American standards differ regarding the placement of terminal punctuation relative to quotation marks.",
+      "updatedAt": "2026-12-09T06:29:55.069Z"
+    },
+    "mxe631bzwap091w": {
+      "vague": "Think about sentence structure.",
+      "implicit": "Consider the minimum components required for a complete thought.",
+      "explicit": "A single independent clause represents the most basic building block of a sentence.",
+      "updatedAt": "2026-12-09T06:29:55.070Z"
+    },
+    "mxe631c1oqp8ze2": {
+      "vague": "Analyze sentence components.",
+      "implicit": "Distinguish between the target of an action and the recipient of that target.",
+      "explicit": "The direct object is the entity impacted by the action, not the indirect one.",
+      "updatedAt": "2026-12-09T06:29:55.070Z"
+    },
+    "mxe631c4dk5rgie": {
+      "vague": "Look at word categories.",
+      "implicit": "Consider how verb forms can shift their functional role in a sentence.",
+      "explicit": "When a word derived from a verb acts as the subject or object, it is categorized as this specific verbal.",
+      "updatedAt": "2026-12-09T06:29:55.070Z"
+    },
+    "mxe631c6ck5g9uu": {
+      "vague": "Review sentence classification.",
+      "implicit": "Consider the requirements for joining independent thoughts.",
+      "explicit": "This sentence type requires at least two independent clauses, not dependent ones.",
+      "updatedAt": "2026-12-09T06:29:55.070Z"
+    },
+    "mxe631cbh7cw7os": {
+      "vague": "Consider parts of speech.",
+      "implicit": "Think about words used for emotional outbursts.",
+      "explicit": "These words are typically independent and lack grammatical ties to the surrounding syntax.",
+      "updatedAt": "2026-12-09T06:29:55.071Z"
+    },
+    "mxe631cdduxn2ub": {
+      "vague": "Analyze verb functions.",
+      "implicit": "Consider verbs that do not express physical action.",
+      "explicit": "These verbs act as an equals sign between a subject and its descriptive complement.",
+      "updatedAt": "2026-12-09T06:29:55.071Z"
+    },
+    "mxe631ce9x5d7pf": {
+      "vague": "Consider the direction of action.",
+      "implicit": "Think about who is performing the action versus who is being acted upon.",
+      "explicit": "In this voice, the subject is the doer, not the receiver.",
+      "updatedAt": "2026-12-09T06:29:55.071Z"
+    },
+    "mxe631cg02e9i1o": {
+      "vague": "Consider sentence connectors.",
+      "implicit": "Think about the standard list of coordinating words.",
+      "explicit": "The mnemonic device used to recall these seven specific conjunctions is a common acronym.",
+      "updatedAt": "2026-12-09T06:29:55.071Z"
+    },
+    "mxe631chxdguyjq": {
+      "vague": "Analyze clause types.",
+      "implicit": "Distinguish between essential and non-essential information.",
+      "explicit": "Information necessary to identify the noun it modifies does not require comma separation.",
+      "updatedAt": "2026-12-09T06:29:55.071Z"
+    },
+    "mxe631cjy4ey095": {
+      "vague": "Examine verb conjugations.",
+      "implicit": "Consider the three principal parts of this specific verb.",
+      "explicit": "The past participle of this verb is identical to its present tense form.",
+      "updatedAt": "2026-12-09T06:29:55.072Z"
+    },
+    "mxe631ckp97xkir": {
+      "vague": "Consider vocabulary relationships.",
+      "implicit": "Think about words that share pronunciation but differ in spelling and definition.",
+      "explicit": "These are words that sound identical but are distinct in meaning and orthography.",
+      "updatedAt": "2026-12-09T06:29:55.072Z"
+    },
+    "mxe631cmscojo0b": {
+      "vague": "Consider sentence clarity.",
+      "implicit": "Think about descriptors that fail to attach to the intended noun.",
+      "explicit": "This error occurs when a phrase is misplaced, leaving the subject of the sentence unclear.",
+      "updatedAt": "2026-12-09T06:29:55.073Z"
+    },
+    "mxe631cow6ktvn9": {
+      "vague": "Examine verb types.",
+      "implicit": "Consider the necessity of an object for completion.",
+      "explicit": "Some verbs are incomplete without a noun to receive the action they describe.",
+      "updatedAt": "2026-12-09T06:29:55.073Z"
+    },
+    "mxe631crss73mno": {
+      "vague": "Consider sentence expansion.",
+      "implicit": "Think about noun-adjacent phrases used for clarification.",
+      "explicit": "This grammatical element provides extra detail about a noun by sitting right next to it.",
+      "updatedAt": "2026-12-09T06:29:55.073Z"
+    },
+    "mxe631csi86df7w": {
+      "vague": "Consider conjunction structures.",
+      "implicit": "Think about pairs that work together.",
+      "explicit": "These conjunctions always function in tandem, never individually.",
+      "updatedAt": "2026-12-09T06:29:55.073Z"
+    },
+    "mxe631ctpxjp02h": {
+      "vague": "Analyze verbals.",
+      "implicit": "Consider the composition of this specific verbal phrase.",
+      "explicit": "This phrase is formed by a particle followed by a verb, not a noun.",
+      "updatedAt": "2026-12-09T06:29:55.073Z"
+    },
+    "mxe631cxsrxkmra": {
+      "vague": "Consider noun categories.",
+      "implicit": "Think about words representing groups.",
+      "explicit": "The verb agreement depends on whether the group is acting as a single unit or as individuals.",
+      "updatedAt": "2026-12-09T06:29:55.074Z"
+    },
+    "mxe631d06rgrvqb": {
+      "vague": "Review sentence complexity.",
+      "implicit": "Consider the combination of different clause types.",
+      "explicit": "This structure requires a mix of multiple independent clauses and at least one dependent clause.",
+      "updatedAt": "2026-12-09T06:29:55.074Z"
+    },
+    "mxe631d2d2uxlto": {
+      "vague": "Consider pronoun usage.",
+      "implicit": "Think about the objective case.",
+      "explicit": "This pronoun is used when the word acts as the object of a verb or preposition.",
+      "updatedAt": "2026-12-09T06:29:55.074Z"
+    },
+    "mxe631d4699acsj": {
+      "vague": "Analyze sentence modifiers.",
+      "implicit": "Consider a phrase that modifies the entire sentence rather than a specific word.",
+      "explicit": "This phrase usually consists of a noun followed by a participle, modifying the whole clause.",
+      "updatedAt": "2026-12-09T06:29:55.074Z"
+    },
+    "mxe631d8dhx5ux3": {
+      "vague": "Consider rhetorical figures.",
+      "implicit": "Think about ironic understatement.",
+      "explicit": "This involves expressing a positive by denying its opposite.",
+      "updatedAt": "2026-12-09T06:29:55.074Z"
+    },
+    "mxe631dar5uxvy2": {
+      "vague": "Consider figurative language.",
+      "implicit": "Think about substituting a related term for the actual object.",
+      "explicit": "This device uses a closely associated concept to represent the thing itself.",
+      "updatedAt": "2026-12-09T06:29:55.074Z"
+    },
+    "mxe631db00knc8y": {
+      "vague": "Consider sentence syntax.",
+      "implicit": "Think about grammatical inconsistency.",
+      "explicit": "This occurs when a sentence begins with one grammatical structure and shifts to another.",
+      "updatedAt": "2026-12-09T06:29:55.074Z"
+    },
+    "mxe631ddmsvjqmi": {
+      "vague": "Consider literary devices.",
+      "implicit": "Think about a single word governing multiple items.",
+      "explicit": "A single word is used to link two others, but it carries a different meaning for each.",
+      "updatedAt": "2026-12-09T06:29:55.074Z"
     }
   }
 }
