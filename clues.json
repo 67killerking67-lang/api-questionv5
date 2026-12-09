@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:29:02.448Z",
+  "publishedAt": "2026-12-09T05:29:11.550Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -12296,6 +12296,150 @@
       "implicit": "It is the lightest and most common element in existence.",
       "explicit": "It makes up the vast majority of the matter in the observable universe.",
       "updatedAt": "2026-12-09T05:29:02.199Z"
+    },
+    "mxbj64jxinq1bdr": {
+      "vague": "Biological energy creation",
+      "implicit": "Involves light and vegetation",
+      "explicit": "Conversion of solar energy into glucose",
+      "updatedAt": "2026-12-09T05:29:11.306Z"
+    },
+    "mxbj64jy3vea4vd": {
+      "vague": "A common metallic element",
+      "implicit": "Often associated with rust and metallurgy",
+      "explicit": "Found in hemoglobin and has the atomic number 26",
+      "updatedAt": "2026-12-09T05:29:11.306Z"
+    },
+    "mxbj64jz9nedpzi": {
+      "vague": "Observation of the cosmos",
+      "implicit": "Focuses on celestial bodies and space",
+      "explicit": "Scientific study of everything beyond Earth's atmosphere",
+      "updatedAt": "2026-12-09T05:29:11.306Z"
+    },
+    "mxbj64k0a8qcdp6": {
+      "vague": "Motor control and coordination",
+      "implicit": "Located at the back of the brain",
+      "explicit": "Often called the 'little brain' responsible for equilibrium",
+      "updatedAt": "2026-12-09T05:29:11.306Z"
+    },
+    "mxbj64k1mexiy5b": {
+      "vague": "Measurement of push or pull",
+      "implicit": "Named after a famous physicist who studied motion",
+      "explicit": "Equal to the mass of one kilogram accelerated at one meter per second squared",
+      "updatedAt": "2026-12-09T05:29:11.306Z"
+    },
+    "mxbj64k3mf6xuhg": {
+      "vague": "A layer above the ground",
+      "implicit": "Located above the weather-producing layer",
+      "explicit": "Contains the protective gas shield that blocks UV rays",
+      "updatedAt": "2026-12-09T05:29:11.306Z"
+    },
+    "mxbj64k43ub5my7": {
+      "vague": "Building block of all materials",
+      "implicit": "Consists of a nucleus surrounded by electrons",
+      "explicit": "The smallest particle that retains the properties of a chemical element",
+      "updatedAt": "2026-12-09T05:29:11.307Z"
+    },
+    "mxbj64k5qghaek5": {
+      "vague": "A branch of zoology",
+      "implicit": "Focuses on creatures with six legs",
+      "explicit": "Specialized study of Hexapoda",
+      "updatedAt": "2026-12-09T05:29:11.307Z"
+    },
+    "mxbj64k7bd7h7xj": {
+      "vague": "Mineral-based material",
+      "implicit": "Derived from sand",
+      "explicit": "The primary oxide of silicon found in quartz",
+      "updatedAt": "2026-12-09T05:29:11.307Z"
+    },
+    "mxbj64k8hgdm8uh": {
+      "vague": "Internal skeletal structure",
+      "implicit": "Located within the middle ear",
+      "explicit": "The stirrup-shaped bone that transmits sound vibrations",
+      "updatedAt": "2026-12-09T05:29:11.307Z"
+    },
+    "mxbj64k8umd4oug": {
+      "vague": "Measure of cosmic distance",
+      "implicit": "Based on the speed of photons over a specific duration",
+      "explicit": "The distance radiation covers in 365 days in a vacuum",
+      "updatedAt": "2026-12-09T05:29:11.308Z"
+    },
+    "mxbj8b60yqxfe0g": {
+      "vague": "Celestial mechanics",
+      "implicit": "The relationship between our home and the nearest star",
+      "explicit": "The annual revolution of our planet around the solar center",
+      "updatedAt": "2026-12-09T05:29:11.308Z"
+    },
+    "mxbj8b62eb25rh7": {
+      "vague": "Human perception capabilities",
+      "implicit": "Exceeds the traditional count of five",
+      "explicit": "Includes proprioception, equilibrioception, and thermoception",
+      "updatedAt": "2026-12-09T05:29:11.308Z"
+    },
+    "mxbj8b631570ekc": {
+      "vague": "Phase change of liquid",
+      "implicit": "Occurs at a specific thermal threshold at sea level",
+      "explicit": "The temperature at which liquid turns to vapor under standard pressure",
+      "updatedAt": "2026-12-09T05:29:11.308Z"
+    },
+    "mxbj8b640t3dkqi": {
+      "vague": "Lunar characteristics",
+      "implicit": "Reflects illumination rather than generating it",
+      "explicit": "A rocky satellite that shines only by bouncing solar rays",
+      "updatedAt": "2026-12-09T05:29:11.308Z"
+    },
+    "mxbj8b65xml50s8": {
+      "vague": "Vegetation survival mechanism",
+      "implicit": "Uses light to create sustenance",
+      "explicit": "The primary method by which flora converts light energy into chemical energy",
+      "updatedAt": "2026-12-09T05:29:11.308Z"
+    },
+    "mxbj8b67o54etcy": {
+      "vague": "Classification of matter",
+      "implicit": "A precious metal listed on the periodic table",
+      "explicit": "A heavy, malleable transition metal with the symbol Au",
+      "updatedAt": "2026-12-09T05:29:11.309Z"
+    },
+    "mxbj8b683hx6hui": {
+      "vague": "Classification of celestial objects",
+      "implicit": "A massive star at the center of the system",
+      "explicit": "A luminous sphere of plasma held together by its own gravity",
+      "updatedAt": "2026-12-09T05:29:11.309Z"
+    },
+    "mxbj8b69ds69x5g": {
+      "vague": "Speed of physical phenomena",
+      "implicit": "Comparing electromagnetic waves to mechanical waves",
+      "explicit": "Photons travel significantly faster than pressure waves in air",
+      "updatedAt": "2026-12-09T05:29:11.309Z"
+    },
+    "mxbj8b6ag93pe98": {
+      "vague": "Biological temperature regulation",
+      "implicit": "A characteristic of specific animal classes",
+      "explicit": "Ability to maintain a constant internal body temperature regardless of environment",
+      "updatedAt": "2026-12-09T05:29:11.309Z"
+    },
+    "mxbj8b6bsoulip9": {
+      "vague": "Composition of gemstones",
+      "implicit": "An allotrope of a common element",
+      "explicit": "A crystalline form of pure carbon arranged in a lattice",
+      "updatedAt": "2026-12-09T05:29:11.309Z"
+    },
+    "mxbj8b6cim1t288": {
+      "vague": "Anatomy of the circulatory system",
+      "implicit": "The organ responsible for pumping blood",
+      "explicit": "Divided into two atria and two ventricles",
+      "updatedAt": "2026-12-09T05:29:11.309Z"
+    },
+    "mxbj8b6dlp57hnp": {
+      "vague": "Marine biology trivia",
+      "implicit": "A cephalopod with unique circulatory traits",
+      "explicit": "Has two branchial hearts and one systemic heart",
+      "updatedAt": "2026-12-09T05:29:11.309Z"
+    },
+    "mxbj8b6d3su230i": {
+      "vague": "Periodic table notation",
+      "implicit": "The symbol provided is for a different element",
+      "explicit": "The standard abbreviation for the metal with atomic number 26 is not Ir",
+      "updatedAt": "2026-12-09T05:29:11.309Z"
     }
   }
 }
