@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:26:37.020Z",
+  "publishedAt": "2026-12-09T05:26:48.381Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -10358,6 +10358,156 @@
       "implicit": "What is the smallest type of infinity?",
       "explicit": "This is the cardinality of the set of all positive integers.",
       "updatedAt": "2026-12-09T05:26:36.787Z"
+    },
+    "mxbil62bvhlez0p": {
+      "vague": "Consider the properties of a single-sided surface.",
+      "implicit": "Think about whether a surface with only one side can be mapped consistently.",
+      "explicit": "This surface lacks a distinct inside and outside, preventing consistent surface normal definition.",
+      "updatedAt": "2026-12-09T05:26:48.148Z"
+    },
+    "mxbim9jllocxpbh": {
+      "vague": "Think about basic arithmetic operations.",
+      "implicit": "Consider the inverse of squaring a specific integer.",
+      "explicit": "The integer multiplied by itself to reach the value in question is a dozen.",
+      "updatedAt": "2026-12-09T05:26:48.148Z"
+    },
+    "mxbim9jnfeusjnb": {
+      "vague": "Consider the geometric constraints of a three-sided polygon.",
+      "implicit": "Think about the total sum of interior angles.",
+      "explicit": "If two corners were perpendicular, the third corner would have no degrees left.",
+      "updatedAt": "2026-12-09T05:26:48.148Z"
+    },
+    "mxbim9jonsk1fk4": {
+      "vague": "Consider the definition of natural numbers.",
+      "implicit": "Think about the boundary between negative and positive integers.",
+      "explicit": "This value is neither negative nor positive; it is the additive identity.",
+      "updatedAt": "2026-12-09T05:26:48.149Z"
+    },
+    "mxbim9jonodkgle": {
+      "vague": "Think about polygon nomenclature.",
+      "implicit": "Consider the prefix used for a week's duration in days.",
+      "explicit": "The prefix used here corresponds to the number of days in a week.",
+      "updatedAt": "2026-12-09T05:26:48.149Z"
+    },
+    "mxbim9jp3pen4lj": {
+      "vague": "Consider the definition of primality.",
+      "implicit": "Think about the only even integer that cannot be divided by any smaller integer other than one.",
+      "explicit": "All other even numbers are divisible by two, making them composite.",
+      "updatedAt": "2026-12-09T05:26:48.149Z"
+    },
+    "mxbim9jqj6llguz": {
+      "vague": "Think about the geometry of a flat line.",
+      "implicit": "Consider the angle formed by a perfectly flat span.",
+      "explicit": "A full rotation is 360, so this half-rotation is double the value mentioned.",
+      "updatedAt": "2026-12-09T05:26:48.149Z"
+    },
+    "mxbim9jrt8lkbml": {
+      "vague": "Consider the nature of this famous mathematical constant.",
+      "implicit": "Think about whether it can be expressed as a simple fraction of two integers.",
+      "explicit": "The decimal representation of this constant is non-terminating and non-repeating.",
+      "updatedAt": "2026-12-09T05:26:48.149Z"
+    },
+    "mxbim9jsa9xavi6": {
+      "vague": "Think about the relationship between lines in a plane.",
+      "implicit": "Consider lines that maintain a constant distance from each other.",
+      "explicit": "Lines that never meet, even if extended infinitely, follow this definition.",
+      "updatedAt": "2026-12-09T05:26:48.150Z"
+    },
+    "mxbim9jtxesj6uf": {
+      "vague": "Consider the interior angles of a three-sided polygon.",
+      "implicit": "Think about the total degree sum for any triangle.",
+      "explicit": "The sum is equivalent to the measure of a straight line.",
+      "updatedAt": "2026-12-09T05:26:48.150Z"
+    },
+    "mxbim9jtzt30qrf": {
+      "vague": "Think about time measurement units.",
+      "implicit": "Consider the duration of a decade versus a century.",
+      "explicit": "A decade is defined as ten years, not one hundred.",
+      "updatedAt": "2026-12-09T05:26:48.150Z"
+    },
+    "mxbim9juqlpq6cv": {
+      "vague": "Consider the product of a descending sequence of integers.",
+      "implicit": "Calculate 5 times 4 times 3 times 2 times 1.",
+      "explicit": "The result is the product of the first five positive integers.",
+      "updatedAt": "2026-12-09T05:26:48.150Z"
+    },
+    "mxbim9jv0cbb4co": {
+      "vague": "Think about the hierarchy of quadrilaterals.",
+      "implicit": "Consider the properties required to be a rectangle.",
+      "explicit": "Since a square has four right angles, it satisfies the definition of a rectangle.",
+      "updatedAt": "2026-12-09T05:26:48.150Z"
+    },
+    "mxbim9jv00kvjej": {
+      "vague": "Consider the definition of divisibility.",
+      "implicit": "Think about the numbers that can divide a prime without a remainder.",
+      "explicit": "A prime is only divisible by itself and the multiplicative identity.",
+      "updatedAt": "2026-12-09T05:26:48.151Z"
+    },
+    "mxbim9jwduu3s4w": {
+      "vague": "Think about the properties of the zero element.",
+      "implicit": "Consider what happens when any quantity is multiplied by nothingness.",
+      "explicit": "The result of multiplying any value by the additive identity is always the additive identity itself.",
+      "updatedAt": "2026-12-09T05:26:48.151Z"
+    },
+    "mxbim9jx5td3utj": {
+      "vague": "Consider the classification of angles by size.",
+      "implicit": "Think about angles that are wider than a right angle.",
+      "explicit": "An angle measuring more than 90 degrees is categorized differently.",
+      "updatedAt": "2026-12-09T05:26:48.151Z"
+    },
+    "mxbim9jxvac5rt0": {
+      "vague": "Consider the criteria for primality.",
+      "implicit": "Think about the number of distinct factors required.",
+      "explicit": "The smallest positive integer has only one factor, failing the prime requirement.",
+      "updatedAt": "2026-12-09T05:26:48.151Z"
+    },
+    "mxbim9jyuy312fc": {
+      "vague": "Think about special quadrilaterals.",
+      "implicit": "Consider a shape that is a tilted version of a square.",
+      "explicit": "All four sides of this polygon are congruent by definition.",
+      "updatedAt": "2026-12-09T05:26:48.151Z"
+    },
+    "mxbim9jz3grepgi": {
+      "vague": "Consider the dimensions of a circle.",
+      "implicit": "Think about the line segment passing through the center.",
+      "explicit": "The distance from the center to the edge is half the distance across the entire circle.",
+      "updatedAt": "2026-12-09T05:26:48.151Z"
+    },
+    "mxbim9jzeb6r3hj": {
+      "vague": "Consider the geometry of a hexahedron.",
+      "implicit": "Think about the number of sides on a standard die.",
+      "explicit": "A cube is bounded by six square faces, not eight.",
+      "updatedAt": "2026-12-09T05:26:48.151Z"
+    },
+    "mxbim9k05wscd61": {
+      "vague": "Consider the order of operations in arithmetic.",
+      "implicit": "Think about whether changing the order of terms changes the result.",
+      "explicit": "Subtracting five from ten yields a different result than subtracting ten from five.",
+      "updatedAt": "2026-12-09T05:26:48.152Z"
+    },
+    "mxbim9k0k25avt1": {
+      "vague": "Consider a famous irrational ratio found in nature.",
+      "implicit": "Think about the constant represented by the Greek letter Phi.",
+      "explicit": "This ratio is often associated with aesthetic proportions and Fibonacci sequences.",
+      "updatedAt": "2026-12-09T05:26:48.152Z"
+    },
+    "mxbim9k1mikk4pl": {
+      "vague": "Consider trigonometric values on a unit circle.",
+      "implicit": "Think about the vertical coordinate at the top of the circle.",
+      "explicit": "At 90 degrees, the sine function reaches its maximum value of one.",
+      "updatedAt": "2026-12-09T05:26:48.152Z"
+    },
+    "mxbim9k1khy3ud1": {
+      "vague": "Consider the classification of Platonic solids.",
+      "implicit": "Think about a solid with pentagonal faces.",
+      "explicit": "The prefix 'dodeca-' indicates the count of faces on this specific solid.",
+      "updatedAt": "2026-12-09T05:26:48.152Z"
+    },
+    "mxbim9k2c6okmiu": {
+      "vague": "Consider the rules of calculus.",
+      "implicit": "Think about the rate of change for a value that never changes.",
+      "explicit": "If a value is constant, its slope or rate of change is zero.",
+      "updatedAt": "2026-12-09T05:26:48.152Z"
     }
   }
 }
