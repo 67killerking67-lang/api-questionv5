@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:29:11.550Z",
+  "publishedAt": "2026-12-09T05:29:21.322Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -12440,6 +12440,156 @@
       "implicit": "The symbol provided is for a different element",
       "explicit": "The standard abbreviation for the metal with atomic number 26 is not Ir",
       "updatedAt": "2026-12-09T05:29:11.309Z"
+    },
+    "mxbj8b6euesn7kz": {
+      "vague": "Consider celestial body mass.",
+      "implicit": "Think about the relationship between size and surface pull.",
+      "explicit": "Compare the mass of our natural satellite to our home world.",
+      "updatedAt": "2026-12-09T05:29:21.028Z"
+    },
+    "mxbj8b6f2xu6v5k": {
+      "vague": "Think about circulation.",
+      "implicit": "Focus on the components within the circulatory system.",
+      "explicit": "Consider the primary function of the cells responsible for cellular respiration.",
+      "updatedAt": "2026-12-09T05:29:21.028Z"
+    },
+    "mxbj8b6fte771ln": {
+      "vague": "Look at the outer planets.",
+      "implicit": "Consider the ringed giant versus the most massive gas giant.",
+      "explicit": "Identify the planet with the most mass in our system.",
+      "updatedAt": "2026-12-09T05:29:21.028Z"
+    },
+    "mxbj8b6gnbc72z4": {
+      "vague": "Consider the structure of matter.",
+      "implicit": "Think about the density of subatomic particles relative to the whole.",
+      "explicit": "Focus on the ratio of the nucleus volume to the electron cloud volume.",
+      "updatedAt": "2026-12-09T05:29:21.028Z"
+    },
+    "mxbj8b6h1v1h16d": {
+      "vague": "Consider celestial distances.",
+      "implicit": "Think about the speed of electromagnetic radiation across space.",
+      "explicit": "Relate the astronomical unit distance to the speed of photons.",
+      "updatedAt": "2026-12-09T05:29:21.028Z"
+    },
+    "mxbj8b6idhc08l9": {
+      "vague": "Think about human biology.",
+      "implicit": "Consider the storage units for genetic information.",
+      "explicit": "Count the total number of sets of inherited structures in a typical cell.",
+      "updatedAt": "2026-12-09T05:29:21.028Z"
+    },
+    "mxbj8b6imwmyysi": {
+      "vague": "Consider chemical properties.",
+      "implicit": "Think about the neutral point on a specific scale.",
+      "explicit": "Recall the standard measurement for the acidity of H2O.",
+      "updatedAt": "2026-12-09T05:29:21.028Z"
+    },
+    "mxbj8b6jgexmksp": {
+      "vague": "Think about physics constants.",
+      "implicit": "Consider the behavior of electromagnetic waves in a void.",
+      "explicit": "Evaluate the invariance of photon velocity in empty space.",
+      "updatedAt": "2026-12-09T05:29:21.028Z"
+    },
+    "mxbj8b6knqqvz7i": {
+      "vague": "Consider subatomic particles.",
+      "implicit": "Think about the electrical property of the particle found in the nucleus.",
+      "explicit": "Compare the charge of this particle to an electron.",
+      "updatedAt": "2026-12-09T05:29:21.029Z"
+    },
+    "mxbj8b6kb1ycliq": {
+      "vague": "Consider planetary temperatures.",
+      "implicit": "Think about the greenhouse effect on neighboring planets.",
+      "explicit": "Identify the planet closest to the sun versus the one with the thickest atmosphere.",
+      "updatedAt": "2026-12-09T05:29:21.029Z"
+    },
+    "mxbj8b6lqzfk06c": {
+      "vague": "Consider astronomical units.",
+      "implicit": "Think about what is being measured by the distance light travels.",
+      "explicit": "Distinguish between a measurement of duration and a measurement of spatial extent.",
+      "updatedAt": "2026-12-09T05:29:21.029Z"
+    },
+    "mxbj8b6myhteucx": {
+      "vague": "Think about air composition.",
+      "implicit": "Consider the most abundant gas in the air we breathe.",
+      "explicit": "Compare the prevalence of nitrogen versus the gas required for combustion.",
+      "updatedAt": "2026-12-09T05:29:21.029Z"
+    },
+    "mxbj8b6m1prttaq": {
+      "vague": "Think about genetic material.",
+      "implicit": "Consider the full name of the molecule carrying genetic instructions.",
+      "explicit": "Break down the acronym based on its chemical components.",
+      "updatedAt": "2026-12-09T05:29:21.029Z"
+    },
+    "mxbj8b6msl810vk": {
+      "vague": "Consider wave propagation.",
+      "implicit": "Think about the medium required for mechanical vibrations.",
+      "explicit": "Determine if a vibration can propagate without a physical medium.",
+      "updatedAt": "2026-12-09T05:29:21.029Z"
+    },
+    "mxbj8b6m3704zzn": {
+      "vague": "Think about chemical scales.",
+      "implicit": "Consider the range of the scale used to measure acidity.",
+      "explicit": "Identify which side of the neutral point represents acidic substances.",
+      "updatedAt": "2026-12-09T05:29:21.029Z"
+    },
+    "mxbj8b6nbzlqjoj": {
+      "vague": "Consider biological reproduction.",
+      "implicit": "Think about the replication of somatic cells.",
+      "explicit": "Name the specific phase-based process where a cell duplicates its nucleus.",
+      "updatedAt": "2026-12-09T05:29:21.029Z"
+    },
+    "mxbj8b6npy528op": {
+      "vague": "Think about human composition.",
+      "implicit": "Consider the primary solvent in biological organisms.",
+      "explicit": "Estimate the percentage of the human body that is liquid.",
+      "updatedAt": "2026-12-09T05:29:21.029Z"
+    },
+    "mxbj8b6nj2h87sj": {
+      "vague": "Consider geological measurement.",
+      "implicit": "Think about what happens during seismic events.",
+      "explicit": "Distinguish between atmospheric movement and tectonic energy release.",
+      "updatedAt": "2026-12-09T05:29:21.030Z"
+    },
+    "mxbj8b6npu7pygu": {
+      "vague": "Consider atomic structure.",
+      "implicit": "Think about the particles located at the center of an atom.",
+      "explicit": "Identify the neutral particle found alongside protons.",
+      "updatedAt": "2026-12-09T05:29:21.030Z"
+    },
+    "mxbj8b6nbqfsksw": {
+      "vague": "Consider atmospheric layers.",
+      "implicit": "Think about where the protective gas layer is found.",
+      "explicit": "Compare the altitude of the stratosphere to the thermosphere.",
+      "updatedAt": "2026-12-09T05:29:21.030Z"
+    },
+    "mxbj8b6osjhz1na": {
+      "vague": "Consider thermodynamics.",
+      "implicit": "Think about the second law regarding disorder.",
+      "explicit": "Determine the direction of change for total disorder in an isolated system.",
+      "updatedAt": "2026-12-09T05:29:21.030Z"
+    },
+    "mxbj8b6o13wn9nr": {
+      "vague": "Think about organ functions.",
+      "implicit": "Consider the organ responsible for blood sugar regulation.",
+      "explicit": "Identify the gland that secretes the hormone for glucose uptake.",
+      "updatedAt": "2026-12-09T05:29:21.030Z"
+    },
+    "mxbj8b6omqgk9c7": {
+      "vague": "Consider temperature scales.",
+      "implicit": "Think about the point where molecular motion ceases.",
+      "explicit": "Relate the thermodynamic scale base unit to the state of zero kinetic energy.",
+      "updatedAt": "2026-12-09T05:29:21.030Z"
+    },
+    "mxbj8b6onk8zxnz": {
+      "vague": "Think about light production.",
+      "implicit": "Consider chemical reactions in living creatures.",
+      "explicit": "Define the phenomenon where fireflies or deep-sea creatures glow.",
+      "updatedAt": "2026-12-09T05:29:21.030Z"
+    },
+    "mxbj8b6oqosjcb0": {
+      "vague": "Think about biological studies.",
+      "implicit": "Consider the branch of biology focused on mushrooms and molds.",
+      "explicit": "Name the field of study dedicated to organisms that are not plants or animals.",
+      "updatedAt": "2026-12-09T05:29:21.030Z"
     }
   }
 }
