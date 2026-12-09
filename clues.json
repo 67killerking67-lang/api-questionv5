@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:51:09.148Z",
+  "publishedAt": "2026-12-09T05:51:22.792Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -22916,6 +22916,150 @@
       "implicit": "Consider the major geographical divisions of the Earth's surface.",
       "explicit": "There are seven distinct landmasses generally recognized by geographers.",
       "updatedAt": "2026-12-09T05:51:08.919Z"
+    },
+    "mxbjkphw0i4p7df": {
+      "vague": "Think about how a nation functions.",
+      "implicit": "Consider the separation of powers.",
+      "explicit": "The systems that make, enforce, and interpret laws.",
+      "updatedAt": "2026-12-09T05:51:22.524Z"
+    },
+    "mxbjkphyteel41u": {
+      "vague": "Look toward the center of our system.",
+      "implicit": "These are the objects closest to the star.",
+      "explicit": "The first three rocky bodies orbiting the star.",
+      "updatedAt": "2026-12-09T05:51:22.524Z"
+    },
+    "mxbjkpi0ad4vtun": {
+      "vague": "Think about a meteorological phenomenon.",
+      "implicit": "It appears after rain when sunlight hits moisture.",
+      "explicit": "The sequence of spectral hues seen in the sky.",
+      "updatedAt": "2026-12-09T05:51:22.524Z"
+    },
+    "mxbjkpi1jdf2j7y": {
+      "vague": "Consider the cycle of a year.",
+      "implicit": "These are defined by changes in weather and daylight.",
+      "explicit": "The four distinct periods that divide the calendar year.",
+      "updatedAt": "2026-12-09T05:51:22.524Z"
+    },
+    "mxbjkpi37w36796": {
+      "vague": "Look at the periodic table.",
+      "implicit": "These elements are found in the final column.",
+      "explicit": "Gases that are chemically inert or stable.",
+      "updatedAt": "2026-12-09T05:51:22.524Z"
+    },
+    "mxbjkpi49926s9d": {
+      "vague": "Look up at the sky.",
+      "implicit": "These are categorized by their shape and altitude.",
+      "explicit": "Common formations of condensed water vapor.",
+      "updatedAt": "2026-12-09T05:51:22.525Z"
+    },
+    "mxbjkpi5ta9hl74": {
+      "vague": "Think about geology.",
+      "implicit": "These are categorized by how they are formed.",
+      "explicit": "The groups based on volcanic, layered, or heat-transformed origin.",
+      "updatedAt": "2026-12-09T05:51:22.525Z"
+    },
+    "mxbjkpi68878lgn": {
+      "vague": "Think about color theory.",
+      "implicit": "These are used in modern printing processes.",
+      "explicit": "The set of hues used to create all other colors in subtractive mixing.",
+      "updatedAt": "2026-12-09T05:51:22.525Z"
+    },
+    "mxbjkpi68yk5q4t": {
+      "vague": "Think about how humans interact with the world.",
+      "implicit": "These are the physiological capacities of the body.",
+      "explicit": "The five ways the brain perceives external stimuli.",
+      "updatedAt": "2026-12-09T05:51:22.525Z"
+    },
+    "mxbjkpi7d03g4i1": {
+      "vague": "Think about measuring distance.",
+      "implicit": "These are common units found on a ruler or tape measure.",
+      "explicit": "Standard units used to quantify how long something is.",
+      "updatedAt": "2026-12-09T05:51:22.525Z"
+    },
+    "mxbjkpi77cjodh6": {
+      "vague": "Think about human biology.",
+      "implicit": "These are determined by antigens on red cells.",
+      "explicit": "The four main classifications used for medical transfusions.",
+      "updatedAt": "2026-12-09T05:51:22.526Z"
+    },
+    "mxbjkpi7bmxzhww": {
+      "vague": "Think about the circulatory system.",
+      "implicit": "These transport fluids throughout the body.",
+      "explicit": "The conduits that carry blood away from, toward, or between tissues.",
+      "updatedAt": "2026-12-09T05:51:22.526Z"
+    },
+    "mxbjkpi7ng2qemf": {
+      "vague": "Think about the building blocks of matter.",
+      "implicit": "These are the subatomic components.",
+      "explicit": "The three particles distinguished by their electrical charge.",
+      "updatedAt": "2026-12-09T05:51:22.526Z"
+    },
+    "mxbjkpi8vaqmgpo": {
+      "vague": "Think about global belief systems.",
+      "implicit": "These have the largest number of followers worldwide.",
+      "explicit": "Major organized systems of faith and practice.",
+      "updatedAt": "2026-12-09T05:51:22.526Z"
+    },
+    "mxbjkpi88bzh1ie": {
+      "vague": "Think about optics.",
+      "implicit": "These reflect light in different ways.",
+      "explicit": "Surfaces that are flat, curved inward, or curved outward.",
+      "updatedAt": "2026-12-09T05:51:22.526Z"
+    },
+    "mxbjkpi8iaei98c": {
+      "vague": "Think about classic literature.",
+      "implicit": "They serve a king in a famous French novel.",
+      "explicit": "The trio of legendary swordsmen from Dumas's work.",
+      "updatedAt": "2026-12-09T05:51:22.526Z"
+    },
+    "mxbjkpi8jzodus0": {
+      "vague": "Think about historical exploration.",
+      "implicit": "These were the primary motivations for European expansion.",
+      "explicit": "Three words starting with the same letter representing wealth, fame, and faith.",
+      "updatedAt": "2026-12-09T05:51:22.526Z"
+    },
+    "mxbjkpi9sopelfy": {
+      "vague": "Think about anatomy.",
+      "implicit": "These are the internal spaces of the heart.",
+      "explicit": "The two upper and two lower sections of the cardiac muscle.",
+      "updatedAt": "2026-12-09T05:51:22.526Z"
+    },
+    "mxbjkpi9fa9li70": {
+      "vague": "Think about geometry.",
+      "implicit": "These are defined by the length of their lines.",
+      "explicit": "Categories based on whether all, two, or no sides are equal.",
+      "updatedAt": "2026-12-09T05:51:22.527Z"
+    },
+    "mxbjkpi9kj51dhj": {
+      "vague": "Think about geometry.",
+      "implicit": "These are defined by the internal opening sizes.",
+      "explicit": "Categories based on whether the internal corners are less than, equal to, or greater than 90 degrees.",
+      "updatedAt": "2026-12-09T05:51:22.527Z"
+    },
+    "mxbjkpiam06n2p0": {
+      "vague": "Think about weather.",
+      "implicit": "This is water falling from the sky.",
+      "explicit": "Liquid or frozen forms of water reaching the ground.",
+      "updatedAt": "2026-12-09T05:51:22.527Z"
+    },
+    "mxbjkpib5zasy3r": {
+      "vague": "Think about botany.",
+      "implicit": "These are the primary structures of a vascular organism.",
+      "explicit": "The parts that anchor, transport nutrients, and perform photosynthesis.",
+      "updatedAt": "2026-12-09T05:51:22.527Z"
+    },
+    "mxbjkpibraxoz0x": {
+      "vague": "Think about biology.",
+      "implicit": "These are neither plants nor animals.",
+      "explicit": "Organisms that include edible caps, leavening agents, and bread spoilage.",
+      "updatedAt": "2026-12-09T05:51:22.527Z"
+    },
+    "mxbjkpicw6dolrc": {
+      "vague": "Think about the lunar cycle.",
+      "implicit": "These represent the transition of the moon's illumination.",
+      "explicit": "The four primary stages of the lunar monthly progression.",
+      "updatedAt": "2026-12-09T05:51:22.527Z"
     }
   }
 }
