@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:44:12.616Z",
+  "publishedAt": "2026-12-09T05:44:27.724Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -19850,6 +19850,150 @@
       "implicit": "Consider the seven primary divisions of land on Earth.",
       "explicit": "List the seven major geographical regions that are recognized as the primary landmasses.",
       "updatedAt": "2026-12-09T05:44:12.349Z"
+    },
+    "mxbjgq3kcvnnnly": {
+      "vague": "Think about navigation.",
+      "implicit": "These are the primary points on a compass.",
+      "explicit": "They represent the four main points of a standard navigational tool.",
+      "updatedAt": "2026-12-09T05:44:27.486Z"
+    },
+    "mxbjgq3las3yo23": {
+      "vague": "Look at the southern half of the Western Hemisphere.",
+      "implicit": "These nations are located on the continent below Panama.",
+      "explicit": "They are major sovereign states found on the continent containing the Andes.",
+      "updatedAt": "2026-12-09T05:44:27.486Z"
+    },
+    "mxbjgq3mqrlu9lb": {
+      "vague": "Consider the physics of vision.",
+      "implicit": "These are the additive components used in digital screens.",
+      "explicit": "They are the three hues that combine to create white light in an RGB model.",
+      "updatedAt": "2026-12-09T05:44:27.486Z"
+    },
+    "mxbjgq3nuckx990": {
+      "vague": "Think about the North American federal republic.",
+      "implicit": "These are sub-national entities spanning from the Atlantic to the Pacific.",
+      "explicit": "They are five distinct administrative divisions within the union of fifty.",
+      "updatedAt": "2026-12-09T05:44:27.486Z"
+    },
+    "mxbjgq3n3psjcvt": {
+      "vague": "Consider landmass size globally.",
+      "implicit": "These are the top three nations by total surface area.",
+      "explicit": "One is the largest by land area, one spans most of North America, and one is the most populous in East Asia.",
+      "updatedAt": "2026-12-09T05:44:27.486Z"
+    },
+    "mxbjgq3o9d06qtm": {
+      "vague": "Focus on Northern Europe.",
+      "implicit": "These nations share cultural and historical ties in the northern peninsula region.",
+      "explicit": "They are the group of nations often associated with the Nordic model.",
+      "updatedAt": "2026-12-09T05:44:27.486Z"
+    },
+    "mxbjgq3o85367vj": {
+      "vague": "Think about arid climates.",
+      "implicit": "These are the most expansive dry, barren regions on Earth.",
+      "explicit": "One is the largest hot desert, one is in Asia, and one is the largest overall on a southern continent.",
+      "updatedAt": "2026-12-09T05:44:27.486Z"
+    },
+    "mxbjgq3o60hs290": {
+      "vague": "Focus on the border between the US and Canada.",
+      "implicit": "These are the five interconnected freshwater basins.",
+      "explicit": "They include the largest freshwater lake by surface area and four others connected by the St. Lawrence River.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3pycrki8m": {
+      "vague": "Look at the region between India and China.",
+      "implicit": "These nations are part of the ASEAN bloc.",
+      "explicit": "They are located on the Indochinese Peninsula and the Malay Archipelago.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3ptm3nel7": {
+      "vague": "Think about the sea surrounded by three continents.",
+      "implicit": "These nations have coastlines along the body of water between Europe and Africa.",
+      "explicit": "They are prominent peninsular or island nations within the Southern European region.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3pbhjwqzd": {
+      "vague": "Think about major European political centers.",
+      "implicit": "These are the seats of government for some of the largest nations in the region.",
+      "explicit": "They include the cities known for the Eiffel Tower, the Brandenburg Gate, and the Colosseum.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3qtwz000k": {
+      "vague": "Consider large geological formations.",
+      "implicit": "These are the most significant high-altitude chains on Earth.",
+      "explicit": "They span South America, North America, Central Europe, and the border of India and China.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3q9lxm5l1": {
+      "vague": "Think about the European monetary union.",
+      "implicit": "These nations have replaced their former national currencies with a shared one.",
+      "explicit": "They are three founding or major members of the eurozone.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3q63n2bjg": {
+      "vague": "Focus on the largest ocean.",
+      "implicit": "These are sovereign nations located entirely within the Pacific basin.",
+      "explicit": "They are small states spread across the Melanesian and Polynesian regions.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3qdc2rqr1": {
+      "vague": "Consider the second-largest continent.",
+      "implicit": "These nations are spread across the northern, western, and southern parts of the continent.",
+      "explicit": "They include the nation with the pyramids, the most populous nation, and the southernmost nation.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3rmep8rg5": {
+      "vague": "Think about major European waterways.",
+      "implicit": "These are the most significant rivers flowing through the continent's heartland.",
+      "explicit": "One flows into the Black Sea, one flows to the North Sea, and one is the longest in Europe.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3r8yyr6fy": {
+      "vague": "Look at the South Asian subcontinent.",
+      "implicit": "These are nations sharing a land border with the seventh-largest country.",
+      "explicit": "They include the nation to the west, the giant to the north, and the one to the east.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3rpdr2nid": {
+      "vague": "Consider the region between the Mediterranean and the Persian Gulf.",
+      "implicit": "These are significant nations within the Levant and Arabian Peninsula area.",
+      "explicit": "They include the nation formerly known as Persia and its neighbors to the west.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3s5gkue1y": {
+      "vague": "Look at the land bridge between North and South America.",
+      "implicit": "These nations occupy the narrow strip of land south of Mexico.",
+      "explicit": "They are five of the seven nations comprising the isthmus region.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3s9t9zbqk": {
+      "vague": "Think about the sea between the Americas.",
+      "implicit": "These are island nations located in the Caribbean Sea.",
+      "explicit": "They include the largest island in the region and three others nearby.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3sfvoytdz": {
+      "vague": "Look at the sea bordering Northern Europe.",
+      "implicit": "These nations are located along the eastern shore of the Baltic Sea.",
+      "explicit": "They are the three states that gained independence after the dissolution of the Soviet Union.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3skijgni9": {
+      "vague": "Consider the largest country by area.",
+      "implicit": "These nations share a land boundary with the transcontinental giant.",
+      "explicit": "They include two Nordic neighbors, two East Asian neighbors, and one Central Asian neighbor.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3ted9pwgg": {
+      "vague": "Think about the region between the Black Sea and the Caspian Sea.",
+      "implicit": "These nations are situated in the mountain range separating Europe and Asia.",
+      "explicit": "They are the three sovereign states located between the Russian Federation and Turkey.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
+    },
+    "mxbjgq3tcskvvfb": {
+      "vague": "Consider the largest nation in South America.",
+      "implicit": "These are countries that share a border with the nation famous for the Amazon.",
+      "explicit": "They include the nation to the south, the one to the west, and two in the northwest.",
+      "updatedAt": "2026-12-09T05:44:27.487Z"
     }
   }
 }
