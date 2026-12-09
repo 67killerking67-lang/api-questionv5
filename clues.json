@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:08:11.563Z",
+  "publishedAt": "2026-12-09T06:08:33.218Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -30416,6 +30416,156 @@
       "implicit": "Shifting the excitation level of a harmonic oscillator.",
       "explicit": "The scaling factor involves the square root of the occupation number.",
       "updatedAt": "2026-12-09T06:08:11.297Z"
+    },
+    "mxbk72dpfl5nsj9": {
+      "vague": "Relates to relativistic wave equations.",
+      "implicit": "Used for describing spin-1/2 particles.",
+      "explicit": "A set of four matrices named after the physicist who formulated the equation.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72dqibegaqa": {
+      "vague": "Concerns fundamental particle properties.",
+      "implicit": "Oscillation experiments proved it cannot be null.",
+      "explicit": "It is a tiny, finite value rather than being completely absent.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72dre20wuq5": {
+      "vague": "Concerns fundamental interactions.",
+      "implicit": "Responsible for holding quarks together.",
+      "explicit": "The mediator of the interaction that binds atomic nuclei.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72drs6toy98": {
+      "vague": "Relates to the Higgs field.",
+      "implicit": "The field value at the minimum of the potential.",
+      "explicit": "It is a finite, positive value that gives particles their properties.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72dsqj80jgv": {
+      "vague": "Relates to condensed matter physics.",
+      "implicit": "The conductance values are restricted to specific discrete steps.",
+      "explicit": "The term describes how the conductance values are restricted to integer or fractional multiples.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72duotdfjfc": {
+      "vague": "Relates to fundamental conservation laws.",
+      "implicit": "Involves space, time, and particle identity.",
+      "explicit": "A principle stating that physical laws remain invariant under a combined transformation of three specific operations.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72dv931we0t": {
+      "vague": "A tool in phase space analysis.",
+      "implicit": "It maps quantum states to classical-like distributions.",
+      "explicit": "It is a distribution that can take negative values, unlike a standard statistical density.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72dw7fbkdu5": {
+      "vague": "Relates to black hole thermodynamics.",
+      "implicit": "Depends on the geometry of the event horizon.",
+      "explicit": "Proportional to the acceleration of a test particle at the horizon.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72dxuaybvjf": {
+      "vague": "A method for calculating transition amplitudes.",
+      "implicit": "Sums over all possible histories of a particle.",
+      "explicit": "Named after the Nobel laureate who developed the sum-over-histories approach.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72dyns495cf": {
+      "vague": "Relates to quantum vacuum fluctuations.",
+      "implicit": "Occurs between two uncharged conducting surfaces.",
+      "explicit": "The force acts to pull the plates together due to restricted modes.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72dzr9no2k2": {
+      "vague": "A framework for particle physics.",
+      "implicit": "Describes non-abelian interactions.",
+      "explicit": "The foundation for the Standard Model's description of forces via local symmetry.",
+      "updatedAt": "2026-12-09T06:08:32.900Z"
+    },
+    "mxbk72e09w23suk": {
+      "vague": "Relates to accelerated observers.",
+      "implicit": "An observer in a vacuum sees a radiation field.",
+      "explicit": "The phenomenon where an accelerating observer perceives a vacuum as a warm environment.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk72e0qqv51ga": {
+      "vague": "Concerns the foundations of quantum theory.",
+      "implicit": "Addresses the impossibility of assigning definite values to observables.",
+      "explicit": "Proves that measurement results depend on the experimental arrangement, not just the system state.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk72e2rjb5g60": {
+      "vague": "A type of multi-particle state.",
+      "implicit": "Involves three or more particles with linked properties.",
+      "explicit": "A maximally linked state named after Greenberger, Horne, and Zeilinger.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk72e3zoo3dgk": {
+      "vague": "A topological invariant.",
+      "implicit": "Characterizes the global properties of a wave function in momentum space.",
+      "explicit": "Named after the mathematicians who defined this integer-valued invariant.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk72e33d32pgg": {
+      "vague": "A bridge between two types of theories.",
+      "implicit": "Relates gravity in bulk to field theory on the boundary.",
+      "explicit": "A correspondence between a gravitational theory and a conformal field theory.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk72e565sl990": {
+      "vague": "Relates to coupling constant evolution.",
+      "implicit": "Describes how interaction strength changes with energy scale.",
+      "explicit": "The value is greater than zero, meaning interaction strength increases at higher energies.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk775wn52y7rz": {
+      "vague": "Units of physical action.",
+      "implicit": "Energy multiplied by time.",
+      "explicit": "The standard SI unit for this fundamental constant is energy-time.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk7760qiaskl9": {
+      "vague": "Relates to the Born rule.",
+      "implicit": "Describes the likelihood of finding a particle at a location.",
+      "explicit": "The magnitude squared of the amplitude represents the spatial distribution of likelihood.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk7764glls1ay": {
+      "vague": "A fundamental limit in measurement.",
+      "implicit": "States you cannot know position and momentum simultaneously.",
+      "explicit": "Named after the physicist who formulated the matrix mechanics version of quantum theory.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk776cgaxu4gi": {
+      "vague": "The core equation of quantum mechanics.",
+      "implicit": "Describes how the state vector changes over time.",
+      "explicit": "A linear partial differential equation governing the temporal evolution of a quantum system.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk776fhona45w": {
+      "vague": "Interaction between light and matter.",
+      "implicit": "Light particles knock electrons off a surface.",
+      "explicit": "The phenomenon where photons transfer energy to electrons in a metal.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk776i413h0sk": {
+      "vague": "Statistics for specific particles.",
+      "implicit": "Particles with half-integer spin.",
+      "explicit": "Named after the two physicists who independently developed this statistical distribution.",
+      "updatedAt": "2026-12-09T06:08:32.901Z"
+    },
+    "mxbk776jtgkze2w": {
+      "vague": "A rule for identical particles.",
+      "implicit": "Limits occupancy of quantum states.",
+      "explicit": "States that two identical particles with half-integer spin cannot occupy the same state simultaneously.",
+      "updatedAt": "2026-12-09T06:08:32.902Z"
+    },
+    "mxbk776kjouf1hk": {
+      "vague": "A non-classical connection.",
+      "implicit": "Spooky action at a distance.",
+      "explicit": "A phenomenon where particles share states such that measurements on one instantly affect the other.",
+      "updatedAt": "2026-12-09T06:08:32.902Z"
     }
   }
 }
