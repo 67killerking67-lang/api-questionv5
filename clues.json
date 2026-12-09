@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:35:48.824Z",
+  "publishedAt": "2026-12-09T05:36:02.290Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -16286,6 +16286,156 @@
       "implicit": "The author wrote this while staying at a villa near Lake Geneva.",
       "explicit": "The creator is the wife of the poet Percy Bysshe Shelley.",
       "updatedAt": "2026-12-09T05:35:48.520Z"
+    },
+    "mxbjb9lo5lxpog4": {
+      "vague": "Consider a 1950s coming-of-age novel.",
+      "implicit": "Focus on the angst of a teenage boy in New York.",
+      "explicit": "The main character is known for his red hunting hat and cynicism.",
+      "updatedAt": "2026-12-09T05:36:02.016Z"
+    },
+    "mxbjb9lq0i9omoi": {
+      "vague": "Think of 19th-century American gothic literature.",
+      "implicit": "The work features a talking bird and a grieving narrator.",
+      "explicit": "The author is famous for macabre tales and the poem mentions a bust of Pallas.",
+      "updatedAt": "2026-12-09T05:36:02.016Z"
+    },
+    "mxbjb9lrb5p2v7m": {
+      "vague": "Consider a classic Russian psychological novel.",
+      "implicit": "The story follows a student who commits a murder to test a theory.",
+      "explicit": "The narrative explores the guilt and eventual redemption of the man who killed a pawnbroker.",
+      "updatedAt": "2026-12-09T05:36:02.016Z"
+    },
+    "mxbjb9lrnzyahns": {
+      "vague": "Think about major 19th-century Russian literature.",
+      "implicit": "The book concerns three brothers and their father.",
+      "explicit": "This complex philosophical novel was penned by Fyodor Dostoevsky.",
+      "updatedAt": "2026-12-09T05:36:02.016Z"
+    },
+    "mxbjb9lssaluvz8": {
+      "vague": "Consider a classic American novel about migration.",
+      "implicit": "The story follows the Joad family traveling west.",
+      "explicit": "The title refers to the harsh conditions faced by farmers during a period of economic collapse.",
+      "updatedAt": "2026-12-09T05:36:02.016Z"
+    },
+    "mxbjb9lsyyzf06g": {
+      "vague": "Think of a Victorian-era gothic novel.",
+      "implicit": "The plot centers on a portrait that ages while the subject remains youthful.",
+      "explicit": "The author is a famous Irish playwright known for his wit and aestheticism.",
+      "updatedAt": "2026-12-09T05:36:02.017Z"
+    },
+    "mxbjb9ltdk6j8dy": {
+      "vague": "Consider a novella about colonial exploration.",
+      "implicit": "The journey takes place deep within the Congo.",
+      "explicit": "The narrative follows Marlow's encounter with the enigmatic trader Kurtz.",
+      "updatedAt": "2026-12-09T05:36:02.017Z"
+    },
+    "mxbjb9lt3crq0a0": {
+      "vague": "Think of a Jazz Age American novel.",
+      "implicit": "The story is told by a neighbor of a mysterious millionaire.",
+      "explicit": "The narrator observes the lavish lifestyle and tragic downfall of a man obsessed with the past.",
+      "updatedAt": "2026-12-09T05:36:02.017Z"
+    },
+    "mxbjb9lufrnwfaa": {
+      "vague": "Consider a landmark work of existentialist fiction.",
+      "implicit": "The story begins with news of a mother's death.",
+      "explicit": "The main character is famously detached and indifferent to social norms.",
+      "updatedAt": "2026-12-09T05:36:02.017Z"
+    },
+    "mxbjb9lvq090jua": {
+      "vague": "Think of a 20th-century epistolary novel.",
+      "implicit": "The story is set in the American South and focuses on African American women.",
+      "explicit": "The author won a Pulitzer Prize for this work about Celie's life.",
+      "updatedAt": "2026-12-09T05:36:02.018Z"
+    },
+    "mxbjb9lwiuzflag": {
+      "vague": "Consider a famous 19th-century poet.",
+      "implicit": "This poet lived a reclusive life in Massachusetts.",
+      "explicit": "The author is known for unique punctuation and themes of death and immortality.",
+      "updatedAt": "2026-12-09T05:36:02.018Z"
+    },
+    "mxbjb9lwttke0qj": {
+      "vague": "Think of a play about historical hysteria.",
+      "implicit": "The setting is a small town in 17th-century Massachusetts.",
+      "explicit": "The drama serves as an allegory for McCarthyism.",
+      "updatedAt": "2026-12-09T05:36:02.018Z"
+    },
+    "mxbjb9lxstttiq6": {
+      "vague": "Consider a classic historical novel.",
+      "implicit": "The plot is set during the French Revolution.",
+      "explicit": "The title contrasts two major European capitals of the era.",
+      "updatedAt": "2026-12-09T05:36:02.019Z"
+    },
+    "mxbjb9lxpeolbun": {
+      "vague": "Think of a seminal post-colonial novel.",
+      "implicit": "The story depicts the impact of European missionaries on an Igbo community.",
+      "explicit": "The protagonist is Okonkwo, a respected warrior.",
+      "updatedAt": "2026-12-09T05:36:02.019Z"
+    },
+    "mxbjb9lydrb9x1h": {
+      "vague": "Consider a dystopian novel.",
+      "implicit": "The story is set in a totalitarian regime where women are forced into reproductive servitude.",
+      "explicit": "The author is a prominent Canadian writer.",
+      "updatedAt": "2026-12-09T05:36:02.019Z"
+    },
+    "mxbjb9lycu1bk4y": {
+      "vague": "Think of medieval English literature.",
+      "implicit": "The work consists of a series of stories told by pilgrims.",
+      "explicit": "The author is often called the father of English literature.",
+      "updatedAt": "2026-12-09T05:36:02.019Z"
+    },
+    "mxbjb9lzghgrm30": {
+      "vague": "Consider a massive multi-volume French novel.",
+      "implicit": "The work is famous for a scene involving a madeleine cake.",
+      "explicit": "The author spent years exploring themes of memory and time.",
+      "updatedAt": "2026-12-09T05:36:02.019Z"
+    },
+    "mxbjb9m05n4xkzh": {
+      "vague": "Think of a Southern Gothic novel.",
+      "implicit": "The narrative uses stream-of-consciousness to depict a decaying family.",
+      "explicit": "The author is a Nobel laureate known for his complex Yoknapatawpha County stories.",
+      "updatedAt": "2026-12-09T05:36:02.019Z"
+    },
+    "mxbjb9m0k672vhh": {
+      "vague": "Consider a 19th-century French realist novel.",
+      "implicit": "The story follows a woman who seeks escape from her mundane life through affairs.",
+      "explicit": "The author is known for his meticulous style and the character of a doctor's wife.",
+      "updatedAt": "2026-12-09T05:36:02.020Z"
+    },
+    "mxbjb9m15d62zw9": {
+      "vague": "Think of an ancient Greek epic.",
+      "implicit": "The plot centers on the wrath of Achilles.",
+      "explicit": "The poem chronicles the final weeks of a decade-long conflict over a kidnapped queen.",
+      "updatedAt": "2026-12-09T05:36:02.020Z"
+    },
+    "mxbjb9m1y1ux6z2": {
+      "vague": "Consider a minimalist absurdist play.",
+      "implicit": "Two characters wait indefinitely for someone who never arrives.",
+      "explicit": "The author is an Irish playwright associated with the Theatre of the Absurd.",
+      "updatedAt": "2026-12-09T05:36:02.020Z"
+    },
+    "mxbjb9m208vvo1i": {
+      "vague": "Think of a 20th-century novel about identity.",
+      "implicit": "The narrator is an unnamed African American man living in a basement.",
+      "explicit": "The title refers to the protagonist's feeling of being ignored by society.",
+      "updatedAt": "2026-12-09T05:36:02.020Z"
+    },
+    "mxbjb9m3h7huoly": {
+      "vague": "Consider a satirical novel from the Soviet era.",
+      "implicit": "The plot involves the devil visiting Moscow.",
+      "explicit": "The story features a giant talking cat named Behemoth.",
+      "updatedAt": "2026-12-09T05:36:02.020Z"
+    },
+    "mxbjb9m45j5a6ky": {
+      "vague": "Think of a collection of short stories by a Latin American author.",
+      "implicit": "The themes include labyrinths, mirrors, and infinity.",
+      "explicit": "The author is a master of magical realism and philosophical puzzles.",
+      "updatedAt": "2026-12-09T05:36:02.020Z"
+    },
+    "mxbjb9m4wyx2fay": {
+      "vague": "Consider a modernist novel.",
+      "implicit": "The narrative is told through the internal monologues of six characters.",
+      "explicit": "The author is a key figure in the Bloomsbury Group.",
+      "updatedAt": "2026-12-09T05:36:02.020Z"
     }
   }
 }
