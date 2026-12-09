@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:16:41.891Z",
+  "publishedAt": "2026-12-09T06:17:14.396Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -33074,6 +33074,156 @@
       "implicit": "These are the computational basis vectors.",
       "explicit": "Represented as the two symbols used in binary logic.",
       "updatedAt": "2026-12-09T06:16:41.565Z"
+    },
+    "mxbk9pe5h3vwh7g": {
+      "vague": "Theoretical frameworks for understanding subatomic reality.",
+      "implicit": "Ways to resolve the measurement problem in physics.",
+      "explicit": "One involves a Danish city, the other suggests branching realities.",
+      "updatedAt": "2026-12-09T06:17:14.120Z"
+    },
+    "mxbk9peau5eg7w8": {
+      "vague": "Intrinsic characteristics of subatomic entities.",
+      "implicit": "One relates to angular momentum, the other to physical substance.",
+      "explicit": "One is an intrinsic form of rotation, the other is an amount of matter.",
+      "updatedAt": "2026-12-09T06:17:14.120Z"
+    },
+    "mxbk9peegy7smtv": {
+      "vague": "Values defining the state of an atomic electron.",
+      "implicit": "These parameters describe energy levels and orbital shapes.",
+      "explicit": "One indicates the energy shell, the other describes the shape of the orbital.",
+      "updatedAt": "2026-12-09T06:17:14.121Z"
+    },
+    "mxbk9pehevn0nvs": {
+      "vague": "Ways particles can be linked across distances.",
+      "implicit": "Refers to specific mathematical descriptions of correlated states.",
+      "explicit": "One is named after an Irish physicist, the other after three scientists.",
+      "updatedAt": "2026-12-09T06:17:14.121Z"
+    },
+    "mxbk9pek48aaese": {
+      "vague": "Building blocks of advanced computational machines.",
+      "implicit": "One is the fundamental unit of information, the other manages the system.",
+      "explicit": "One is the quantum equivalent of a bit, the other handles hardware operations.",
+      "updatedAt": "2026-12-09T06:17:14.121Z"
+    },
+    "mxbk9pen78vn5g6": {
+      "vague": "Operations performed on quantum information.",
+      "implicit": "Logic elements that manipulate states in a circuit.",
+      "explicit": "One creates superposition, the other performs a conditional bit flip.",
+      "updatedAt": "2026-12-09T06:17:14.122Z"
+    },
+    "mxbk9peq4l5ckmu": {
+      "vague": "Causes for the loss of quantum coherence.",
+      "implicit": "External factors that destroy delicate quantum states.",
+      "explicit": "One comes from heat, the other from the surrounding medium.",
+      "updatedAt": "2026-12-09T06:17:14.122Z"
+    },
+    "mxbk9pesu7sd4sl": {
+      "vague": "Errors affecting quantum information.",
+      "implicit": "Changes to the state of a qubit.",
+      "explicit": "One alters the logical value, the other shifts the relative state.",
+      "updatedAt": "2026-12-09T06:17:14.122Z"
+    },
+    "mxbk9petkfz2mrt": {
+      "vague": "Methods to protect quantum data.",
+      "implicit": "Techniques for preserving information against errors.",
+      "explicit": "One uses a 2D lattice, the other is named after a specific researcher.",
+      "updatedAt": "2026-12-09T06:17:14.123Z"
+    },
+    "mxbk9pev6szyqqs": {
+      "vague": "Fundamental interactions described by physics models.",
+      "implicit": "Forces governing the behavior of elementary particles.",
+      "explicit": "One involves charged particles, the other is responsible for radioactive decay.",
+      "updatedAt": "2026-12-09T06:17:14.123Z"
+    },
+    "mxbk9pewt4xb82k": {
+      "vague": "Particles with integer spin.",
+      "implicit": "Force-carrying particles in the standard model.",
+      "explicit": "One carries light, the other binds quarks together.",
+      "updatedAt": "2026-12-09T06:17:14.123Z"
+    },
+    "mxbk9pexrqf0b5x": {
+      "vague": "Particles with half-integer spin.",
+      "implicit": "Matter-constituting particles.",
+      "explicit": "One is a fundamental component of atoms, the other is its heavier cousin.",
+      "updatedAt": "2026-12-09T06:17:14.124Z"
+    },
+    "mxbk9pez1sof66u": {
+      "vague": "Behaviors of light at the quantum level.",
+      "implicit": "Non-classical characteristics of light fields.",
+      "explicit": "One involves reducing noise in a quadrature, the other involves photon timing.",
+      "updatedAt": "2026-12-09T06:17:14.124Z"
+    },
+    "mxbk9pf0rcg17mv": {
+      "vague": "Methods for secure data transmission.",
+      "implicit": "Schemes using physics to ensure privacy.",
+      "explicit": "One is named after a year and two initials, the other after a theorem.",
+      "updatedAt": "2026-12-09T06:17:14.124Z"
+    },
+    "mxbk9pf227oqyl5": {
+      "vague": "Processes for moving quantum states.",
+      "implicit": "Methods involving entanglement to transfer information.",
+      "explicit": "One is the basic protocol, the other uses an intermediate state to connect two.",
+      "updatedAt": "2026-12-09T06:17:14.124Z"
+    },
+    "mxbk9pf377lm5t9": {
+      "vague": "Ways to quantify quantum information.",
+      "implicit": "Mathematical metrics for state properties.",
+      "explicit": "One measures disorder of a state, the other measures similarity.",
+      "updatedAt": "2026-12-09T06:17:14.124Z"
+    },
+    "mxbk9pf4h33cf6d": {
+      "vague": "Models used to study quantum systems.",
+      "implicit": "Lattice models in condensed matter physics.",
+      "explicit": "Both are named after physicists who studied magnetism and interactions.",
+      "updatedAt": "2026-12-09T06:17:14.125Z"
+    },
+    "mxbk9pf5uogyhfm": {
+      "vague": "Devices using quantum effects for measurement.",
+      "implicit": "Tools with high precision based on atomic properties.",
+      "explicit": "One measures time, the other measures magnetic fields.",
+      "updatedAt": "2026-12-09T06:17:14.125Z"
+    },
+    "mxbk9pf725ou8yb": {
+      "vague": "Substances with unique quantum properties.",
+      "implicit": "Materials exhibiting phase-specific behaviors.",
+      "explicit": "One conducts on the surface only, the other has zero resistance.",
+      "updatedAt": "2026-12-09T06:17:14.125Z"
+    },
+    "mxbk9pf9uo0v62l": {
+      "vague": "Ways to send quantum information.",
+      "implicit": "Physical mediums for transmitting qubits.",
+      "explicit": "One uses glass cables, the other uses open air.",
+      "updatedAt": "2026-12-09T06:17:14.126Z"
+    },
+    "mxbk9pfacb2f35q": {
+      "vague": "Systems of logical operations.",
+      "implicit": "How information is processed in a circuit.",
+      "explicit": "One can be undone, the other loses information.",
+      "updatedAt": "2026-12-09T06:17:14.126Z"
+    },
+    "mxbk9pfbkf34ypo": {
+      "vague": "Famous procedures for quantum computers.",
+      "implicit": "Mathematical steps to solve specific problems.",
+      "explicit": "One is for factoring numbers, the other is for searching databases.",
+      "updatedAt": "2026-12-09T06:17:14.126Z"
+    },
+    "mxbk9pfcvr8kt0v": {
+      "vague": "Physical systems used to build computers.",
+      "implicit": "Technological approaches to creating qubits.",
+      "explicit": "One uses circuits at low temperatures, the other uses charged atoms.",
+      "updatedAt": "2026-12-09T06:17:14.126Z"
+    },
+    "mxbk9pfd7jn0t2f": {
+      "vague": "Ways to observe a quantum system.",
+      "implicit": "Mathematical descriptions of the observation process.",
+      "explicit": "One is a standard collapse, the other is a generalized operator.",
+      "updatedAt": "2026-12-09T06:17:14.126Z"
+    },
+    "mxbk9pfevch8um7": {
+      "vague": "Categories of computational difficulty.",
+      "implicit": "Complexity classes specific to quantum machines.",
+      "explicit": "One is the quantum version of P, the other is the quantum version of NP.",
+      "updatedAt": "2026-12-09T06:17:14.127Z"
     }
   }
 }
