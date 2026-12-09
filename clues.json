@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:30:40.575Z",
+  "publishedAt": "2026-12-09T05:30:54.546Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -13490,6 +13490,156 @@
       "implicit": "Consider the strength of interactions at an atomic level.",
       "explicit": "The force holding the nucleus together is significantly stronger than gravity.",
       "updatedAt": "2026-12-09T05:30:40.291Z"
+    },
+    "mxbj8oevbf308wv": {
+      "vague": "Consider the historical scope of physics.",
+      "implicit": "It deals with the behavior of objects at the macroscopic scale.",
+      "explicit": "This framework fails to account for the probabilistic nature of quantum systems.",
+      "updatedAt": "2026-12-09T05:30:54.243Z"
+    },
+    "mxbj8oew3tox2vv": {
+      "vague": "Relates to the fundamental building blocks of the universe.",
+      "implicit": "It is the final piece of a major theoretical framework in particle physics.",
+      "explicit": "This particle is responsible for giving other particles their mass.",
+      "updatedAt": "2026-12-09T05:30:54.243Z"
+    },
+    "mxbj8oew1qc70ox": {
+      "vague": "Concerns hypothetical entities in theoretical physics.",
+      "implicit": "These are defined by their unique relationship with the universal speed limit.",
+      "explicit": "They are theorized to always move faster than the speed of light.",
+      "updatedAt": "2026-12-09T05:30:54.243Z"
+    },
+    "mxbj8oexzcwk64o": {
+      "vague": "Relates to the geometry of extra dimensions.",
+      "implicit": "These structures are essential for compactifying dimensions in high-energy physics.",
+      "explicit": "Named after two mathematicians, they are crucial for maintaining supersymmetry in ten-dimensional models.",
+      "updatedAt": "2026-12-09T05:30:54.243Z"
+    },
+    "mxbj8oeyo1hjes6": {
+      "vague": "Concerns the direction of time and energy.",
+      "implicit": "It describes the inevitable increase of disorder in a closed system.",
+      "explicit": "It is a statistical certainty, not just a suggestion, regarding entropy.",
+      "updatedAt": "2026-12-09T05:30:54.243Z"
+    },
+    "mxbj8oezu10b0h4": {
+      "vague": "Concerns the geometry of the cosmos.",
+      "implicit": "It describes the curvature of the universe on the largest possible scale.",
+      "explicit": "Observations of the cosmic microwave background suggest a geometry that is neither spherical nor hyperbolic.",
+      "updatedAt": "2026-12-09T05:30:54.244Z"
+    },
+    "mxbj8z9lpmr2014": {
+      "vague": "Think about the physical forms of matter.",
+      "implicit": "Consider how molecules are packed together.",
+      "explicit": "Think of the basic phases found in everyday environments.",
+      "updatedAt": "2026-12-09T05:30:54.244Z"
+    },
+    "mxbj8z9n9q4ab62": {
+      "vague": "Relates to the visible spectrum.",
+      "implicit": "These are the building blocks of all other colors in additive color mixing.",
+      "explicit": "Consider the colors used in RGB monitors.",
+      "updatedAt": "2026-12-09T05:30:54.244Z"
+    },
+    "mxbj8z9pkc4adx4": {
+      "vague": "Look up at the night sky.",
+      "implicit": "These are bodies orbiting our star.",
+      "explicit": "Think of the neighbors of Earth in our local system.",
+      "updatedAt": "2026-12-09T05:30:54.244Z"
+    },
+    "mxbj8z9qihi71d9": {
+      "vague": "Consider biological organisms that perform photosynthesis.",
+      "implicit": "Think about the anatomy of a typical garden organism.",
+      "explicit": "Consider the parts that absorb nutrients from the ground or capture sunlight.",
+      "updatedAt": "2026-12-09T05:30:54.244Z"
+    },
+    "mxbj8z9ru2o61e6": {
+      "vague": "Look at the sky on a cloudy day.",
+      "implicit": "These are classified by their altitude and appearance.",
+      "explicit": "Consider the fluffy ones or the flat, layered ones.",
+      "updatedAt": "2026-12-09T05:30:54.244Z"
+    },
+    "mxbj8z9skjzs0vi": {
+      "vague": "Think about what allows work to be done.",
+      "implicit": "Consider motion or heat transfer.",
+      "explicit": "One relates to movement, the other to temperature.",
+      "updatedAt": "2026-12-09T05:30:54.245Z"
+    },
+    "mxbj8z9tdvticvl": {
+      "vague": "How do we experience the world around us?",
+      "implicit": "These are the biological methods of perception.",
+      "explicit": "Think of how we perceive light or sound.",
+      "updatedAt": "2026-12-09T05:30:54.245Z"
+    },
+    "mxbj8z9u9u7wd9f": {
+      "vague": "Think of the kingdom Animalia.",
+      "implicit": "Consider the biological classification of creatures.",
+      "explicit": "Think of warm-blooded creatures with fur or cold-blooded ones with scales.",
+      "updatedAt": "2026-12-09T05:30:54.245Z"
+    },
+    "mxbj8z9vjfh5xv9": {
+      "vague": "Relates to atmospheric changes.",
+      "implicit": "These compounds contribute to the warming of the planet.",
+      "explicit": "Think of the primary emissions from livestock and fossil fuel combustion.",
+      "updatedAt": "2026-12-09T05:30:54.245Z"
+    },
+    "mxbj8z9xau91yb5": {
+      "vague": "How do we quantify the physical world?",
+      "implicit": "These are standard units used in science.",
+      "explicit": "Think of units for length and mass.",
+      "updatedAt": "2026-12-09T05:30:54.245Z"
+    },
+    "mxbj8z9y9w1avz8": {
+      "vague": "Look at the rightmost column of the periodic table.",
+      "implicit": "These elements are characterized by their lack of chemical reactivity.",
+      "explicit": "Think of elements often used in glowing signs or balloons.",
+      "updatedAt": "2026-12-09T05:30:54.246Z"
+    },
+    "mxbj8z9zeg99oli": {
+      "vague": "Consider the classification of geological materials.",
+      "implicit": "These are formed by cooling magma or accumulation of particles.",
+      "explicit": "Think of the categories for volcanic or layered geological formations.",
+      "updatedAt": "2026-12-09T05:30:54.246Z"
+    },
+    "mxbj8za02qyii7i": {
+      "vague": "Look at the structure of matter on the smallest scale.",
+      "implicit": "These are the subatomic components of a basic unit.",
+      "explicit": "Think of the positively charged core or the negatively charged shell.",
+      "updatedAt": "2026-12-09T05:30:54.246Z"
+    },
+    "mxbj8za1igtwsi9": {
+      "vague": "Consider the spectrum of invisible energy.",
+      "implicit": "These travel through a vacuum at the speed of light.",
+      "explicit": "Think of waves used for communication or medical imaging.",
+      "updatedAt": "2026-12-09T05:30:54.246Z"
+    },
+    "mxbj8za272967c0": {
+      "vague": "Consider the fundamental units of life.",
+      "implicit": "These are categorized by their internal complexity and organization.",
+      "explicit": "Think of the distinction between those with a nucleus and those without.",
+      "updatedAt": "2026-12-09T05:30:54.246Z"
+    },
+    "mxbj8za3vg1tyr4": {
+      "vague": "What causes objects to move or stop?",
+      "implicit": "Consider fundamental interactions in physics.",
+      "explicit": "Think of the pull of the earth or the resistance between surfaces.",
+      "updatedAt": "2026-12-09T05:30:54.246Z"
+    },
+    "mxbj8za4exv2nj8": {
+      "vague": "Consider the internal anatomy of a human.",
+      "implicit": "These are specialized structures performing vital functions.",
+      "explicit": "Think of the pump that circulates blood or the filter that processes toxins.",
+      "updatedAt": "2026-12-09T05:30:54.246Z"
+    },
+    "mxbj8za5ljbvd26": {
+      "vague": "Think of tools that make work easier.",
+      "implicit": "These rely on physical principles to provide mechanical advantage.",
+      "explicit": "Think of a rigid bar pivoting on a point or a wheel with a rope.",
+      "updatedAt": "2026-12-09T05:30:54.246Z"
+    },
+    "mxbj8za5yo92jyy": {
+      "vague": "Essential nutrients for human health.",
+      "implicit": "These are organic compounds required in small quantities.",
+      "explicit": "Think of the ones found in citrus fruits or sunlight exposure.",
+      "updatedAt": "2026-12-09T05:30:54.247Z"
     }
   }
 }
