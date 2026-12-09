@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:22:49.300Z",
+  "publishedAt": "2026-12-09T05:23:05.791Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -7694,6 +7694,156 @@
       "implicit": "These events triggered a decade of global financial hardship.",
       "explicit": "The events involve the collapse of the New York trading floor and the widespread failure of financial institutions.",
       "updatedAt": "2026-12-09T05:22:49.027Z"
+    },
+    "mxbi92o804d3opz": {
+      "vague": "Think of the cultural rebirth in Europe.",
+      "implicit": "Consider masters of the Italian High period.",
+      "explicit": "One painted a famous mural of a last supper, another sculpted a giant marble figure, and the third is known for his school of philosophy fresco.",
+      "updatedAt": "2026-12-09T05:23:05.531Z"
+    },
+    "mxbi92o8atdtkdj": {
+      "vague": "Look at the intellectual movement of the 18th century.",
+      "implicit": "Focus on French and English political philosophers.",
+      "explicit": "One wrote about social contracts and natural rights, the other was a prolific satirist known for his wit and advocacy for civil liberties.",
+      "updatedAt": "2026-12-09T05:23:05.531Z"
+    },
+    "mxbi92o85wv6ta0": {
+      "vague": "Consider the conflict that birthed a new nation.",
+      "implicit": "Think of turning points in the 1770s and 1780s.",
+      "explicit": "One was the first clash of arms, one was a major turning point in New York, and the final one saw the surrender of the British army.",
+      "updatedAt": "2026-12-09T05:23:05.532Z"
+    },
+    "mxbi92o8tqkohky": {
+      "vague": "Think of the great empire in South Asia.",
+      "implicit": "Consider rulers from the 16th to 18th centuries.",
+      "explicit": "One was the third ruler known for religious tolerance, the other was the sixth ruler who expanded the borders to their greatest extent.",
+      "updatedAt": "2026-12-09T05:23:05.532Z"
+    },
+    "mxbi92o8zfl3nrp": {
+      "vague": "Think of the global tensions between two superpowers.",
+      "implicit": "Consider conflicts where major powers supported opposing sides.",
+      "explicit": "One involved a peninsula in East Asia, one a Southeast Asian nation, and one a mountainous country in Central Asia.",
+      "updatedAt": "2026-12-09T05:23:05.532Z"
+    },
+    "mxbi92o85thv1k6": {
+      "vague": "Think of historical powers on the African continent.",
+      "implicit": "Consider empires that thrived before the colonial era.",
+      "explicit": "One dominated the Sahel region through gold trade, another was a powerful trading state in the Horn of Africa.",
+      "updatedAt": "2026-12-09T05:23:05.532Z"
+    },
+    "mxbi92o8ofikl5q": {
+      "vague": "Consider foundational texts for individual rights.",
+      "implicit": "Think of legal milestones in Western history.",
+      "explicit": "One was signed at Runnymede, one is a set of amendments to a US constitution, and one was adopted by the UN after WWII.",
+      "updatedAt": "2026-12-09T05:23:05.532Z"
+    },
+    "mxbi92o9jyf8tou": {
+      "vague": "Think of the era that changed how goods were produced.",
+      "implicit": "Consider machines that powered factories and farming.",
+      "explicit": "One machine utilized pressurized vapor to create motion, the other revolutionized the processing of a specific plant fiber.",
+      "updatedAt": "2026-12-09T05:23:05.533Z"
+    },
+    "mxbi92o904rzwq4": {
+      "vague": "Think of the global conflict starting in 1914.",
+      "implicit": "Consider the trench warfare on the Western Front.",
+      "explicit": "One took place in 1916 and is known for its massive casualties, the other was a major defensive success for the French early in the war.",
+      "updatedAt": "2026-12-09T05:23:05.533Z"
+    },
+    "mxbi92o917f62ol": {
+      "vague": "Think of explorers from the Iberian Peninsula.",
+      "implicit": "Focus on those who claimed lands in the Americas.",
+      "explicit": "One led the expedition that toppled the Aztec Empire, another conquered the Inca, and the third is credited with reaching the Pacific Ocean.",
+      "updatedAt": "2026-12-09T05:23:05.533Z"
+    },
+    "mxbi92o9ecqr4ri": {
+      "vague": "Think of the shift in understanding the physical world.",
+      "implicit": "Consider figures who challenged geocentrism or defined gravity.",
+      "explicit": "One proposed a sun-centered model, one refined the telescope for astronomical observation, and one formulated the laws of motion.",
+      "updatedAt": "2026-12-09T05:23:05.534Z"
+    },
+    "mxbi92o9f6m3c8r": {
+      "vague": "Think of historical Islamic empires.",
+      "implicit": "Consider the successions following the Prophet.",
+      "explicit": "One was the first dynasty after the initial four leaders, one was the successor dynasty that presided over a golden age, and the last refers to the initial four guided rulers.",
+      "updatedAt": "2026-12-09T05:23:05.534Z"
+    },
+    "mxbi92ob44qvy3l": {
+      "vague": "Think of landmark legal decisions in the United States.",
+      "implicit": "Consider cases that established judicial power or civil rights.",
+      "explicit": "One established the principle of judicial review, the other ended the doctrine of separate but equal in schools.",
+      "updatedAt": "2026-12-09T05:23:05.534Z"
+    },
+    "mxbi92oew2kbokc": {
+      "vague": "Think of the earliest cradles of human society.",
+      "implicit": "Consider river valley cultures.",
+      "explicit": "One is located in Mesopotamia, one in the Nile valley, and one in the Indus river region.",
+      "updatedAt": "2026-12-09T05:23:05.534Z"
+    },
+    "mxbi92oegfl5pll": {
+      "vague": "Think of the underlying tensions that led to WWI.",
+      "implicit": "Consider the geopolitical environment of early 20th century Europe.",
+      "explicit": "One involves the desire for global dominance through colonies, another involves the formation of defensive pacts between nations.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbi92oeho8x04w": {
+      "vague": "Think of 19th-century European travel in Africa.",
+      "implicit": "Consider those who mapped the interior of the continent.",
+      "explicit": "One was a Scottish missionary, one was a journalist sent to find him, and one was a Scottish explorer who sought the source of the Niger River.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbi92og4xablpk": {
+      "vague": "Think of the massive land acquisition by the US.",
+      "implicit": "Consider the deal made with France in the early 19th century.",
+      "explicit": "This event effectively doubled the size of the young nation and was purchased from Napoleon.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbiduxdpyhb1m2": {
+      "vague": "It is a basic arithmetic operation.",
+      "implicit": "The sum is greater than ten.",
+      "explicit": "It is the result of adding five to seven.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbiduxfxgskyaj": {
+      "vague": "Think of the number that, when multiplied by itself, equals the target.",
+      "implicit": "It is a dozen.",
+      "explicit": "It is the value of the root of one hundred forty-four.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbiduxgnri5zxb": {
+      "vague": "This is a product of two integers.",
+      "implicit": "It is a multiple of ten.",
+      "explicit": "It is the result of four times fifteen.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbiduxg1yovmcj": {
+      "vague": "This is a basic division problem.",
+      "implicit": "The quotient is a single digit.",
+      "explicit": "It is the result of dividing one hundred by twenty.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbiduxgzwzjzbs": {
+      "vague": "This is an exponentiation problem.",
+      "implicit": "The base is two and the exponent is three.",
+      "explicit": "It is two multiplied by itself three times.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbiduxhhyonufj": {
+      "vague": "Think of a common geometric shape.",
+      "implicit": "It has more than four sides.",
+      "explicit": "It is a polygon with the same number of sides as a cube has faces.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbiduxhkw67j3d": {
+      "vague": "This is a subtraction problem.",
+      "implicit": "The result is in the thirties.",
+      "explicit": "It is the difference between fifty and eighteen.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
+    },
+    "mxbiduxh6jx3ua0": {
+      "vague": "This is a famous mathematical constant.",
+      "implicit": "It relates to the circumference of a circle.",
+      "explicit": "It is the value often approximated as three point one four.",
+      "updatedAt": "2026-12-09T05:23:05.535Z"
     }
   }
 }
