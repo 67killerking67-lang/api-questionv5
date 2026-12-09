@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:01:07.416Z",
+  "publishedAt": "2026-12-09T06:01:24.476Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -28058,6 +28058,156 @@
       "implicit": "Think about what contains the seeds of the plant.",
       "explicit": "Since it develops from a flower and houses seeds, it is botanically a fruit.",
       "updatedAt": "2026-12-09T06:01:07.146Z"
+    },
+    "mxbk02smyxylks0": {
+      "vague": "Consider the origin of common kitchen spices.",
+      "implicit": "Think about how processing changes the appearance of a single vine product.",
+      "explicit": "Both varieties come from the berries of the Piper nigrum vine.",
+      "updatedAt": "2026-12-09T06:01:24.236Z"
+    },
+    "mxbk02smtrsrz8x": {
+      "vague": "Think about the history of famous pastries.",
+      "implicit": "The pastry has roots in Austrian baking traditions.",
+      "explicit": "The kipferl, a predecessor to this crescent-shaped treat, was created in Vienna.",
+      "updatedAt": "2026-12-09T06:01:24.236Z"
+    },
+    "mxbk02snghcf86i": {
+      "vague": "Consider the base ingredient for this plant-based staple.",
+      "implicit": "It is derived from legumes, not animal products.",
+      "explicit": "This product is made by coagulating soy liquid.",
+      "updatedAt": "2026-12-09T06:01:24.236Z"
+    },
+    "mxbk02so4js8um7": {
+      "vague": "Look at global beverage consumption statistics.",
+      "implicit": "Consider the popularity of tea on a worldwide scale.",
+      "explicit": "Tea remains the most consumed beverage globally after water.",
+      "updatedAt": "2026-12-09T06:01:24.237Z"
+    },
+    "mxbk02sobtiank0": {
+      "vague": "Think about early agricultural experiments outside of Earth.",
+      "implicit": "The crop was chosen for its ability to survive in a controlled environment.",
+      "explicit": "In 1995, NASA successfully grew this tuber aboard the shuttle Columbia.",
+      "updatedAt": "2026-12-09T06:01:24.237Z"
+    },
+    "mxbk02soxi53m22": {
+      "vague": "Consider the source of common aromatic spices.",
+      "implicit": "It is harvested from the woody part of a specific plant.",
+      "explicit": "This spice is obtained by peeling and drying the protective layer of Cinnamomum trees.",
+      "updatedAt": "2026-12-09T06:01:24.237Z"
+    },
+    "mxbk02sq27x785w": {
+      "vague": "Consider the composition of common culinary seasoning blends.",
+      "implicit": "It is a mixture of various ground dried ingredients.",
+      "explicit": "There is no single botanical source for this blend; it varies by region and recipe.",
+      "updatedAt": "2026-12-09T06:01:24.237Z"
+    },
+    "mxbk02srxpv9jfn": {
+      "vague": "Think about record-breaking culinary discoveries.",
+      "implicit": "The location is known for high-quality fungi.",
+      "explicit": "A massive specimen weighing over one kilogram was unearthed in the Umbria region.",
+      "updatedAt": "2026-12-09T06:01:24.237Z"
+    },
+    "mxbk02srvvz1itz": {
+      "vague": "Consider the chemical reaction involved in food preparation.",
+      "implicit": "A volatile gas is released when the cells are damaged.",
+      "explicit": "The reaction produces syn-propanethial-S-oxide, which irritates the eyes.",
+      "updatedAt": "2026-12-09T06:01:24.237Z"
+    },
+    "mxbk02sszcennpx": {
+      "vague": "Consider how high-frequency waves affect certain produce.",
+      "implicit": "The internal structure of this item reacts to rapid heating.",
+      "explicit": "The high water content and specific shape cause an electrical arc between two halves.",
+      "updatedAt": "2026-12-09T06:01:24.237Z"
+    },
+    "mxbk05rpl2ghymm": {
+      "vague": "Consider the botanical classification of this snack.",
+      "implicit": "It grows underground, unlike tree-borne varieties.",
+      "explicit": "Botanically, this is a legume, not a drupe or seed from a tree.",
+      "updatedAt": "2026-12-09T06:01:24.238Z"
+    },
+    "mxbk05rt2vgg14j": {
+      "vague": "Consider the authenticity of common condiment ingredients.",
+      "implicit": "The genuine article is difficult to cultivate and expensive.",
+      "explicit": "Most commercial green paste is a blend of the root of a different cruciferous plant and food coloring.",
+      "updatedAt": "2026-12-09T06:01:24.238Z"
+    },
+    "mxbk05s206b5cs5": {
+      "vague": "Think about the geographical origin of this staple crop.",
+      "implicit": "It was brought to the Old World after the Age of Discovery.",
+      "explicit": "This tuber originated in the Andes mountains of South America.",
+      "updatedAt": "2026-12-09T06:01:24.238Z"
+    },
+    "mxbk05s4wb4t3j0": {
+      "vague": "Consider the botanical definition of this creamy food.",
+      "implicit": "It contains a seed and develops from a flower.",
+      "explicit": "Because it develops from the ovary of a flowering plant, it is classified as a berry.",
+      "updatedAt": "2026-12-09T06:01:24.238Z"
+    },
+    "mxbk05s6qxlqcf6": {
+      "vague": "Think about the difference between culinary and botanical definitions.",
+      "implicit": "It contains seeds and develops from the ovary of a flower.",
+      "explicit": "Despite being used in savory cooking, it meets the scientific criteria for this category.",
+      "updatedAt": "2026-12-09T06:01:24.238Z"
+    },
+    "mxbk05sbeu5lztp": {
+      "vague": "Consider the classification of this pungent bulb.",
+      "implicit": "It is not a leaf, root, or stem vegetable.",
+      "explicit": "It is botanically classified as a bulb, part of the Allium genus.",
+      "updatedAt": "2026-12-09T06:01:24.238Z"
+    },
+    "mxbk05scxkhkuhp": {
+      "vague": "Think about what this scale measures in food.",
+      "implicit": "It is related to the sensation of heat or irritation.",
+      "explicit": "The scale quantifies the concentration of capsaicinoids.",
+      "updatedAt": "2026-12-09T06:01:24.238Z"
+    },
+    "mxbk05sdn2w70oy": {
+      "vague": "Consider the raw material used for this snack.",
+      "implicit": "It is a specific variety of a common cereal grain.",
+      "explicit": "It comes from a variety of Zea mays that has a hard shell.",
+      "updatedAt": "2026-12-09T06:01:24.238Z"
+    },
+    "mxbk05sgll9685y": {
+      "vague": "Consider the history of popular restaurant dishes.",
+      "implicit": "The creator was an immigrant working in Mexico.",
+      "explicit": "It was created by a chef in Tijuana, Mexico.",
+      "updatedAt": "2026-12-09T06:01:24.239Z"
+    },
+    "mxbk05shdjacoxv": {
+      "vague": "Think about why certain foods are restricted for pets.",
+      "implicit": "It contains stimulants that animals cannot metabolize efficiently.",
+      "explicit": "Theobromine is the compound responsible for the adverse effects.",
+      "updatedAt": "2026-12-09T06:01:24.239Z"
+    },
+    "mxbk05sjbhp7uyk": {
+      "vague": "Consider the botanical classification of this purple vegetable.",
+      "implicit": "It develops from a single ovary and contains seeds.",
+      "explicit": "Despite its culinary use, it is scientifically categorized as a fruit of the berry type.",
+      "updatedAt": "2026-12-09T06:01:24.239Z"
+    },
+    "mxbk05skzw68wnv": {
+      "vague": "Consider the water composition of this large fruit.",
+      "implicit": "The percentage is significantly higher than half.",
+      "explicit": "The water content is approximately 92 percent.",
+      "updatedAt": "2026-12-09T06:01:24.239Z"
+    },
+    "mxbk05slyuo7fxn": {
+      "vague": "Consider the unique reproductive cycle of this fruit.",
+      "implicit": "It requires a specific insect for fertilization.",
+      "explicit": "A tiny insect enters the interior to lay eggs and pollinate the flowers.",
+      "updatedAt": "2026-12-09T06:01:24.239Z"
+    },
+    "mxbk05slgry8sq0": {
+      "vague": "Consider the ancient history of food production.",
+      "implicit": "Evidence of this process dates back thousands of years before that era.",
+      "explicit": "Archaeological findings show evidence of production as early as 8,000 years ago.",
+      "updatedAt": "2026-12-09T06:01:24.239Z"
+    },
+    "mxbk05sn8s7u39p": {
+      "vague": "Think about the origin story of this pastry.",
+      "implicit": "The shape was inspired by a victory in a different country.",
+      "explicit": "It was inspired by the Austrian kipferl, which commemorates a victory over the Ottoman Empire.",
+      "updatedAt": "2026-12-09T06:01:24.239Z"
     }
   }
 }
