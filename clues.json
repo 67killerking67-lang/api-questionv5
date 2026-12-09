@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:44:44.659Z",
+  "publishedAt": "2026-12-09T05:45:03.665Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -20144,6 +20144,150 @@
       "implicit": "These are five interconnected basins on the border of two countries.",
       "explicit": "Think of the largest group of freshwater lakes on Earth by surface area.",
       "updatedAt": "2026-12-09T05:44:44.403Z"
+    },
+    "mxbjgu2335qxob3": {
+      "vague": "Look at the northern portion of the Western Hemisphere.",
+      "implicit": "These nations span from the Arctic to the tropical isthmus.",
+      "explicit": "Consider the three largest sovereign states on the continent.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu24c6z2f5t": {
+      "vague": "Focus on an island nation in Northwestern Europe.",
+      "implicit": "It is a sovereign state composed of four distinct historical regions.",
+      "explicit": "Think of the political union involving the home nations of the British Isles.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu265no6j6r": {
+      "vague": "Look at the northeastern shore of a major European sea.",
+      "implicit": "These three nations gained independence from the Soviet Union.",
+      "explicit": "They are located along the eastern coast of the sea named after their region.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu27kv9fnzm": {
+      "vague": "Look at a low-lying region in Western Europe.",
+      "implicit": "This is a political and economic union of three neighboring nations.",
+      "explicit": "The name is a portmanteau of the three member states.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu29iuxnngt": {
+      "vague": "These are the most powerful nations in a global peacekeeping body.",
+      "implicit": "They hold veto power within the organization's primary decision-making council.",
+      "explicit": "They are the five victors of the Second World War with permanent seats.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu2aazlrkxm": {
+      "vague": "Look at an archipelago in East Asia.",
+      "implicit": "These are the primary landmasses making up the nation.",
+      "explicit": "The largest is home to the capital, while the others are to the north, west, and south.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu2blsau74f": {
+      "vague": "Look at the southwestern corner of Europe.",
+      "implicit": "These three political entities occupy the landmass separated from the rest of the continent by the Pyrenees.",
+      "explicit": "One is a large kingdom, one is a republic on the coast, and one is a tiny landlocked microstate.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu2czxq0lhc": {
+      "vague": "These surround the largest inland body of water in the world.",
+      "implicit": "The region connects Eastern Europe, the Caucasus, and Central Asia.",
+      "explicit": "They include the largest nation in the world and four others spanning the sea's perimeter.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu2dkv4vc4x": {
+      "vague": "These are the massive landmasses surrounded by water.",
+      "implicit": "Exclude the continents; focus on the largest individual land bodies.",
+      "explicit": "The largest is Arctic, the second is in Oceania, the third is in Southeast Asia, and the fourth is off the coast of Africa.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu2eyjkx9kv": {
+      "vague": "Look at the easternmost projection of the African continent.",
+      "implicit": "This region is often associated with a specific peninsula jutting into the Indian Ocean.",
+      "explicit": "These three nations lie near the Bab-el-Mandeb strait.",
+      "updatedAt": "2026-12-09T05:45:03.402Z"
+    },
+    "mxbjgu2fuj11zld": {
+      "vague": "These are vast arid regions on a southern continent.",
+      "implicit": "They cover a significant portion of the interior of the island continent.",
+      "explicit": "They are named after a queen, a geological feature, and a local indigenous term.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2h2vv03s6": {
+      "vague": "Look at the southwestern region of the United States.",
+      "implicit": "This is the only place where four state boundaries meet at a single point.",
+      "explicit": "The states are arranged in a cross-like formation around a central monument.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2irlusspd": {
+      "vague": "These are the nations of a specific northern European region.",
+      "implicit": "They share cultural and historical ties in the far north.",
+      "explicit": "The group includes three mainland nations and two major island-based nations.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2i8tky73h": {
+      "vague": "Look at the northwestern corner of the African continent.",
+      "implicit": "This region is defined by the Atlas Mountains and the Mediterranean coast.",
+      "explicit": "These three nations share a common historical and cultural identity west of Egypt.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2jqmbyhg9": {
+      "vague": "These are the major elevated terrains across the North American continent.",
+      "implicit": "They run from the west coast, through the center, to the east coast.",
+      "explicit": "Think of the massive western chain, the eastern fold belt, and the high range in California.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2jmk3x7mj": {
+      "vague": "Look at a landlocked nation in the heart of Europe.",
+      "implicit": "It is surrounded by four major European powers.",
+      "explicit": "The neighbors include a large nation to the west, one to the north, one to the south, and one to the east.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2kbku3jng": {
+      "vague": "These are the most populous urban areas on the planet.",
+      "implicit": "They are all located in Asia.",
+      "explicit": "One is in Japan, one is in India, and one is in China.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2klkbvpko": {
+      "vague": "Look at the mountainous isthmus between the Black and Caspian Seas.",
+      "implicit": "These three nations are located in the region between Russia and the Middle East.",
+      "explicit": "They are the three post-Soviet republics situated in this mountain range.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2k8hz2iru": {
+      "vague": "These are the broad categories used to classify weather patterns globally.",
+      "implicit": "They range from the equator to the poles.",
+      "explicit": "The categories are based on temperature and precipitation levels.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2l6ln4jey": {
+      "vague": "These are the primary water arteries of the South American continent.",
+      "implicit": "They flow through the continent's major rainforests and plains.",
+      "explicit": "One is the world's largest by volume, one flows through the southern plains, and one is in the north.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2nrl5bvte": {
+      "vague": "These are the largest islands in the Caribbean Sea.",
+      "implicit": "They form the northern boundary of the Caribbean basin.",
+      "explicit": "The group includes the largest island, the second largest, and two others to the east.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2n6ply16h": {
+      "vague": "Look at the nations bordering a large Central European country to the east.",
+      "implicit": "These nations are situated between the Baltic Sea and the Black Sea.",
+      "explicit": "They include one Baltic state and two Slavic nations.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2obbmlt9p": {
+      "vague": "These are the nations located in the heart of the Eurasian landmass.",
+      "implicit": "They are all post-Soviet states ending in a specific suffix.",
+      "explicit": "They include the largest landlocked country and four others in the region.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2of7yh9rp": {
+      "vague": "These are the most expansive nations by total landmass.",
+      "implicit": "They are the top three in the world.",
+      "explicit": "One is in Eurasia, one is in North America, and one is in East Asia.",
+      "updatedAt": "2026-12-09T05:45:03.403Z"
     }
   }
 }
