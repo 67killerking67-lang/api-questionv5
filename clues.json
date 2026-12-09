@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:27:12.235Z",
+  "publishedAt": "2026-12-09T06:27:22.466Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -38780,6 +38780,156 @@
       "implicit": "Consider whether existence depends on human observation.",
       "explicit": "The height of a natural formation is an objective fact regardless of whether it has been mapped.",
       "updatedAt": "2026-12-09T06:27:11.949Z"
+    },
+    "mxbkrbfhvxc8hs9": {
+      "vague": "Consider the profession mentioned.",
+      "implicit": "Focus on the primary function of the role.",
+      "explicit": "The occupation involves processing livestock, not measuring body mass.",
+      "updatedAt": "2026-12-09T06:27:22.185Z"
+    },
+    "mxbkrbfja5m5tii": {
+      "vague": "Think about how language is documented.",
+      "implicit": "Consider the specific term used for the concept of being wrong.",
+      "explicit": "The word itself is defined by its own spelling.",
+      "updatedAt": "2026-12-09T06:27:22.185Z"
+    },
+    "mxbkrbfkq7wo7q0": {
+      "vague": "Consider the environment described.",
+      "implicit": "Aquatic life remains contained unless removed.",
+      "explicit": "Biological processes do not remove items from a sealed glass container.",
+      "updatedAt": "2026-12-09T06:27:22.186Z"
+    },
+    "mxbkrbflikxp0if": {
+      "vague": "Consider the power source.",
+      "implicit": "Think about the emissions of the vehicle type mentioned.",
+      "explicit": "The vehicle type does not produce combustion byproducts.",
+      "updatedAt": "2026-12-09T06:27:22.186Z"
+    },
+    "mxbkrbfmfeu6zlk": {
+      "vague": "Think about time.",
+      "implicit": "It is a point in the future.",
+      "explicit": "Once it arrives, it is no longer the future.",
+      "updatedAt": "2026-12-09T06:27:22.186Z"
+    },
+    "mxbkrbfn36zzkrr": {
+      "vague": "Consider the sequence of ignition.",
+      "implicit": "You need a tool to start the others.",
+      "explicit": "The item that produces the spark must be activated first.",
+      "updatedAt": "2026-12-09T06:27:22.186Z"
+    },
+    "mxbkrbfprqkzcms": {
+      "vague": "Consider the status of the person involved.",
+      "implicit": "Think about the timeline of the relationship.",
+      "explicit": "A person who has a widow is no longer living.",
+      "updatedAt": "2026-12-09T06:27:22.186Z"
+    },
+    "mxbkrbfqcuc26yq": {
+      "vague": "Consider a common household item.",
+      "implicit": "It is used after bathing.",
+      "explicit": "It absorbs moisture from surfaces.",
+      "updatedAt": "2026-12-09T06:27:22.186Z"
+    },
+    "mxbkrbfr1jdy1zc": {
+      "vague": "Consider the subject of the image.",
+      "implicit": "Think about familial relationships.",
+      "explicit": "The person in the image is a relative of the viewer.",
+      "updatedAt": "2026-12-09T06:27:22.187Z"
+    },
+    "mxbkrbfsug23sip": {
+      "vague": "Think about the mechanics of overtaking.",
+      "implicit": "Consider the position of the person being overtaken.",
+      "explicit": "You cannot pass someone who is already behind you.",
+      "updatedAt": "2026-12-09T06:27:22.187Z"
+    },
+    "mxbkrbfu9s89wex": {
+      "vague": "Think about stationery.",
+      "implicit": "It is used for mailing.",
+      "explicit": "It stays in the corner of an envelope.",
+      "updatedAt": "2026-12-09T06:27:22.188Z"
+    },
+    "mxbkrbfwpzrq7g1": {
+      "vague": "Consider the gender of the parent.",
+      "implicit": "The parent is not the father.",
+      "explicit": "A child can have two parents.",
+      "updatedAt": "2026-12-09T06:27:22.188Z"
+    },
+    "mxbkrbfxvp5rsw0": {
+      "vague": "Think about musical instruments.",
+      "implicit": "It has a board used for input.",
+      "explicit": "It produces sound, not access to rooms.",
+      "updatedAt": "2026-12-09T06:27:22.188Z"
+    },
+    "mxbkrbfytvbrl3l": {
+      "vague": "Think about clothing or containers.",
+      "implicit": "It is used to hold liquids.",
+      "explicit": "It is a vessel for drinking.",
+      "updatedAt": "2026-12-09T06:27:22.188Z"
+    },
+    "mxbkrbfzmr41yeq": {
+      "vague": "Think about timekeeping.",
+      "implicit": "It has a face.",
+      "explicit": "It indicates the hour and minute.",
+      "updatedAt": "2026-12-09T06:27:22.188Z"
+    },
+    "mxbkrbg01nhx5ld": {
+      "vague": "Consider basic arithmetic.",
+      "implicit": "Subtraction is the operation.",
+      "explicit": "The result of the calculation is accurate.",
+      "updatedAt": "2026-12-09T06:27:22.189Z"
+    },
+    "mxbkrbg18ew3lhf": {
+      "vague": "Think about the status of people after an event.",
+      "implicit": "Consider the definition of the term for those who survive.",
+      "explicit": "People who survive do not require burial.",
+      "updatedAt": "2026-12-09T06:27:22.189Z"
+    },
+    "mxbkrbg1dr8vgk7": {
+      "vague": "Consider the sequence of ignition.",
+      "implicit": "You need a tool to start the others.",
+      "explicit": "The item that produces the spark must be activated first.",
+      "updatedAt": "2026-12-09T06:27:22.189Z"
+    },
+    "mxbkrbg2dguyzmj": {
+      "vague": "Think about abstract concepts.",
+      "implicit": "It is something you can give.",
+      "explicit": "It is broken by speaking.",
+      "updatedAt": "2026-12-09T06:27:22.189Z"
+    },
+    "mxbkrbg3rmwebpm": {
+      "vague": "Think about a measurement.",
+      "implicit": "It is a personal statistic.",
+      "explicit": "It only increases over time.",
+      "updatedAt": "2026-12-09T06:27:22.189Z"
+    },
+    "mxbkrbg4lwmq2ok": {
+      "vague": "Think about clothing.",
+      "implicit": "It covers the hand.",
+      "explicit": "It is worn on the hand for warmth.",
+      "updatedAt": "2026-12-09T06:27:22.189Z"
+    },
+    "mxbkrbg53122o2v": {
+      "vague": "Think about movement.",
+      "implicit": "It is what you leave behind when walking.",
+      "explicit": "They are marks left on the ground.",
+      "updatedAt": "2026-12-09T06:27:22.189Z"
+    },
+    "mxbkrbg66ifgjjg": {
+      "vague": "Think about food preparation.",
+      "implicit": "It is a common breakfast item.",
+      "explicit": "The shell must be cracked to access the contents.",
+      "updatedAt": "2026-12-09T06:27:22.190Z"
+    },
+    "mxbkrbg7bcr42p4": {
+      "vague": "Think about kitchen tools.",
+      "implicit": "It is used for cleaning.",
+      "explicit": "It is a porous object used to absorb liquid.",
+      "updatedAt": "2026-12-09T06:27:22.190Z"
+    },
+    "mxbkrbg7epg8u39": {
+      "vague": "Think about a state of being.",
+      "implicit": "Consider the current moment.",
+      "explicit": "It asks if you are currently asleep.",
+      "updatedAt": "2026-12-09T06:27:22.190Z"
     }
   }
 }
