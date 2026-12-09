@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:12:15.891Z",
+  "publishedAt": "2026-12-09T06:12:36.524Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -31916,6 +31916,156 @@
       "implicit": "Think about the mathematical condition for two operators not to share a basis.",
       "explicit": "Does the inability of two operators to commute lead to a fundamental limit on precision?",
       "updatedAt": "2026-12-09T06:12:15.630Z"
+    },
+    "mxbk8nnkt58yg0q": {
+      "vague": "Consider the coupling of angular momentum.",
+      "implicit": "Think about the addition of two spin-1/2 particles.",
+      "explicit": "The resultant value for a pair of half-integer spins is either 0 or 1, with the former having no degeneracy.",
+      "updatedAt": "2026-12-09T06:12:36.205Z"
+    },
+    "mxbk8nnl0kynl3m": {
+      "vague": "Think about the wave function representation.",
+      "implicit": "Consider the linear combination of basis vectors.",
+      "explicit": "A system is described by a probability amplitude distribution across multiple basis states simultaneously.",
+      "updatedAt": "2026-12-09T06:12:36.206Z"
+    },
+    "mxbk8nnmj9vdc5q": {
+      "vague": "Consider the conditions for semiclassical approximations.",
+      "implicit": "This method relies on the potential changing slowly relative to the wavelength.",
+      "explicit": "It is invalid when the potential varies significantly over the de Broglie wavelength.",
+      "updatedAt": "2026-12-09T06:12:36.206Z"
+    },
+    "mxbk8nnnqol468z": {
+      "vague": "Think about adiabatic evolution.",
+      "implicit": "Consider a parameter space loop.",
+      "explicit": "A system evolving slowly along a closed path acquires a phase factor related to the curvature of the parameter space.",
+      "updatedAt": "2026-12-09T06:12:36.206Z"
+    },
+    "mxbk8nnotppn18a": {
+      "vague": "Think about the unification of physical frameworks.",
+      "implicit": "Consider the marriage of local operators and Lorentz invariance.",
+      "explicit": "This framework extends the principles of waves to include special relativity.",
+      "updatedAt": "2026-12-09T06:12:36.206Z"
+    },
+    "mxbk8nnp6jb3n28": {
+      "vague": "Consider the nature of the vacuum.",
+      "implicit": "Think about forces between uncharged plates.",
+      "explicit": "The restriction of modes between conducting surfaces leads to a measurable pressure difference.",
+      "updatedAt": "2026-12-09T06:12:36.206Z"
+    },
+    "mxbk8nnqil2fbd6": {
+      "vague": "Consider the fundamental forces.",
+      "implicit": "Think about the interaction between quarks and gluons.",
+      "explicit": "This theory governs the strong nuclear interaction, not the one responsible for beta decay.",
+      "updatedAt": "2026-12-09T06:12:36.206Z"
+    },
+    "mxbk8nnsy6vdr6r": {
+      "vague": "Think about information theory in physics.",
+      "implicit": "Consider a subsystem of a larger bipartite system.",
+      "explicit": "The von Neumann entropy of a reduced density matrix quantifies the correlation between parts.",
+      "updatedAt": "2026-12-09T06:12:36.206Z"
+    },
+    "mxbk8nnt3oejkv0": {
+      "vague": "Consider the mathematical structure of forces.",
+      "implicit": "Think about Yang-Mills theory.",
+      "explicit": "The symmetry groups SU(3), SU(2), and U(1) define the interactions of the Standard Model.",
+      "updatedAt": "2026-12-09T06:12:36.207Z"
+    },
+    "mxbk8nnvfayvv13": {
+      "vague": "Consider relativistic wave equations.",
+      "implicit": "Think about the scalar field equation.",
+      "explicit": "This equation is second-order in time and describes particles with zero intrinsic angular momentum.",
+      "updatedAt": "2026-12-09T06:12:36.207Z"
+    },
+    "mxbk8nnw4cc1690": {
+      "vague": "Consider the stability of quantum information.",
+      "implicit": "Think about environmental interaction.",
+      "explicit": "The loss of coherence due to external noise necessitates active stabilization.",
+      "updatedAt": "2026-12-09T06:12:36.207Z"
+    },
+    "mxbk8nnx7xgpjt5": {
+      "vague": "Consider the role of potentials.",
+      "implicit": "Think about magnetic flux in a solenoid.",
+      "explicit": "Even when the field is zero, the vector potential influences the phase of a particle.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8nnybkqpcob": {
+      "vague": "Consider the foundations of measurement.",
+      "implicit": "Think about the impossibility of pre-existing values.",
+      "explicit": "This theorem proves that the result of an observation depends on the experimental setup.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8no0hmb78j5": {
+      "vague": "Consider the behavior of complex systems.",
+      "implicit": "Think about the difference between regular and irregular dynamics.",
+      "explicit": "Systems with regular, integrable classical limits do not exhibit the sensitive dependence characteristic of this phenomenon.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8no28ixqxf3": {
+      "vague": "Consider information processing limits.",
+      "implicit": "Think about the linearity of the Schrödinger equation.",
+      "explicit": "Unitary evolution prevents the creation of an identical copy of an arbitrary unknown state.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8no32u8yv4v": {
+      "vague": "Consider global properties of systems.",
+      "implicit": "Think about ground state degeneracy.",
+      "explicit": "The properties are protected by the global structure, making them immune to local noise.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8no4md8rzm5": {
+      "vague": "Consider symmetry and angular momentum.",
+      "implicit": "Think about the reduction of matrix elements.",
+      "explicit": "It separates the physical geometry from the dynamics using Clebsch-Gordan coefficients.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8no5ir0agye": {
+      "vague": "Consider particle statistics and dimensions.",
+      "implicit": "Think about fractional statistics.",
+      "explicit": "These particles emerge specifically in systems restricted to two spatial dimensions.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8no63ray46a": {
+      "vague": "Consider the role of observation.",
+      "implicit": "Think about time evolution.",
+      "explicit": "Continuous monitoring prevents a system from transitioning out of its initial state.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8no7mgv6zda": {
+      "vague": "Consider dimensionality and order.",
+      "implicit": "Think about fluctuations at low temperatures.",
+      "explicit": "Thermal fluctuations are strong enough to destroy long-range order in systems with continuous symmetries in low dimensions.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8no8bxdjung": {
+      "vague": "Consider collective excitations.",
+      "implicit": "Think about quasiparticle creation.",
+      "explicit": "It maps interacting particle operators to non-interacting quasiparticle operators.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8no9vwp073u": {
+      "vague": "Consider the structure of observables.",
+      "implicit": "Think about the lattice of projections.",
+      "explicit": "The logic of physical events fails to satisfy the distributive law found in classical Boolean algebra.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8sdbpos14rx": {
+      "vague": "Consider the nature of quantum states.",
+      "implicit": "Think about wave-like behavior.",
+      "explicit": "A system can exist as a sum of multiple basis states simultaneously.",
+      "updatedAt": "2026-12-09T06:12:36.208Z"
+    },
+    "mxbk8sdgsi0kl6p": {
+      "vague": "Consider measurement limits.",
+      "implicit": "Think about conjugate variables.",
+      "explicit": "The more precisely one property is defined, the less precisely the other can be known.",
+      "updatedAt": "2026-12-09T06:12:36.209Z"
+    },
+    "mxbk8sdvt1i7bcp": {
+      "vague": "Consider particle classification.",
+      "implicit": "Think about the Pauli exclusion principle.",
+      "explicit": "Particles with half-integer spin follow Fermi-Dirac statistics.",
+      "updatedAt": "2026-12-09T06:12:36.209Z"
     }
   }
 }
