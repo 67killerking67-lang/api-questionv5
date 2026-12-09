@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:26:03.228Z",
+  "publishedAt": "2026-12-09T06:26:14.969Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -38048,6 +38048,144 @@
       "implicit": "It is a trick regarding the nature of the object.",
       "explicit": "Since objects cannot jump, you can clear any of them.",
       "updatedAt": "2026-12-09T06:26:02.963Z"
+    },
+    "mxbkqo4slobf84u": {
+      "vague": "Consider common household tools.",
+      "implicit": "It is used for joining fabric.",
+      "explicit": "It has a sharp point and a small hole at the top.",
+      "updatedAt": "2026-12-09T06:26:14.711Z"
+    },
+    "mxbkqo4tn26nbug": {
+      "vague": "Think about cleaning supplies.",
+      "implicit": "It is porous and absorbent.",
+      "explicit": "It is often found near a kitchen sink.",
+      "updatedAt": "2026-12-09T06:26:14.711Z"
+    },
+    "mxbkqo53pviim3q": {
+      "vague": "Think about natural landscapes.",
+      "implicit": "It flows from high ground to low ground.",
+      "explicit": "It has a bed but never sleeps.",
+      "updatedAt": "2026-12-09T06:26:14.711Z"
+    },
+    "mxbkqo54ge7u42q": {
+      "vague": "Focus on biological functions.",
+      "implicit": "It is essential for human survival.",
+      "explicit": "You can hold it for only a short time before needing to release it.",
+      "updatedAt": "2026-12-09T06:26:14.711Z"
+    },
+    "mxbkqo56qhuqfxo": {
+      "vague": "Think about municipal services.",
+      "implicit": "It deals with waste management.",
+      "explicit": "It is a heavy vehicle that collects household trash.",
+      "updatedAt": "2026-12-09T06:26:14.711Z"
+    },
+    "mxbkqsr5widm23e": {
+      "vague": "Consider linguistic wordplay.",
+      "implicit": "Look at the wording of the question itself.",
+      "explicit": "The query asks about a specific term describing a state of being wrong.",
+      "updatedAt": "2026-12-09T06:26:14.711Z"
+    },
+    "mxbkqsr7bag6eos": {
+      "vague": "Consider the definition of mass.",
+      "implicit": "Both items have the same specified weight.",
+      "explicit": "They are equivalent in their total heaviness.",
+      "updatedAt": "2026-12-09T06:26:14.712Z"
+    },
+    "mxbkqsrl41u28l7": {
+      "vague": "Consider the nature of dictionaries.",
+      "implicit": "It is a common linguistic joke.",
+      "explicit": "The query asks about the term for something that is not right.",
+      "updatedAt": "2026-12-09T06:26:14.712Z"
+    },
+    "mxbkqsrqmshqjhj": {
+      "vague": "Think about office or musical equipment.",
+      "implicit": "It is used for inputting data.",
+      "explicit": "It is a peripheral device with buttons for letters and numbers.",
+      "updatedAt": "2026-12-09T06:26:14.712Z"
+    },
+    "mxbkqsrtfgyjegq": {
+      "vague": "Think about word length properties.",
+      "implicit": "It is a five-letter term.",
+      "explicit": "Adding two letters makes the word smaller in meaning.",
+      "updatedAt": "2026-12-09T06:26:14.712Z"
+    },
+    "mxbkqss0mdjjund": {
+      "vague": "Focus on the structure of the word.",
+      "implicit": "It contains a single letter inside a wrapper.",
+      "explicit": "It is a common stationery item used for mailing letters.",
+      "updatedAt": "2026-12-09T06:26:14.712Z"
+    },
+    "mxbkqss3jr93vwm": {
+      "vague": "Focus on involuntary bodily actions.",
+      "implicit": "It is something you do constantly.",
+      "explicit": "It is the air you take into your lungs.",
+      "updatedAt": "2026-12-09T06:26:14.713Z"
+    },
+    "mxbkqss9ur2zrt1": {
+      "vague": "Think about tropical produce.",
+      "implicit": "It has a hard, fibrous outer shell.",
+      "explicit": "It is a large fruit with white meat and liquid inside.",
+      "updatedAt": "2026-12-09T06:26:14.713Z"
+    },
+    "mxbkqssaxykz2pw": {
+      "vague": "Consider physical interactions with water.",
+      "implicit": "The color or material does not change the physical state.",
+      "explicit": "Any object placed in water becomes saturated.",
+      "updatedAt": "2026-12-09T06:26:14.713Z"
+    },
+    "mxbkqssbhclec3n": {
+      "vague": "Think about games of chance.",
+      "implicit": "It is used for various card games.",
+      "explicit": "It contains four suits, one of which has a dozen plus one cards.",
+      "updatedAt": "2026-12-09T06:26:14.713Z"
+    },
+    "mxbkqssdkr6y9o6": {
+      "vague": "Think about small currency.",
+      "implicit": "It is a copper-colored coin.",
+      "explicit": "It features a profile of a historical president.",
+      "updatedAt": "2026-12-09T06:26:14.713Z"
+    },
+    "mxbkqssecgssfy9": {
+      "vague": "Think about the flow of time.",
+      "implicit": "It is the opposite of the past.",
+      "explicit": "It is the period of time that has not yet occurred.",
+      "updatedAt": "2026-12-09T06:26:14.714Z"
+    },
+    "mxbkr3f5vprnisy": {
+      "vague": "Consider biological capabilities.",
+      "implicit": "The subject mentioned cannot perform the action described.",
+      "explicit": "The creature in question is male.",
+      "updatedAt": "2026-12-09T06:26:14.714Z"
+    },
+    "mxbkr3f7p48417t": {
+      "vague": "Consider the calendar.",
+      "implicit": "Every month has at least this many days.",
+      "explicit": "All twelve months contain this number of days.",
+      "updatedAt": "2026-12-09T06:26:14.714Z"
+    },
+    "mxbkr3f9n1jr10a": {
+      "vague": "Consider the logic of the relationship.",
+      "implicit": "The person mentioned is deceased.",
+      "explicit": "A dead person cannot enter into a marriage contract.",
+      "updatedAt": "2026-12-09T06:26:14.714Z"
+    },
+    "mxbkr3fbffoqztc": {
+      "vague": "Consider the logic of race positioning.",
+      "implicit": "You take the spot of the person you overtook.",
+      "explicit": "If you overtake the person in second, you occupy that position.",
+      "updatedAt": "2026-12-09T06:26:14.714Z"
+    },
+    "mxbkr3fe5bgk6rj": {
+      "vague": "Consider the literal meaning of the word.",
+      "implicit": "The word describes its own spelling status.",
+      "explicit": "The term itself is the definition of not being correct.",
+      "updatedAt": "2026-12-09T06:26:14.714Z"
+    },
+    "mxbkr3fg04494ml": {
+      "vague": "Consider the status of the subject.",
+      "implicit": "Living people are not buried.",
+      "explicit": "A person currently residing somewhere is not deceased.",
+      "updatedAt": "2026-12-09T06:26:14.715Z"
     }
   }
 }
