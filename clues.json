@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:20:04.726Z",
+  "publishedAt": "2026-12-09T05:20:45.978Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -6086,6 +6086,156 @@
       "implicit": "It was characterized by proxy wars, espionage, and nuclear brinkmanship.",
       "explicit": "The two rivals avoided direct large-scale combat against each other.",
       "updatedAt": "2026-12-09T05:20:04.475Z"
+    },
+    "mxbi2cz14x4ol3p": {
+      "vague": "Consider medieval English governance.",
+      "implicit": "Think about a famous document limiting royal authority.",
+      "explicit": "The location is a meadow near Windsor beside the Thames.",
+      "updatedAt": "2026-12-09T05:20:45.658Z"
+    },
+    "mxbi2cz14nviujt": {
+      "vague": "Look at North American geography.",
+      "implicit": "The civilization flourished in the Valley of the region's capital city.",
+      "explicit": "The culture is associated with Tenochtitlan.",
+      "updatedAt": "2026-12-09T05:20:45.659Z"
+    },
+    "mxbi2cz1pkw3nzw": {
+      "vague": "Think about ancient Egyptian royalty.",
+      "implicit": "Consider the age of ascension for various rulers in the 18th Dynasty.",
+      "explicit": "Another ruler, Pepi II, is traditionally cited as having taken the throne at a much younger age.",
+      "updatedAt": "2026-12-09T05:20:45.659Z"
+    },
+    "mxbi2cz1uds3o53": {
+      "vague": "Consider religious conflicts in 16th-century Europe.",
+      "implicit": "Think about a French monarch's decree regarding Protestant minority rights.",
+      "explicit": "The document was issued by Henry IV to end the Wars of Religion.",
+      "updatedAt": "2026-12-09T05:20:45.659Z"
+    },
+    "mxbi2cz1gfbxy9u": {
+      "vague": "Consider East Asian political structures.",
+      "implicit": "This military-led government is associated with the island nation of the rising sun.",
+      "explicit": "The term refers to the military dictators of Japan, not the Middle Kingdom.",
+      "updatedAt": "2026-12-09T05:20:45.659Z"
+    },
+    "mxbi2g5aecmuhah": {
+      "vague": "Think about pre-Columbian civilizations.",
+      "implicit": "This group was located in the northern hemisphere, not the southern one.",
+      "explicit": "Their heartland was in the central plateau of the region north of Guatemala.",
+      "updatedAt": "2026-12-09T05:20:45.659Z"
+    },
+    "mxbi2g5bubq2rkh": {
+      "vague": "Consider the lineage of famous ancient rulers.",
+      "implicit": "Think about the dynasty established by a general of Alexander the Great.",
+      "explicit": "She was a member of the Ptolemaic line, which originated from Macedon.",
+      "updatedAt": "2026-12-09T05:20:45.659Z"
+    },
+    "mxbi2g5cxs9tjfj": {
+      "vague": "Think about 19th-century North American expansion.",
+      "implicit": "Consider a territory acquisition from a major Eurasian power.",
+      "explicit": "The transaction occurred in 1867 for a sum of 7.2 million dollars.",
+      "updatedAt": "2026-12-09T05:20:45.659Z"
+    },
+    "mxbi2g5cei3dz5y": {
+      "vague": "Think about medieval demographic shifts.",
+      "implicit": "Consider a major pandemic that swept across the continent.",
+      "explicit": "The event occurred in the mid-14th century and decimated the workforce.",
+      "updatedAt": "2026-12-09T05:20:45.659Z"
+    },
+    "mxbi2g5cvjykru7": {
+      "vague": "Think about the Apollo 11 mission.",
+      "implicit": "Consider the commander of the lunar module.",
+      "explicit": "The individual who stepped onto the surface first was the mission commander, not the pilot.",
+      "updatedAt": "2026-12-09T05:20:45.659Z"
+    },
+    "mxbi2g5c4e13bzw": {
+      "vague": "Consider early 19th-century conflicts.",
+      "implicit": "Think about the treaty signed in Ghent.",
+      "explicit": "The formal peace agreement was ratified after the battle at New Orleans.",
+      "updatedAt": "2026-12-09T05:20:45.660Z"
+    },
+    "mxbi2g5cpe7a6qr": {
+      "vague": "Think about the Hundred Years' War.",
+      "implicit": "Consider a peasant girl who claimed divine guidance.",
+      "explicit": "She is known as the Maid of Orleans.",
+      "updatedAt": "2026-12-09T05:20:45.660Z"
+    },
+    "mxbi2g5dwkpuzfg": {
+      "vague": "Consider 19th-century British monarchs.",
+      "implicit": "Think about the era named after the longest-reigning female sovereign of the time.",
+      "explicit": "She sat on the throne from 1837 until 1901.",
+      "updatedAt": "2026-12-09T05:20:45.660Z"
+    },
+    "mxbi2g5dt490lz7": {
+      "vague": "Think about Bronze Age Mediterranean cultures.",
+      "implicit": "Consider the civilization associated with the Labyrinth myth.",
+      "explicit": "The palace of Knossos is the primary archaeological site for this culture.",
+      "updatedAt": "2026-12-09T05:20:45.660Z"
+    },
+    "mxbi2g5euf75pyo": {
+      "vague": "Consider ancient Greek philosophy.",
+      "implicit": "Think about the trial of a famous Athenian thinker.",
+      "explicit": "He was forced to ingest a toxic plant extract after his conviction.",
+      "updatedAt": "2026-12-09T05:20:45.660Z"
+    },
+    "mxbi2g5e9r8s84p": {
+      "vague": "Think about late 19th-century French landmarks.",
+      "implicit": "Consider an iron structure built for a centennial celebration.",
+      "explicit": "It was designed by a famous bridge and tower engineer for the Exposition Universelle.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5e8yo2iaq": {
+      "vague": "Consider pre-Columbian South American record-keeping.",
+      "implicit": "Think about the knot-based system used for data storage.",
+      "explicit": "They utilized quipus rather than a phonetic or logographic script.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5eyogk8wm": {
+      "vague": "Think about American political history.",
+      "implicit": "Consider the year the conflict actually commenced.",
+      "explicit": "The hostilities began at Fort Sumter in the spring of 1861.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5ejluy5i5": {
+      "vague": "Consider the origins of famous European royals.",
+      "implicit": "Think about the daughter of an Austrian empress.",
+      "explicit": "She was born in Vienna, part of the Habsburg dynasty.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5fw8trvos": {
+      "vague": "Think about medieval pathology.",
+      "implicit": "Consider the biological agent responsible for the spread.",
+      "explicit": "The disease was caused by a bacterium, specifically Yersinia pestis.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5frrps88c": {
+      "vague": "Think about archaeological breakthroughs in Egyptology.",
+      "implicit": "Consider the artifact that provided a trilingual text.",
+      "explicit": "It featured Greek, Demotic, and ancient pictorial symbols.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5f2yxyzba": {
+      "vague": "Think about the founding documents of the United States.",
+      "implicit": "Consider the timeline of the revolutionary period.",
+      "explicit": "The document was drafted and signed in 1787, over a decade after the declaration of independence.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5flscqne3": {
+      "vague": "Think about Mesoamerican geography.",
+      "implicit": "Consider the lowlands and rainforests of the Yucatan.",
+      "explicit": "They were not located in the high mountain range of South America.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5g04gc7az": {
+      "vague": "Think about the turning points of World War II.",
+      "implicit": "Consider the amphibious assault on the beaches of Normandy.",
+      "explicit": "The operation took place in the sixth month of the year 1944.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
+    },
+    "mxbi2g5gpklqa96": {
+      "vague": "Think about naval history in the Elizabethan era.",
+      "implicit": "Consider the failed invasion attempt by a major Catholic power.",
+      "explicit": "The fleet was scattered by storms and English fire ships.",
+      "updatedAt": "2026-12-09T05:20:45.661Z"
     }
   }
 }
