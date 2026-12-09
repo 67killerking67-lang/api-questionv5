@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:51:35.999Z",
+  "publishedAt": "2026-12-09T05:51:49.923Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -23204,6 +23204,156 @@
       "implicit": "The vast expanses separating continents.",
       "explicit": "Think of the two largest basins on the globe.",
       "updatedAt": "2026-12-09T05:51:35.744Z"
+    },
+    "mxbjkswbdg28r2q": {
+      "vague": "Think of living creatures.",
+      "implicit": "Consider common household pets.",
+      "explicit": "One is a barker, the other is a meower.",
+      "updatedAt": "2026-12-09T05:51:49.669Z"
+    },
+    "mxbjkswdc0nrdss": {
+      "vague": "Think of large landmasses.",
+      "implicit": "These are two of the seven major global regions.",
+      "explicit": "One is home to the Sahara, the other is the largest by area.",
+      "updatedAt": "2026-12-09T05:51:49.670Z"
+    },
+    "mxbjkswgvqof0jj": {
+      "vague": "Think of major urban centers.",
+      "implicit": "These are seats of government for European and Asian nations.",
+      "explicit": "One is the City of Light, the other is the most populous metropolis in the world.",
+      "updatedAt": "2026-12-09T05:51:49.670Z"
+    },
+    "mxbjkswisxwqlgz": {
+      "vague": "Think of linguistic building blocks.",
+      "implicit": "These are letters that are not consonants.",
+      "explicit": "The first three letters of the alphabet sequence that are not consonants.",
+      "updatedAt": "2026-12-09T05:51:49.670Z"
+    },
+    "mxbjkswkbiqe3k3": {
+      "vague": "Think of a seven-day cycle.",
+      "implicit": "These are the first two days following the weekend.",
+      "explicit": "The start of the work week.",
+      "updatedAt": "2026-12-09T05:51:49.670Z"
+    },
+    "mxbjkswmhqt9k0g": {
+      "vague": "Think of the periodic table.",
+      "implicit": "These elements are found in group 18.",
+      "explicit": "One is used to fill party balloons, the other is famous for bright signs.",
+      "updatedAt": "2026-12-09T05:51:49.671Z"
+    },
+    "mxbjkswns52thxz": {
+      "vague": "Think of a specific continent.",
+      "implicit": "These are two major powers located within the European Union.",
+      "explicit": "One is famous for its capital's tower, the other for its automotive industry.",
+      "updatedAt": "2026-12-09T05:51:49.671Z"
+    },
+    "mxbjkswp8mm7imb": {
+      "vague": "Think of physical forms.",
+      "implicit": "These are the basic phases of matter taught in science class.",
+      "explicit": "One is rigid, one flows, and one fills a container.",
+      "updatedAt": "2026-12-09T05:51:49.671Z"
+    },
+    "mxbjkswpq0bxuqc": {
+      "vague": "Think of the building blocks of matter.",
+      "implicit": "These are found on the periodic table.",
+      "explicit": "One is essential for breathing, the other is a precious yellow metal.",
+      "updatedAt": "2026-12-09T05:51:49.671Z"
+    },
+    "mxbjkswqu3upxpp": {
+      "vague": "Think of the visible spectrum.",
+      "implicit": "These are the additive base colors.",
+      "explicit": "One is the color of stop signs, the other is the color of grass.",
+      "updatedAt": "2026-12-09T05:51:49.672Z"
+    },
+    "mxbjkswrssddo56": {
+      "vague": "Think of musical performance.",
+      "implicit": "These are commonly found in a symphony.",
+      "explicit": "One is a string instrument played with a bow, the other is a woodwind.",
+      "updatedAt": "2026-12-09T05:51:49.672Z"
+    },
+    "mxbjkswswgnzklo": {
+      "vague": "Think of global belief systems.",
+      "implicit": "These are the two largest religions by number of followers.",
+      "explicit": "One centers on the life of a Nazarene, the other on the teachings of the Quran.",
+      "updatedAt": "2026-12-09T05:51:49.673Z"
+    },
+    "mxbjkswthhwkesb": {
+      "vague": "Think of atmospheric formations.",
+      "implicit": "These are categorized by their altitude and shape.",
+      "explicit": "One is wispy and high, the other is puffy and low.",
+      "updatedAt": "2026-12-09T05:51:49.673Z"
+    },
+    "mxbjkswu39h5ky9": {
+      "vague": "Think of internal biology.",
+      "implicit": "These are vital organs found in the torso.",
+      "explicit": "One pumps blood, the other filters it.",
+      "updatedAt": "2026-12-09T05:51:49.673Z"
+    },
+    "mxbjkswvdp2tn8w": {
+      "vague": "Think of geology.",
+      "implicit": "These are divisions of the planet's interior.",
+      "explicit": "One is the outermost rocky shell, the other is the thick layer beneath it.",
+      "updatedAt": "2026-12-09T05:51:49.673Z"
+    },
+    "mxbjkswvhb3x1o7": {
+      "vague": "Think of North American geography.",
+      "implicit": "These are massive freshwater bodies.",
+      "explicit": "One is the largest by surface area, one borders Michigan, and one borders Ohio.",
+      "updatedAt": "2026-12-09T05:51:49.673Z"
+    },
+    "mxbjkswwli0bxz5": {
+      "vague": "Think of classic literature.",
+      "implicit": "These are famous tragedies by the Bard.",
+      "explicit": "One involves a Danish prince, the other a Scottish king.",
+      "updatedAt": "2026-12-09T05:51:49.673Z"
+    },
+    "mxbjkswxerdsysd": {
+      "vague": "Think of geology.",
+      "implicit": "These are two of the three main categories of rocks.",
+      "explicit": "One forms from cooled magma, the other from compressed particles.",
+      "updatedAt": "2026-12-09T05:51:49.673Z"
+    },
+    "mxbjkswxmc0t4b0": {
+      "vague": "Think of Northern Europe.",
+      "implicit": "These nations border the sea of the same name.",
+      "explicit": "Two of the three states located between Lithuania and Finland.",
+      "updatedAt": "2026-12-09T05:51:49.673Z"
+    },
+    "mxbjkswyh46nehi": {
+      "vague": "Think of the circulatory system.",
+      "implicit": "These are the two primary components of human blood.",
+      "explicit": "One carries oxygen, the other fights infection.",
+      "updatedAt": "2026-12-09T05:51:49.674Z"
+    },
+    "mxbjkswzivs4a91": {
+      "vague": "Think of ancient history.",
+      "implicit": "These are two of the most famous thinkers from Athens.",
+      "explicit": "One was the teacher of the other, who then taught Alexander the Great.",
+      "updatedAt": "2026-12-09T05:51:49.674Z"
+    },
+    "mxbjkswzc6o3z3i": {
+      "vague": "Think of the spectrum.",
+      "implicit": "These are the final colors in the sequence.",
+      "explicit": "The two colors at the very end of the rainbow sequence.",
+      "updatedAt": "2026-12-09T05:51:49.674Z"
+    },
+    "mxbjkswzl67oi3a": {
+      "vague": "Think of sustainable power.",
+      "implicit": "These sources do not rely on fossil fuels.",
+      "explicit": "One uses the sun, the other uses moving air.",
+      "updatedAt": "2026-12-09T05:51:49.674Z"
+    },
+    "mxbjksx06euwiw1": {
+      "vague": "Think of human anatomy.",
+      "implicit": "These are the two bones between the elbow and wrist.",
+      "explicit": "One is on the thumb side, the other is on the pinky side.",
+      "updatedAt": "2026-12-09T05:51:49.674Z"
+    },
+    "mxbjksx0alv2qmm": {
+      "vague": "Think of Northern Europe.",
+      "implicit": "These are two countries on the Scandinavian Peninsula.",
+      "explicit": "One is the western neighbor, the other is the eastern neighbor.",
+      "updatedAt": "2026-12-09T05:51:49.674Z"
     }
   }
 }
