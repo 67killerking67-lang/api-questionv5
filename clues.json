@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:19:45.845Z",
+  "publishedAt": "2026-12-09T05:19:54.483Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -5786,6 +5786,156 @@
       "implicit": "Consider the famous speech delivered in Fulton, Missouri.",
       "explicit": "Identify the British statesman who popularized this metaphorical barrier.",
       "updatedAt": "2026-12-09T05:19:45.645Z"
+    },
+    "mxbi21irr707tg9": {
+      "vague": "Consider the origins of a major Mediterranean power.",
+      "implicit": "Think about the legendary arrival of Romulus and Remus.",
+      "explicit": "The date cited matches the traditional mythic origin of the city.",
+      "updatedAt": "2026-12-09T05:19:54.245Z"
+    },
+    "mxbi21irc2svtd6": {
+      "vague": "Think about the linguistic history of medieval legal documents.",
+      "implicit": "Consider the language used by the ruling class in 13th-century Britain.",
+      "explicit": "The document was drafted in a language associated with the Norman elite, not the common tongue.",
+      "updatedAt": "2026-12-09T05:19:54.246Z"
+    },
+    "mxbi21ir6zgphqs": {
+      "vague": "Look at the geography of pre-colonial Mesoamerica.",
+      "implicit": "Think about the island city built on a lake.",
+      "explicit": "The name refers to the primary urban center of the Triple Alliance.",
+      "updatedAt": "2026-12-09T05:19:54.246Z"
+    },
+    "mxbi21ir4o0bqbu": {
+      "vague": "Consider a major turning point in 18th-century European politics.",
+      "implicit": "Think about the symbolic start of a radical social upheaval in Paris.",
+      "explicit": "The event involved the seizure of a royal fortress by a Parisian mob.",
+      "updatedAt": "2026-12-09T05:19:54.246Z"
+    },
+    "mxbi21isky09wn4": {
+      "vague": "Consider the intent behind a famous medieval charter.",
+      "implicit": "Think about the conflict between King John and his rebellious barons.",
+      "explicit": "The document was designed to resolve a specific armed rebellion at Runnymede.",
+      "updatedAt": "2026-12-09T05:19:54.246Z"
+    },
+    "mxbi21is6u1xnms": {
+      "vague": "Think about the evolution of currency systems.",
+      "implicit": "Consider the materials used for exchange in the ancient world.",
+      "explicit": "The civilization in question relied primarily on metal coinage, not cellulose-based notes.",
+      "updatedAt": "2026-12-09T05:19:54.247Z"
+    },
+    "mxbi21iscqumehu": {
+      "vague": "Consider the timeline of a vast transcontinental power.",
+      "implicit": "Think about the aftermath of the First World War.",
+      "explicit": "The state dissolved following the abolition of the Sultanate.",
+      "updatedAt": "2026-12-09T05:19:54.247Z"
+    },
+    "mxbi21is0308sxz": {
+      "vague": "Look at the nomadic movements of the 5th century.",
+      "implicit": "Think about the leader known as the Scourge of God.",
+      "explicit": "The individual commanded a confederation of tribes against the late Western Empire.",
+      "updatedAt": "2026-12-09T05:19:54.247Z"
+    },
+    "mxbi29w37m4vdif": {
+      "vague": "Consider the fate of the French monarchy.",
+      "implicit": "Think about the end of the Ancien Régime.",
+      "explicit": "The spouse of Louis XVI met her end via the guillotine.",
+      "updatedAt": "2026-12-09T05:19:54.247Z"
+    },
+    "mxbi29w4agpu4uf": {
+      "vague": "Think about a massive demographic shift in the 14th century.",
+      "implicit": "Consider the impact of a pandemic spread by trade routes.",
+      "explicit": "The mortality rate cited reflects the devastation caused by Yersinia pestis.",
+      "updatedAt": "2026-12-09T05:19:54.247Z"
+    },
+    "mxbi29w59v9b7aq": {
+      "vague": "Consider the location of a legendary ancient center of learning.",
+      "implicit": "Think about the city founded by a famous Macedonian conqueror in North Africa.",
+      "explicit": "The institution was situated in Egypt, not the Italian peninsula.",
+      "updatedAt": "2026-12-09T05:19:54.249Z"
+    },
+    "mxbi29w6lsyr9lm": {
+      "vague": "Consider the political leadership of the United Kingdom during the 20th century.",
+      "implicit": "Think about the conflict that began in 1914.",
+      "explicit": "The statesman famous for the 1940s conflict was not the head of government during the earlier global war.",
+      "updatedAt": "2026-12-09T05:19:54.249Z"
+    },
+    "mxbi29w6k2gpg24": {
+      "vague": "Think about the location of a major pre-Columbian civilization.",
+      "implicit": "Consider the region where the Nahuatl language was spoken.",
+      "explicit": "The heart of this empire is found within the borders of the modern nation south of the USA.",
+      "updatedAt": "2026-12-09T05:19:54.249Z"
+    },
+    "mxbi29w8iovmolb": {
+      "vague": "Think about the geography of South American civilizations.",
+      "implicit": "Consider the mountain range running along the western coast.",
+      "explicit": "The civilization was centered in the high peaks of the continent's longest mountain chain.",
+      "updatedAt": "2026-12-09T05:19:54.249Z"
+    },
+    "mxbi29w9ynq8h42": {
+      "vague": "Consider the naval conflicts of the late 16th century.",
+      "implicit": "Think about the failed invasion attempt by Philip II.",
+      "explicit": "The expedition suffered a catastrophic defeat, marking a failure for the Iberian power.",
+      "updatedAt": "2026-12-09T05:19:54.250Z"
+    },
+    "mxbi29wa116yk4r": {
+      "vague": "Consider early trans-Atlantic exploration.",
+      "implicit": "Think about Norse expansion during the Middle Ages.",
+      "explicit": "Evidence at L'Anse aux Meadows confirms the presence of these seafarers in the New World.",
+      "updatedAt": "2026-12-09T05:19:54.250Z"
+    },
+    "mxbi29wbyhwteuy": {
+      "vague": "Consider the lifespan of the Eastern Roman Empire.",
+      "implicit": "Think about the fall of the capital to the Ottomans.",
+      "explicit": "The imperial state finally collapsed in the mid-15th century.",
+      "updatedAt": "2026-12-09T05:19:54.250Z"
+    },
+    "mxbi29wbvl1t0ut": {
+      "vague": "Consider the legal scope of a wartime executive order.",
+      "implicit": "Think about the limitations of the 1863 decree.",
+      "explicit": "The order only applied to areas in rebellion, not the loyal border states.",
+      "updatedAt": "2026-12-09T05:19:54.250Z"
+    },
+    "mxbi29wcanp54eq": {
+      "vague": "Consider the origins of the shift to mechanized manufacturing.",
+      "implicit": "Think about the nation where the steam engine was first widely applied in the 18th century.",
+      "explicit": "The movement began on an island nation, not in Central Europe.",
+      "updatedAt": "2026-12-09T05:19:54.250Z"
+    },
+    "mxbi29wd8utcbop": {
+      "vague": "Consider the seat of imperial power in East Asia.",
+      "implicit": "Think about the massive palace complex of the Ming and Qing dynasties.",
+      "explicit": "The site is a major landmark in the capital city of the PRC.",
+      "updatedAt": "2026-12-09T05:19:54.250Z"
+    },
+    "mxbi29wd5682kpt": {
+      "vague": "Consider the political changes in 19th-century Japan.",
+      "implicit": "Think about the transition away from feudal military rule.",
+      "explicit": "The era marked the end of the military dictator's authority.",
+      "updatedAt": "2026-12-09T05:19:54.250Z"
+    },
+    "mxbi29webqgcpt2": {
+      "vague": "Consider the early colonial history of North America.",
+      "implicit": "Think about the 1620 voyage.",
+      "explicit": "The vessel is famously associated with the settlers of Plymouth Colony.",
+      "updatedAt": "2026-12-09T05:19:54.251Z"
+    },
+    "mxbi29we27h1hni": {
+      "vague": "Consider the major political upheaval in early 20th-century Russia.",
+      "implicit": "Think about the end of the Romanov dynasty.",
+      "explicit": "The events led to the collapse of the imperial monarchy.",
+      "updatedAt": "2026-12-09T05:19:54.251Z"
+    },
+    "mxbi29wfuh2o9az": {
+      "vague": "Consider the purpose of a famous white marble structure.",
+      "implicit": "Think about the sentiment behind its construction.",
+      "explicit": "It was commissioned as a funerary monument for a beloved spouse, not as a residence.",
+      "updatedAt": "2026-12-09T05:19:54.251Z"
+    },
+    "mxbi29wfxbtvptm": {
+      "vague": "Consider the history of Egyptian pharaohs.",
+      "implicit": "Think about the age at which various rulers ascended the throne.",
+      "explicit": "The boy king was not the youngest to take the crown in the history of the dynasties.",
+      "updatedAt": "2026-12-09T05:19:54.251Z"
     }
   }
 }
