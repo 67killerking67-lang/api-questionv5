@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:28:36.646Z",
+  "publishedAt": "2026-12-09T05:28:51.908Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -11996,6 +11996,156 @@
       "implicit": "Found in the Earth's crust in high abundance.",
       "explicit": "It is the third most common element in the crust, following oxygen and silicon.",
       "updatedAt": "2026-12-09T05:28:36.405Z"
+    },
+    "mxbj5w9ifxlj8t4": {
+      "vague": "Consider how light behaves when entering a liquid.",
+      "implicit": "It measures the ratio of the speed of light in a vacuum to that in the medium.",
+      "explicit": "It is a value slightly higher than one, commonly associated with clear, drinkable liquid.",
+      "updatedAt": "2026-12-09T05:28:51.676Z"
+    },
+    "mxbj5w9ibl4x9zb": {
+      "vague": "Think about atmospheric layers.",
+      "implicit": "It is an allotrope consisting of three atoms of a specific gas.",
+      "explicit": "It is the triatomic form of the gas we breathe for survival.",
+      "updatedAt": "2026-12-09T05:28:51.676Z"
+    },
+    "mxbj5w9jvmzhycp": {
+      "vague": "Look up during the day.",
+      "implicit": "It is the central body of our planetary system.",
+      "explicit": "It is the massive, luminous sphere that provides heat and light to our world.",
+      "updatedAt": "2026-12-09T05:28:51.676Z"
+    },
+    "mxbj5w9jm6qwk4w": {
+      "vague": "Think about the anatomy of the head.",
+      "implicit": "It accounts for the majority of the mass within the skull.",
+      "explicit": "It is the large, upper portion responsible for higher-order cognitive functions.",
+      "updatedAt": "2026-12-09T05:28:51.676Z"
+    },
+    "mxbj5w9k5tds50e": {
+      "vague": "Consider extremely cold temperatures.",
+      "implicit": "It requires cryogenic conditions to transition from liquid to gas.",
+      "explicit": "It is a negative value in Celsius, representing the point where this inert gas vaporizes.",
+      "updatedAt": "2026-12-09T05:28:51.677Z"
+    },
+    "mxbj5w9korn94z2": {
+      "vague": "Think about precious metals.",
+      "implicit": "It is a dense, yellow transition metal prized for its value.",
+      "explicit": "It is the noble metal famously associated with wealth and jewelry.",
+      "updatedAt": "2026-12-09T05:28:51.677Z"
+    },
+    "mxbj5w9lvy6bwfd": {
+      "vague": "Consider planetary physics.",
+      "implicit": "It is the speed required to break free from a planet's gravitational pull.",
+      "explicit": "It is a value just over eleven kilometers per second for our home planet.",
+      "updatedAt": "2026-12-09T05:28:51.677Z"
+    },
+    "mxbj60d163of9zd": {
+      "vague": "Consider why things fall.",
+      "implicit": "It is the fundamental interaction that keeps feet on the ground.",
+      "explicit": "It is the force described by Newton that attracts masses toward each other.",
+      "updatedAt": "2026-12-09T05:28:51.677Z"
+    },
+    "mxbj60d4hunvzn4": {
+      "vague": "Think about biological blueprints.",
+      "implicit": "It is the central organelle of a eukaryotic cell.",
+      "explicit": "It is the command center that houses the majority of the cell's genetic information.",
+      "updatedAt": "2026-12-09T05:28:51.677Z"
+    },
+    "mxbj60d6hn6k0ty": {
+      "vague": "Consider the air around you.",
+      "implicit": "It makes up the vast majority of the atmosphere we breathe.",
+      "explicit": "It is the inert gas that comprises approximately 78 percent of the air.",
+      "updatedAt": "2026-12-09T05:28:51.677Z"
+    },
+    "mxbj60db2foe99f": {
+      "vague": "Think about health and wellness.",
+      "implicit": "It is often called the sunshine nutrient.",
+      "explicit": "It is the hormone-like substance synthesized when skin is exposed to ultraviolet light.",
+      "updatedAt": "2026-12-09T05:28:51.678Z"
+    },
+    "mxbj60ddnlt2yb1": {
+      "vague": "Think about common kitchen ingredients.",
+      "implicit": "It is a binary compound of an alkali metal and a halogen.",
+      "explicit": "It is the ionic compound composed of sodium and chlorine.",
+      "updatedAt": "2026-12-09T05:28:51.678Z"
+    },
+    "mxbj60dm3v4w5f3": {
+      "vague": "Consider physics units.",
+      "implicit": "It is defined as one newton per square meter.",
+      "explicit": "It is the unit named after a French mathematician known for his work on fluid mechanics.",
+      "updatedAt": "2026-12-09T05:28:51.678Z"
+    },
+    "mxbj60dory0sevh": {
+      "vague": "Think about famous 20th-century physicists.",
+      "implicit": "He revolutionized our understanding of space and time.",
+      "explicit": "He is the physicist famous for the equation E=mc squared.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dttbvz0ab": {
+      "vague": "Consider medical or dental procedures.",
+      "implicit": "It is a chemical compound used as an anesthetic.",
+      "explicit": "It is a colorless gas with the chemical formula N2O.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dui6iglri": {
+      "vague": "Compare different mediums.",
+      "implicit": "Density plays a role in how waves travel.",
+      "explicit": "Waves move significantly faster through a dense liquid than through a gas.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dvr0xiaxr": {
+      "vague": "Think about human genetics.",
+      "implicit": "It is the standard count for a healthy human somatic cell.",
+      "explicit": "It is the sum of two sets of twenty-three structures found in the nucleus.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dvtkd739f": {
+      "vague": "Consider our solar system.",
+      "implicit": "It is a self-luminous celestial body.",
+      "explicit": "It is the massive, glowing sphere at the center of our planetary system.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dwuludxg2": {
+      "vague": "Think about marine life classification.",
+      "implicit": "They are cartilaginous fish, not warm-blooded creatures.",
+      "explicit": "They possess gills for breathing, which distinguishes them from air-breathing vertebrates.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dwne6s4pj": {
+      "vague": "Consider energy transmission.",
+      "implicit": "One is electromagnetic radiation, the other is mechanical vibration.",
+      "explicit": "The speed of electromagnetic waves is vastly superior to the speed of mechanical waves.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dxylwt104": {
+      "vague": "Consider the periodic table.",
+      "implicit": "It is a transition element known for its conductive properties.",
+      "explicit": "It is a dense, metallic element that is definitely not in the non-metal category.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dxzhkncz0": {
+      "vague": "Think about the structure of genetic material.",
+      "implicit": "It consists of two long chains coiled around each other.",
+      "explicit": "It is the famous helical shape that defines the structure of the molecule of life.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dyqkngw09": {
+      "vague": "Consider celestial bodies.",
+      "implicit": "It simply reflects light from a nearby star.",
+      "explicit": "It has no internal source of luminosity and only appears bright due to reflection.",
+      "updatedAt": "2026-12-09T05:28:51.679Z"
+    },
+    "mxbj60dz8c7x0yn": {
+      "vague": "Think about chemical composition.",
+      "implicit": "It is a compound made of two different types of atoms.",
+      "explicit": "It is a molecule formed by hydrogen and oxygen, not a singular fundamental substance.",
+      "updatedAt": "2026-12-09T05:28:51.680Z"
+    },
+    "mxbj60dzd709p08": {
+      "vague": "Consider how life obtains energy.",
+      "implicit": "They produce their own food using sunlight.",
+      "explicit": "They are organisms that synthesize organic compounds from inorganic sources.",
+      "updatedAt": "2026-12-09T05:28:51.680Z"
     }
   }
 }
