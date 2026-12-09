@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:43:27.365Z",
+  "publishedAt": "2026-12-09T05:43:43.701Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -19406,6 +19406,156 @@
       "implicit": "It is a vast, landlocked nation that was formerly part of the Soviet Union.",
       "explicit": "It holds the record for the largest area of any country that lacks direct access to the world's oceans.",
       "updatedAt": "2026-12-09T05:43:27.076Z"
+    },
+    "mxbjg70eu8o96mq": {
+      "vague": "Consider the geography of the Western Hemisphere.",
+      "implicit": "Think about the massive range spanning the western edge of the continent.",
+      "explicit": "It is the tallest peak outside of the Asian mountain ranges.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70fpzfemjn": {
+      "vague": "Consider the location of deep-sea features.",
+      "implicit": "This feature is found in the Pacific, not the ocean bordering the Americas.",
+      "explicit": "It represents the deepest known point in the world's oceans.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70f28wscke": {
+      "vague": "Think about Southeast Asian urban centers.",
+      "implicit": "This city serves as the political heart of a nation shaped like an 'S'.",
+      "explicit": "It is the northern administrative hub of the country that borders China.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70gsin0gp6": {
+      "vague": "Consider Nordic island territories.",
+      "implicit": "These islands lie between Scotland, Iceland, and Norway.",
+      "explicit": "They maintain a self-governing status under the Danish crown.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70h4km87a8": {
+      "vague": "Consider major Southeast Asian waterways.",
+      "implicit": "This river is a vital artery for several nations in the Indochinese Peninsula.",
+      "explicit": "It forms part of the border between Thailand and Laos.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70h3riwknt": {
+      "vague": "Think about major urban centers in the southern tip of Africa.",
+      "implicit": "The administrative seat of government is located elsewhere.",
+      "explicit": "The city in question is a financial hub, but not the legislative or executive center.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70iuijcbra": {
+      "vague": "Consider extreme climates in East Africa.",
+      "implicit": "This region is known for its intense geothermal activity and salt flats.",
+      "explicit": "It lies within the Afar Triangle, known for record-breaking surface temperatures.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70j41tgqot": {
+      "vague": "Think about borders within the European Union.",
+      "implicit": "It is the longest shared land boundary between two Iberian nations.",
+      "explicit": "This border is historically known as the 'Striped Border'.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70kxvu0myj": {
+      "vague": "Consider Central Asian nations.",
+      "implicit": "This city is the primary urban center of a landlocked country near China.",
+      "explicit": "It is the northern seat of government for the nation formerly part of the Soviet Union.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70kukrgzkd": {
+      "vague": "Think about South American coastal cities.",
+      "implicit": "This city is the primary port and seat of government for a small nation on the northern coast.",
+      "explicit": "It is the capital of the country where Dutch is the official language.",
+      "updatedAt": "2026-12-09T05:43:43.478Z"
+    },
+    "mxbjg70lrpv5ssb": {
+      "vague": "Consider island nations in the Pacific.",
+      "implicit": "This country spans the International Date Line and the Equator.",
+      "explicit": "It is the only sovereign state situated in all four cardinal quadrants of the globe.",
+      "updatedAt": "2026-12-09T05:43:43.479Z"
+    },
+    "mxbjg70m1ysyke2": {
+      "vague": "Consider the Horn of Africa.",
+      "implicit": "This city is located in the highlands of a country bordering the Red Sea.",
+      "explicit": "It is the capital of the nation that gained independence from Ethiopia in the 1990s.",
+      "updatedAt": "2026-12-09T05:43:43.479Z"
+    },
+    "mxbjg70nbu54ljv": {
+      "vague": "Think about Himalayan nations.",
+      "implicit": "This city is the seat of government for a kingdom known for measuring national happiness.",
+      "explicit": "It is the capital of the country nestled between India and China.",
+      "updatedAt": "2026-12-09T05:43:43.479Z"
+    },
+    "mxbjg70ofcneptd": {
+      "vague": "Consider Central Asian capitals.",
+      "implicit": "This city is the hub of a nation that uses the Persian language.",
+      "explicit": "It is the capital of the landlocked country that borders Afghanistan to the south.",
+      "updatedAt": "2026-12-09T05:43:43.479Z"
+    },
+    "mxbjg70pkbyk5lf": {
+      "vague": "Think about Southern African nations.",
+      "implicit": "This city is the capital of a country entirely surrounded by another nation.",
+      "explicit": "It is the seat of government for the kingdom landlocked by South Africa.",
+      "updatedAt": "2026-12-09T05:43:43.479Z"
+    },
+    "mxbjgaozp0k92w0": {
+      "vague": "Consider island chains.",
+      "implicit": "Think of a country composed of thousands of islands.",
+      "explicit": "The term describes a chain or cluster of islands.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgap7d0khdbm": {
+      "vague": "Think about major rivers and continents.",
+      "implicit": "This river is famously associated with Egypt, not South America.",
+      "explicit": "The river in question is located on the African continent.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgapc6fgb2wm": {
+      "vague": "Consider transcontinental nations.",
+      "implicit": "This country covers a vast area stretching from Eastern Europe to Northern Asia.",
+      "explicit": "The Ural Mountains serve as the traditional divide between its two continental parts.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgapf2f45kzu": {
+      "vague": "Consider bodies of water with unique properties.",
+      "implicit": "This location is famous for its buoyancy due to high mineral content.",
+      "explicit": "It is a landlocked salt lake bordering Jordan and Israel.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgaplomby35o": {
+      "vague": "Think about high-altitude landmarks in Africa.",
+      "implicit": "This mountain is the highest point on the African continent.",
+      "explicit": "It is a dormant volcano situated in the East African nation south of Kenya.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgapmrw5g4kh": {
+      "vague": "Consider global water bodies.",
+      "implicit": "This ocean covers more surface area than all land combined.",
+      "explicit": "It is the largest and deepest of the world's five oceans.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgapnisu2tfn": {
+      "vague": "Think about large islands.",
+      "implicit": "This island is located off the coast of East Africa, not in Europe.",
+      "explicit": "It is the fourth-largest island in the world, situated in the Indian Ocean.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgapn33i02ul": {
+      "vague": "Consider major mountain ranges.",
+      "implicit": "This range runs along the western edge of the South American continent.",
+      "explicit": "It is the longest continental mountain range in the world.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgapq5tl31ou": {
+      "vague": "Think about European political organizations.",
+      "implicit": "This country is a wealthy Nordic nation that maintains its own currency and trade policies.",
+      "explicit": "Despite its location, it has twice rejected membership in the European Union.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
+    },
+    "mxbjgaprmni6imf": {
+      "vague": "Consider major mountain ranges.",
+      "implicit": "This range is a famous landmark in Central Europe, not the Americas.",
+      "explicit": "These mountains are located in countries like Switzerland, France, and Italy.",
+      "updatedAt": "2026-12-09T05:43:43.480Z"
     }
   }
 }
