@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:26:26.192Z",
+  "publishedAt": "2026-12-09T05:26:37.020Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -10208,6 +10208,156 @@
       "implicit": "The result of multiplying fifteen by itself.",
       "explicit": "The square of the number 15.",
       "updatedAt": "2026-12-09T05:26:25.934Z"
+    },
+    "mxbil61fmzvz3ok": {
+      "vague": "Look at the letters in a specific academic field.",
+      "implicit": "Identify the characters that are not consonants.",
+      "explicit": "Find the three distinct letters that are not consonants in the word provided.",
+      "updatedAt": "2026-12-09T05:26:36.782Z"
+    },
+    "mxbil61fr94v0co": {
+      "vague": "Consider a binary-related calculation.",
+      "implicit": "Multiply the number two by itself five times.",
+      "explicit": "The result is a power of two that is equal to two to the fifth power.",
+      "updatedAt": "2026-12-09T05:26:36.783Z"
+    },
+    "mxbil61hw3fvpfu": {
+      "vague": "Think about geometric shapes with three sides.",
+      "implicit": "Classify these shapes based on the length of their edges.",
+      "explicit": "Name the three standard categories based on whether all, two, or no sides are equal.",
+      "updatedAt": "2026-12-09T05:26:36.783Z"
+    },
+    "mxbil61lnsg0h1k": {
+      "vague": "Consider a famous mathematical constant.",
+      "implicit": "This constant relates a circle's circumference to its diameter.",
+      "explicit": "State the standard approximation for this constant using two decimal places.",
+      "updatedAt": "2026-12-09T05:26:36.783Z"
+    },
+    "mxbil61ntdbg21n": {
+      "vague": "Think about the size of number sets.",
+      "implicit": "Consider whether real numbers can be put into a one-to-one correspondence with natural numbers.",
+      "explicit": "This set is known to be uncountable due to Cantor's diagonal argument.",
+      "updatedAt": "2026-12-09T05:26:36.783Z"
+    },
+    "mxbil61qz82a18x": {
+      "vague": "Think about a number multiplied by itself three times.",
+      "implicit": "Find the integer that results in twenty-seven when cubed.",
+      "explicit": "This is the smallest odd prime number.",
+      "updatedAt": "2026-12-09T05:26:36.783Z"
+    },
+    "mxbil61tgpgfcqk": {
+      "vague": "Consider a basic multiplication operation.",
+      "implicit": "Calculate the square of a dozen.",
+      "explicit": "The result is the square of twelve.",
+      "updatedAt": "2026-12-09T05:26:36.784Z"
+    },
+    "mxbil61v72z3v1p": {
+      "vague": "Consider the classification of quadrilaterals.",
+      "implicit": "Think about the definition of shapes with two pairs of parallel sides.",
+      "explicit": "A shape with four equal sides satisfies the definition of a shape with two pairs of parallel sides.",
+      "updatedAt": "2026-12-09T05:26:36.784Z"
+    },
+    "mxbil61wevesov0": {
+      "vague": "Consider a product of a sequence of integers.",
+      "implicit": "Calculate 5 times 4 times 3 times 2 times 1.",
+      "explicit": "This is the product of all positive integers up to five.",
+      "updatedAt": "2026-12-09T05:26:36.784Z"
+    },
+    "mxbil61xdne0dgo": {
+      "vague": "Look at the structure of a linear equation.",
+      "implicit": "Identify the coefficient of the variable in the slope-intercept form.",
+      "explicit": "In the form y equals mx plus b, identify the value of m.",
+      "updatedAt": "2026-12-09T05:26:36.784Z"
+    },
+    "mxbil61xn5aemdg": {
+      "vague": "Think about a famous irrational number.",
+      "implicit": "This constant is often represented by the Greek letter Phi.",
+      "explicit": "Provide the first four digits starting after the initial one.",
+      "updatedAt": "2026-12-09T05:26:36.785Z"
+    },
+    "mxbil61zhpus5t3": {
+      "vague": "Consider the rules of calculus.",
+      "implicit": "Think about the rate of change for a value that never varies.",
+      "explicit": "The slope of a flat horizontal line is zero.",
+      "updatedAt": "2026-12-09T05:26:36.785Z"
+    },
+    "mxbil620yvkxzcl": {
+      "vague": "Think about powers of ten.",
+      "implicit": "Determine the exponent needed to raise ten to reach one thousand.",
+      "explicit": "How many zeros are in one thousand?",
+      "updatedAt": "2026-12-09T05:26:36.785Z"
+    },
+    "mxbil621edc9och": {
+      "vague": "Consider a power of two.",
+      "implicit": "Calculate the result of doubling two ten times.",
+      "explicit": "This is the value often associated with a kilobyte.",
+      "updatedAt": "2026-12-09T05:26:36.785Z"
+    },
+    "mxbil622v9bps7b": {
+      "vague": "Consider the hierarchy of quadrilaterals.",
+      "implicit": "Think about whether a shape with four equal sides meets the criteria for a rhombus.",
+      "explicit": "Since a square has four equal sides, it inherently fits the definition of a rhombus.",
+      "updatedAt": "2026-12-09T05:26:36.785Z"
+    },
+    "mxbil622v1mkcqx": {
+      "vague": "Think about an arithmetic series.",
+      "implicit": "Add all whole numbers from one to ten.",
+      "explicit": "The formula n times the quantity n plus one, all divided by two, for n equals ten.",
+      "updatedAt": "2026-12-09T05:26:36.785Z"
+    },
+    "mxbil623dzsyj0b": {
+      "vague": "Think about four-sided polygons.",
+      "implicit": "What defines a shape where opposite sides are parallel?",
+      "explicit": "Mention the relationship between opposite sides and opposite angles.",
+      "updatedAt": "2026-12-09T05:26:36.786Z"
+    },
+    "mxbil6243dtekjp": {
+      "vague": "Consider a fundamental mathematical constant.",
+      "implicit": "This is the base of the natural logarithm.",
+      "explicit": "Provide the value of this constant rounded to three decimal places.",
+      "updatedAt": "2026-12-09T05:26:36.786Z"
+    },
+    "mxbil6256un1y2l": {
+      "vague": "Think about a famous unsolved problem in number theory.",
+      "implicit": "Consider the status of the conjecture regarding the zeros of the zeta function.",
+      "explicit": "Despite extensive computational evidence, a formal mathematical demonstration does not yet exist.",
+      "updatedAt": "2026-12-09T05:26:36.786Z"
+    },
+    "mxbil625okogbzw": {
+      "vague": "Consider a standard calculus rule.",
+      "implicit": "Find the antiderivative of the reciprocal function.",
+      "explicit": "The result involves the natural logarithm of the absolute value of the variable.",
+      "updatedAt": "2026-12-09T05:26:36.786Z"
+    },
+    "mxbil627meg4bu6": {
+      "vague": "Think about complex numbers.",
+      "implicit": "What is the result of multiplying the square root of negative one by itself?",
+      "explicit": "By definition, this value is the negative of the multiplicative identity.",
+      "updatedAt": "2026-12-09T05:26:36.786Z"
+    },
+    "mxbil628avjxuwr": {
+      "vague": "Consider a famous number in mathematics.",
+      "implicit": "Think about the taxicab number associated with a specific mathematician.",
+      "explicit": "It is the smallest number expressible as the sum of two cubes in two different ways.",
+      "updatedAt": "2026-12-09T05:26:36.786Z"
+    },
+    "mxbil629aw2cz6i": {
+      "vague": "Consider a classic calculus limit.",
+      "implicit": "Look at the behavior of the sinc function near zero.",
+      "explicit": "The ratio of the sine of an angle to the angle itself approaches this integer as the angle shrinks.",
+      "updatedAt": "2026-12-09T05:26:36.786Z"
+    },
+    "mxbil629ke2prf3": {
+      "vague": "Think about the zeros of a specific function.",
+      "implicit": "Where are the non-trivial zeros conjectured to lie?",
+      "explicit": "They are believed to lie on a specific vertical line in the complex plane.",
+      "updatedAt": "2026-12-09T05:26:36.787Z"
+    },
+    "mxbil62apwj1m4k": {
+      "vague": "Think about the size of infinite sets.",
+      "implicit": "What is the smallest type of infinity?",
+      "explicit": "This is the cardinality of the set of all positive integers.",
+      "updatedAt": "2026-12-09T05:26:36.787Z"
     }
   }
 }
