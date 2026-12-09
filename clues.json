@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:24:09.830Z",
+  "publishedAt": "2026-12-09T06:24:20.455Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -36584,6 +36584,156 @@
       "implicit": "This relates to the environment where the script is processed.",
       "explicit": "These are the two distinct sides of the engine where logic can be executed.",
       "updatedAt": "2026-12-09T06:24:09.573Z"
+    },
+    "mxbklpsr5uof177": {
+      "vague": "Think about how data structures are managed.",
+      "implicit": "These are built-in library functions for manipulating arrays.",
+      "explicit": "One adds an element, one deletes, and one joins two together.",
+      "updatedAt": "2026-12-09T06:24:20.154Z"
+    },
+    "mxbklpssjkcka1x": {
+      "vague": "Consider the building blocks of the engine.",
+      "implicit": "These are the fundamental entities found in the explorer window.",
+      "explicit": "They include the basic geometric shape, a container for groups, a directory, and the logic container.",
+      "updatedAt": "2026-12-09T06:24:20.155Z"
+    },
+    "mxbklpst0wrhewd": {
+      "vague": "Think about the hierarchy of people using the platform.",
+      "implicit": "These define the roles and permissions levels within the ecosystem.",
+      "explicit": "Includes the standard account, the person in charge of a group or game, and the official enforcer.",
+      "updatedAt": "2026-12-09T06:24:20.155Z"
+    },
+    "mxbklpsuxubkrb3": {
+      "vague": "Consider how you find content on the website.",
+      "implicit": "These are the main categories you can toggle when looking for something new.",
+      "explicit": "Includes the interactive experiences, the people, and the social communities.",
+      "updatedAt": "2026-12-09T06:24:20.155Z"
+    },
+    "mxbklpsvjtxtf59": {
+      "vague": "Think about social availability.",
+      "implicit": "These indicators show if someone is ready to play.",
+      "explicit": "Includes being active, being logged out, or being present but inactive.",
+      "updatedAt": "2026-12-09T06:24:20.155Z"
+    },
+    "mxbklpsx4sr01i3": {
+      "vague": "Think about how the system alerts you.",
+      "implicit": "These are specific types of social or system-wide pings.",
+      "explicit": "Includes a request to connect with someone and a direct text communication.",
+      "updatedAt": "2026-12-09T06:24:20.155Z"
+    },
+    "mxbklpsyf3yiqk7": {
+      "vague": "Consider the community communication hubs.",
+      "implicit": "These are specific sections for developers to talk.",
+      "explicit": "Includes sections for seeking assistance, general chatter, and official news.",
+      "updatedAt": "2026-12-09T06:24:20.155Z"
+    },
+    "mxbklpt02zyy2mu": {
+      "vague": "Think about how developers measure success.",
+      "implicit": "These are key performance indicators for a game's health.",
+      "explicit": "Includes how often users return and the rate at which they make purchases.",
+      "updatedAt": "2026-12-09T06:24:20.155Z"
+    },
+    "mxbklpt1kvaslwz": {
+      "vague": "Consider the building blocks of a game world.",
+      "implicit": "These are the different types of files imported into the engine.",
+      "explicit": "Includes a texture, a 3D geometry file, a sound file, and a collection of objects.",
+      "updatedAt": "2026-12-09T06:24:20.155Z"
+    },
+    "mxbkltxi90w661q": {
+      "vague": "Think about the primary tool for creation.",
+      "implicit": "It is the dedicated software application for building and coding.",
+      "explicit": "It shares the name of the platform followed by the term for a workspace.",
+      "updatedAt": "2026-12-09T06:24:20.156Z"
+    },
+    "mxbkltxmlyrwae7": {
+      "vague": "Think about the virtual economy.",
+      "implicit": "This is the primary digital medium of exchange.",
+      "explicit": "It is a portmanteau of the platform name and the word for currency.",
+      "updatedAt": "2026-12-09T06:24:20.156Z"
+    },
+    "mxbkltxosu22fv6": {
+      "vague": "Think about the visual representation of a user.",
+      "implicit": "These are historical or base forms of the player entity.",
+      "explicit": "Includes the generic beginner, the unverified user, the original design, and the six-limbed rig.",
+      "updatedAt": "2026-12-09T06:24:20.156Z"
+    },
+    "mxbkltxr2xps787": {
+      "vague": "Think about the early history of the site.",
+      "implicit": "The platform has been around for nearly two decades.",
+      "explicit": "The launch occurred during the mid-2000s.",
+      "updatedAt": "2026-12-09T06:24:20.156Z"
+    },
+    "mxbkltxvp2fuzz3": {
+      "vague": "Consider the virtual store economy.",
+      "implicit": "It is the same unit used for all transactions on the site.",
+      "explicit": "It is the platform's proprietary digital coin.",
+      "updatedAt": "2026-12-09T06:24:20.157Z"
+    },
+    "mxbkltxyvgmr4l4": {
+      "vague": "Think about the core purpose of the platform.",
+      "implicit": "The environment is built for user-generated content.",
+      "explicit": "The platform provides the tools for anyone to build their own experiences.",
+      "updatedAt": "2026-12-09T06:24:20.157Z"
+    },
+    "mxbkltxz1o0w7md": {
+      "vague": "Think about the software required to join a session.",
+      "implicit": "It is the application that runs the actual game instance.",
+      "explicit": "It is the program launched from the website to enter a 3D world.",
+      "updatedAt": "2026-12-09T06:24:20.157Z"
+    },
+    "mxbklty0khz91zc": {
+      "vague": "Think about the social limit.",
+      "implicit": "There is a specific cap on the number of people you can link to.",
+      "explicit": "It is exactly double one hundred.",
+      "updatedAt": "2026-12-09T06:24:20.157Z"
+    },
+    "mxbklty0acyuawj": {
+      "vague": "Think about visual elements on the screen.",
+      "implicit": "This refers to the interface components for the player.",
+      "explicit": "It stands for the visual way a user interacts with a program.",
+      "updatedAt": "2026-12-09T06:24:20.157Z"
+    },
+    "mxbklty1mvfi8q7": {
+      "vague": "Think about persistent storage.",
+      "implicit": "This service allows data to be saved across sessions.",
+      "explicit": "It is the standard object used for saving player progress.",
+      "updatedAt": "2026-12-09T06:24:20.157Z"
+    },
+    "mxbklty2h4zeqpm": {
+      "vague": "Think about the underlying engine architecture.",
+      "implicit": "The foundation is built on high-performance industry-standard languages.",
+      "explicit": "The core of the engine relies on the language known for its efficiency and speed.",
+      "updatedAt": "2026-12-09T06:24:20.158Z"
+    },
+    "mxbklty3v06zqj8": {
+      "vague": "Think about character manipulation.",
+      "implicit": "You need to modify a specific property of the character.",
+      "explicit": "Setting a specific vital attribute to zero results in immediate defeat.",
+      "updatedAt": "2026-12-09T06:24:20.158Z"
+    },
+    "mxbklty48jubvia": {
+      "vague": "Think about interaction detection.",
+      "implicit": "This is a signal that fires when two objects overlap.",
+      "explicit": "It is the name of the signal triggered when a part is physically contacted.",
+      "updatedAt": "2026-12-09T06:24:20.158Z"
+    },
+    "mxbklty50kmgu79": {
+      "vague": "Think about the paid membership program.",
+      "implicit": "It provides recurring benefits to subscribers.",
+      "explicit": "It combines the platform name with the word for an upgraded tier.",
+      "updatedAt": "2026-12-09T06:24:20.158Z"
+    },
+    "mxbklty68x5k6zu": {
+      "vague": "Think about file extensions.",
+      "implicit": "These are the formats for saved items and maps.",
+      "explicit": "They start with a period followed by three letters representing the platform and either object or level.",
+      "updatedAt": "2026-12-09T06:24:20.158Z"
+    },
+    "mxbklty7rroqrio": {
+      "vague": "Think about physics constants.",
+      "implicit": "This is the numerical value for the downward force.",
+      "explicit": "It is approximately two hundred minus four.",
+      "updatedAt": "2026-12-09T06:24:20.158Z"
     }
   }
 }
