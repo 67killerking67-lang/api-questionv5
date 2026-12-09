@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:23:35.334Z",
+  "publishedAt": "2026-12-09T06:23:45.840Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -36188,6 +36188,144 @@
       "implicit": "It provides monthly benefits to users.",
       "explicit": "The name is the platform name followed by a word for high-tier service.",
       "updatedAt": "2026-12-09T06:23:35.061Z"
+    },
+    "mxbklla54e8ugr7": {
+      "vague": "Relates to organizational structures within the platform.",
+      "implicit": "A numeric identifier assigned to a specific community hub.",
+      "explicit": "An numerical sequence used by the API to reference a specific user-created community.",
+      "updatedAt": "2026-12-09T06:23:45.495Z"
+    },
+    "mxbklla5qr3gobh": {
+      "vague": "A yearly celebration of community achievements.",
+      "implicit": "An event recognizing top developers and creators.",
+      "explicit": "A ceremony that highlights the best experiences and creators of the year.",
+      "updatedAt": "2026-12-09T06:23:45.495Z"
+    },
+    "mxbklla6cscknc7": {
+      "vague": "The most common building component in the engine.",
+      "implicit": "A basic, smooth, and synthetic surface type.",
+      "explicit": "The default, non-reflective material applied to a new part.",
+      "updatedAt": "2026-12-09T06:23:45.495Z"
+    },
+    "mxbklla76lecdzw": {
+      "vague": "Refers to the platform's overall architecture.",
+      "implicit": "Consider the variety of experiences hosted by the service.",
+      "explicit": "The platform functions as a launcher for millions of distinct user-created experiences.",
+      "updatedAt": "2026-12-09T06:23:45.496Z"
+    },
+    "mxbklla8xtkn4y5": {
+      "vague": "A hub for trading digital goods.",
+      "implicit": "Where developers publish items for others to acquire.",
+      "explicit": "The primary portal for finding and obtaining user-made assets.",
+      "updatedAt": "2026-12-09T06:23:45.496Z"
+    },
+    "mxbklla9o5d5pp1": {
+      "vague": "A place to find virtual items.",
+      "implicit": "The marketplace for customizing your appearance.",
+      "explicit": "The store where users browse and purchase accessories for their persona.",
+      "updatedAt": "2026-12-09T06:23:45.496Z"
+    },
+    "mxbkllaacp3eri7": {
+      "vague": "A character not controlled by a human.",
+      "implicit": "Commonly used for automated interactions in a game.",
+      "explicit": "A standard acronym for a computer-operated entity.",
+      "updatedAt": "2026-12-09T06:23:45.496Z"
+    },
+    "mxbkllab8stuxh1": {
+      "vague": "A utility for manipulating objects.",
+      "implicit": "Used to change the spatial position of a part.",
+      "explicit": "The standard interface tool represented by arrows to shift parts in 3D space.",
+      "updatedAt": "2026-12-09T06:23:45.496Z"
+    },
+    "mxbkllact3pttg6": {
+      "vague": "Refers to image dimensions.",
+      "implicit": "Commonly used for square image resolution limits.",
+      "explicit": "The standard maximum pixel dimension allowed for uploaded images.",
+      "updatedAt": "2026-12-09T06:23:45.496Z"
+    },
+    "mxbkllacn1fdju0": {
+      "vague": "A historical communication hub.",
+      "implicit": "A place where users once discussed game development.",
+      "explicit": "The official discussion boards that were permanently shut down.",
+      "updatedAt": "2026-12-09T06:23:45.496Z"
+    },
+    "mxbklladdt6g3rg": {
+      "vague": "A physical constant in the engine.",
+      "implicit": "The downward force applied to all objects.",
+      "explicit": "The specific numerical value representing Earth-like acceleration in the engine.",
+      "updatedAt": "2026-12-09T06:23:45.497Z"
+    },
+    "mxbklladi4r0t0x": {
+      "vague": "An event related to user connectivity.",
+      "implicit": "Fires when a specific entity enters the game session.",
+      "explicit": "The standard server-side event for when a user connects.",
+      "updatedAt": "2026-12-09T06:23:45.497Z"
+    },
+    "mxbkllaebebmm82": {
+      "vague": "A type of code execution.",
+      "implicit": "Runs on the user's device rather than the server.",
+      "explicit": "The specific script type that handles client-side input and UI.",
+      "updatedAt": "2026-12-09T06:23:45.497Z"
+    },
+    "mxbkllagdk2m53r": {
+      "vague": "The primary folder for game objects.",
+      "implicit": "Where all visible parts and models reside.",
+      "explicit": "The root container in the explorer window that represents the game world.",
+      "updatedAt": "2026-12-09T06:23:45.497Z"
+    },
+    "mxbkllahfwj3p9c": {
+      "vague": "The name of the service itself.",
+      "implicit": "The brand name of the entire platform.",
+      "explicit": "The name of the company and the platform that hosts these games.",
+      "updatedAt": "2026-12-09T06:23:45.497Z"
+    },
+    "mxbkllahmn0ouv3": {
+      "vague": "The status of a restricted account.",
+      "implicit": "The final state of an account that has violated policies.",
+      "explicit": "The formal term for an account that has been permanently disabled.",
+      "updatedAt": "2026-12-09T06:23:45.497Z"
+    },
+    "mxbkllaic1m4ray": {
+      "vague": "A source for news.",
+      "implicit": "Where the company posts official announcements.",
+      "explicit": "The official site for company updates and developer news.",
+      "updatedAt": "2026-12-09T06:23:45.497Z"
+    },
+    "mxbkllajc7na5xf": {
+      "vague": "Relates to game development tools.",
+      "implicit": "Consider the limitations of the mobile app interface.",
+      "explicit": "The development environment is restricted to desktop platforms.",
+      "updatedAt": "2026-12-09T06:23:45.497Z"
+    },
+    "mxbkllajj9460iw": {
+      "vague": "The identity system.",
+      "implicit": "Required to sign in to the platform.",
+      "explicit": "The user profile management system for the service.",
+      "updatedAt": "2026-12-09T06:23:45.497Z"
+    },
+    "mxbkllaks1hv5lb": {
+      "vague": "A communication feature.",
+      "implicit": "Allows real-time text interaction between users.",
+      "explicit": "The interface element used for typing messages in-game.",
+      "updatedAt": "2026-12-09T06:23:45.498Z"
+    },
+    "mxbkllaklindjh9": {
+      "vague": "A part of the avatar.",
+      "implicit": "The top-most portion of the character model.",
+      "explicit": "The specific name of the body part that holds the face.",
+      "updatedAt": "2026-12-09T06:23:45.498Z"
+    },
+    "mxbkllal1sfc30g": {
+      "vague": "Refers to popularity.",
+      "implicit": "A list of the most played experiences.",
+      "explicit": "The section of the home page showing the most popular games.",
+      "updatedAt": "2026-12-09T06:23:45.498Z"
+    },
+    "mxbkllam97ysp5v": {
+      "vague": "A collection of sounds.",
+      "implicit": "Used for adding music or effects to games.",
+      "explicit": "The repository where creators find and import sound assets.",
+      "updatedAt": "2026-12-09T06:23:45.498Z"
     }
   }
 }
