@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:10:15.526Z",
+  "publishedAt": "2026-12-09T05:10:23.390Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -1340,6 +1340,156 @@
       "implicit": "Starting consecutive sentences with the same phrase.",
       "explicit": "Derived from the Greek for 'bringing back' or 'repetition'.",
       "updatedAt": "2026-12-09T05:10:14.841Z"
+    },
+    "mxbaaemf6f0ax0g": {
+      "vague": "Consider the limits of human language.",
+      "implicit": "It describes something beyond the capacity of speech.",
+      "explicit": "Starts with 'I' and refers to something that cannot be expressed.",
+      "updatedAt": "2026-12-09T05:10:22.854Z"
+    },
+    "mxbaaemffzzklao": {
+      "vague": "Relates to how we define terms.",
+      "implicit": "Refers to the objective, primary definition found in a reference book.",
+      "explicit": "Often contrasted with 'connotation' regarding word meaning.",
+      "updatedAt": "2026-12-09T05:10:22.854Z"
+    },
+    "mxbaaemf1z99i7c": {
+      "vague": "Involves a change in personal stance.",
+      "implicit": "To publicly abandon a previously held view or statement.",
+      "explicit": "A five-letter verb starting with 'R' synonymous with disavowing a claim.",
+      "updatedAt": "2026-12-09T05:10:22.854Z"
+    },
+    "mxbaaemf90fls24": {
+      "vague": "Relates to figurative language.",
+      "implicit": "A common expression where the meaning is not found in the individual words.",
+      "explicit": "A four-letter term often used to describe non-literal cultural sayings.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5cxh047jn": {
+      "vague": "Refers to a movement action.",
+      "implicit": "The irregular form used for completed motion.",
+      "explicit": "A three-letter word rhyming with 'pan'.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5ewlrvkd4": {
+      "vague": "A category of things.",
+      "implicit": "A common fruit often associated with teachers.",
+      "explicit": "A five-letter word starting with 'A' that represents a physical object.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5fv6a5fwk": {
+      "vague": "A symbol used in writing.",
+      "implicit": "Used specifically to conclude an inquiry.",
+      "explicit": "The name of the punctuation mark that looks like a hook with a dot.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5g3gjnbcc": {
+      "vague": "Describes size.",
+      "implicit": "A simple word for something not small.",
+      "explicit": "A three-letter word starting with 'B' that is the opposite of little.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5hbd8ijv1": {
+      "vague": "Describes temperature.",
+      "implicit": "The opposite of high thermal energy.",
+      "explicit": "A four-letter word starting with 'C' that describes ice.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5jj8vm2dy": {
+      "vague": "Look for the action word.",
+      "implicit": "The word describes an activity performed by the voice.",
+      "explicit": "A five-letter word starting with 'S' that describes producing musical notes.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5mhoauyiq": {
+      "vague": "Refers to more than one young person.",
+      "implicit": "The irregular plural of a single youth.",
+      "explicit": "Starts with 'C' and ends in 'ren'.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5nnffnzld": {
+      "vague": "Describes how an action is performed.",
+      "implicit": "Modifies the verb to indicate speed.",
+      "explicit": "A four-letter word starting with 'F' that means high velocity.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5njz65vy1": {
+      "vague": "A linguistic relationship.",
+      "implicit": "A term for two words that share the same definition.",
+      "explicit": "Starts with 'S' and is the opposite of an antonym.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5o7alg8x9": {
+      "vague": "A word made of two distinct parts.",
+      "implicit": "A botanical term combining a star-shaped flower and a light source.",
+      "explicit": "A yellow garden plant that follows the sun.",
+      "updatedAt": "2026-12-09T05:10:22.855Z"
+    },
+    "mxbavd5pwoqn145": {
+      "vague": "A tool for comparison.",
+      "implicit": "Uses specific connecting words to link two different things.",
+      "explicit": "A common literary device that incorporates 'like' or 'as'.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavd5pofo8bib": {
+      "vague": "The history of words.",
+      "implicit": "The investigation into where a word originated.",
+      "explicit": "A nine-letter word ending in '-logy' related to word roots.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavd5qhgmy9rl": {
+      "vague": "A contradictory phrase.",
+      "implicit": "Combines a word for very large with a small crustacean.",
+      "explicit": "A two-word phrase that pairs a size extreme with a tiny sea creature.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavd5reok8wp7": {
+      "vague": "Words that sound like their meaning.",
+      "implicit": "A term for words that mimic natural noises.",
+      "explicit": "A long word starting with 'O' that describes sound-imitative language.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavd5rshndtzl": {
+      "vague": "Focuses on the object receiving the action.",
+      "implicit": "The subject is not the one performing the verb.",
+      "explicit": "Look for the sentence where the 'ball' is being acted upon.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavd5suntx9yw": {
+      "vague": "Reads the same both ways.",
+      "implicit": "A vehicle-related word that is reversible.",
+      "explicit": "A seven-letter word starting with 'R' that describes a high-speed car.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavd5s8gtb2zm": {
+      "vague": "Relates to poetic rhythm.",
+      "implicit": "A metrical foot consisting of two long or heavily emphasized syllables.",
+      "explicit": "Two consecutive beats that are both emphasized.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavd5t08nft7h": {
+      "vague": "A specific poetic structure.",
+      "implicit": "A classic form consisting of exactly fourteen lines.",
+      "explicit": "A famous type of poem often associated with Shakespeare.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavd5u1g9n67t": {
+      "vague": "The study of language meaning.",
+      "implicit": "Focuses on how signs and symbols convey information.",
+      "explicit": "An eight-letter word starting with 'S' related to the interpretation of meaning.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavffuxc5je1f": {
+      "vague": "Describes a quality of the dog.",
+      "implicit": "Refers to the volume of the sound the dog makes.",
+      "explicit": "A four-letter word starting with 'L' that means noisy.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavffw1cvhwy6": {
+      "vague": "A positive emotional state.",
+      "implicit": "The opposite of sad or depressed.",
+      "explicit": "A five-letter word starting with 'H' that means feeling joy.",
+      "updatedAt": "2026-12-09T05:10:22.856Z"
     }
   }
 }
