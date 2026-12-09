@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:35:02.705Z",
+  "publishedAt": "2026-12-09T05:35:19.979Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -15836,6 +15836,156 @@
       "implicit": "The book captures the excess and disillusionment of the Jazz Age.",
       "explicit": "The author is the same man who wrote 'This Side of Paradise'.",
       "updatedAt": "2026-12-09T05:35:02.478Z"
+    },
+    "mxbjb3ihon2ol7e": {
+      "vague": "Ancient epic poetry.",
+      "implicit": "A blind bard is traditionally associated with this work.",
+      "explicit": "The narrative follows a Greek hero returning from the Trojan War.",
+      "updatedAt": "2026-12-09T05:35:19.742Z"
+    },
+    "mxbjb3ijh147xaf": {
+      "vague": "Dystopian fiction.",
+      "implicit": "The title refers to a year in the future relative to its publication.",
+      "explicit": "The story features Big Brother and the Ministry of Truth.",
+      "updatedAt": "2026-12-09T05:35:19.742Z"
+    },
+    "mxbjb3ik5txn6qm": {
+      "vague": "Classic 19th-century romance.",
+      "implicit": "Set among the English landed gentry.",
+      "explicit": "Focuses on the romantic entanglements of the Bennet sisters.",
+      "updatedAt": "2026-12-09T05:35:19.742Z"
+    },
+    "mxbjb3im8t2c6ye": {
+      "vague": "19th-century maritime literature.",
+      "implicit": "The plot centers on a captain's obsessive hunt.",
+      "explicit": "The antagonist is a giant white cetacean.",
+      "updatedAt": "2026-12-09T05:35:19.742Z"
+    },
+    "mxbjb3ini3fctor": {
+      "vague": "20th-century coming-of-age novel.",
+      "implicit": "The protagonist is a cynical teenager named Holden.",
+      "explicit": "The title refers to a protective role in a field of grain.",
+      "updatedAt": "2026-12-09T05:35:19.742Z"
+    },
+    "mxbjb3iplzlyz6q": {
+      "vague": "American regional literature.",
+      "implicit": "Features a journey down the Mississippi River.",
+      "explicit": "The narrator is a young boy escaping his abusive father with an enslaved companion.",
+      "updatedAt": "2026-12-09T05:35:19.743Z"
+    },
+    "mxbjb3iqb93ovcr": {
+      "vague": "Gothic horror origin.",
+      "implicit": "A scientist creates life from non-living matter.",
+      "explicit": "The creator is often confused with his monstrous creation.",
+      "updatedAt": "2026-12-09T05:35:19.743Z"
+    },
+    "mxbjb3iswun5820": {
+      "vague": "High fantasy adventure.",
+      "implicit": "The story involves a journey to a mountain.",
+      "explicit": "Written by a professor known for creating Middle-earth.",
+      "updatedAt": "2026-12-09T05:35:19.743Z"
+    },
+    "mxbjb3it5zjf4lw": {
+      "vague": "19th-century English literature.",
+      "implicit": "The author is famous for urban social commentary.",
+      "explicit": "The work in question was actually penned by Emily, not the famous Victorian novelist.",
+      "updatedAt": "2026-12-09T05:35:19.743Z"
+    },
+    "mxbjb3iut8j092i": {
+      "vague": "Famous American gothic poetry.",
+      "implicit": "The speaker is mourning a lost love named Lenore.",
+      "explicit": "A dark, talking bird repeats a single word throughout the piece.",
+      "updatedAt": "2026-12-09T05:35:19.743Z"
+    },
+    "mxbjb3iwxitgzb0": {
+      "vague": "Magical realism masterpiece.",
+      "implicit": "Chronicles the Buendia family over several generations.",
+      "explicit": "Set in the fictional town of Macondo.",
+      "updatedAt": "2026-12-09T05:35:19.743Z"
+    },
+    "mxbjb3ixtxhnbw3": {
+      "vague": "Science fiction novel.",
+      "implicit": "Explores a society controlled by conditioning and a drug called Soma.",
+      "explicit": "The author is known for his critique of technological progress.",
+      "updatedAt": "2026-12-09T05:35:19.744Z"
+    },
+    "mxbjb3iyctve91u": {
+      "vague": "Russian epic literature.",
+      "implicit": "Set during the Napoleonic era.",
+      "explicit": "Follows the lives of five aristocratic families.",
+      "updatedAt": "2026-12-09T05:35:19.744Z"
+    },
+    "mxbjb3izxx28wgm": {
+      "vague": "Modernist stream-of-consciousness novel.",
+      "implicit": "The plot parallels a classical Greek journey over a single day in Dublin.",
+      "explicit": "The protagonist is Leopold Bloom.",
+      "updatedAt": "2026-12-09T05:35:19.744Z"
+    },
+    "mxbjb3j08kgyfwm": {
+      "vague": "Modernist literature.",
+      "implicit": "Focuses on a high-society woman preparing for a party.",
+      "explicit": "The author is known for her essay on women and fiction.",
+      "updatedAt": "2026-12-09T05:35:19.744Z"
+    },
+    "mxbjb3j1mdmipdf": {
+      "vague": "American social realism.",
+      "implicit": "Set during the Great Depression.",
+      "explicit": "Follows the Joad family as they migrate to California.",
+      "updatedAt": "2026-12-09T05:35:19.744Z"
+    },
+    "mxbjb3j2opbdwgb": {
+      "vague": "19th-century Gothic romance.",
+      "implicit": "Features a governess at Thornfield Hall.",
+      "explicit": "The protagonist marries the brooding Mr. Rochester.",
+      "updatedAt": "2026-12-09T05:35:19.744Z"
+    },
+    "mxbjb3j4kkqedbk": {
+      "vague": "Allegorical fiction.",
+      "implicit": "Schoolboys stranded on an island.",
+      "explicit": "The story descends into savagery and features a conch shell.",
+      "updatedAt": "2026-12-09T05:35:19.744Z"
+    },
+    "mxbjb3j5755xzo9": {
+      "vague": "Medieval Italian epic.",
+      "implicit": "A journey through the afterlife.",
+      "explicit": "The poet is guided by Virgil through circles of suffering.",
+      "updatedAt": "2026-12-09T05:35:19.744Z"
+    },
+    "mxbjb3j6pzxj2oe": {
+      "vague": "Existentialist fiction.",
+      "implicit": "A man wakes up to find himself transformed into a vermin.",
+      "explicit": "The author's name is synonymous with bureaucratic absurdity.",
+      "updatedAt": "2026-12-09T05:35:19.745Z"
+    },
+    "mxbjb3j7wt0lx6h": {
+      "vague": "Southern Gothic literature.",
+      "implicit": "Set in Maycomb, Alabama.",
+      "explicit": "Features a lawyer defending a wrongly accused man.",
+      "updatedAt": "2026-12-09T05:35:19.745Z"
+    },
+    "mxbjb3j89mifw9p": {
+      "vague": "Victorian aestheticism.",
+      "implicit": "The protagonist remains young while his portrait ages.",
+      "explicit": "The main character is a hedonist named Basil's muse.",
+      "updatedAt": "2026-12-09T05:35:19.745Z"
+    },
+    "mxbjb3j9gjp71ox": {
+      "vague": "French historical novel.",
+      "implicit": "Set against the backdrop of an uprising in Paris.",
+      "explicit": "Features the character Jean Valjean.",
+      "updatedAt": "2026-12-09T05:35:19.745Z"
+    },
+    "mxbjb3ja4wgrrmk": {
+      "vague": "Postmodern anti-war novel.",
+      "implicit": "The protagonist becomes unstuck in time.",
+      "explicit": "The story centers on the firebombing of Dresden.",
+      "updatedAt": "2026-12-09T05:35:19.745Z"
+    },
+    "mxbjb3jb7mt7v2k": {
+      "vague": "Dystopian science fiction.",
+      "implicit": "Firemen burn books instead of putting out fires.",
+      "explicit": "The title refers to the temperature at which paper ignites.",
+      "updatedAt": "2026-12-09T05:35:19.745Z"
     }
   }
 }
