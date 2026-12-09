@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:36:32.203Z",
+  "publishedAt": "2026-12-09T05:37:15.578Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -16736,6 +16736,156 @@
       "implicit": "The story deals with a father's reaction to his disabled child.",
       "explicit": "The author is a Nobel Prize winner known for his humanistic themes.",
       "updatedAt": "2026-12-09T05:36:31.969Z"
+    },
+    "mxbjbgjqpjdk5is": {
+      "vague": "This concerns a Nobel Prize-winning French author.",
+      "implicit": "The work explores themes of memory and identity in postwar Paris.",
+      "explicit": "The title refers to a man searching for his own forgotten past.",
+      "updatedAt": "2026-12-09T05:37:15.258Z"
+    },
+    "mxbjbgjr09js1ye": {
+      "vague": "This involves a German writer known for his melancholic prose.",
+      "implicit": "The book is a blend of travelogue, history, and personal reflection.",
+      "explicit": "The narrative follows a walking tour through the English county of Suffolk.",
+      "updatedAt": "2026-12-09T05:37:15.258Z"
+    },
+    "mxbjbgjrwrn1dv0": {
+      "vague": "This author is famous for his stark, minimalist style.",
+      "implicit": "The story is a violent Western set near the border.",
+      "explicit": "The plot follows a teenager joining a scalp-hunting gang in the 1840s.",
+      "updatedAt": "2026-12-09T05:37:15.258Z"
+    },
+    "mxbjbgjsdl9xruu": {
+      "vague": "This is a massive work by a Chilean novelist.",
+      "implicit": "The narrative is centered around a fictional Mexican border city.",
+      "explicit": "The title is a four-digit number representing a future year.",
+      "updatedAt": "2026-12-09T05:37:15.258Z"
+    },
+    "mxbjcd0kvyt7g1r": {
+      "vague": "Think of 19th-century English literary siblings.",
+      "implicit": "They all published under male pseudonyms initially.",
+      "explicit": "They are famous for works like Jane Eyre, Wuthering Heights, and Agnes Grey.",
+      "updatedAt": "2026-12-09T05:37:15.259Z"
+    },
+    "mxbjcd0ld7onq1k": {
+      "vague": "Consider a famous Shakespearean tragedy.",
+      "implicit": "The story focuses on two star-crossed lovers from feuding families.",
+      "explicit": "The title of the play bears the names of these two protagonists.",
+      "updatedAt": "2026-12-09T05:37:15.259Z"
+    },
+    "mxbjcd0n7luyqui": {
+      "vague": "Think of a popular British fantasy school setting.",
+      "implicit": "The school is divided into four distinct living groups.",
+      "explicit": "Each group is named after its founding wizard or witch.",
+      "updatedAt": "2026-12-09T05:37:15.259Z"
+    },
+    "mxbjcd0ouqphkug": {
+      "vague": "Consider a prominent 19th-century female novelist.",
+      "implicit": "Her works often focus on social standing and marriage in the landed gentry.",
+      "explicit": "One title features a wealthy, meddling matchmaker, the other a social commentary on manners.",
+      "updatedAt": "2026-12-09T05:37:15.259Z"
+    },
+    "mxbjcd0qtrmhpf1": {
+      "vague": "Think of a classic novella set during the Great Depression.",
+      "implicit": "The story follows two migrant workers traveling together.",
+      "explicit": "One is a small, sharp-witted man; the other is a large, gentle, but mentally disabled man.",
+      "updatedAt": "2026-12-09T05:37:15.259Z"
+    },
+    "mxbjcd0scx4ar70": {
+      "vague": "Consider a prolific Victorian English novelist.",
+      "implicit": "His works often highlight social injustice and poverty.",
+      "explicit": "One title concerns an orphan in London, the other a young man's path to wealth.",
+      "updatedAt": "2026-12-09T05:37:15.259Z"
+    },
+    "mxbjcd0tvg4gzpl": {
+      "vague": "Think of a high-fantasy series by George R.R. Martin.",
+      "implicit": "The story is driven by power struggles between noble families.",
+      "explicit": "One house is associated with the North and wolves; the other with wealth and lions.",
+      "updatedAt": "2026-12-09T05:37:15.260Z"
+    },
+    "mxbjcd0vvpgv2g0": {
+      "vague": "Think of figures from ancient Greek mythology.",
+      "implicit": "They are the daughters of Zeus and Mnemosyne.",
+      "explicit": "One is the patron of epic poetry, the other the patron of history.",
+      "updatedAt": "2026-12-09T05:37:15.261Z"
+    },
+    "mxbjcd0wt1seeye": {
+      "vague": "Consider a classic American novel about four sisters.",
+      "implicit": "The story follows their lives during the Civil War era.",
+      "explicit": "The group includes the oldest, the aspiring writer, the musical one, and the youngest.",
+      "updatedAt": "2026-12-09T05:37:15.261Z"
+    },
+    "mxbjcd0x0x5gy7u": {
+      "vague": "Think of a 1950s American literary movement.",
+      "implicit": "They were known for rejecting mainstream social values.",
+      "explicit": "One wrote about a cross-country road trip, the other wrote a famous poem titled 'Howl'.",
+      "updatedAt": "2026-12-09T05:37:15.261Z"
+    },
+    "mxbjcd0zdib481s": {
+      "vague": "Think of a famous portal fantasy series.",
+      "implicit": "Four children discover a magical land through a piece of furniture.",
+      "explicit": "The group includes the oldest brother, the oldest sister, the younger brother, and the youngest sister.",
+      "updatedAt": "2026-12-09T05:37:15.261Z"
+    },
+    "mxbjcd10w4skrqs": {
+      "vague": "Consider a 20th-century British political satirist.",
+      "implicit": "His works are famous critiques of totalitarianism.",
+      "explicit": "One title is a year, the other features animals taking over a farm.",
+      "updatedAt": "2026-12-09T05:37:15.262Z"
+    },
+    "mxbjcd11dd03osn": {
+      "vague": "Think of an early 20th-century intellectual circle in London.",
+      "implicit": "They were influential in modernism and feminism.",
+      "explicit": "One is a female novelist known for stream-of-consciousness; the other is a male novelist known for A Room with a View.",
+      "updatedAt": "2026-12-09T05:37:15.262Z"
+    },
+    "mxbjcd12pj2vjjc": {
+      "vague": "Think of ancient Greek literature.",
+      "implicit": "These are the foundational works of Western epic poetry.",
+      "explicit": "One follows the Trojan War, the other follows a hero's long journey home.",
+      "updatedAt": "2026-12-09T05:37:15.262Z"
+    },
+    "mxbjcd13b8irmks": {
+      "vague": "Think of a classic nautical novel.",
+      "implicit": "The story centers on a hunt for a white whale.",
+      "explicit": "One is the vengeful captain, the other is the narrator who survives.",
+      "updatedAt": "2026-12-09T05:37:15.262Z"
+    },
+    "mxbjcd13453gpj3": {
+      "vague": "Think of 19th-century American philosophical writers.",
+      "implicit": "They emphasized individualism and nature.",
+      "explicit": "One lived at Walden Pond; the other was a famous essayist from Concord.",
+      "updatedAt": "2026-12-09T05:37:15.262Z"
+    },
+    "mxbjcd13frzedds": {
+      "vague": "Think of a master of Gothic horror.",
+      "implicit": "His short stories are dark, psychological, and often macabre.",
+      "explicit": "One features a talking bird, the other a beating heart under floorboards.",
+      "updatedAt": "2026-12-09T05:37:15.262Z"
+    },
+    "mxbjcd137tj0gvb": {
+      "vague": "Think of American expatriate writers after World War I.",
+      "implicit": "They were disillusioned by the war and modern society.",
+      "explicit": "One wrote about bullfighting and war; the other wrote about the Jazz Age.",
+      "updatedAt": "2026-12-09T05:37:15.263Z"
+    },
+    "mxbjcd14hd0jii5": {
+      "vague": "Think of novels depicting oppressive future societies.",
+      "implicit": "These works serve as warnings about government control or technology.",
+      "explicit": "One depicts a world of engineered happiness, the other a world where books are burned.",
+      "updatedAt": "2026-12-09T05:37:15.263Z"
+    },
+    "mxbjcd14iffbjnw": {
+      "vague": "Think of a classic novel about the American Dream.",
+      "implicit": "The story is set in the Roaring Twenties on Long Island.",
+      "explicit": "One is the mysterious millionaire host, the other is the woman he loves.",
+      "updatedAt": "2026-12-09T05:37:15.263Z"
+    },
+    "mxbjcd14idjrfql": {
+      "vague": "Think of a great Russian novelist.",
+      "implicit": "His works delve deeply into morality, religion, and psychology.",
+      "explicit": "One title involves a murder and guilt, the other involves a family conflict.",
+      "updatedAt": "2026-12-09T05:37:15.263Z"
     }
   }
 }
