@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:49:56.261Z",
+  "publishedAt": "2026-12-09T05:50:11.973Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -22178,6 +22178,156 @@
       "implicit": "Think about the mass of water vapor in the sky.",
       "explicit": "Despite their fluffy appearance, these aerial formations contain a massive amount of water weight.",
       "updatedAt": "2026-12-09T05:49:56.007Z"
+    },
+    "mxbjk2wdphlsxsz": {
+      "vague": "Consider human anatomy.",
+      "implicit": "Think about the standard number of digits on a typical human extremity.",
+      "explicit": "Count the digits on your own hand.",
+      "updatedAt": "2026-12-09T05:50:11.668Z"
+    },
+    "mxbjk2wfssk9l8g": {
+      "vague": "Think about phase changes.",
+      "implicit": "Consider the standard thermal threshold for liquid-to-gas transition at sea level.",
+      "explicit": "Compare the standard boiling point of a common liquid to a mid-range value.",
+      "updatedAt": "2026-12-09T05:50:11.668Z"
+    },
+    "mxbjk2wicnyigza": {
+      "vague": "Consider our solar neighborhood.",
+      "implicit": "Think about the orbital order of major bodies orbiting the star.",
+      "explicit": "Count outward from the central star to the third orbital position.",
+      "updatedAt": "2026-12-09T05:50:11.668Z"
+    },
+    "mxbjk2wmn3ifwiz": {
+      "vague": "Consider states of matter.",
+      "implicit": "Think about the physical properties of precious metals at ambient conditions.",
+      "explicit": "Is a solid precious metal typically found in a fluid state in a room?",
+      "updatedAt": "2026-12-09T05:50:11.668Z"
+    },
+    "mxbjk2wnl2ar5dq": {
+      "vague": "Consider geometric shapes.",
+      "implicit": "Think about the definition of a polygon with the fewest possible edges.",
+      "explicit": "How many sides does a shape named for having three angles possess?",
+      "updatedAt": "2026-12-09T05:50:11.668Z"
+    },
+    "mxbjk2woq8mqg85": {
+      "vague": "Consider basic chemistry.",
+      "implicit": "Think about the molecular composition of a life-sustaining liquid.",
+      "explicit": "What is the standard chemical formula representing two hydrogen atoms and one oxygen atom?",
+      "updatedAt": "2026-12-09T05:50:11.668Z"
+    },
+    "mxbjk2wp2gjj2yl": {
+      "vague": "Consider global geography.",
+      "implicit": "Think about the largest body of saltwater on the planet.",
+      "explicit": "Compare the surface area of the major oceanic basins.",
+      "updatedAt": "2026-12-09T05:50:11.668Z"
+    },
+    "mxbjk2wr1zyq8l2": {
+      "vague": "Consider human biology.",
+      "implicit": "Think about the skeletal structure of a fully developed adult.",
+      "explicit": "What is the approximate total count of individual bones in the adult human frame?",
+      "updatedAt": "2026-12-09T05:50:11.668Z"
+    },
+    "mxbjk2wrrto7bxu": {
+      "vague": "Consider international monuments.",
+      "implicit": "Think about the origin of a famous landmark in New York Harbor.",
+      "explicit": "Identify the European nation that gifted the Statue of Liberty to the United States.",
+      "updatedAt": "2026-12-09T05:50:11.669Z"
+    },
+    "mxbjk2ws063qvhu": {
+      "vague": "Consider insect distribution.",
+      "implicit": "Think about the environmental requirements for these pollinators.",
+      "explicit": "Are these insects present on every major landmass except the southernmost one?",
+      "updatedAt": "2026-12-09T05:50:11.669Z"
+    },
+    "mxbjk2wsgjer7d6": {
+      "vague": "Consider physics constants.",
+      "implicit": "Think about the velocity of photons in a vacuum.",
+      "explicit": "What is the approximate speed of electromagnetic waves in kilometers per second?",
+      "updatedAt": "2026-12-09T05:50:11.670Z"
+    },
+    "mxbjk2wupi1aobu": {
+      "vague": "Consider South American linguistics.",
+      "implicit": "Think about the colonial history of the largest nation in that region.",
+      "explicit": "What is the primary language spoken in the country that borders most of South America?",
+      "updatedAt": "2026-12-09T05:50:11.670Z"
+    },
+    "mxbjk2wvdjw6cne": {
+      "vague": "Consider metallurgy and art.",
+      "implicit": "Think about the primary metal used in the construction of a famous green statue.",
+      "explicit": "What reddish-brown metal forms the base material of the Statue of Liberty?",
+      "updatedAt": "2026-12-09T05:50:11.670Z"
+    },
+    "mxbjk2wvvy8bec1": {
+      "vague": "Consider climate classifications.",
+      "implicit": "Think about precipitation levels in polar regions.",
+      "explicit": "Is the largest landmass at the South Pole classified as a desert due to low moisture?",
+      "updatedAt": "2026-12-09T05:50:11.671Z"
+    },
+    "mxbjk2wwk66ud2n": {
+      "vague": "Consider space exploration history.",
+      "implicit": "Think about the Apollo 11 mission crew.",
+      "explicit": "Who was the first human to step onto the lunar surface?",
+      "updatedAt": "2026-12-09T05:50:11.671Z"
+    },
+    "mxbjk2wxb4msg10": {
+      "vague": "Consider collective nouns for animals.",
+      "implicit": "Think about the terminology used for a gathering of black-feathered birds.",
+      "explicit": "What is the specific term for a group of crows?",
+      "updatedAt": "2026-12-09T05:50:11.671Z"
+    },
+    "mxbjk2wx0qjpe3y": {
+      "vague": "Consider 19th-century architecture.",
+      "implicit": "Think about the event for which a famous Parisian landmark was constructed.",
+      "explicit": "Was the tower built to commemorate a specific centennial World Fair?",
+      "updatedAt": "2026-12-09T05:50:11.671Z"
+    },
+    "mxbjk2wzkme8ujh": {
+      "vague": "Consider the periodic table.",
+      "implicit": "Think about the atomic number of the element essential to organic life.",
+      "explicit": "Is the number 12 the atomic number or the mass number for carbon?",
+      "updatedAt": "2026-12-09T05:50:11.671Z"
+    },
+    "mxbjk2x5m61oc8v": {
+      "vague": "Consider historical conflicts.",
+      "implicit": "Think about an exceptionally long-lasting territorial dispute between two European powers.",
+      "explicit": "Did the conflict between England and France last for more than three centuries?",
+      "updatedAt": "2026-12-09T05:50:11.671Z"
+    },
+    "mxbjk2x6xsts96b": {
+      "vague": "Consider planetary moons.",
+      "implicit": "Think about the count of satellites orbiting the eighth planet.",
+      "explicit": "Does the eighth planet have exactly 14 natural satellites?",
+      "updatedAt": "2026-12-09T05:50:11.671Z"
+    },
+    "mxbjk2x7do8mdic": {
+      "vague": "Consider athletic history.",
+      "implicit": "Think about the revival of the ancient competition.",
+      "explicit": "Did the modern era of the international games begin in the late 19th century?",
+      "updatedAt": "2026-12-09T05:50:11.672Z"
+    },
+    "mxbjk2x8hlc2ba0": {
+      "vague": "Consider sovereign nations.",
+      "implicit": "Think about the smallest independent state by land area.",
+      "explicit": "Is the city-state of Vatican City smaller than the principality of Monaco?",
+      "updatedAt": "2026-12-09T05:50:11.672Z"
+    },
+    "mxbjk2x8trksqlh": {
+      "vague": "Consider chemical symbols.",
+      "implicit": "Think about the element represented by the letter K.",
+      "explicit": "Does the symbol K correspond to the element Potassium?",
+      "updatedAt": "2026-12-09T05:50:11.672Z"
+    },
+    "mxbjk2x9l4j5qfu": {
+      "vague": "Consider scientific measurements.",
+      "implicit": "Think about units used in physics for extremely short durations.",
+      "explicit": "Is the term used to describe a very brief moment recognized as a physical unit?",
+      "updatedAt": "2026-12-09T05:50:11.672Z"
+    },
+    "mxbjk2x9sosk8zf": {
+      "vague": "Consider human physiology.",
+      "implicit": "Think about muscle strength versus endurance.",
+      "explicit": "Is the organ used for taste the most powerful muscle in the body?",
+      "updatedAt": "2026-12-09T05:50:11.672Z"
     }
   }
 }
