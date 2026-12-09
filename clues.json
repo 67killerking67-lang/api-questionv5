@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:32:43.612Z",
+  "publishedAt": "2026-12-09T05:32:56.245Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -14942,6 +14942,156 @@
       "implicit": "He is obsessed with a young girl.",
       "explicit": "He is the unreliable narrator who calls his young companion by a pet name.",
       "updatedAt": "2026-12-09T05:32:43.283Z"
+    },
+    "mxbja3cclb8wpfz": {
+      "vague": "A modernist literary figure.",
+      "implicit": "Associated with the Bloomsbury Group.",
+      "explicit": "Author of Mrs. Dalloway and To the Lighthouse.",
+      "updatedAt": "2026-12-09T05:32:55.998Z"
+    },
+    "mxbja3ccj5mxmy3": {
+      "vague": "A prominent South American writer.",
+      "implicit": "Known for his short stories and labyrinthine themes.",
+      "explicit": "An Argentine librarian and master of magical realism.",
+      "updatedAt": "2026-12-09T05:32:55.998Z"
+    },
+    "mxbja3ccxy0y2ni": {
+      "vague": "A major European capital city.",
+      "implicit": "The setting for a famous modernist poem by T.S. Eliot.",
+      "explicit": "The city on the River Thames featured in the poem's Unreal City section.",
+      "updatedAt": "2026-12-09T05:32:55.999Z"
+    },
+    "mxbja3cdadfpbyl": {
+      "vague": "A 20th-century Soviet writer.",
+      "implicit": "His most famous work features a visit by the devil to Moscow.",
+      "explicit": "Satirist who wrote about a giant talking cat and a professor.",
+      "updatedAt": "2026-12-09T05:32:55.999Z"
+    },
+    "mxbja3cdcwsfp8v": {
+      "vague": "A celebrated American novelist.",
+      "implicit": "Known for exploring the African American experience.",
+      "explicit": "Nobel laureate who wrote Beloved and Sula.",
+      "updatedAt": "2026-12-09T05:32:55.999Z"
+    },
+    "mxbja3cdwp5ph77": {
+      "vague": "An Italian academic and novelist.",
+      "implicit": "His debut novel is a medieval murder mystery.",
+      "explicit": "A semiotician who wrote about a library in a monastery.",
+      "updatedAt": "2026-12-09T05:32:55.999Z"
+    },
+    "mxbja7qp375txoq": {
+      "vague": "A mid-20th-century political writer.",
+      "implicit": "Famous for his critique of totalitarianism.",
+      "explicit": "Author of Animal Farm and the concept of Big Brother.",
+      "updatedAt": "2026-12-09T05:32:55.999Z"
+    },
+    "mxbja7qq65ya65l": {
+      "vague": "A legendary marine creature.",
+      "implicit": "The titular antagonist of a famous seafaring novel.",
+      "explicit": "A white sperm whale hunted by Captain Ahab.",
+      "updatedAt": "2026-12-09T05:32:55.999Z"
+    },
+    "mxbja7qq308hq0a": {
+      "vague": "A classic 19th-century British novelist.",
+      "implicit": "Known for her novels about landed gentry and courtship.",
+      "explicit": "Author of Emma and Sense and Sensibility.",
+      "updatedAt": "2026-12-09T05:32:55.999Z"
+    },
+    "mxbja7qrlhw9mz0": {
+      "vague": "A famous Shakespearean tragedy.",
+      "implicit": "Centers on two young lovers from feuding families.",
+      "explicit": "A play set in Verona involving the Capulets and Montagues.",
+      "updatedAt": "2026-12-09T05:32:55.999Z"
+    },
+    "mxbja7qryii2hmh": {
+      "vague": "An ancient Greek poet.",
+      "implicit": "Credited with the foundation of Western literature.",
+      "explicit": "The legendary blind bard who also wrote the Iliad.",
+      "updatedAt": "2026-12-09T05:32:56.000Z"
+    },
+    "mxbja7qtar4ydv3": {
+      "vague": "A character in a Jazz Age novel.",
+      "implicit": "The cousin of the female protagonist.",
+      "explicit": "A man from the Midwest who moves to West Egg and observes the titular millionaire.",
+      "updatedAt": "2026-12-09T05:32:56.000Z"
+    },
+    "mxbja7qu9tpvsbr": {
+      "vague": "A Victorian-era British physician.",
+      "implicit": "Created a famous consulting detective.",
+      "explicit": "The writer who penned the adventures set at 221B Baker Street.",
+      "updatedAt": "2026-12-09T05:32:56.000Z"
+    },
+    "mxbja7qvg6d6h03": {
+      "vague": "A Victorian mathematician and author.",
+      "implicit": "Wrote a famous story about a girl falling down a rabbit hole.",
+      "explicit": "The pseudonym of Charles Lutwidge Dodgson.",
+      "updatedAt": "2026-12-09T05:32:56.000Z"
+    },
+    "mxbja7qvwp0fini": {
+      "vague": "An American author of the mid-20th century.",
+      "implicit": "Known for a single influential novel about teenage angst.",
+      "explicit": "Reclusive author who created Holden Caulfield.",
+      "updatedAt": "2026-12-09T05:32:56.000Z"
+    },
+    "mxbja7qwikwd93s": {
+      "vague": "A famous 20th-century American novelist.",
+      "implicit": "Known for a minimalist style and themes of war and bullfighting.",
+      "explicit": "The author of The Old Man and the Sea and A Farewell to Arms.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
+    },
+    "mxbja7qwcdza153": {
+      "vague": "An American master of gothic horror.",
+      "implicit": "Known for macabre poetry and short stories.",
+      "explicit": "Author of The Tell-Tale Heart and The Fall of the House of Usher.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
+    },
+    "mxbja7qxb27qsze": {
+      "vague": "A central figure in a Southern Gothic novel.",
+      "implicit": "The father of the young narrator.",
+      "explicit": "A principled lawyer who defends a man named Tom Robinson.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
+    },
+    "mxbja7qz2eq6wod": {
+      "vague": "An Irish playwright and wit.",
+      "implicit": "Known for his only novel about a man whose portrait ages.",
+      "explicit": "Author of The Importance of Being Earnest.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
+    },
+    "mxbja7qzdftsfpp": {
+      "vague": "A remote geographical location.",
+      "implicit": "The setting for a story about stranded schoolboys.",
+      "explicit": "An uninhabited tropical landmass where civilization breaks down.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
+    },
+    "mxbja7r0dihmdx4": {
+      "vague": "A Romantic-era novelist.",
+      "implicit": "Wrote a seminal work of science fiction while a teenager.",
+      "explicit": "The wife of Percy Bysshe Shelley who wrote about a scientist's creation.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
+    },
+    "mxbja7r0xw35a5o": {
+      "vague": "A classic coming-of-age novel.",
+      "implicit": "Focuses on the lives of four sisters during the Civil War.",
+      "explicit": "A book featuring Meg, Jo, Beth, and Amy.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
+    },
+    "mxbja7r17abhzx7": {
+      "vague": "A 20th-century intellectual.",
+      "implicit": "Wrote about a future of genetic engineering and conditioning.",
+      "explicit": "The author of The Doors of Perception and a famous dystopian vision.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
+    },
+    "mxbja7r1j6huqmf": {
+      "vague": "A fantasy literature character.",
+      "implicit": "A small, comfort-loving creature who goes on an adventure.",
+      "explicit": "The protagonist who finds a ring belonging to Gollum.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
+    },
+    "mxbja7r3htprvgk": {
+      "vague": "A famous 19th-century American humorist.",
+      "implicit": "Known for his stories set along the Mississippi River.",
+      "explicit": "The creator of Huckleberry Finn and the pen name of Samuel Clemens.",
+      "updatedAt": "2026-12-09T05:32:56.001Z"
     }
   }
 }
