@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:26:17.151Z",
+  "publishedAt": "2026-12-09T05:26:26.192Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -10058,6 +10058,156 @@
       "implicit": "A complex number is composed of two distinct parts.",
       "explicit": "The standard form consists of a standard numerical part and a part involving the square root of negative one.",
       "updatedAt": "2026-12-09T05:26:16.908Z"
+    },
+    "mxbil2b27dojp3q": {
+      "vague": "Foundational rules in statistical theory.",
+      "implicit": "These define the measure of likelihood for events.",
+      "explicit": "They cover the range of outcomes, the total certainty, and the combination of disjoint events.",
+      "updatedAt": "2026-12-09T05:26:25.930Z"
+    },
+    "mxbil2b2yr5h12y": {
+      "vague": "Statistical relationships between two variables.",
+      "implicit": "Describes how two sets of data move in relation to one another.",
+      "explicit": "Includes the scenarios where they move together, move oppositely, or show no discernable pattern.",
+      "updatedAt": "2026-12-09T05:26:25.931Z"
+    },
+    "mxbil2b3131jnah": {
+      "vague": "Trigonometric values at specific intervals.",
+      "implicit": "Values of a wave function at the start, peak, and midpoint of a half-cycle.",
+      "explicit": "The function output at 0, 90, and 180 degrees.",
+      "updatedAt": "2026-12-09T05:26:25.931Z"
+    },
+    "mxbil2b34zao8oc": {
+      "vague": "A sequence related to the Fibonacci recurrence.",
+      "implicit": "Starts with 2 and 1, where each subsequent term is the sum of the previous two.",
+      "explicit": "The initial five terms of the sequence starting with 2 and 1.",
+      "updatedAt": "2026-12-09T05:26:25.931Z"
+    },
+    "mxbil2b407hfksr": {
+      "vague": "An irrational constant found in nature and art.",
+      "implicit": "Often represented by the Greek letter phi.",
+      "explicit": "The first few digits following the leading unit and decimal point.",
+      "updatedAt": "2026-12-09T05:26:25.931Z"
+    },
+    "mxbil2b421f00u0": {
+      "vague": "A sequence counting partitions of a set.",
+      "implicit": "Named after a mathematician who studied set partitions.",
+      "explicit": "The first four terms of the sequence starting from 1, 1, 2.",
+      "updatedAt": "2026-12-09T05:26:25.931Z"
+    },
+    "mxbil2b48nx65sn": {
+      "vague": "A sequence frequently appearing in combinatorics.",
+      "implicit": "Related to polygon triangulation and balanced parentheses.",
+      "explicit": "The first four terms of the sequence starting with 1, 1, 2, 5.",
+      "updatedAt": "2026-12-09T05:26:25.932Z"
+    },
+    "mxbil2b5nq8vwfx": {
+      "vague": "A specific class of integers defined by their divisors.",
+      "implicit": "Related to the sum of divisors function, specifically for integers of the form n = 1 + k(p^a - 1).",
+      "explicit": "The first four integers satisfying the condition where the sum of proper divisors is n-1.",
+      "updatedAt": "2026-12-09T05:26:25.932Z"
+    },
+    "mxbil2b6yd91j6n": {
+      "vague": "Characters used in a positional numeral system.",
+      "implicit": "Used in computing to represent values beyond the standard decimal set.",
+      "explicit": "The six alphabetical characters that represent values 10 through 15 in hexadecimal.",
+      "updatedAt": "2026-12-09T05:26:25.932Z"
+    },
+    "mxbil2b76arv89a": {
+      "vague": "Numbers with a specific multiplicative property.",
+      "implicit": "A number that can be factored into two parts whose digits form the original number.",
+      "explicit": "The first three integers that satisfy the condition of being the product of two numbers formed by their own digits.",
+      "updatedAt": "2026-12-09T05:26:25.932Z"
+    },
+    "mxbil2b99ukvuvg": {
+      "vague": "Figurate numbers representing a 3D shape.",
+      "implicit": "These numbers represent the number of dots in a pyramid with a triangular base.",
+      "explicit": "The first four terms of the sequence starting with 1, 4, 10.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil2batwyheed": {
+      "vague": "Figurate numbers representing a specific 2D shape.",
+      "implicit": "These represent the number of dots in a polygon with five sides.",
+      "explicit": "The first four terms of the sequence starting with 1, 5, 12.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil2bcch9k70o": {
+      "vague": "Figurate numbers representing a specific 2D shape.",
+      "implicit": "These represent the number of dots in a polygon with six sides.",
+      "explicit": "The first four terms of the sequence starting with 1, 6, 15.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil60q4pjbhw7": {
+      "vague": "Basic arithmetic operation.",
+      "implicit": "Combining two small positive integers.",
+      "explicit": "The sum of five and seven.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil60tbwhau3i": {
+      "vague": "Classification of the smallest natural number.",
+      "implicit": "Refers to the definition of numbers having exactly two distinct divisors.",
+      "explicit": "Whether the number 1 satisfies the criteria for being a prime number.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil60ylmim3jo": {
+      "vague": "Basic arithmetic operation.",
+      "implicit": "Multiplying a decade by itself.",
+      "explicit": "The product of ten and ten.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil611pvcmg67": {
+      "vague": "Geometric classification.",
+      "implicit": "Refers to the relationship between a quadrilateral with equal sides and a quadrilateral with right angles.",
+      "explicit": "Whether a shape with four equal sides and four right angles fits the definition of a four-sided shape with right angles.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil613grv7m33": {
+      "vague": "Inverse operation of squaring.",
+      "implicit": "Finding the value that, when multiplied by itself, yields eighty-one.",
+      "explicit": "The positive integer whose square is 81.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil619eem9kuo": {
+      "vague": "Basic arithmetic operation.",
+      "implicit": "Dividing a century into four equal parts.",
+      "explicit": "The result of partitioning 100 into four equal segments.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil61bkat3ftd": {
+      "vague": "Sequence of integers raised to the power of two.",
+      "implicit": "The result of multiplying counting numbers by themselves.",
+      "explicit": "The first four positive integers that are the result of an integer squared.",
+      "updatedAt": "2026-12-09T05:26:25.933Z"
+    },
+    "mxbil61cnvsrjkl": {
+      "vague": "Classification of a number within the set of integers.",
+      "implicit": "Refers to the set containing all whole numbers and their negatives.",
+      "explicit": "Whether the value representing 'nothing' belongs to the set of integers.",
+      "updatedAt": "2026-12-09T05:26:25.934Z"
+    },
+    "mxbil61c4thssol": {
+      "vague": "Geometric property of a three-sided shape.",
+      "implicit": "The total measurement of all interior angles combined.",
+      "explicit": "The degree sum of the interior angles of any triangle.",
+      "updatedAt": "2026-12-09T05:26:25.934Z"
+    },
+    "mxbil61dq31ug96": {
+      "vague": "A famous additive sequence.",
+      "implicit": "Each term is the sum of the two preceding terms, starting from 1.",
+      "explicit": "The first three terms in the standard sequence beginning 1, 1, 2...",
+      "updatedAt": "2026-12-09T05:26:25.934Z"
+    },
+    "mxbil61ds7mja4n": {
+      "vague": "Geometric classification.",
+      "implicit": "Refers to shapes bounded by straight line segments.",
+      "explicit": "Whether a curved, closed path qualifies as a shape with straight edges.",
+      "updatedAt": "2026-12-09T05:26:25.934Z"
+    },
+    "mxbil61ezj6ulnd": {
+      "vague": "Arithmetic power operation.",
+      "implicit": "The result of multiplying fifteen by itself.",
+      "explicit": "The square of the number 15.",
+      "updatedAt": "2026-12-09T05:26:25.934Z"
     }
   }
 }
