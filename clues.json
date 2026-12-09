@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:49:40.118Z",
+  "publishedAt": "2026-12-09T05:49:56.261Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -22028,6 +22028,156 @@
       "implicit": "Consider the adjustment for the solar year.",
       "explicit": "An extra day is added to the second month periodically to align with the orbit.",
       "updatedAt": "2026-12-09T05:49:39.883Z"
+    },
+    "mxbjjzj3s8077j2": {
+      "vague": "Consider biological consumption.",
+      "implicit": "Think about the organ that regulates body functions.",
+      "explicit": "The central nervous system organ requires a significant portion of daily caloric intake.",
+      "updatedAt": "2026-12-09T05:49:56.003Z"
+    },
+    "mxbjjzj3gntk0m3": {
+      "vague": "Consider avian behavior.",
+      "implicit": "Think about birds known for tool usage and problem-solving.",
+      "explicit": "These black-feathered corvids display advanced cognitive abilities.",
+      "updatedAt": "2026-12-09T05:49:56.003Z"
+    },
+    "mxbjjzj3e2a30mh": {
+      "vague": "Consider plant classification.",
+      "implicit": "Think about the scientific definition versus culinary usage.",
+      "explicit": "This red, seed-bearing produce develops from a flowering plant's ovary.",
+      "updatedAt": "2026-12-09T05:49:56.003Z"
+    },
+    "mxbjjzj4ory0slw": {
+      "vague": "Consider East Asian economics.",
+      "implicit": "Think about the primary legal tender used in Tokyo.",
+      "explicit": "This monetary unit is the official legal tender of the island nation.",
+      "updatedAt": "2026-12-09T05:49:56.003Z"
+    },
+    "mxbjjzj46h4ua28": {
+      "vague": "Consider optical phenomena.",
+      "implicit": "Think about how light interacts with transparent geometric shapes.",
+      "explicit": "This triangular glass object refracts light into a spectrum.",
+      "updatedAt": "2026-12-09T05:49:56.003Z"
+    },
+    "mxbjjzj4jtwug12": {
+      "vague": "Consider European landmarks.",
+      "implicit": "Think about the location of the famous iron lattice tower.",
+      "explicit": "The landmark associated with the City of Light is not in Germany.",
+      "updatedAt": "2026-12-09T05:49:56.004Z"
+    },
+    "mxbjjzj5vbjyyis": {
+      "vague": "Consider unique biological traits.",
+      "implicit": "Think about an egg-laying creature from Australia.",
+      "explicit": "This monotreme is a mammal that defies the standard live-birth classification.",
+      "updatedAt": "2026-12-09T05:49:56.004Z"
+    },
+    "mxbjjzj5tet5fuc": {
+      "vague": "Consider space exploration history.",
+      "implicit": "Think about the first human to orbit the planet.",
+      "explicit": "A Soviet pilot completed the first human orbital flight in 1961.",
+      "updatedAt": "2026-12-09T05:49:56.004Z"
+    },
+    "mxbjjzj5wkekuiz": {
+      "vague": "Consider global climate and wildlife.",
+      "implicit": "Think about the coldest place on Earth.",
+      "explicit": "The extreme southern polar region is too frigid for cold-blooded reptiles.",
+      "updatedAt": "2026-12-09T05:49:56.004Z"
+    },
+    "mxbjjzj5uj2lb01": {
+      "vague": "Consider heraldic symbols.",
+      "implicit": "Think about mythical creatures in folklore.",
+      "explicit": "The national symbol of this northern UK country is a legendary horned equine.",
+      "updatedAt": "2026-12-09T05:49:56.004Z"
+    },
+    "mxbjjzj6qjkdkyu": {
+      "vague": "Consider chemical nomenclature.",
+      "implicit": "Think about the list of elements.",
+      "explicit": "Every element on the standard chart contains every letter except for the tenth one.",
+      "updatedAt": "2026-12-09T05:49:56.005Z"
+    },
+    "mxbjjzj62gpv39g": {
+      "vague": "Consider collective nouns for birds.",
+      "implicit": "Think about the specific term for a gathering of these black birds.",
+      "explicit": "The term for a group of these birds is not the same as a legislative body.",
+      "updatedAt": "2026-12-09T05:49:56.005Z"
+    },
+    "mxbjjzj7cpy29rc": {
+      "vague": "Consider crustacean anatomy.",
+      "implicit": "Think about the strange placement of internal organs in small sea creatures.",
+      "explicit": "In this decapod, the organ responsible for blood circulation is located in the cephalothorax.",
+      "updatedAt": "2026-12-09T05:49:56.006Z"
+    },
+    "mxbjjzj771igynj": {
+      "vague": "Consider historical conflicts.",
+      "implicit": "Think about the duration of medieval territorial disputes.",
+      "explicit": "The conflict between England and France lasted over a century, but not exactly one hundred years.",
+      "updatedAt": "2026-12-09T05:49:56.006Z"
+    },
+    "mxbjjzj7hdofhjk": {
+      "vague": "Consider plant growth habits.",
+      "implicit": "Think about how this yellow fruit develops.",
+      "explicit": "This plant is technically a giant perennial herb, not a woody plant.",
+      "updatedAt": "2026-12-09T05:49:56.006Z"
+    },
+    "mxbjjzj8b6qfj10": {
+      "vague": "Consider national geography.",
+      "implicit": "Think about the seat of government versus the most populous city.",
+      "explicit": "The administrative center of this nation is Canberra, not the coastal metropolis.",
+      "updatedAt": "2026-12-09T05:49:56.006Z"
+    },
+    "mxbjjzj84fg1i9y": {
+      "vague": "Consider planetary rotation.",
+      "implicit": "Think about the relationship between spin and orbit on the second planet.",
+      "explicit": "The time taken for this planet to rotate once on its axis exceeds its orbital period around its star.",
+      "updatedAt": "2026-12-09T05:49:56.006Z"
+    },
+    "mxbjjzj83xz3z54": {
+      "vague": "Consider military history.",
+      "implicit": "Think about the duration of the shortest recorded conflict.",
+      "explicit": "The engagement between the British Empire and Zanzibar lasted mere minutes.",
+      "updatedAt": "2026-12-09T05:49:56.006Z"
+    },
+    "mxbjjzj8b4wqioj": {
+      "vague": "Consider marine biology.",
+      "implicit": "Think about the circulatory system of cephalopods.",
+      "explicit": "This eight-armed mollusk requires multiple pumps to circulate blood through its gills and body.",
+      "updatedAt": "2026-12-09T05:49:56.006Z"
+    },
+    "mxbjjzj9c9705s1": {
+      "vague": "Consider extreme temperatures.",
+      "implicit": "Think about atmospheric electrical discharges.",
+      "explicit": "The plasma in a typical discharge reaches temperatures significantly higher than the solar photosphere.",
+      "updatedAt": "2026-12-09T05:49:56.007Z"
+    },
+    "mxbjjzj9lrvrfax": {
+      "vague": "Consider national symbols.",
+      "implicit": "Think about musical compositions for countries.",
+      "explicit": "The official song of this Iberian nation is instrumental only.",
+      "updatedAt": "2026-12-09T05:49:56.007Z"
+    },
+    "mxbjjzja0xtkdxv": {
+      "vague": "Consider European geography.",
+      "implicit": "Think about microstates.",
+      "explicit": "The smallest sovereign state is located within Rome, not on the French Riviera.",
+      "updatedAt": "2026-12-09T05:49:56.007Z"
+    },
+    "mxbjjzjae7pj963": {
+      "vague": "Consider genetic similarity.",
+      "implicit": "Think about shared evolutionary traits across species.",
+      "explicit": "Humans and this yellow tropical fruit share a significant portion of their genetic code.",
+      "updatedAt": "2026-12-09T05:49:56.007Z"
+    },
+    "mxbjjzjamd24btm": {
+      "vague": "Consider communication history.",
+      "implicit": "Think about the primary developer of early voice transmission technology.",
+      "explicit": "The patent for this device was filed by Alexander Graham Bell, not the lightbulb inventor.",
+      "updatedAt": "2026-12-09T05:49:56.007Z"
+    },
+    "mxbjjzjblqc4xb7": {
+      "vague": "Consider atmospheric physics.",
+      "implicit": "Think about the mass of water vapor in the sky.",
+      "explicit": "Despite their fluffy appearance, these aerial formations contain a massive amount of water weight.",
+      "updatedAt": "2026-12-09T05:49:56.007Z"
     }
   }
 }
