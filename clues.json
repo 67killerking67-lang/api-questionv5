@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:27:41.102Z",
+  "publishedAt": "2026-12-09T06:27:52.386Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -39230,6 +39230,156 @@
       "implicit": "Think about hygiene standards in food preparation.",
       "explicit": "Consider the standard uniform for those handling raw meat.",
       "updatedAt": "2026-12-09T06:27:40.828Z"
+    },
+    "mxbkriayc5bqxaf": {
+      "vague": "Consider the biological nature of the animal mentioned.",
+      "implicit": "Only one sex of this species is capable of reproduction.",
+      "explicit": "Males of this species do not produce offspring.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkriaz8sx06k8": {
+      "vague": "Think about the roles within a hive.",
+      "implicit": "The specific caste mentioned has a singular reproductive purpose.",
+      "explicit": "The caste in question is exclusively male.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkrib0ita9p9s": {
+      "vague": "Consider common currency denominations.",
+      "implicit": "One of the two coins is a nickel.",
+      "explicit": "The condition applies to only one of the two pieces.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkrib1ghkfnx7": {
+      "vague": "Look closely at the letters provided.",
+      "implicit": "The query asks about the orthography of the term itself.",
+      "explicit": "The sequence of letters matches the standard dictionary entry.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkrib2ejzfrow": {
+      "vague": "Consider the physical state of the space after an action.",
+      "implicit": "Adding material to an excavation changes its remaining depth.",
+      "explicit": "The depth is reduced by the volume of added material.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkrib3uy2vezm": {
+      "vague": "Compare two units of time.",
+      "implicit": "Evaluate the total count of daily cycles versus hourly cycles.",
+      "explicit": "Three hundred sixty-five is greater than sixty.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkrib5oq9hnb7": {
+      "vague": "Think about how household appliances function.",
+      "implicit": "Most modern home cleaning devices require a power source.",
+      "explicit": "The device relies on a standard wall outlet or battery.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkrib612py4rt": {
+      "vague": "Consider the physical interaction between food and anatomy.",
+      "implicit": "The color of the fruit does not transfer to the skin upon contact.",
+      "explicit": "Pigmentation from the fruit is not strong enough to stain the tongue.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkrib7q7wcmzk": {
+      "vague": "Think about the laws of physics.",
+      "implicit": "Human density prevents standing on a liquid surface.",
+      "explicit": "Surface tension of this liquid is insufficient to support human weight.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkrib8kslg6rn": {
+      "vague": "Consider the standard calendar.",
+      "implicit": "The count of major divisions in a year is standard.",
+      "explicit": "The number of divisions matches the number of lunar cycles.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkrib9xfz2kic": {
+      "vague": "Think about the nature of a bird on a perch.",
+      "implicit": "The position of the animal is independent of atmospheric movement.",
+      "explicit": "The animal does not influence or indicate the direction of the breeze.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkribbn7pq4f6": {
+      "vague": "Consider the sequence of ignition.",
+      "implicit": "You must create a flame before lighting any appliances.",
+      "explicit": "The first item to ignite is the source of the flame.",
+      "updatedAt": "2026-12-09T06:27:52.080Z"
+    },
+    "mxbkribe0trqetq": {
+      "vague": "Attempt the physical movement described.",
+      "implicit": "Anatomical limitations prevent this specific contact.",
+      "explicit": "The reach of the limb is insufficient to touch the joint on the same side.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribgop8d1my": {
+      "vague": "Consider the material properties of the object.",
+      "implicit": "Hard surfaces cause fragile materials to shatter.",
+      "explicit": "Impact with a solid floor results in structural failure.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribh6r7sqvn": {
+      "vague": "Think about biological reality versus folklore.",
+      "implicit": "The creature has a single lifespan like other mammals.",
+      "explicit": "The belief in multiple lives is a myth.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribjut87sg1": {
+      "vague": "Consider the mathematical definition of integers.",
+      "implicit": "The value sits at the boundary between two groups.",
+      "explicit": "The number is neutral and neither positive nor negative.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribksqno5ry": {
+      "vague": "Consider the logic of overtaking.",
+      "implicit": "You cannot physically pass the person in the final position.",
+      "explicit": "If you pass the last person, they were not actually last.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribmxxr9p6x": {
+      "vague": "Consider human physiological limits.",
+      "implicit": "The duration mentioned exceeds the capacity for oxygen deprivation.",
+      "explicit": "The human body requires air long before that timeframe ends.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribohywbpru": {
+      "vague": "Think about the calendar adjustment.",
+      "implicit": "The cycle occurs periodically to align with the solar year.",
+      "explicit": "The extra day is added at a four-year interval.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribrfttn32c": {
+      "vague": "Examine the composition of common vocabulary.",
+      "implicit": "Many words lack the most frequent vowel in the alphabet.",
+      "explicit": "The letter is absent in numerous standard terms.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribtals8ttz": {
+      "vague": "Consider a common idiomatic expression.",
+      "implicit": "The phrase compares quietness to a precious metal.",
+      "explicit": "The proverb equates the absence of noise with value.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribu3cgt49q": {
+      "vague": "Think about the environment of the animal.",
+      "implicit": "They absorb moisture through gills rather than swallowing.",
+      "explicit": "The concept of drinking is not applicable to their anatomy.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkribwhct4nh7": {
+      "vague": "Consider the logic of possession.",
+      "implicit": "You cannot lose a non-existent item.",
+      "explicit": "Ownership requires the presence of an object to begin with.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkv6mh5jc5hr8": {
+      "vague": "Think about the calendar structure.",
+      "implicit": "The duration mentioned is the minimum length for any month.",
+      "explicit": "Every month in the year contains at least this many days.",
+      "updatedAt": "2026-12-09T06:27:52.081Z"
+    },
+    "mxbkv6mkh0x3bh6": {
+      "vague": "Consider an object used for cleaning.",
+      "implicit": "The item absorbs liquid to perform its function.",
+      "explicit": "This household fabric becomes saturated while removing moisture from another surface.",
+      "updatedAt": "2026-12-09T06:27:52.082Z"
     }
   }
 }
