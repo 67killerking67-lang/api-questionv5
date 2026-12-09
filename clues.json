@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:10:07.137Z",
+  "publishedAt": "2026-12-09T05:10:15.526Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -1190,6 +1190,156 @@
       "implicit": "Deals with the rules for forming sentences.",
       "explicit": "The study of how words are arranged to create meaning.",
       "updatedAt": "2026-12-09T05:10:06.346Z"
+    },
+    "mxbaaemfldd1wai": {
+      "vague": "Consider linguistic oddities.",
+      "implicit": "Think of terms for words that are their own rivals.",
+      "explicit": "A word that functions as a Janus-like linguistic entity.",
+      "updatedAt": "2026-12-09T05:10:14.837Z"
+    },
+    "mxbaaemfcbg97xs": {
+      "vague": "Refers to a high level of complexity.",
+      "implicit": "Often used to describe bureaucratic or labyrinthine systems.",
+      "explicit": "Derived from the name of an ancient empire known for its intricate administration.",
+      "updatedAt": "2026-12-09T05:10:14.837Z"
+    },
+    "mxbaaemf9c6k1i3": {
+      "vague": "Involves rearranging standard syntax.",
+      "implicit": "Commonly used in poetry to fit a specific meter or rhyme.",
+      "explicit": "The inversion of the natural order of words, like saying 'him I saw'.",
+      "updatedAt": "2026-12-09T05:10:14.838Z"
+    },
+    "mxbaaemfc2rpsbz": {
+      "vague": "A pairing of conflicting concepts.",
+      "implicit": "A figure of speech that creates a paradox in two words.",
+      "explicit": "Derived from Greek roots meaning 'sharp' and 'dull'.",
+      "updatedAt": "2026-12-09T05:10:14.838Z"
+    },
+    "mxbaaemf9djrpln": {
+      "vague": "A phonetic process affecting word endings.",
+      "implicit": "The omission of the final sound or syllable of a word.",
+      "explicit": "A Greek-derived term specifically for the dropping of the terminal segment.",
+      "updatedAt": "2026-12-09T05:10:14.838Z"
+    },
+    "mxbaaemf2at63y8": {
+      "vague": "Describes a personality trait.",
+      "implicit": "Relates to someone who acts superior to others.",
+      "explicit": "Often used to describe someone showing an ostentatious display of dignity.",
+      "updatedAt": "2026-12-09T05:10:14.838Z"
+    },
+    "mxbaaemf9td5qsn": {
+      "vague": "Relates to the origin of vocabulary.",
+      "implicit": "A word taken from a foreign tongue and adopted into another.",
+      "explicit": "A literal translation of the German 'Lehnwort'.",
+      "updatedAt": "2026-12-09T05:10:14.838Z"
+    },
+    "mxbaaemfj48d4mp": {
+      "vague": "A grammatical inconsistency.",
+      "implicit": "A sentence that breaks its own syntactic structure midway.",
+      "explicit": "Derived from Greek meaning 'not following' in terms of logical syntax.",
+      "updatedAt": "2026-12-09T05:10:14.838Z"
+    },
+    "mxbaaemfcgkcpyt": {
+      "vague": "Relates to the creation of vocabulary.",
+      "implicit": "A term for a brand new expression or word usage.",
+      "explicit": "Derived from Greek roots for 'new' and 'word'.",
+      "updatedAt": "2026-12-09T05:10:14.838Z"
+    },
+    "mxbaaemfwc5195t": {
+      "vague": "Relates to verbal expression.",
+      "implicit": "To speak or write with great hostility or bitterness.",
+      "explicit": "Often followed by the preposition 'against' when attacking a subject.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemfabjw49t": {
+      "vague": "A structural rhetorical device.",
+      "implicit": "Involves balancing two opposing ideas in a parallel structure.",
+      "explicit": "From the Greek for 'setting against'.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemfdqesex3": {
+      "vague": "A sound-based literary device.",
+      "implicit": "The repetition of non-vowel sounds within a series of words.",
+      "explicit": "Specifically refers to the repetition of consonants, distinct from rhyme.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemf2ms4tss": {
+      "vague": "A linguistic hybrid.",
+      "implicit": "Combining two words to create a new one with a combined meaning.",
+      "explicit": "Named after a type of two-part suitcase.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemf7pbdr8e": {
+      "vague": "Describes accessibility of information.",
+      "implicit": "Known only by a select group of people.",
+      "explicit": "Derived from the Greek word for 'inner'.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemfsfvhqa4": {
+      "vague": "Involves phonetic alteration.",
+      "implicit": "The switching of the order of sounds or letters in a word.",
+      "explicit": "Commonly seen in the transition from 'ask' to 'aks'.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemfhlh7i0o": {
+      "vague": "A balanced rhetorical structure.",
+      "implicit": "Uses parallel phrasing to highlight two contrasting concepts.",
+      "explicit": "A term for the direct juxtaposition of opposing ideas.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemf5f4zam4": {
+      "vague": "Relates to word meaning.",
+      "implicit": "The underlying emotional weight or cultural nuance of a word.",
+      "explicit": "Distinct from the literal dictionary definition.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemfjtdfxu7": {
+      "vague": "Relates to communication style.",
+      "implicit": "To speak in a way that avoids the truth or a direct answer.",
+      "explicit": "Often used in legal or formal contexts to describe evasive speech.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemf4pqh6rb": {
+      "vague": "A common punctuation error.",
+      "implicit": "Occurs when two complete thoughts are joined by only a comma.",
+      "explicit": "A specific type of run-on sentence error.",
+      "updatedAt": "2026-12-09T05:10:14.839Z"
+    },
+    "mxbaaemfxg3u87x": {
+      "vague": "Relates to visual word properties.",
+      "implicit": "Words that look identical but have different definitions.",
+      "explicit": "Derived from Greek for 'same' and 'writing'.",
+      "updatedAt": "2026-12-09T05:10:14.840Z"
+    },
+    "mxbaaemf6o5b6ml": {
+      "vague": "A basic semantic relationship.",
+      "implicit": "Words that represent the polar opposite of another.",
+      "explicit": "The standard term for a word that negates the meaning of its counterpart.",
+      "updatedAt": "2026-12-09T05:10:14.840Z"
+    },
+    "mxbaaemfijhllzl": {
+      "vague": "Relates to perception of scale.",
+      "implicit": "To reduce the importance or impact of something.",
+      "explicit": "The opposite of maximize.",
+      "updatedAt": "2026-12-09T05:10:14.840Z"
+    },
+    "mxbaaemfldo7c6e": {
+      "vague": "A figurative way of speaking.",
+      "implicit": "Using a fragment to represent the entire entity.",
+      "explicit": "Example: 'All hands on deck' uses this device.",
+      "updatedAt": "2026-12-09T05:10:14.841Z"
+    },
+    "mxbaaemfndsocpm": {
+      "vague": "A style of speaking.",
+      "implicit": "Using more words than necessary to express a simple idea.",
+      "explicit": "Literally means 'talking around' a subject.",
+      "updatedAt": "2026-12-09T05:10:14.841Z"
+    },
+    "mxbaaemfg4af5o1": {
+      "vague": "A repetitive literary technique.",
+      "implicit": "Starting consecutive sentences with the same phrase.",
+      "explicit": "Derived from the Greek for 'bringing back' or 'repetition'.",
+      "updatedAt": "2026-12-09T05:10:14.841Z"
     }
   }
 }
