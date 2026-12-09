@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:19:31.595Z",
+  "publishedAt": "2026-12-09T06:19:51.549Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -34256,6 +34256,156 @@
       "implicit": "Allows parts to rotate around an axis.",
       "explicit": "A specific type of joint used in physics-based movement.",
       "updatedAt": "2026-12-09T06:19:31.371Z"
+    },
+    "mxbkjc6g5g1ckrj": {
+      "vague": "Think about the hierarchy structure.",
+      "implicit": "It is the top-most container in the DataModel.",
+      "explicit": "The name is a simple four-letter word representing the entire session.",
+      "updatedAt": "2026-12-09T06:19:51.310Z"
+    },
+    "mxbkjc6hsjy4jup": {
+      "vague": "Consider where logic resides.",
+      "implicit": "It is a standard instance used for server or client-side operations.",
+      "explicit": "The name is synonymous with the term for a written set of instructions.",
+      "updatedAt": "2026-12-09T06:19:51.310Z"
+    },
+    "mxbkjc6jgyks1cy": {
+      "vague": "Look at the environment settings.",
+      "implicit": "It defines the visual background of the 3D world.",
+      "explicit": "The name refers to the expanse visible above the ground.",
+      "updatedAt": "2026-12-09T06:19:51.310Z"
+    },
+    "mxbkjc6jrkuc4nn": {
+      "vague": "Think about interface elements.",
+      "implicit": "This is a specific component for displaying static text strings.",
+      "explicit": "It is a label object designed for textual output.",
+      "updatedAt": "2026-12-09T06:19:51.310Z"
+    },
+    "mxbkjc6k04kbypp": {
+      "vague": "Think about keyboard shortcuts.",
+      "implicit": "It involves a combination of three keys.",
+      "explicit": "Use the first letter of the word 'Script' combined with the standard modifier keys.",
+      "updatedAt": "2026-12-09T06:19:51.310Z"
+    },
+    "mxbkjc6lx3zkk4f": {
+      "vague": "Consider coordinate data types.",
+      "implicit": "The property inspector uses specific colors to denote data types.",
+      "explicit": "It is the primary color associated with the X, Y, and Z coordinate display.",
+      "updatedAt": "2026-12-09T06:19:51.310Z"
+    },
+    "mxbkjc6mdneu4u0": {
+      "vague": "Think about financial constraints.",
+      "implicit": "There is no cap on the amount transferred.",
+      "explicit": "The amount is not restricted by any specific numerical ceiling.",
+      "updatedAt": "2026-12-09T06:19:51.310Z"
+    },
+    "mxbkjc6nhj48tn3": {
+      "vague": "Think about physical interactions.",
+      "implicit": "It is a signal triggered by collision.",
+      "explicit": "The name describes the physical act of making contact with an object.",
+      "updatedAt": "2026-12-09T06:19:51.310Z"
+    },
+    "mxbkjc6p15z454p": {
+      "vague": "Consider common audio standards.",
+      "implicit": "It is the most widely used compressed audio format.",
+      "explicit": "The name consists of a prefix followed by the number three.",
+      "updatedAt": "2026-12-09T06:19:51.311Z"
+    },
+    "mxbkjc6p1pd3a2j": {
+      "vague": "Think about the player's perspective.",
+      "implicit": "It controls the viewport of the user.",
+      "explicit": "The name is identical to the device used to take photographs.",
+      "updatedAt": "2026-12-09T06:19:51.311Z"
+    },
+    "mxbkjc6r1xavu7o": {
+      "vague": "Think about programming syntax.",
+      "implicit": "It is the keyword used to declare a block of reusable code.",
+      "explicit": "The keyword starts with 'f' and is the standard term for a sub-routine.",
+      "updatedAt": "2026-12-09T06:19:51.311Z"
+    },
+    "mxbkjc6rzei5q0m": {
+      "vague": "Think about physics properties.",
+      "implicit": "It keeps an object fixed in space.",
+      "explicit": "It is a nautical term for keeping a ship in one place.",
+      "updatedAt": "2026-12-09T06:19:51.311Z"
+    },
+    "mxbkjc6s8u5jecj": {
+      "vague": "Think about optics and lenses.",
+      "implicit": "It is a standard value for human-like vision in games.",
+      "explicit": "The number is exactly ten more than sixty.",
+      "updatedAt": "2026-12-09T06:19:51.311Z"
+    },
+    "mxbkjc6uj6lqzy4": {
+      "vague": "Think about player achievements.",
+      "implicit": "These are digital tokens earned through milestones.",
+      "explicit": "The name is the plural form of a small pin-on item used for recognition.",
+      "updatedAt": "2026-12-09T06:19:51.311Z"
+    },
+    "mxbkjc6v0c958a6": {
+      "vague": "Think about illumination.",
+      "implicit": "It emits light from a single coordinate in space.",
+      "explicit": "The name combines the location type and the effect it produces.",
+      "updatedAt": "2026-12-09T06:19:51.312Z"
+    },
+    "mxbkjc6wumiwu53": {
+      "vague": "Think about workspace shortcuts.",
+      "implicit": "It uses the key often found at the bottom left of the keyboard.",
+      "explicit": "Press the key next to the spacebar plus the first letter of the property.",
+      "updatedAt": "2026-12-09T06:19:51.312Z"
+    },
+    "mxbkjc6x6izim24": {
+      "vague": "Think about logic types.",
+      "implicit": "It only allows for two possible states.",
+      "explicit": "It is named after the mathematician who pioneered binary logic.",
+      "updatedAt": "2026-12-09T06:19:51.312Z"
+    },
+    "mxbkjc6zmjkaagh": {
+      "vague": "Think about environmental settings.",
+      "implicit": "This service controls the sun and moon cycle.",
+      "explicit": "It is the service responsible for the brightness and time of day.",
+      "updatedAt": "2026-12-09T06:19:51.312Z"
+    },
+    "mxbkjc712g00jb9": {
+      "vague": "Think about constraints in the engine.",
+      "implicit": "The engine does not enforce a hard cap on geometry.",
+      "explicit": "There is an absence of any restriction.",
+      "updatedAt": "2026-12-09T06:19:51.312Z"
+    },
+    "mxbkjc72f4ml25m": {
+      "vague": "Think about debugging tools.",
+      "implicit": "It is a function key used to view engine output.",
+      "explicit": "It is the key between F8 and F10.",
+      "updatedAt": "2026-12-09T06:19:51.312Z"
+    },
+    "mxbkjc73wirepvn": {
+      "vague": "Think about text limits.",
+      "implicit": "It is a multiple of fifty.",
+      "explicit": "The limit is exactly double one hundred.",
+      "updatedAt": "2026-12-09T06:19:51.312Z"
+    },
+    "mxbkjc746buhvwv": {
+      "vague": "Think about the platform's economy.",
+      "implicit": "It is where users browse for assets.",
+      "explicit": "It is a formal list or directory of items available for purchase.",
+      "updatedAt": "2026-12-09T06:19:51.312Z"
+    },
+    "mxbkjh6kklxtuxx": {
+      "vague": "Think about character accessories.",
+      "implicit": "It is worn on the head.",
+      "explicit": "A common three-letter word for headwear.",
+      "updatedAt": "2026-12-09T06:19:51.312Z"
+    },
+    "mxbkjh6ln0nyibj": {
+      "vague": "Think about the platform's terminology.",
+      "implicit": "The company prefers this term over 'game'.",
+      "explicit": "It implies a user-led journey or activity.",
+      "updatedAt": "2026-12-09T06:19:51.313Z"
+    },
+    "mxbkjh6mc8n6pmv": {
+      "vague": "Think about major gaming hardware.",
+      "implicit": "It is a popular handheld console from a Japanese company.",
+      "explicit": "The name includes the brand 'Nintendo'.",
+      "updatedAt": "2026-12-09T06:19:51.313Z"
     }
   }
 }
