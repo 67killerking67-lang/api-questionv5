@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:54:19.236Z",
+  "publishedAt": "2026-12-09T05:54:33.433Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -24668,6 +24668,156 @@
       "implicit": "It is something you keep to yourself.",
       "explicit": "If you tell another person this information, it is no longer yours alone.",
       "updatedAt": "2026-12-09T05:54:18.943Z"
+    },
+    "mxbjq3tkwadqvmt": {
+      "vague": "It is a common classroom object.",
+      "implicit": "It requires a specific tool to be used effectively.",
+      "explicit": "It turns white when you write on it with dustless sticks.",
+      "updatedAt": "2026-12-09T05:54:33.201Z"
+    },
+    "mxbjq3tl89g3lun": {
+      "vague": "Think about how dictionaries are organized.",
+      "implicit": "Consider the literal definition of the state of being incorrect.",
+      "explicit": "The term for an error is the very thing that is misspelled.",
+      "updatedAt": "2026-12-09T05:54:33.202Z"
+    },
+    "mxbjq3tnctnsjkh": {
+      "vague": "It is a natural phenomenon.",
+      "implicit": "It is the absence of a primary light source.",
+      "explicit": "It is what you experience when you close your eyes in a windowless room.",
+      "updatedAt": "2026-12-09T05:54:33.202Z"
+    },
+    "mxbjq3tq85bfg5z": {
+      "vague": "It is a small household tool.",
+      "implicit": "It is used for sewing or mending fabric.",
+      "explicit": "It has a sharp point and a tiny hole at one end.",
+      "updatedAt": "2026-12-09T05:54:33.202Z"
+    },
+    "mxbjq3trqgxdfio": {
+      "vague": "Think about human anatomy.",
+      "implicit": "It is a specific part of your arm.",
+      "explicit": "You can touch this joint on your right side using your left hand, but not vice versa.",
+      "updatedAt": "2026-12-09T05:54:33.202Z"
+    },
+    "mxbjq3twzgasq75": {
+      "vague": "It is an intangible identifier.",
+      "implicit": "It is how people distinguish you from others.",
+      "explicit": "It is the label given to you at birth that you rarely say yourself.",
+      "updatedAt": "2026-12-09T05:54:33.202Z"
+    },
+    "mxbjq3tyny2vils": {
+      "vague": "It is a wearable item.",
+      "implicit": "It is designed to cover your hand.",
+      "explicit": "It has individual slots for each digit but is not a biological part of you.",
+      "updatedAt": "2026-12-09T05:54:33.202Z"
+    },
+    "mxbjq3u2bcpsuz0": {
+      "vague": "It is an inanimate object.",
+      "implicit": "It provides energy to portable devices.",
+      "explicit": "It loses its stored power over time and needs to be recharged or replaced.",
+      "updatedAt": "2026-12-09T05:54:33.202Z"
+    },
+    "mxbjq3u6bgmhy5f": {
+      "vague": "It is an auditory occurrence.",
+      "implicit": "It is produced by physical actions or vibrations.",
+      "explicit": "You can create this by speaking or clapping, yet it is invisible to the eye.",
+      "updatedAt": "2026-12-09T05:54:33.202Z"
+    },
+    "mxbjq3u9uvh4l6z": {
+      "vague": "It is a kitchen appliance.",
+      "implicit": "It is used for brewing a hot beverage.",
+      "explicit": "The word starts and ends with the same letter and contains a hot drink container.",
+      "updatedAt": "2026-12-09T05:54:33.202Z"
+    },
+    "mxbjq3uhjxzxm5u": {
+      "vague": "It is a piece of currency.",
+      "implicit": "It is made of metal and has a low value.",
+      "explicit": "It features a profile on the front and a monument on the back.",
+      "updatedAt": "2026-12-09T05:54:33.203Z"
+    },
+    "mxbjq3un96s45b0": {
+      "vague": "Look at the spelling of the words.",
+      "implicit": "Count the occurrences of a specific character in the provided timeframe words.",
+      "explicit": "The letter is found once in the first word, twice in the second, and zero times in the third.",
+      "updatedAt": "2026-12-09T05:54:33.203Z"
+    },
+    "mxbjq3ut6jxpxus": {
+      "vague": "It is a common writing instrument.",
+      "implicit": "It contains a dark core made of graphite.",
+      "explicit": "It is a wooden tool that requires sharpening to function.",
+      "updatedAt": "2026-12-09T05:54:33.203Z"
+    },
+    "mxbjq3uxmb2s3pz": {
+      "vague": "It is a type of fungus.",
+      "implicit": "It grows in damp, dark environments.",
+      "explicit": "It shares its name with a structure that has a cap but no entrance.",
+      "updatedAt": "2026-12-09T05:54:33.203Z"
+    },
+    "mxbjq3v0cu1i9nc": {
+      "vague": "It is a stationary item.",
+      "implicit": "It is used for mailing letters.",
+      "explicit": "It starts and ends with the same letter and contains a single folded sheet.",
+      "updatedAt": "2026-12-09T05:54:33.203Z"
+    },
+    "mxbjq3v2uenyyiu": {
+      "vague": "Look at the structure of the phrase.",
+      "implicit": "Focus on the final character of the word provided in the prompt.",
+      "explicit": "The last character of the final word in the question is the answer.",
+      "updatedAt": "2026-12-09T05:54:33.203Z"
+    },
+    "mxbjq3v5sormmwo": {
+      "vague": "It is a part of a building.",
+      "implicit": "It is transparent and allows light to pass through.",
+      "explicit": "It is located within a wall, separating the interior from the exterior.",
+      "updatedAt": "2026-12-09T05:54:33.203Z"
+    },
+    "mxbjq3v76ewajff": {
+      "vague": "Consider the physics of the objects mentioned.",
+      "implicit": "Almost any object can perform this action if it is propelled upward.",
+      "explicit": "The answer is a general term for any physical entity.",
+      "updatedAt": "2026-12-09T05:54:33.204Z"
+    },
+    "mxbjq3v9opjg7j1": {
+      "vague": "It is a common electronic device.",
+      "implicit": "It is used for inputting data into a computer.",
+      "explicit": "It features a QWERTY layout but cannot unlock any physical locks.",
+      "updatedAt": "2026-12-09T05:54:33.204Z"
+    },
+    "mxbjq3vcq4b5waz": {
+      "vague": "It is a natural force.",
+      "implicit": "You can feel it, but it has no physical form.",
+      "explicit": "It is moving air that cannot be seen by the naked eye.",
+      "updatedAt": "2026-12-09T05:54:33.204Z"
+    },
+    "mxbjq7qyr3syxgk": {
+      "vague": "It is a source of light.",
+      "implicit": "It consumes itself as it burns.",
+      "explicit": "It is a wax cylinder with a wick that shortens over time.",
+      "updatedAt": "2026-12-09T05:54:33.204Z"
+    },
+    "mxbjq7r6fpjmx1g": {
+      "vague": "It is an accessory.",
+      "implicit": "It is worn on the hand.",
+      "explicit": "It has separate sections for digits but is not a human body part.",
+      "updatedAt": "2026-12-09T05:54:33.204Z"
+    },
+    "mxbjq7r8l35rtwb": {
+      "vague": "It is a social commitment.",
+      "implicit": "It involves your integrity.",
+      "explicit": "It is a promise or statement that you must uphold after speaking it.",
+      "updatedAt": "2026-12-09T05:54:33.204Z"
+    },
+    "mxbjq7revs24axw": {
+      "vague": "It is a timekeeping device.",
+      "implicit": "It sits on a wall or a desk.",
+      "explicit": "It has two rotating indicators that point to numbers on a circular surface.",
+      "updatedAt": "2026-12-09T05:54:33.204Z"
+    },
+    "mxbjq7rflahcrgt": {
+      "vague": "It is how you are identified.",
+      "implicit": "It is given to you by others.",
+      "explicit": "It is the specific designation you are called by, which others use to refer to you.",
+      "updatedAt": "2026-12-09T05:54:33.204Z"
     }
   }
 }
