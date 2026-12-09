@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:53:16.789Z",
+  "publishedAt": "2026-12-09T05:53:32.231Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -24074,6 +24074,150 @@
       "implicit": "A European tricolor flag.",
       "explicit": "The three colors found in the vertical stripes of the French national emblem.",
       "updatedAt": "2026-12-09T05:53:16.508Z"
+    },
+    "mxbjl78dvno4nac": {
+      "vague": "Think about how screens display images.",
+      "implicit": "Consider the additive color model used in digital displays.",
+      "explicit": "These are the three hues that, when combined in varying intensities, create all other colors on a monitor.",
+      "updatedAt": "2026-12-09T05:53:31.981Z"
+    },
+    "mxbjl78en6u5efk": {
+      "vague": "Look toward the outer reaches of our solar system.",
+      "implicit": "These massive celestial bodies are composed primarily of hydrogen and helium rather than rock.",
+      "explicit": "They are the four largest planets orbiting beyond the asteroid belt.",
+      "updatedAt": "2026-12-09T05:53:31.981Z"
+    },
+    "mxbjl78gg9929qi": {
+      "vague": "Think about the organizations that provide national defense.",
+      "implicit": "These represent the different domains of warfare: land, sea, and sky.",
+      "explicit": "Name the three major service departments that comprise a standard national defense force.",
+      "updatedAt": "2026-12-09T05:53:31.981Z"
+    },
+    "mxbjl78h12ic5v4": {
+      "vague": "Consider the vast bodies of saltwater covering the Earth.",
+      "implicit": "Exclude the largest one and name the remaining major global basins.",
+      "explicit": "Identify the four distinct oceanic regions excluding the one spanning the largest area.",
+      "updatedAt": "2026-12-09T05:53:31.981Z"
+    },
+    "mxbjl78kjsroa0x": {
+      "vague": "Think about the fundamental building blocks of matter.",
+      "implicit": "These are the subatomic particles found within the nucleus and the surrounding shells.",
+      "explicit": "Name the three particles defined by their positive, neutral, or negative electrical charges.",
+      "updatedAt": "2026-12-09T05:53:31.982Z"
+    },
+    "mxbjl78n4sz9ymz": {
+      "vague": "Think about the traditional color wheel used in painting.",
+      "implicit": "These are the foundational hues from which all other pigments are mixed.",
+      "explicit": "Identify the three colors that cannot be created by mixing others together in subtractive color theory.",
+      "updatedAt": "2026-12-09T05:53:31.982Z"
+    },
+    "mxbjl78pmad2kx7": {
+      "vague": "Look at the very beginning of the periodic table.",
+      "implicit": "These are the lightest elements found in the first row.",
+      "explicit": "Identify the two elements that have only one electron shell.",
+      "updatedAt": "2026-12-09T05:53:31.982Z"
+    },
+    "mxbjl78r685gzt0": {
+      "vague": "Think about the components that make up the fluid in your veins.",
+      "implicit": "These include oxygen carriers, infection fighters, and clotting agents.",
+      "explicit": "Name the three primary cellular components suspended in plasma.",
+      "updatedAt": "2026-12-09T05:53:31.982Z"
+    },
+    "mxbjl78t9ngf0bm": {
+      "vague": "Think about how you navigate using a map.",
+      "implicit": "These are the four cardinal points used to define orientation.",
+      "explicit": "Name the four points that represent the primary horizontal and vertical axes.",
+      "updatedAt": "2026-12-09T05:53:31.982Z"
+    },
+    "mxbjl78uwdwkgee": {
+      "vague": "Consider the light spectrum used in digital displays.",
+      "implicit": "These are the three additive primary colors.",
+      "explicit": "Identify the trio of colors that, when combined at full intensity, produce white light.",
+      "updatedAt": "2026-12-09T05:53:31.983Z"
+    },
+    "mxbjl78w945irmy": {
+      "vague": "Think about surfaces that reflect light to create images.",
+      "implicit": "These are categorized by the shape of their reflective surface.",
+      "explicit": "Name the three types characterized by flat, inward-curving, and outward-curving surfaces.",
+      "updatedAt": "2026-12-09T05:53:31.983Z"
+    },
+    "mxbjl78xqxociwf": {
+      "vague": "Think about the constituent parts of a specific sovereign state in Europe.",
+      "implicit": "These are the distinct nations that form this union, excluding Northern Ireland.",
+      "explicit": "Name three of the four countries that form the United Kingdom.",
+      "updatedAt": "2026-12-09T05:53:31.983Z"
+    },
+    "mxbjl78y0ky7pcm": {
+      "vague": "Think about how you determine your orientation on a map.",
+      "implicit": "These are the four main points of a compass.",
+      "explicit": "List the four primary directions that define the cardinal points.",
+      "updatedAt": "2026-12-09T05:53:31.983Z"
+    },
+    "mxbjl790mo12tgr": {
+      "vague": "Think about the parts of your mouth used for eating.",
+      "implicit": "These are categorized by their specific functions in the digestive process.",
+      "explicit": "Name the types used for cutting, tearing, and grinding food.",
+      "updatedAt": "2026-12-09T05:53:31.984Z"
+    },
+    "mxbjl7927p5nl62": {
+      "vague": "Consider the cycle of the year.",
+      "implicit": "These are the four distinct periods caused by the Earth's axial tilt.",
+      "explicit": "Name the four divisions of the year characterized by changing weather patterns.",
+      "updatedAt": "2026-12-09T05:53:31.984Z"
+    },
+    "mxbjl797lsrxylf": {
+      "vague": "Think about how a democratic government is structured.",
+      "implicit": "These are the three distinct powers that balance each other.",
+      "explicit": "Name the three branches responsible for making, enforcing, and interpreting laws.",
+      "updatedAt": "2026-12-09T05:53:31.984Z"
+    },
+    "mxbjl7985m847yw": {
+      "vague": "Think about the vast bodies of water on Earth.",
+      "implicit": "These are the major basins that define the world's geography.",
+      "explicit": "Name the four primary oceanic regions of the world.",
+      "updatedAt": "2026-12-09T05:53:31.984Z"
+    },
+    "mxbjpv44xscx407": {
+      "vague": "It is a large musical instrument.",
+      "implicit": "It has many black and white levers that produce sound.",
+      "explicit": "It is a common instrument with 88 keys played by pressing them down.",
+      "updatedAt": "2026-12-09T05:53:31.984Z"
+    },
+    "mxbjpv47lo6yq10": {
+      "vague": "It is a common household container.",
+      "implicit": "It is often used for holding liquids.",
+      "explicit": "It has a narrow top part called a neck, but it is not a living creature.",
+      "updatedAt": "2026-12-09T05:53:31.985Z"
+    },
+    "mxbjpv49adkjc6u": {
+      "vague": "It is a fragile object.",
+      "implicit": "It is a common food item found in many kitchens.",
+      "explicit": "You must crack the outer shell of this item before you can cook or consume the contents.",
+      "updatedAt": "2026-12-09T05:53:31.985Z"
+    },
+    "mxbjpv4b49v6o9y": {
+      "vague": "It is a small grooming tool.",
+      "implicit": "It is used to manage hair.",
+      "explicit": "It features a long row of thin, rigid projections that run through hair but cannot chew.",
+      "updatedAt": "2026-12-09T05:53:31.985Z"
+    },
+    "mxbjpv4eocrs0ou": {
+      "vague": "It is an object used after bathing.",
+      "implicit": "It absorbs moisture from your body.",
+      "explicit": "The more water it takes from you, the more saturated it becomes.",
+      "updatedAt": "2026-12-09T05:53:31.985Z"
+    },
+    "mxbjpv4gtzvy3ka": {
+      "vague": "It is a device used to track time.",
+      "implicit": "It usually has a face with rotating pointers.",
+      "explicit": "It has two or three moving indicators that point to numbers, but it has no palms to clap.",
+      "updatedAt": "2026-12-09T05:53:31.985Z"
+    },
+    "mxbjpv4idsosh1g": {
+      "vague": "It is a common piece of furniture.",
+      "implicit": "It has a flat surface supported by vertical pillars.",
+      "explicit": "It stands on four supports but remains stationary.",
+      "updatedAt": "2026-12-09T05:53:31.985Z"
     }
   }
 }
