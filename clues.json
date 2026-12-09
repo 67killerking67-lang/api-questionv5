@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:22:41.696Z",
+  "publishedAt": "2026-12-09T06:22:52.672Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -35594,6 +35594,156 @@
       "implicit": "Think about the experimental name used during the prototype phase.",
       "explicit": "Before the current name was chosen, the project was known by a different title.",
       "updatedAt": "2026-12-09T06:22:41.321Z"
+    },
+    "mxbkkkuy8fvdhlp": {
+      "vague": "Consider the availability of the platform on modern consoles.",
+      "implicit": "Think about whether this specific gaming console is supported.",
+      "explicit": "The platform expanded its reach to Sony's latest home gaming hardware.",
+      "updatedAt": "2026-12-09T06:22:52.381Z"
+    },
+    "mxbkkkv1c28cfl9": {
+      "vague": "Think about the variety of experiences on the platform.",
+      "implicit": "Consider if every single experience shares the exact same technical limit.",
+      "explicit": "Capacity limits vary significantly depending on the specific experience creator's settings.",
+      "updatedAt": "2026-12-09T06:22:52.381Z"
+    },
+    "mxbkkkv4j5v2utg": {
+      "vague": "Think about the origins of the platform.",
+      "implicit": "Consider the individuals who founded the company.",
+      "explicit": "The two primary founders are often credited together for the platform's inception.",
+      "updatedAt": "2026-12-09T06:22:52.381Z"
+    },
+    "mxbkkkv8ofv3zqp": {
+      "vague": "Consider the permanence of digital identities.",
+      "implicit": "Think about the platform's policy regarding data retention.",
+      "explicit": "The system does not provide a direct button for users to erase their profile history entirely.",
+      "updatedAt": "2026-12-09T06:22:52.382Z"
+    },
+    "mxbkkkv97dxnefl": {
+      "vague": "Consider the origin of sound effects in gaming.",
+      "implicit": "Think about whether the iconic sound was licensed from another source.",
+      "explicit": "The sound effect was originally acquired from a different video game title.",
+      "updatedAt": "2026-12-09T06:22:52.382Z"
+    },
+    "mxbkkkvanpuvcur": {
+      "vague": "Consider how creators generate currency.",
+      "implicit": "Think about the marketplace for digital apparel.",
+      "explicit": "Designers can receive compensation for items they produce and distribute to others.",
+      "updatedAt": "2026-12-09T06:22:52.382Z"
+    },
+    "mxbkkkvbu4l5qw1": {
+      "vague": "Consider the branding history of the company.",
+      "implicit": "Think about the evolution of the visual identity over time.",
+      "explicit": "The emblem has undergone several color palette changes since its inception.",
+      "updatedAt": "2026-12-09T06:22:52.382Z"
+    },
+    "mxbkkkvcez3trmo": {
+      "vague": "Consider the scripting language used by developers.",
+      "implicit": "Think about a language derived from a popular lightweight scripting syntax.",
+      "explicit": "The platform utilizes a customized, optimized version of the C-based language.",
+      "updatedAt": "2026-12-09T06:22:52.382Z"
+    },
+    "mxbkkkvefxe8u9a": {
+      "vague": "Consider the basic appearance of new users.",
+      "implicit": "Think about the iconic, colorful blocky character style.",
+      "explicit": "The classic, simple character design is a standard starting point for new accounts.",
+      "updatedAt": "2026-12-09T06:22:52.382Z"
+    },
+    "mxbkkkvfcqu407x": {
+      "vague": "Consider the accessibility of the platform.",
+      "implicit": "Think about the cost of entry for most experiences.",
+      "explicit": "The vast majority of experiences are free to access without a recurring payment.",
+      "updatedAt": "2026-12-09T06:22:52.382Z"
+    },
+    "mxbkkkvgf2qf737": {
+      "vague": "Consider the history of user login methods.",
+      "implicit": "Think about the status of unverified, temporary accounts.",
+      "explicit": "The ability to play without a registered account was phased out years ago.",
+      "updatedAt": "2026-12-09T06:22:52.383Z"
+    },
+    "mxbkkkvh4e4xuyq": {
+      "vague": "Consider how objects interact within the game world.",
+      "implicit": "Think about whether gravity and collisions are simulated.",
+      "explicit": "The platform includes a built-in system to calculate movement, force, and collisions.",
+      "updatedAt": "2026-12-09T06:22:52.383Z"
+    },
+    "mxbkkkvi453dz0r": {
+      "vague": "Consider the history of the platform's economy.",
+      "implicit": "Think about a secondary currency that existed before the current one.",
+      "explicit": "A discontinued currency was removed from the platform during the mid-2010s.",
+      "updatedAt": "2026-12-09T06:22:52.383Z"
+    },
+    "mxbkkkvliz5qqps": {
+      "vague": "Consider the platform's uptime history.",
+      "implicit": "Think about a major technical disruption in recent years.",
+      "explicit": "A significant, multi-day service interruption occurred during late 2021.",
+      "updatedAt": "2026-12-09T06:22:52.383Z"
+    },
+    "mxbkkkvn81r96a5": {
+      "vague": "Consider the dual nature of the service.",
+      "implicit": "Think about what developers use versus what players see.",
+      "explicit": "It serves as both a creation toolset and a social hub for users.",
+      "updatedAt": "2026-12-09T06:22:52.383Z"
+    },
+    "mxbkkkvogcuae66": {
+      "vague": "Consider the ability to control who enters a session.",
+      "implicit": "Think about the option to create exclusive play spaces.",
+      "explicit": "Users can pay to create restricted instances of a game for specific people.",
+      "updatedAt": "2026-12-09T06:22:52.383Z"
+    },
+    "mxbkkkvp4egxxio": {
+      "vague": "Consider the hardware compatibility of the platform.",
+      "implicit": "Think about immersive gaming peripherals.",
+      "explicit": "The platform allows users to experience games through head-mounted displays.",
+      "updatedAt": "2026-12-09T06:22:52.383Z"
+    },
+    "mxbkkkvqbwowxee": {
+      "vague": "Consider the evolution of the website interface.",
+      "implicit": "Think about whether legacy design elements are still supported.",
+      "explicit": "The original, outdated website layout has been completely replaced by modern iterations.",
+      "updatedAt": "2026-12-09T06:22:52.383Z"
+    },
+    "mxbkkkvsmo7xqtz": {
+      "vague": "Consider the company's relationship with its creators.",
+      "implicit": "Think about annual gatherings for those who build on the platform.",
+      "explicit": "The company hosts a yearly event specifically for its community of developers.",
+      "updatedAt": "2026-12-09T06:22:52.383Z"
+    },
+    "mxbkkkvu5jj8c4p": {
+      "vague": "Consider the cost of uploading content.",
+      "implicit": "Think about the platform's policies on custom sound assets.",
+      "explicit": "Uploading custom audio files now requires a fee to prevent spam.",
+      "updatedAt": "2026-12-09T06:22:52.384Z"
+    },
+    "mxbkkkvv93owdjy": {
+      "vague": "Consider where items are acquired.",
+      "implicit": "Think about the virtual marketplace.",
+      "explicit": "The section where users browse and purchase accessories is known by this name.",
+      "updatedAt": "2026-12-09T06:22:52.384Z"
+    },
+    "mxbkkkvwqpveod5": {
+      "vague": "Consider how the infrastructure is managed.",
+      "implicit": "Think about who provides the server hardware.",
+      "explicit": "The company maintains its own dedicated servers rather than relying on player hardware.",
+      "updatedAt": "2026-12-09T06:22:52.384Z"
+    },
+    "mxbkkkvymudzo69": {
+      "vague": "Consider the early naming history of the project.",
+      "implicit": "Think about the development phase before the final name was chosen.",
+      "explicit": "The project had a different working title, but it was not the one mentioned.",
+      "updatedAt": "2026-12-09T06:22:52.384Z"
+    },
+    "mxbkkkvz96ngvix": {
+      "vague": "Consider the safety features of the platform.",
+      "implicit": "Think about community moderation tools.",
+      "explicit": "There is a built-in mechanism to alert staff about rule-breaking behavior.",
+      "updatedAt": "2026-12-09T06:22:52.384Z"
+    },
+    "mxbkkkw0b25gwbt": {
+      "vague": "Consider the platform's approach to user safety.",
+      "implicit": "Think about how content is classified for different ages.",
+      "explicit": "The platform implements a system to categorize experiences based on age-appropriateness.",
+      "updatedAt": "2026-12-09T06:22:52.384Z"
     }
   }
 }
