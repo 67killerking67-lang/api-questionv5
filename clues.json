@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:55:43.703Z",
+  "publishedAt": "2026-12-09T05:55:58.438Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -25418,6 +25418,156 @@
       "implicit": "It occurs when light is absent.",
       "explicit": "As this intensity increases, your ability to perceive your surroundings decreases.",
       "updatedAt": "2026-12-09T05:55:43.449Z"
+    },
+    "mxbjwhog3kx5rjl": {
+      "vague": "Consider a natural phenomenon.",
+      "implicit": "It is a rotating weather event.",
+      "explicit": "It is a massive storm with a calm center.",
+      "updatedAt": "2026-12-09T05:55:58.191Z"
+    },
+    "mxbjwhohpfnjxet": {
+      "vague": "Think about your own anatomy.",
+      "implicit": "It is a joint on your arm.",
+      "explicit": "It is the bony part of your arm that you cannot reach with the same side's hand.",
+      "updatedAt": "2026-12-09T05:55:58.192Z"
+    },
+    "mxbjwhoh4w50pc3": {
+      "vague": "Think of a common office tool.",
+      "implicit": "It is used for inputting data.",
+      "explicit": "It features a QWERTY layout.",
+      "updatedAt": "2026-12-09T05:55:58.192Z"
+    },
+    "mxbjwhoi0c6sw28": {
+      "vague": "Think of a profession.",
+      "implicit": "This person works with hair.",
+      "explicit": "This professional cuts hair for others all day but keeps their own facial hair.",
+      "updatedAt": "2026-12-09T05:55:58.192Z"
+    },
+    "mxbjwhoiqk9j22q": {
+      "vague": "Think of a substance used for decoration.",
+      "implicit": "It is applied to walls or surfaces.",
+      "explicit": "It is a liquid that covers a surface and must dry to be useful.",
+      "updatedAt": "2026-12-09T05:55:58.192Z"
+    },
+    "mxbjwhoi3n5gtwh": {
+      "vague": "Think about linguistic terminology.",
+      "implicit": "It refers to the state of being wrong.",
+      "explicit": "It is the specific term for a mistake in spelling.",
+      "updatedAt": "2026-12-09T05:55:58.192Z"
+    },
+    "mxbjwhoj72ht7ux": {
+      "vague": "Think of a natural feature.",
+      "implicit": "It is a flowing body of water.",
+      "explicit": "It has a mouth where it meets the sea but lacks vocal cords.",
+      "updatedAt": "2026-12-09T05:55:58.193Z"
+    },
+    "mxbjwhoj8dexsmj": {
+      "vague": "Think of a classroom item.",
+      "implicit": "It is used for writing lessons.",
+      "explicit": "It is a surface that is dark when clean and covered in light-colored dust when used.",
+      "updatedAt": "2026-12-09T05:55:58.193Z"
+    },
+    "mxbjwhokhoioixu": {
+      "vague": "Think of something essential for vision.",
+      "implicit": "It travels at a very high speed.",
+      "explicit": "It fills a dark room the moment you flip a switch.",
+      "updatedAt": "2026-12-09T05:55:58.193Z"
+    },
+    "mxbjwhok8fa1hhc": {
+      "vague": "Think about the calendar.",
+      "implicit": "It is a character found in names of months.",
+      "explicit": "It is a specific consonant found in the middle of the third and fourth months.",
+      "updatedAt": "2026-12-09T05:55:58.193Z"
+    },
+    "mxbjwhol77vy8oe": {
+      "vague": "Think of furniture.",
+      "implicit": "It is used for resting.",
+      "explicit": "It is a piece of bedroom furniture with a headboard and legs.",
+      "updatedAt": "2026-12-09T05:55:58.193Z"
+    },
+    "mxbjwhol3fhrlpm": {
+      "vague": "Think of a common office supply.",
+      "implicit": "It is used to send letters.",
+      "explicit": "It is a paper container that starts and ends with the same vowel.",
+      "updatedAt": "2026-12-09T05:55:58.194Z"
+    },
+    "mxbjwhol1vful89": {
+      "vague": "Think of an item of clothing.",
+      "implicit": "It is worn on the hands.",
+      "explicit": "It has individual sections for digits but lacks biological tissue.",
+      "updatedAt": "2026-12-09T05:55:58.194Z"
+    },
+    "mxbjwhomvvyxcl8": {
+      "vague": "Think of an object containing information.",
+      "implicit": "It is made of paper and ink.",
+      "explicit": "It has pages that convey stories or facts without speaking.",
+      "updatedAt": "2026-12-09T05:55:58.194Z"
+    },
+    "mxbjwhomtwsvr86": {
+      "vague": "Think of something intangible.",
+      "implicit": "It is something you give to another person.",
+      "explicit": "It is a promise or a statement you keep after giving it to someone.",
+      "updatedAt": "2026-12-09T05:55:58.194Z"
+    },
+    "mxbjwhontzdns40": {
+      "vague": "Think of a biological necessity.",
+      "implicit": "It is something you do constantly.",
+      "explicit": "It is the air you inhale and exhale.",
+      "updatedAt": "2026-12-09T05:55:58.194Z"
+    },
+    "mxbjwhont51h14b": {
+      "vague": "Think of a device used for measurement.",
+      "implicit": "It tracks the passing of time.",
+      "explicit": "It has hands and numbers on its surface but no emotions.",
+      "updatedAt": "2026-12-09T05:55:58.194Z"
+    },
+    "mxbjwhoo0qdfbpt": {
+      "vague": "Think of infrastructure.",
+      "implicit": "It connects different locations.",
+      "explicit": "It is a path for vehicles that stays in place while traffic travels along it.",
+      "updatedAt": "2026-12-09T05:55:58.195Z"
+    },
+    "mxbjwhooa9t7jij": {
+      "vague": "Think of something found in nature.",
+      "implicit": "It is part of a plant.",
+      "explicit": "It is a flat, green structure that has a network of lines resembling a circulatory system.",
+      "updatedAt": "2026-12-09T05:55:58.195Z"
+    },
+    "mxbjwhopw9hiszb": {
+      "vague": "Think of an object with many pages.",
+      "implicit": "It is used for reading.",
+      "explicit": "It has a bound edge that holds pages together, often called a spine.",
+      "updatedAt": "2026-12-09T05:55:58.195Z"
+    },
+    "mxbjwhopxwrze06": {
+      "vague": "Think of footwear.",
+      "implicit": "It is worn on the foot.",
+      "explicit": "It has a part called a tongue that sits under the laces.",
+      "updatedAt": "2026-12-09T05:55:58.195Z"
+    },
+    "mxbjwhoqx1pptj1": {
+      "vague": "Think of a chemical reaction.",
+      "implicit": "It produces heat and light.",
+      "explicit": "It consumes fuel to stay active.",
+      "updatedAt": "2026-12-09T05:55:58.195Z"
+    },
+    "mxbjwl209gmyujg": {
+      "vague": "Think of items that have a specific set of controls.",
+      "implicit": "One is for music, one is for geography.",
+      "explicit": "One is a musical instrument, the other is a navigational tool.",
+      "updatedAt": "2026-12-09T05:55:58.195Z"
+    },
+    "mxbjwl22dhp5551": {
+      "vague": "Think of objects that track time.",
+      "implicit": "These are common household or wearable devices.",
+      "explicit": "They display time using pointers, but they lack human limbs.",
+      "updatedAt": "2026-12-09T05:55:58.196Z"
+    },
+    "mxbjwl24pyr7ukm": {
+      "vague": "Think of objects that have small indentations or parts.",
+      "implicit": "One is a vegetable, one is a sewing tool.",
+      "explicit": "One is a tuber, the other is a sharp metal tool for thread.",
+      "updatedAt": "2026-12-09T05:55:58.196Z"
     }
   }
 }
