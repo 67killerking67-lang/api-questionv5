@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:29:03.306Z",
+  "publishedAt": "2026-12-09T06:29:15.778Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -40274,6 +40274,156 @@
       "implicit": "Think about whether all shortened forms are read as single words.",
       "explicit": "Some are read letter by letter, while others are read as words, so the rule is not universal.",
       "updatedAt": "2026-12-09T06:29:03.056Z"
+    },
+    "mxe62cyows6qwhg": {
+      "vague": "Think about sound devices in poetry.",
+      "implicit": "Focus on the beginning of words.",
+      "explicit": "Consider the recurrence of the same letter at the start of adjacent terms.",
+      "updatedAt": "2026-12-09T06:29:15.535Z"
+    },
+    "mxe62cyqdzwkpqs": {
+      "vague": "Consider how language represents reality.",
+      "implicit": "Think about auditory perceptions.",
+      "explicit": "Reflect on terms that sound like the noise they describe.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyqi3g40ba": {
+      "vague": "Consider a common figure of speech.",
+      "implicit": "Think about how comparisons are structured.",
+      "explicit": "Evaluate the definition of a comparison that avoids specific connective prepositions.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyre675i7k": {
+      "vague": "Consider a common figure of speech.",
+      "implicit": "Think about how comparisons are structured.",
+      "explicit": "Evaluate the definition of a comparison that requires specific connective prepositions.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyr8m86iy4": {
+      "vague": "Think about giving life to inanimate objects.",
+      "implicit": "Consider how human qualities are assigned.",
+      "explicit": "Evaluate the concept of attributing personality to non-living entities.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cysnhqcf9t": {
+      "vague": "Consider a common literary exaggeration.",
+      "implicit": "Think about the purpose of extreme claims.",
+      "explicit": "Evaluate the definition of a term used for intentional overstatement.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cytty5otgt": {
+      "vague": "Think about contrasting terms.",
+      "implicit": "Consider how two opposing ideas are joined.",
+      "explicit": "Evaluate the pairing of contradictory concepts in a single phrase.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyt5jrnfvb": {
+      "vague": "Think about figurative language.",
+      "implicit": "Consider if the meaning is literal or cultural.",
+      "explicit": "Evaluate the nature of phrases where the meaning is not the sum of their parts.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyuo09wsju": {
+      "vague": "Think about sentence structure.",
+      "implicit": "Consider the focus of the sentence.",
+      "explicit": "Evaluate whether the subject is the one doing the action or receiving it.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyvt8wp59p": {
+      "vague": "Think about sentence structure.",
+      "implicit": "Consider the focus of the sentence.",
+      "explicit": "Evaluate whether the subject is the one doing the action or receiving it.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyw8en0l86": {
+      "vague": "Think about sentence clarity.",
+      "implicit": "Consider the placement of descriptive phrases.",
+      "explicit": "Evaluate the error caused by a modifier that lacks a clear target.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cywk2k9bpr": {
+      "vague": "Think about sentence balance.",
+      "implicit": "Consider the consistency of grammatical forms.",
+      "explicit": "Evaluate the requirement for uniform structure within a list or series.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyxe0gitgq": {
+      "vague": "Think about punctuation marks.",
+      "implicit": "Consider a mark used for introduction.",
+      "explicit": "Evaluate the use of two stacked dots to signal upcoming information.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyyvqba0ls": {
+      "vague": "Think about punctuation marks.",
+      "implicit": "Consider a mark used for joining clauses.",
+      "explicit": "Evaluate the use of a dot over a comma to connect independent thoughts.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyy2bv3el8": {
+      "vague": "Think about punctuation marks.",
+      "implicit": "Consider a mark used for ownership.",
+      "explicit": "Evaluate the use of a floating mark to show belonging or omitted characters.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyzlyk58h2": {
+      "vague": "Think about pronouns and punctuation.",
+      "implicit": "Consider the rules for possession.",
+      "explicit": "Evaluate the correct way to show ownership for a gender-neutral pronoun.",
+      "updatedAt": "2026-12-09T06:29:15.536Z"
+    },
+    "mxe62cyzo1m6l0f": {
+      "vague": "Think about verb forms.",
+      "implicit": "Consider how we express hypothetical situations.",
+      "explicit": "Evaluate the grammatical mood used for wishes or commands.",
+      "updatedAt": "2026-12-09T06:29:15.537Z"
+    },
+    "mxe62cz0cp7meie": {
+      "vague": "Think about verb forms.",
+      "implicit": "Consider how we state facts.",
+      "explicit": "Evaluate the grammatical mood used for standard declarations of reality.",
+      "updatedAt": "2026-12-09T06:29:15.537Z"
+    },
+    "mxe62cz04r6jxfn": {
+      "vague": "Think about sentence components.",
+      "implicit": "Consider a phrase that stands alone.",
+      "explicit": "Evaluate the structure of a phrase that modifies the entire sentence rather than a specific word.",
+      "updatedAt": "2026-12-09T06:29:15.537Z"
+    },
+    "mxe62cz1d038zbu": {
+      "vague": "Think about word formation.",
+      "implicit": "Consider how words become shorter.",
+      "explicit": "Evaluate the process of shortening a word while keeping its original meaning.",
+      "updatedAt": "2026-12-09T06:29:15.537Z"
+    },
+    "mxe62cz2yu0ydw9": {
+      "vague": "Think about word formation.",
+      "implicit": "Consider blending two words.",
+      "explicit": "Evaluate the process of merging two words to create a new term.",
+      "updatedAt": "2026-12-09T06:29:15.537Z"
+    },
+    "mxe62cz2fafxetl": {
+      "vague": "Think about linguistics.",
+      "implicit": "Consider the history of language.",
+      "explicit": "Evaluate the study of how words have evolved over time.",
+      "updatedAt": "2026-12-09T06:29:15.537Z"
+    },
+    "mxe62cz3a4qrjd8": {
+      "vague": "Think about linguistics.",
+      "implicit": "Consider the creation of reference books.",
+      "explicit": "Evaluate the professional practice of defining words for a publication.",
+      "updatedAt": "2026-12-09T06:29:15.537Z"
+    },
+    "mxe62cz4cgxb1yc": {
+      "vague": "Think about linguistics.",
+      "implicit": "Consider how we use language in social settings.",
+      "explicit": "Evaluate the study of how situational factors change meaning.",
+      "updatedAt": "2026-12-09T06:29:15.537Z"
+    },
+    "mxe62cz40tyq3fr": {
+      "vague": "Think about sentence types.",
+      "implicit": "Consider the combination of clauses.",
+      "explicit": "Evaluate the requirement for independent clauses in a complex sentence structure.",
+      "updatedAt": "2026-12-09T06:29:15.537Z"
     }
   }
 }
