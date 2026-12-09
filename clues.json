@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:38:38.862Z",
+  "publishedAt": "2026-12-09T05:38:59.322Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -17474,6 +17474,150 @@
       "implicit": "She created a famous boy wizard.",
       "explicit": "She is the creator of the series set at Hogwarts.",
       "updatedAt": "2026-12-09T05:38:38.553Z"
+    },
+    "mxbjcst1lzm0f5j": {
+      "vague": "Consider ancient Greek storytelling.",
+      "implicit": "This work focuses on a long journey home after a major conflict.",
+      "explicit": "Attributed to a legendary blind poet.",
+      "updatedAt": "2026-12-09T05:38:59.098Z"
+    },
+    "mxbjcst3egto439": {
+      "vague": "Think of nautical literature.",
+      "implicit": "The title refers to a specific animal hunted by a vengeful captain.",
+      "explicit": "The creature is a giant white marine mammal.",
+      "updatedAt": "2026-12-09T05:38:59.098Z"
+    },
+    "mxbjcst6xazhv2e": {
+      "vague": "Focus on a fantasy creature known for living in a hole.",
+      "implicit": "He is the nephew of a famous ring-bearer.",
+      "explicit": "He is the protagonist who finds a golden trinket in a cave.",
+      "updatedAt": "2026-12-09T05:38:59.098Z"
+    },
+    "mxbjcst7fpjjzlo": {
+      "vague": "Think of 19th-century American literature.",
+      "implicit": "The story follows a mischievous boy growing up along the Mississippi River.",
+      "explicit": "The author is famous for his Missouri-based tales.",
+      "updatedAt": "2026-12-09T05:38:59.098Z"
+    },
+    "mxbjcst8s3wweqm": {
+      "vague": "This is a foundational work of Gothic science fiction.",
+      "implicit": "It was written by a female author during a famous ghost story competition.",
+      "explicit": "The plot involves a scientist creating life from dead tissue.",
+      "updatedAt": "2026-12-09T05:38:59.098Z"
+    },
+    "mxbjcst9xsq1v53": {
+      "vague": "Think of a dystopian competition.",
+      "implicit": "This region is known for its coal mining industry.",
+      "explicit": "It is the final number in the set of regions.",
+      "updatedAt": "2026-12-09T05:38:59.099Z"
+    },
+    "mxbjcstaya9ag62": {
+      "vague": "This is a quintessential novel about teenage alienation.",
+      "implicit": "The protagonist spends time wandering through New York City.",
+      "explicit": "The main character is named Holden Caulfield.",
+      "updatedAt": "2026-12-09T05:38:59.099Z"
+    },
+    "mxbjcstb5av57b9": {
+      "vague": "Consider a famous tragedy by a British playwright.",
+      "implicit": "The title character is a prince mourning his father.",
+      "explicit": "The play is set in Denmark and features a skull.",
+      "updatedAt": "2026-12-09T05:38:59.099Z"
+    },
+    "mxbjcstcphcyvyh": {
+      "vague": "This work explores themes of vanity and art.",
+      "implicit": "The protagonist remains young while his portrait ages.",
+      "explicit": "The author was a famous Irish wit and playwright.",
+      "updatedAt": "2026-12-09T05:38:59.099Z"
+    },
+    "mxbjcstdhidxhtq": {
+      "vague": "Think of a famous literary sea creature.",
+      "implicit": "It is the target of a captain's obsession.",
+      "explicit": "The animal is a massive, pale-colored cetacean.",
+      "updatedAt": "2026-12-09T05:38:59.099Z"
+    },
+    "mxbjcstfzwv6ymh": {
+      "vague": "This series features a magical land accessed through furniture.",
+      "implicit": "The author was a close friend of the creator of Middle-earth.",
+      "explicit": "The series includes a lion, a witch, and a wardrobe.",
+      "updatedAt": "2026-12-09T05:38:59.100Z"
+    },
+    "mxbjcstgb4a77q0": {
+      "vague": "Think of a novel about a future under total state control.",
+      "implicit": "The title refers to the year the story takes place.",
+      "explicit": "It features the Thought Police and Room 101.",
+      "updatedAt": "2026-12-09T05:38:59.100Z"
+    },
+    "mxbjcstgz3mwhxl": {
+      "vague": "Consider a classic Russian novel.",
+      "implicit": "The plot focuses on the psychological turmoil of a man who commits a crime.",
+      "explicit": "The author is famous for exploring deep philosophical and religious themes.",
+      "updatedAt": "2026-12-09T05:38:59.100Z"
+    },
+    "mxbjcsth5closra": {
+      "vague": "This is a quintessential American novel of the Jazz Age.",
+      "implicit": "It centers on a mysterious millionaire and his love for a woman named Daisy.",
+      "explicit": "The narrator is Nick Carraway.",
+      "updatedAt": "2026-12-09T05:38:59.100Z"
+    },
+    "mxbjcsti6zhkx1v": {
+      "vague": "Think of a bleak, atmospheric landscape.",
+      "implicit": "The location is a wild, hilly area in Northern England.",
+      "explicit": "It is named after the wild, grassy hills of Yorkshire.",
+      "updatedAt": "2026-12-09T05:38:59.101Z"
+    },
+    "mxbjcstib1nls76": {
+      "vague": "This is an absurdist novella.",
+      "implicit": "The protagonist wakes up to find himself transformed into a vermin.",
+      "explicit": "The author is a famous German-speaking writer from Prague.",
+      "updatedAt": "2026-12-09T05:38:59.101Z"
+    },
+    "mxbjcstjox8iz9t": {
+      "vague": "This book is a staple of American school curriculums.",
+      "implicit": "The story deals with racial injustice in the Deep South.",
+      "explicit": "The father figure is a principled lawyer.",
+      "updatedAt": "2026-12-09T05:38:59.101Z"
+    },
+    "mxbjcstkjfv9her": {
+      "vague": "Think of a short, powerful novel about a fisherman.",
+      "implicit": "The protagonist battles a giant marlin.",
+      "explicit": "The author is a Nobel Prize-winning American writer.",
+      "updatedAt": "2026-12-09T05:38:59.101Z"
+    },
+    "mxbjcstkjcrrkzn": {
+      "vague": "This is a famous literary pseudonym.",
+      "implicit": "The writer is best known for his stories about the American frontier.",
+      "explicit": "The name implies a measurement of river depth.",
+      "updatedAt": "2026-12-09T05:38:59.101Z"
+    },
+    "mxbjcstlqb4hqr3": {
+      "vague": "This novel deals with the legacy of slavery.",
+      "implicit": "It features a mother who makes a tragic decision to save her child.",
+      "explicit": "The author is a celebrated African American female novelist.",
+      "updatedAt": "2026-12-09T05:38:59.102Z"
+    },
+    "mxbjcstlnzy8c2o": {
+      "vague": "This is a monumental epic poem from the Middle Ages.",
+      "implicit": "It describes a journey through three realms of the afterlife.",
+      "explicit": "The author is a famous Italian poet.",
+      "updatedAt": "2026-12-09T05:38:59.102Z"
+    },
+    "mxbjcstmgyjgvax": {
+      "vague": "This is a classic American historical novel.",
+      "implicit": "The protagonist is forced to wear a symbol of her sin.",
+      "explicit": "The symbol is an embroidered letter on her clothing.",
+      "updatedAt": "2026-12-09T05:38:59.102Z"
+    },
+    "mxbjcstmf9b3puv": {
+      "vague": "This is a massive French historical novel.",
+      "implicit": "It follows the life of a man seeking redemption after prison.",
+      "explicit": "The main character is Jean Valjean.",
+      "updatedAt": "2026-12-09T05:38:59.102Z"
+    },
+    "mxbjcstotpef43v": {
+      "vague": "This is a classic adventure novel set in the North.",
+      "implicit": "The protagonist is a domesticated animal that returns to its wild roots.",
+      "explicit": "The main character is a dog named Buck.",
+      "updatedAt": "2026-12-09T05:38:59.102Z"
     }
   }
 }
