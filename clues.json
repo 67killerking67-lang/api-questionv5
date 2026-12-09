@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:10:23.390Z",
+  "publishedAt": "2026-12-09T05:10:31.117Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -1490,6 +1490,156 @@
       "implicit": "The opposite of sad or depressed.",
       "explicit": "A five-letter word starting with 'H' that means feeling joy.",
       "updatedAt": "2026-12-09T05:10:22.856Z"
+    },
+    "mxbavffxns5y9b1": {
+      "vague": "Look for a word functioning as a noun.",
+      "implicit": "It is a verb form ending in -ing.",
+      "explicit": "The word acts as the subject of the sentence.",
+      "updatedAt": "2026-12-09T05:10:30.642Z"
+    },
+    "mxbavffy07pepjn": {
+      "vague": "Think about verb conjugations.",
+      "implicit": "It is the form used after the auxiliary 'has' or 'have'.",
+      "explicit": "It is the third principal part of the verb.",
+      "updatedAt": "2026-12-09T05:10:30.642Z"
+    },
+    "mxbavffzghszex5": {
+      "vague": "Consider words that join clauses.",
+      "implicit": "It is one of the FANBOYS.",
+      "explicit": "It indicates a contrast between two ideas.",
+      "updatedAt": "2026-12-09T05:10:30.642Z"
+    },
+    "mxbavfg2othx42n": {
+      "vague": "Think about figurative language.",
+      "implicit": "It creates a connection between two distinct things.",
+      "explicit": "It is a direct comparison using specific bridge words.",
+      "updatedAt": "2026-12-09T05:10:30.642Z"
+    },
+    "mxbavfg3fsuksvu": {
+      "vague": "Consider hypothetical or wishful statements.",
+      "implicit": "It expresses a state contrary to reality.",
+      "explicit": "It uses a specific past tense form for a present desire.",
+      "updatedAt": "2026-12-09T05:10:30.642Z"
+    },
+    "mxbavfg425w76wi": {
+      "vague": "Think about word formation processes.",
+      "implicit": "It is a term for a word that comes from a base or root.",
+      "explicit": "It describes a word that has evolved from another lexical item.",
+      "updatedAt": "2026-12-09T05:10:30.642Z"
+    },
+    "mxbavfg54jhrlk3": {
+      "vague": "Think about clarity in communication.",
+      "implicit": "It describes something that can be interpreted in multiple ways.",
+      "explicit": "It refers to a lack of certainty or distinctness.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavfg6wr0h504": {
+      "vague": "Think about historical linguistics.",
+      "implicit": "It traces the history and evolution of vocabulary.",
+      "explicit": "It is the study of how words have changed over time.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavfg6gfn6sg3": {
+      "vague": "Think about rhythmic patterns in poetry.",
+      "implicit": "It involves the intensity of syllables.",
+      "explicit": "It consists of two consecutive beats of equal weight.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavfg7s2gb2r2": {
+      "vague": "Think about structural manipulation of words.",
+      "implicit": "It involves breaking a single unit into two parts.",
+      "explicit": "It is the insertion of a word between parts of another word.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhst1882tkg": {
+      "vague": "Think about speed.",
+      "implicit": "It describes something done in a short time.",
+      "explicit": "It is the opposite of slow.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhsuz27bln8": {
+      "vague": "Think about irregular noun forms.",
+      "implicit": "It refers to more than one young person.",
+      "explicit": "The singular form is child.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhsvc1sqh3k": {
+      "vague": "Think about actions.",
+      "implicit": "It describes a physical movement.",
+      "explicit": "It is something you do with your legs to move upward.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhsvelwlsxb": {
+      "vague": "Think about specific identifiers.",
+      "implicit": "It is a name for a particular place.",
+      "explicit": "It is the capital city of the United Kingdom.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhswz85oz58": {
+      "vague": "Think about movement.",
+      "implicit": "It is the past form of the act of moving quickly on foot.",
+      "explicit": "It rhymes with 'pan'.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhsx6n4rhlb": {
+      "vague": "Think about word beginnings.",
+      "implicit": "It changes the meaning of a word to its opposite.",
+      "explicit": "It indicates negation or reversal.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhsyu6y1ne7": {
+      "vague": "Think about sentence structure.",
+      "implicit": "It cannot stand alone as a complete thought.",
+      "explicit": "It begins with a subordinating conjunction.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhsy8n48k0i": {
+      "vague": "Think about vocabulary relationships.",
+      "implicit": "Two words that share the same meaning.",
+      "explicit": "It is the opposite of an antonym.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhszr8n8gwf": {
+      "vague": "Think about sentence focus.",
+      "implicit": "The subject receives the action rather than performing it.",
+      "explicit": "The verb form includes a 'to be' auxiliary and a past participle.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavhszl7b6fn9": {
+      "vague": "Think about poetic structure.",
+      "implicit": "It refers to a line with ten syllables total.",
+      "explicit": "It is the classic rhythmic pattern used by Shakespeare.",
+      "updatedAt": "2026-12-09T05:10:30.643Z"
+    },
+    "mxbavht0i225e24": {
+      "vague": "Think about figures of speech.",
+      "implicit": "It is used for dramatic effect rather than literal truth.",
+      "explicit": "It involves extreme overstatement.",
+      "updatedAt": "2026-12-09T05:10:30.644Z"
+    },
+    "mxbavht1i2o9h9q": {
+      "vague": "Think about historical language.",
+      "implicit": "It is an older version of 'you'.",
+      "explicit": "It is the singular nominative form used in Shakespearean English.",
+      "updatedAt": "2026-12-09T05:10:30.644Z"
+    },
+    "mxbavht13spl2tr": {
+      "vague": "Think about the history of language.",
+      "implicit": "It explores the roots of words.",
+      "explicit": "It is the branch of linguistics concerned with word derivation.",
+      "updatedAt": "2026-12-09T05:10:30.644Z"
+    },
+    "mxbavht2oe6hkx8": {
+      "vague": "Think about grammatical economy.",
+      "implicit": "One verb governs two different objects.",
+      "explicit": "It links a literal and a figurative object to one action.",
+      "updatedAt": "2026-12-09T05:10:30.644Z"
+    },
+    "mxbavht2cumtwg9": {
+      "vague": "Think about sound-based words.",
+      "implicit": "The word sounds like the action it describes.",
+      "explicit": "Examples include buzz, hiss, and splash.",
+      "updatedAt": "2026-12-09T05:10:30.644Z"
     }
   }
 }
