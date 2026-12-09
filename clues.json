@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:31:09.536Z",
+  "publishedAt": "2026-12-09T05:31:19.677Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -13790,6 +13790,144 @@
       "implicit": "Ways to classify crystal lattice shapes.",
       "explicit": "One has equal axes at right angles, the other has two equal axes and one different length.",
       "updatedAt": "2026-12-09T05:31:09.286Z"
+    },
+    "mxbj8zaiarz36ta": {
+      "vague": "Think about the ground beneath your feet.",
+      "implicit": "Consider the vertical layers found in the earth's crust.",
+      "explicit": "One layer is the surface organic layer, the other is the solid rock foundation.",
+      "updatedAt": "2026-12-09T05:31:19.411Z"
+    },
+    "mxbj8zaidcixowt": {
+      "vague": "Consider biological catalysts.",
+      "implicit": "These molecules facilitate specific biochemical reactions in the body.",
+      "explicit": "One is responsible for breaking down fats, the other for breaking down starch.",
+      "updatedAt": "2026-12-09T05:31:19.411Z"
+    },
+    "mxbj8zaie82xbgt": {
+      "vague": "Think about large masses of moving ice.",
+      "implicit": "These are categorized by their location and scale.",
+      "explicit": "One forms in mountain valleys, the other covers vast continental areas.",
+      "updatedAt": "2026-12-09T05:31:19.411Z"
+    },
+    "mxbj8zajhu30y79": {
+      "vague": "Think about arid regions.",
+      "implicit": "These environments are classified by their temperature ranges.",
+      "explicit": "One is defined by extreme daytime heat, the other by freezing temperatures.",
+      "updatedAt": "2026-12-09T05:31:19.411Z"
+    },
+    "mxbj8zaj4xr9rhh": {
+      "vague": "Think about digital storage.",
+      "implicit": "Consider temporary versus permanent data retention.",
+      "explicit": "One is volatile and clears on power loss, the other is read-only and permanent.",
+      "updatedAt": "2026-12-09T05:31:19.412Z"
+    },
+    "mxbj8zajmg6gfa8": {
+      "vague": "Think about long-chain molecules.",
+      "implicit": "These are synthetic or natural materials made of repeating units.",
+      "explicit": "One is a common plastic for bags, the other is a strong synthetic fiber.",
+      "updatedAt": "2026-12-09T05:31:19.412Z"
+    },
+    "mxbj92i637fg591": {
+      "vague": "Think about the building blocks of matter.",
+      "implicit": "Consider the subatomic particles located inside or orbiting the center.",
+      "explicit": "One is positively charged and central, the other is negatively charged and orbits.",
+      "updatedAt": "2026-12-09T05:31:19.412Z"
+    },
+    "mxbj92i7ws5v841": {
+      "vague": "Think about the capacity to do work.",
+      "implicit": "Consider the difference between motion and stored state.",
+      "explicit": "One is the energy of movement, the other is energy due to position.",
+      "updatedAt": "2026-12-09T05:31:19.412Z"
+    },
+    "mxbj92i8sn47swt": {
+      "vague": "Think about the far right column of the periodic table.",
+      "implicit": "These elements are known for being chemically inert.",
+      "explicit": "One is the second lightest element, the other is a common sign-lighting gas.",
+      "updatedAt": "2026-12-09T05:31:19.412Z"
+    },
+    "mxbj92ia8lxfp1i": {
+      "vague": "Think about the solid materials forming the Earth's crust.",
+      "implicit": "Consider how these materials are formed through heat or accumulation.",
+      "explicit": "One forms from cooling magma, the other from compressed particles.",
+      "updatedAt": "2026-12-09T05:31:19.413Z"
+    },
+    "mxbj92ib4u4rhfb": {
+      "vague": "Think about how the human body functions.",
+      "implicit": "Consider the networks that transport substances or process nutrients.",
+      "explicit": "One moves blood throughout the body, the other breaks down food.",
+      "updatedAt": "2026-12-09T05:31:19.414Z"
+    },
+    "mxbj92ic3q5jjai": {
+      "vague": "Think about atmospheric gases that trap heat.",
+      "implicit": "Consider the primary contributors to the global climate effect.",
+      "explicit": "One comes from burning fossil fuels, one is a livestock byproduct, and one is atmospheric moisture.",
+      "updatedAt": "2026-12-09T05:31:19.414Z"
+    },
+    "mxbj92idpromvs1": {
+      "vague": "Think about how cells replicate.",
+      "implicit": "Consider the difference between somatic growth and reproductive cell production.",
+      "explicit": "One produces identical daughter cells, the other creates gametes.",
+      "updatedAt": "2026-12-09T05:31:19.414Z"
+    },
+    "mxbj92iex1uscsd": {
+      "vague": "Think about the spectrum of energy waves.",
+      "implicit": "These travel through space at the speed of light.",
+      "explicit": "One is high-energy used in medical imaging, the other is low-energy used for broadcasting.",
+      "updatedAt": "2026-12-09T05:31:19.414Z"
+    },
+    "mxbj92iffu5gq0p": {
+      "vague": "Think about how atoms hold together.",
+      "implicit": "Consider the exchange or sharing of electrons.",
+      "explicit": "One involves electrostatic attraction between ions, the other involves sharing electron pairs.",
+      "updatedAt": "2026-12-09T05:31:19.415Z"
+    },
+    "mxbj92iiyai6x5f": {
+      "vague": "Think about genetic traits passed from parents.",
+      "implicit": "Consider the relationship between alleles in a genotype.",
+      "explicit": "One masks the other, while the other only shows if present in pairs.",
+      "updatedAt": "2026-12-09T05:31:19.415Z"
+    },
+    "mxbj92ijslab7wj": {
+      "vague": "Think about devices that make work easier.",
+      "implicit": "These are fundamental mechanical tools.",
+      "explicit": "One uses a beam on a fulcrum, the other uses a wheel and rope.",
+      "updatedAt": "2026-12-09T05:31:19.415Z"
+    },
+    "mxbj92ikmz3jqrm": {
+      "vague": "Think about the rules governing heat and energy.",
+      "implicit": "These describe how energy is handled in a closed system.",
+      "explicit": "One states energy cannot be created or destroyed, the other relates to disorder.",
+      "updatedAt": "2026-12-09T05:31:19.415Z"
+    },
+    "mxbj92im0ask6wu": {
+      "vague": "Think about the immune system components.",
+      "implicit": "These are specific categories of leukocytes.",
+      "explicit": "One type is associated with adaptive immunity, the other with phagocytosis.",
+      "updatedAt": "2026-12-09T05:31:19.415Z"
+    },
+    "mxbj92in6otu9cb": {
+      "vague": "Think about the base of the brain.",
+      "implicit": "These structures regulate vital autonomic functions.",
+      "explicit": "One is named for a bridge-like structure, the other for the marrow-like section.",
+      "updatedAt": "2026-12-09T05:31:19.415Z"
+    },
+    "mxbj92in81juo0l": {
+      "vague": "Think about changes in DNA sequences.",
+      "implicit": "Consider how the genetic code is altered by adding or removing bases.",
+      "explicit": "One adds an extra base, the other removes a base from the strand.",
+      "updatedAt": "2026-12-09T05:31:19.416Z"
+    },
+    "mxbj92ioe9jh4u0": {
+      "vague": "Think about the force resisting motion.",
+      "implicit": "Consider the difference between objects at rest and objects in motion.",
+      "explicit": "One acts on stationary objects, the other acts on moving surfaces.",
+      "updatedAt": "2026-12-09T05:31:19.416Z"
+    },
+    "mxbj92ip93yirch": {
+      "vague": "Think about water falling from the sky.",
+      "implicit": "These are common forms of atmospheric moisture.",
+      "explicit": "One is liquid water, the other is frozen crystals.",
+      "updatedAt": "2026-12-09T05:31:19.416Z"
     }
   }
 }
