@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:09:49.759Z",
+  "publishedAt": "2026-12-09T05:09:58.170Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -896,6 +896,150 @@
       "implicit": "It involves intentionally making something confusing or hard to interpret.",
       "explicit": "It is the act of clouding or obscuring the truth.",
       "updatedAt": "2026-12-09T05:09:49.259Z"
+    },
+    "mxbaaemeyktzjrk": {
+      "vague": "Relating to duration.",
+      "implicit": "Describes something that does not last.",
+      "explicit": "Starts with a T and refers to a fleeting state.",
+      "updatedAt": "2026-12-09T05:09:57.188Z"
+    },
+    "mxbaaemen5dfpei": {
+      "vague": "Focus on grammatical case.",
+      "implicit": "The word is used when the person is the receiver of the action.",
+      "explicit": "It is the objective form of the personal pronoun who.",
+      "updatedAt": "2026-12-09T05:09:57.188Z"
+    },
+    "mxbaaemfyqqym01": {
+      "vague": "A stylistic figure.",
+      "implicit": "Combining two contradictory words to create a new meaning.",
+      "explicit": "A two-word phrase where the terms are opposites.",
+      "updatedAt": "2026-12-09T05:09:57.188Z"
+    },
+    "mxbaaemfqiprnwm": {
+      "vague": "Relating to personality.",
+      "implicit": "Someone who is hard to satisfy and pays too much attention to details.",
+      "explicit": "Starts with an F, synonymous with being overly critical or demanding.",
+      "updatedAt": "2026-12-09T05:09:57.188Z"
+    },
+    "mxbaaemffbdjm5l": {
+      "vague": "A noun form question.",
+      "implicit": "The term follows standard English rules for words ending in 's'.",
+      "explicit": "It is the most widely accepted standard plural for this sea creature.",
+      "updatedAt": "2026-12-09T05:09:57.188Z"
+    },
+    "mxbaaemf3k2d0rx": {
+      "vague": "Relating to a stage of development.",
+      "implicit": "Something that has not yet reached maturity.",
+      "explicit": "Describes the initial, unformed state of an idea or object.",
+      "updatedAt": "2026-12-09T05:09:57.188Z"
+    },
+    "mxbaaemfcfg4iuz": {
+      "vague": "A narrative perspective.",
+      "implicit": "The storyteller has access to all characters' thoughts and feelings.",
+      "explicit": "Derived from Latin roots meaning 'all-knowing'.",
+      "updatedAt": "2026-12-09T05:09:57.188Z"
+    },
+    "mxbaaemfebk3pwa": {
+      "vague": "Relating to speech or opinion.",
+      "implicit": "To speak very highly of someone or something.",
+      "explicit": "A verb meaning to praise enthusiastically or glorify.",
+      "updatedAt": "2026-12-09T05:09:57.189Z"
+    },
+    "mxbaaemffnz026k": {
+      "vague": "A linguistic term.",
+      "implicit": "A word created by taking the first letters of a phrase.",
+      "explicit": "Commonly used for organizations like NASA or NATO.",
+      "updatedAt": "2026-12-09T05:09:57.189Z"
+    },
+    "mxbaaemfh6b8211": {
+      "vague": "Relating to sentence structure.",
+      "implicit": "Uses paired words to connect two alternatives.",
+      "explicit": "Follows the pattern of 'Either... or...'.",
+      "updatedAt": "2026-12-09T05:09:57.189Z"
+    },
+    "mxbaaemfqh0pzgi": {
+      "vague": "Relating to distribution.",
+      "implicit": "Describes something found in every location.",
+      "explicit": "Synonymous with being omnipresent or universal.",
+      "updatedAt": "2026-12-09T05:09:57.189Z"
+    },
+    "mxbaaemfiwk4bdf": {
+      "vague": "A literary device.",
+      "implicit": "Using a specific component to stand in for the whole entity.",
+      "explicit": "Often confused with metonymy, it specifically uses a part for the whole.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemf55j3dx9": {
+      "vague": "A type of writing.",
+      "implicit": "A brief, clever, and often satirical remark.",
+      "explicit": "A short, memorable poem or saying with a sharp point.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemf8hzn141": {
+      "vague": "Relating to linguistics.",
+      "implicit": "The number of arguments a verb requires to be complete.",
+      "explicit": "Determines how many subjects or objects a verb needs.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemf40aoalh": {
+      "vague": "Relating to communication.",
+      "implicit": "Using language that is intentionally ambiguous.",
+      "explicit": "Derived from the idea of having two equal voices or interpretations.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemf2bxcdnx": {
+      "vague": "A rhetorical device.",
+      "implicit": "The deliberate omission of words that link clauses.",
+      "explicit": "The opposite of polysyndeton.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemfbd9mlaz": {
+      "vague": "Relating to literary analysis.",
+      "implicit": "A passing mention of another text or historical event.",
+      "explicit": "An indirect reference intended to evoke knowledge of another work.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemfvwproyt": {
+      "vague": "A biological term.",
+      "implicit": "The plural form of a taxonomic rank.",
+      "explicit": "Follows the Latin pluralization pattern for words ending in '-us'.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemfbp8m9hq": {
+      "vague": "Relating to quality of thought.",
+      "implicit": "Describes an argument that is forceful and effective.",
+      "explicit": "Means biting, keen, or vigorous in expression.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemfgo7fod9": {
+      "vague": "A logical concept.",
+      "implicit": "A statement that seems self-contradictory but may reveal a truth.",
+      "explicit": "Adjective form of a term for a logical contradiction.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemfidxwem3": {
+      "vague": "A sound device.",
+      "implicit": "The repetition of similar vowel sounds within a line.",
+      "explicit": "Distinct from alliteration, which focuses on consonant sounds.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemfd0vhcef": {
+      "vague": "Relating to severity.",
+      "implicit": "To make a harsh situation less severe.",
+      "explicit": "Often used with the word 'circumstances' to mean softening the impact.",
+      "updatedAt": "2026-12-09T05:09:57.191Z"
+    },
+    "mxbaaemfyx3b308": {
+      "vague": "Relating to verb types.",
+      "implicit": "A verb that does not require a direct object to complete its meaning.",
+      "explicit": "The opposite of a transitive verb.",
+      "updatedAt": "2026-12-09T05:09:57.192Z"
+    },
+    "mxbaaemfpyljgq6": {
+      "vague": "Relating to character traits.",
+      "implicit": "Being extremely attentive to moral or practical details.",
+      "explicit": "Implies a high level of conscientiousness and precision.",
+      "updatedAt": "2026-12-09T05:09:57.192Z"
     }
   }
 }
