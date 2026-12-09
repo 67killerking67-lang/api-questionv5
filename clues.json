@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:18:55.052Z",
+  "publishedAt": "2026-12-09T05:19:07.913Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -5042,6 +5042,150 @@
       "implicit": "It occurred in a meadow, not a city.",
       "explicit": "The agreement was reached at Runnymede, which is located outside of the capital.",
       "updatedAt": "2026-12-09T05:18:54.776Z"
+    },
+    "mxbi1jo6116ca3i": {
+      "vague": "Consider the timeline of 20th-century conflicts.",
+      "implicit": "Think about the final withdrawal of troops from Southeast Asia.",
+      "explicit": "Relate to the fall of Saigon.",
+      "updatedAt": "2026-12-09T05:19:07.617Z"
+    },
+    "mxbi1jo65bz1no2": {
+      "vague": "Think about major European royal lineages.",
+      "implicit": "Consider the rulers of the Holy Roman Empire and their Iberian influence.",
+      "explicit": "Reflect on the house that governed the Spanish throne during the 16th and 17th centuries.",
+      "updatedAt": "2026-12-09T05:19:07.618Z"
+    },
+    "mxbi1jo6otwlx49": {
+      "vague": "Reflect on a major milestone in space exploration.",
+      "implicit": "Consider the decade of the first lunar landing.",
+      "explicit": "Think about the year Neil Armstrong walked on the lunar surface.",
+      "updatedAt": "2026-12-09T05:19:07.618Z"
+    },
+    "mxbi1jo6tdnb95l": {
+      "vague": "Consider a major 17th-century European conflict.",
+      "implicit": "Think about the primary geographic theater of this religious and political struggle.",
+      "explicit": "Focus on the Holy Roman Empire's borders rather than the Italian peninsula.",
+      "updatedAt": "2026-12-09T05:19:07.618Z"
+    },
+    "mxbi1n1zialhyf7": {
+      "vague": "Consider a common myth about ancient architectural wonders.",
+      "implicit": "Think about the visibility of large structures from space.",
+      "explicit": "Address the claim regarding human-made landmarks and orbital perception.",
+      "updatedAt": "2026-12-09T05:19:07.618Z"
+    },
+    "mxbi1n20dfrjsxc": {
+      "vague": "Consider the transition from Republic to Empire in Rome.",
+      "implicit": "Distinguish between the dictator who was assassinated and his successor.",
+      "explicit": "Identify the individual who held the title of the first official leader of the Roman Empire.",
+      "updatedAt": "2026-12-09T05:19:07.618Z"
+    },
+    "mxbi1n22jsihfr0": {
+      "vague": "Consider the ancestry of famous Hellenistic rulers.",
+      "implicit": "Think about the origins of the Ptolemaic dynasty.",
+      "explicit": "Focus on the Greek-Macedonian roots of the last active pharaoh.",
+      "updatedAt": "2026-12-09T05:19:07.618Z"
+    },
+    "mxbi1n23o4drr7k": {
+      "vague": "Consider the history of constitutional law in England.",
+      "implicit": "Think about the document forced upon King John.",
+      "explicit": "Relate to the century of the Runnymede agreement.",
+      "updatedAt": "2026-12-09T05:19:07.618Z"
+    },
+    "mxbi1n24xn4ruw6": {
+      "vague": "Consider the origins of a famous military leader.",
+      "implicit": "Think about the island where this general was born shortly after its acquisition.",
+      "explicit": "Identify the Mediterranean island born leader who rose to power in Paris.",
+      "updatedAt": "2026-12-09T05:19:07.619Z"
+    },
+    "mxbi1n24xkoip1r": {
+      "vague": "Consider the end of the Cold War era.",
+      "implicit": "Think about the barrier dividing a major German city.",
+      "explicit": "Recall the year the barrier in the German capital was opened.",
+      "updatedAt": "2026-12-09T05:19:07.619Z"
+    },
+    "mxbi1n24kwfwyzm": {
+      "vague": "Consider the nature of the global tension between superpowers.",
+      "implicit": "Think about the term used to describe indirect ideological and proxy confrontations.",
+      "explicit": "Address the lack of direct large-scale combat between the two primary powers.",
+      "updatedAt": "2026-12-09T05:19:07.619Z"
+    },
+    "mxbi1n25zr5s2v3": {
+      "vague": "Consider the early history of the American executive office.",
+      "implicit": "Think about the individual who led during the American Revolution.",
+      "explicit": "Distinguish between the first leader of the nation and the 16th president.",
+      "updatedAt": "2026-12-09T05:19:07.619Z"
+    },
+    "mxbi1n26xw6fcq3": {
+      "vague": "Consider the timeline of the American internal conflict.",
+      "implicit": "Think about the mid-19th century conclusion of the war.",
+      "explicit": "Relate to the year of the Appomattox surrender.",
+      "updatedAt": "2026-12-09T05:19:07.620Z"
+    },
+    "mxbi1n27y2ne2tw": {
+      "vague": "Consider the history of nomadic steppe empires.",
+      "implicit": "Think about the leader who united the tribes of the north.",
+      "explicit": "Identify the founder of the largest contiguous land empire in history.",
+      "updatedAt": "2026-12-09T05:19:07.620Z"
+    },
+    "mxbi1n27xgea0r4": {
+      "vague": "Consider the duration of a famous medieval conflict.",
+      "implicit": "Think about the accuracy of the name given to this multi-generational struggle.",
+      "explicit": "Reflect on whether the conflict lasted exactly one century or spanned longer.",
+      "updatedAt": "2026-12-09T05:19:07.620Z"
+    },
+    "mxbi1n28qdhogxc": {
+      "vague": "Consider a major pandemic in the Middle Ages.",
+      "implicit": "Think about the era of the Yersinia pestis outbreak.",
+      "explicit": "Relate to the 1300s timeframe of the plague.",
+      "updatedAt": "2026-12-09T05:19:07.620Z"
+    },
+    "mxbi1n289izd8w3": {
+      "vague": "Consider the military career of a famous Macedonian king.",
+      "implicit": "Think about the outcome of his major battles against Persia.",
+      "explicit": "Address whether the Macedonian king was victorious or defeated at the site of his final battle against Darius III.",
+      "updatedAt": "2026-12-09T05:19:07.620Z"
+    },
+    "mxbi1n297dh6ujf": {
+      "vague": "Consider the geography of pre-Columbian civilizations.",
+      "implicit": "Think about the location of the Mexica people.",
+      "explicit": "Distinguish between the Andean region and the Mesoamerican region.",
+      "updatedAt": "2026-12-09T05:19:07.621Z"
+    },
+    "mxbi1n29fqpbf8e": {
+      "vague": "Consider a major naval encounter in the late 16th century.",
+      "implicit": "Think about the conflict between Philip II and Elizabeth I.",
+      "explicit": "Relate to the year the English fleet repelled the invasion force.",
+      "updatedAt": "2026-12-09T05:19:07.621Z"
+    },
+    "mxbi1n2a9r1lpc5": {
+      "vague": "Consider the origins of ancient athletic festivals.",
+      "implicit": "Think about the time period in the first millennium BC.",
+      "explicit": "Verify the approximate date of the inaugural games in Greece.",
+      "updatedAt": "2026-12-09T05:19:07.621Z"
+    },
+    "mxbi1n2bzqio6it": {
+      "vague": "Consider the end of the Roman legacy in the East.",
+      "implicit": "Think about the fall of the capital city to the Ottomans.",
+      "explicit": "Identify the year Constantinople was taken by Mehmed the Conqueror.",
+      "updatedAt": "2026-12-09T05:19:07.621Z"
+    },
+    "mxbi1n2bv0hcj0n": {
+      "vague": "Consider the territorial expansion of the United States.",
+      "implicit": "Think about the 19th-century acquisition from a northern empire.",
+      "explicit": "Relate to the deal involving the territory across the Bering Strait.",
+      "updatedAt": "2026-12-09T05:19:07.621Z"
+    },
+    "mxbi1n2b700eqqj": {
+      "vague": "Consider the geographic origin of the transition to machine manufacturing.",
+      "implicit": "Think about the nation where the steam engine first transformed production.",
+      "explicit": "Distinguish between the British Isles and the North American colonies.",
+      "updatedAt": "2026-12-09T05:19:07.621Z"
+    },
+    "mxbi1n2cioz69no": {
+      "vague": "Consider the chronology of ancient Egyptian dynasties.",
+      "implicit": "Think about the era of the New Kingdom versus the earlier periods.",
+      "explicit": "Identify the historical period associated with the 18th Dynasty.",
+      "updatedAt": "2026-12-09T05:19:07.621Z"
     }
   }
 }
