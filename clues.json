@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:10:31.117Z",
+  "publishedAt": "2026-12-09T05:12:13.123Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -1640,6 +1640,144 @@
       "implicit": "The word sounds like the action it describes.",
       "explicit": "Examples include buzz, hiss, and splash.",
       "updatedAt": "2026-12-09T05:10:30.644Z"
+    },
+    "mxbavht3cf0089e": {
+      "vague": "Consider how words link ideas.",
+      "implicit": "Look for a term that presents a choice or alternative.",
+      "explicit": "It is the term used to express a negative selection between two options.",
+      "updatedAt": "2026-12-09T05:12:12.815Z"
+    },
+    "mxbavht39rob7m4": {
+      "vague": "Think about how adjectives relate to nouns.",
+      "implicit": "The adjective describes a state that the noun itself cannot physically possess.",
+      "explicit": "It involves attributing a human physical condition to a period of time.",
+      "updatedAt": "2026-12-09T05:12:12.815Z"
+    },
+    "mxbavht48fygu30": {
+      "vague": "Consider a stylistic choice in writing.",
+      "implicit": "It involves the intentional repetition of specific elements at the beginning of successive clauses.",
+      "explicit": "It is the rhetorical device of starting consecutive phrases with the same identical term.",
+      "updatedAt": "2026-12-09T05:12:12.815Z"
+    },
+    "mxbe3cfhahiis1e": {
+      "vague": "These are small words used before nouns.",
+      "implicit": "They define whether a noun is specific or non-specific.",
+      "explicit": "These are the indefinite forms used before singular countable nouns.",
+      "updatedAt": "2026-12-09T05:12:12.815Z"
+    },
+    "mxbe3cfi5b4qga2": {
+      "vague": "Think of a word used to connect clauses.",
+      "implicit": "It is part of the common mnemonic for joining independent clauses.",
+      "explicit": "It is the word that starts with F in the standard seven-word list.",
+      "updatedAt": "2026-12-09T05:12:12.815Z"
+    },
+    "mxbe3cfjt6ksyo0": {
+      "vague": "Think about how we count things in grammar.",
+      "implicit": "It refers to the grammatical category indicating quantity.",
+      "explicit": "One form denotes a single item, the other denotes more than one.",
+      "updatedAt": "2026-12-09T05:12:12.815Z"
+    },
+    "mxbe3cfjt5gxbso": {
+      "vague": "These marks indicate the conclusion of a thought.",
+      "implicit": "They are the most basic symbols found at the end of written sentences.",
+      "explicit": "One is a simple dot, the other follows an inquiry.",
+      "updatedAt": "2026-12-09T05:12:12.815Z"
+    },
+    "mxbe3cfjh9e2e7q": {
+      "vague": "Consider how the subject relates to the action.",
+      "implicit": "It describes the relationship between the doer and the verb.",
+      "explicit": "This form highlights the subject performing the action directly.",
+      "updatedAt": "2026-12-09T05:12:12.815Z"
+    },
+    "mxbe3cfk8b28wpd": {
+      "vague": "These words point to specific items.",
+      "implicit": "They are used to identify objects based on proximity.",
+      "explicit": "One refers to something nearby, the other to something further away.",
+      "updatedAt": "2026-12-09T05:12:12.816Z"
+    },
+    "mxbe3cfk8ib03jn": {
+      "vague": "Think about how verbs express time and duration.",
+      "implicit": "These categories describe the internal temporal structure of an action.",
+      "explicit": "One represents the base state, the other represents ongoing action.",
+      "updatedAt": "2026-12-09T05:12:12.816Z"
+    },
+    "mxbe3cfkp6xa6cr": {
+      "vague": "These are helping verbs for past time.",
+      "implicit": "They are used to construct interrogative sentences in the past tense.",
+      "explicit": "One is the past form of 'do', the other is the past form of 'be'.",
+      "updatedAt": "2026-12-09T05:12:12.816Z"
+    },
+    "mxbe3cfka5fb4ma": {
+      "vague": "These are the most common helping verbs.",
+      "implicit": "They are used to create perfect and progressive tenses.",
+      "explicit": "They are the two primary verbs used to form compound verb tenses.",
+      "updatedAt": "2026-12-09T05:12:12.816Z"
+    },
+    "mxbe3cfl3340zbt": {
+      "vague": "These words indicate ownership.",
+      "implicit": "They are used before a noun to show who it belongs to.",
+      "explicit": "These are the first-person and second-person singular forms.",
+      "updatedAt": "2026-12-09T05:12:12.816Z"
+    },
+    "mxbe3cflxad43kg": {
+      "vague": "These words join two equal parts of a sentence.",
+      "implicit": "They are part of the standard set of seven connecting words.",
+      "explicit": "Include the words for addition, contrast, and choice.",
+      "updatedAt": "2026-12-09T05:12:12.816Z"
+    },
+    "mxbe3cfl53x36ht": {
+      "vague": "Think about how we rank qualities.",
+      "implicit": "These are the three levels used to modify nouns.",
+      "explicit": "The base form, the form comparing two, and the form comparing three or more.",
+      "updatedAt": "2026-12-09T05:12:12.816Z"
+    },
+    "mxbe3cflaewybt1": {
+      "vague": "These verbs express potential or permission.",
+      "implicit": "They are auxiliary verbs used to indicate ability or possibility.",
+      "explicit": "Include the present and past forms of ability and the verb for permission.",
+      "updatedAt": "2026-12-09T05:12:12.816Z"
+    },
+    "mxbe3cflkhtde00": {
+      "vague": "These words replace nouns.",
+      "implicit": "They are categorized based on their specific function in a sentence.",
+      "explicit": "Include the categories for people, relationships, and pointing.",
+      "updatedAt": "2026-12-09T05:12:12.816Z"
+    },
+    "mxbe3cfmpufrnq9": {
+      "vague": "These are the fundamental building blocks of sentences.",
+      "implicit": "They define the function of words within a sentence.",
+      "explicit": "Include the categories for things, actions, descriptions, and modifiers of actions.",
+      "updatedAt": "2026-12-09T05:12:12.817Z"
+    },
+    "mxbe3cfm5peasiv": {
+      "vague": "These verbs indicate necessity or guidance.",
+      "implicit": "They are modal verbs used for requirements or suggestions.",
+      "explicit": "Include the strong requirement, the advice, the moral duty, and the formal future/obligation.",
+      "updatedAt": "2026-12-09T05:12:12.817Z"
+    },
+    "mxbe3cfmg0vqyy0": {
+      "vague": "Think about how clauses are combined.",
+      "implicit": "These are the four main ways to construct a sentence.",
+      "explicit": "Based on the number and type of independent and dependent clauses.",
+      "updatedAt": "2026-12-09T05:12:12.817Z"
+    },
+    "mxbe3cfmi332n0s": {
+      "vague": "These words connect dependent clauses to main clauses.",
+      "implicit": "They establish a relationship of time, cause, or condition.",
+      "explicit": "Include words for reason, contrast, time, condition, and duration.",
+      "updatedAt": "2026-12-09T05:12:12.817Z"
+    },
+    "mxbe3eb69kklcep": {
+      "vague": "These are the most fundamental helping verbs.",
+      "implicit": "They are used to form various tenses and questions.",
+      "explicit": "One is the copula verb, the other is the primary verb for actions.",
+      "updatedAt": "2026-12-09T05:12:12.818Z"
+    },
+    "mxbe3eb6m3jsjtg": {
+      "vague": "These are simple connectors.",
+      "implicit": "They link two words or phrases of equal importance.",
+      "explicit": "One is for addition, the other is for contrast.",
+      "updatedAt": "2026-12-09T05:12:12.818Z"
     }
   }
 }
