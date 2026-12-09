@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:33:25.500Z",
+  "publishedAt": "2026-12-09T05:34:28.884Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -15386,6 +15386,156 @@
       "implicit": "The protagonist wanders New York City after being expelled from school.",
       "explicit": "Written by J.D. Salinger.",
       "updatedAt": "2026-12-09T05:33:25.224Z"
+    },
+    "mxbjad0qp7c1lvm": {
+      "vague": "Consider a foundational work of medieval Italian literature.",
+      "implicit": "It details a journey through three realms of the afterlife.",
+      "explicit": "The author is often referred to by his first name alone, a famous Florentine poet.",
+      "updatedAt": "2026-12-09T05:34:28.651Z"
+    },
+    "mxbjad0qv7nfsci": {
+      "vague": "Think of a futuristic North American setting.",
+      "implicit": "The region is divided into twelve controlled areas under a central authority.",
+      "explicit": "The name is derived from the Latin phrase for bread and circuses.",
+      "updatedAt": "2026-12-09T05:34:28.652Z"
+    },
+    "mxbjad0rifc8w1r": {
+      "vague": "This is a classic of 20th-century American literature.",
+      "implicit": "The story deals with racial injustice in the Deep South.",
+      "explicit": "The title references a bird that does nothing but sing for others.",
+      "updatedAt": "2026-12-09T05:34:28.652Z"
+    },
+    "mxbjad0s29vmb04": {
+      "vague": "A story about a journey of self-discovery.",
+      "implicit": "The traveler is a shepherd searching for treasure in Egypt.",
+      "explicit": "His name starts with the letter S and is common in Spanish-speaking cultures.",
+      "updatedAt": "2026-12-09T05:34:28.652Z"
+    },
+    "mxbjad0s3ascwp2": {
+      "vague": "A famous adventure story set in the frozen north.",
+      "implicit": "The narrative follows a domesticated animal returning to its primal instincts.",
+      "explicit": "The author is known for writing about the Klondike Gold Rush.",
+      "updatedAt": "2026-12-09T05:34:28.652Z"
+    },
+    "mxbjad0t62k4apg": {
+      "vague": "A seminal work of Spanish literature.",
+      "implicit": "It follows a man who loses his mind reading chivalric romances.",
+      "explicit": "The author is often celebrated alongside Shakespeare as a giant of world literature.",
+      "updatedAt": "2026-12-09T05:34:28.652Z"
+    },
+    "mxbjad0u69gyh6v": {
+      "vague": "A classic coming-of-age novel about four sisters.",
+      "implicit": "They live in New England during the American Civil War era.",
+      "explicit": "The name is synonymous with the third month of the year.",
+      "updatedAt": "2026-12-09T05:34:28.652Z"
+    },
+    "mxbjad0xwmhzccy": {
+      "vague": "A beloved series of fantasy novels for children.",
+      "implicit": "It features a magical land accessible through a piece of furniture.",
+      "explicit": "The author was a close friend of the creator of Middle-earth.",
+      "updatedAt": "2026-12-09T05:34:28.652Z"
+    },
+    "mxbjad0y8chfu4i": {
+      "vague": "A fictional setting in the American South.",
+      "implicit": "It is the location of a trial involving a lawyer and his children.",
+      "explicit": "The name sounds like a combination of a month and a common insect.",
+      "updatedAt": "2026-12-09T05:34:28.653Z"
+    },
+    "mxbjad0z1j8ipuh": {
+      "vague": "A complex work of Southern Gothic literature.",
+      "implicit": "It utilizes stream-of-consciousness techniques to depict a family's decline.",
+      "explicit": "The author is a Nobel Prize winner associated with Yoknapatawpha County.",
+      "updatedAt": "2026-12-09T05:34:28.653Z"
+    },
+    "mxbjad0zrn88h5f": {
+      "vague": "A nautical adventure involving a relentless pursuit.",
+      "implicit": "The obsession centers on a specific sea creature.",
+      "explicit": "The creature is known for its unique lack of pigmentation.",
+      "updatedAt": "2026-12-09T05:34:28.654Z"
+    },
+    "mxbjad10ta0rtw5": {
+      "vague": "A Victorian-era children's story.",
+      "implicit": "It involves a neglected girl finding a hidden place on a moor.",
+      "explicit": "The author shares a surname with the man who invented the lightbulb, though not related.",
+      "updatedAt": "2026-12-09T05:34:28.654Z"
+    },
+    "mxbjad11xrl8lb3": {
+      "vague": "A hallmark of the Lost Generation writers.",
+      "implicit": "The story follows American expatriates in Europe after the Great War.",
+      "explicit": "The author is famous for his sparse prose and interest in bullfighting.",
+      "updatedAt": "2026-12-09T05:34:28.655Z"
+    },
+    "mxbjad13t6xcohd": {
+      "vague": "A psychological masterpiece from Russia.",
+      "implicit": "The plot focuses on the moral dilemma of a student who commits murder.",
+      "explicit": "The title refers to the transgression and the subsequent consequence.",
+      "updatedAt": "2026-12-09T05:34:28.655Z"
+    },
+    "mxbjad14uk1wm27": {
+      "vague": "A revolutionary work of absurdist theater.",
+      "implicit": "Two characters wait indefinitely for someone who never arrives.",
+      "explicit": "The author was an Irish playwright who wrote primarily in French.",
+      "updatedAt": "2026-12-09T05:34:28.655Z"
+    },
+    "mxbjad15la80i3s": {
+      "vague": "A classic gothic romance novel.",
+      "implicit": "The title character endures a difficult childhood and works as a governess.",
+      "explicit": "The character shares her name with the title of the book.",
+      "updatedAt": "2026-12-09T05:34:28.655Z"
+    },
+    "mxbjad15mor3xlu": {
+      "vague": "A powerful novel about African American women in the South.",
+      "implicit": "It is told through a series of letters and spans several decades.",
+      "explicit": "The author is a prominent activist and writer of the late 20th century.",
+      "updatedAt": "2026-12-09T05:34:28.655Z"
+    },
+    "mxbjahxvmprxe37": {
+      "vague": "An ancient Greek epic poem.",
+      "implicit": "It follows a hero's long journey home after a major war.",
+      "explicit": "The author is traditionally credited with this and its companion piece about Troy.",
+      "updatedAt": "2026-12-09T05:34:28.655Z"
+    },
+    "mxbjahy1fs949cj": {
+      "vague": "A dystopian novel about total surveillance.",
+      "implicit": "The governing body demands absolute loyalty and rewrites history.",
+      "explicit": "The name is simply a generic term for a political organization.",
+      "updatedAt": "2026-12-09T05:34:28.656Z"
+    },
+    "mxbjahy3fin1z9g": {
+      "vague": "A classic novel of manners from the 19th century.",
+      "implicit": "It explores the social dynamics of marriage and status in rural England.",
+      "explicit": "The author is one of the most celebrated female novelists in the English language.",
+      "updatedAt": "2026-12-09T05:34:28.656Z"
+    },
+    "mxbjahy5mufpa1z": {
+      "vague": "A character from a famous Dickens novel.",
+      "implicit": "He is an orphan who experiences a rise in social class.",
+      "explicit": "His nickname is a shortened version of a much longer, formal name.",
+      "updatedAt": "2026-12-09T05:34:28.656Z"
+    },
+    "mxbjahy87j0e53s": {
+      "vague": "A classic of American children's literature.",
+      "implicit": "It follows a girl swept away by a cyclone to a magical realm.",
+      "explicit": "The title refers to the titular magical practitioner of the story.",
+      "updatedAt": "2026-12-09T05:34:28.656Z"
+    },
+    "mxbjahya3h6he0e": {
+      "vague": "A foundational work of high fantasy.",
+      "implicit": "It depicts a journey to a mountain to reclaim stolen gold.",
+      "explicit": "The author was a philologist who created an entire mythology for his world.",
+      "updatedAt": "2026-12-09T05:34:28.656Z"
+    },
+    "mxbjahybwc542rc": {
+      "vague": "A classic of maritime literature.",
+      "implicit": "The narrator introduces himself as a survivor of a great sea tragedy.",
+      "explicit": "The opening line is one of the most famous in English literature.",
+      "updatedAt": "2026-12-09T05:34:28.656Z"
+    },
+    "mxbjahyeqiha89m": {
+      "vague": "A novel about boys stranded on an island.",
+      "implicit": "The group descends into savagery and tribalism.",
+      "explicit": "This character leads the group that eventually hunts the others.",
+      "updatedAt": "2026-12-09T05:34:28.656Z"
     }
   }
 }
