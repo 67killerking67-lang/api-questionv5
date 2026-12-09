@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:38:07.832Z",
+  "publishedAt": "2026-12-09T05:38:38.862Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -17324,6 +17324,156 @@
       "implicit": "Master of magical realism.",
       "explicit": "One is about the Buendia family; the other is about a lifelong romance.",
       "updatedAt": "2026-12-09T05:38:07.494Z"
+    },
+    "mxbjcl11823eejp": {
+      "vague": "Think of 19th-century American intellectual movements.",
+      "implicit": "Consider the Concord-based philosophical circle.",
+      "explicit": "One authored an essay on self-reliance; the other lived at Walden Pond.",
+      "updatedAt": "2026-12-09T05:38:38.546Z"
+    },
+    "mxbjcl12ydgbwoo": {
+      "vague": "Focus on a classic Victorian novel set on the moors.",
+      "implicit": "The story revolves around a turbulent, lifelong obsession between two individuals.",
+      "explicit": "One is the brooding, vengeful anti-hero; the other is the woman he cannot forget.",
+      "updatedAt": "2026-12-09T05:38:38.546Z"
+    },
+    "mxbjcl14iaipm9t": {
+      "vague": "Think of monumental Russian realist literature.",
+      "implicit": "These works explore Russian society, history, and morality in the 19th century.",
+      "explicit": "One depicts the Napoleonic era; the other follows a tragic socialite in St. Petersburg.",
+      "updatedAt": "2026-12-09T05:38:38.547Z"
+    },
+    "mxbjcl1541qb8d6": {
+      "vague": "Consider a famous high-fantasy author.",
+      "implicit": "His works define the modern fantasy genre set in Middle-earth.",
+      "explicit": "One is a prequel about a burglar; the other is the first volume of a massive trilogy.",
+      "updatedAt": "2026-12-09T05:38:38.547Z"
+    },
+    "mxbjcl15xlg1xn9": {
+      "vague": "Think of a classic maritime adventure novel.",
+      "implicit": "The plot centers on a relentless pursuit of a giant white creature.",
+      "explicit": "One is the obsessive captain; the other is the narrator who survives to tell the tale.",
+      "updatedAt": "2026-12-09T05:38:38.547Z"
+    },
+    "mxbjcl16dt3vf9w": {
+      "vague": "Think of 18th and 19th-century horror fiction.",
+      "implicit": "These stories often feature dark castles, supernatural elements, and psychological dread.",
+      "explicit": "One features a scientist's creation; the other introduces a famous Transylvanian vampire.",
+      "updatedAt": "2026-12-09T05:38:38.547Z"
+    },
+    "mxbjcl17wjfbju4": {
+      "vague": "Consider 20th-century absurdist theater.",
+      "implicit": "These plays are minimalist and focus on the futility of human existence.",
+      "explicit": "One involves two men waiting for someone who never arrives; the other features characters in trash cans.",
+      "updatedAt": "2026-12-09T05:38:38.547Z"
+    },
+    "mxbjcl17kqk6vsq": {
+      "vague": "Think of a Nobel Prize-winning American novelist.",
+      "implicit": "Her work often explores the African American experience through lyrical prose.",
+      "explicit": "One title refers to a ghost child; the other is a mythic journey through the South.",
+      "updatedAt": "2026-12-09T05:38:38.548Z"
+    },
+    "mxbjcl18dnzirw2": {
+      "vague": "Consider the cultural movement centered in 1920s New York.",
+      "implicit": "These writers expressed the Black experience through poetry.",
+      "explicit": "One is known for jazz-influenced verse; the other was a prominent Jamaican-born poet.",
+      "updatedAt": "2026-12-09T05:38:38.548Z"
+    },
+    "mxbjcl19zyjn62k": {
+      "vague": "Think of the famous literary sisters from the 19th century.",
+      "implicit": "She is the author of a famous novel about a governess.",
+      "explicit": "One is the story of a plain but strong-willed governess; the other is set in a fictional Belgian school.",
+      "updatedAt": "2026-12-09T05:38:38.548Z"
+    },
+    "mxbjcl19i0n3qd3": {
+      "vague": "Think of a master of 20th-century science fiction.",
+      "implicit": "His stories often critique censorship and explore space colonization.",
+      "explicit": "One depicts a future where books are burned; the other follows human settlement on a nearby planet.",
+      "updatedAt": "2026-12-09T05:38:38.549Z"
+    },
+    "mxbjcl1a11r59v0": {
+      "vague": "Consider a contemporary author known for magical realism.",
+      "implicit": "His works often deal with post-colonial identity and historical upheaval.",
+      "explicit": "One follows a boy born at the moment of Indian independence; the other caused significant international controversy.",
+      "updatedAt": "2026-12-09T05:38:38.549Z"
+    },
+    "mxbjcl1ai4mm8mn": {
+      "vague": "Think of a French existentialist philosopher.",
+      "implicit": "His writing often explores the absurdity of life.",
+      "explicit": "One features a detached man on a beach; the other describes an epidemic in an Algerian city.",
+      "updatedAt": "2026-12-09T05:38:38.550Z"
+    },
+    "mxbjcl1b1dgjjf5": {
+      "vague": "Consider a popular contemporary Japanese novelist.",
+      "implicit": "His stories often blend surrealism with melancholic realism.",
+      "explicit": "One features a boy running away to a library; the other is a nostalgic romance set in the 1960s.",
+      "updatedAt": "2026-12-09T05:38:38.550Z"
+    },
+    "mxbjcl1bwn4x505": {
+      "vague": "Think of a seminal 19th-century American poet.",
+      "implicit": "He revolutionized American poetry with free verse.",
+      "explicit": "One is his primary collection of poetry; the other is a long, central poem within that collection.",
+      "updatedAt": "2026-12-09T05:38:38.550Z"
+    },
+    "mxbjcl1blarfeij": {
+      "vague": "Think of a reclusive 19th-century American poet.",
+      "implicit": "She is known for her unique punctuation and themes of death and immortality.",
+      "explicit": "One starts with a line about not stopping for death; the other compares an abstract concept to a bird.",
+      "updatedAt": "2026-12-09T05:38:38.550Z"
+    },
+    "mxbjcl1cnazvgmb": {
+      "vague": "Think of a Victorian novelist known for his tragic settings.",
+      "implicit": "His works are set in a fictionalized version of southwest England.",
+      "explicit": "One follows a woman's downfall in a rural setting; the other is a pastoral romance featuring Bathsheba Everdene.",
+      "updatedAt": "2026-12-09T05:38:38.551Z"
+    },
+    "mxbjcl1c0fyowim": {
+      "vague": "Think of a novelist known for maritime and colonial themes.",
+      "implicit": "His prose style is complex and explores moral ambiguity.",
+      "explicit": "One is set in the Congo; the other involves a young sailor's test of courage.",
+      "updatedAt": "2026-12-09T05:38:38.551Z"
+    },
+    "mxbjcl1e0hxhpaw": {
+      "vague": "Consider an author of dystopian fiction.",
+      "implicit": "He explored the dangers of technological and social control.",
+      "explicit": "One depicts a future of conditioning and stability; the other is a Utopian counterpart.",
+      "updatedAt": "2026-12-09T05:38:38.551Z"
+    },
+    "mxbjcl1e5o89345": {
+      "vague": "Think of a foundational Nigerian novelist.",
+      "implicit": "His work examines the impact of colonialism on traditional Igbo society.",
+      "explicit": "One depicts the collapse of traditional life; the other follows a protagonist struggling with corruption.",
+      "updatedAt": "2026-12-09T05:38:38.552Z"
+    },
+    "mxbjcl1gm1ivh7y": {
+      "vague": "Think of a 20th-century American satirist.",
+      "implicit": "His works often feature dark humor and non-linear narratives.",
+      "explicit": "One is an anti-war novel about a firebombing; the other explores a fictional religion called Bokononism.",
+      "updatedAt": "2026-12-09T05:38:38.552Z"
+    },
+    "mxbjcsst6r8nvej": {
+      "vague": "Think of the most famous playwright in history.",
+      "implicit": "He is the Bard of Avon.",
+      "explicit": "He wrote the tragedy of two star-crossed lovers in Verona.",
+      "updatedAt": "2026-12-09T05:38:38.552Z"
+    },
+    "mxbjcssve5yn99p": {
+      "vague": "Consider a classic of the American Jazz Age.",
+      "implicit": "The story is narrated by Nick Carraway.",
+      "explicit": "The title character throws lavish parties to win back a former flame.",
+      "updatedAt": "2026-12-09T05:38:38.553Z"
+    },
+    "mxbjcssyt3z2e5x": {
+      "vague": "Think of an iconic Regency-era novelist.",
+      "implicit": "She wrote about manners, marriage, and social standing in rural England.",
+      "explicit": "The plot centers on the romance between Elizabeth Bennet and Mr. Darcy.",
+      "updatedAt": "2026-12-09T05:38:38.553Z"
+    },
+    "mxbjcsszmvj81y7": {
+      "vague": "Think of a modern British author.",
+      "implicit": "She created a famous boy wizard.",
+      "explicit": "She is the creator of the series set at Hogwarts.",
+      "updatedAt": "2026-12-09T05:38:38.553Z"
     }
   }
 }
