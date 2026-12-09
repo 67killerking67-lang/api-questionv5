@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:20:30.696Z",
+  "publishedAt": "2026-12-09T06:20:55.062Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -34706,6 +34706,150 @@
       "implicit": "It is a built-in service for persistent data.",
       "explicit": "It is the word for information storage followed by the word for a utility.",
       "updatedAt": "2026-12-09T06:20:30.430Z"
+    },
+    "mxbkjlxh1aiphfv": {
+      "vague": "It relates to how the engine handles data.",
+      "implicit": "It prevents malicious users from manipulating game data.",
+      "explicit": "It acts as a barrier against unauthorized changes to game state.",
+      "updatedAt": "2026-12-09T06:20:54.805Z"
+    },
+    "mxbkjlxi959lmz9": {
+      "vague": "It is a platform for community discussion.",
+      "implicit": "It is where creators talk about engine updates.",
+      "explicit": "It is the official hub for developer discourse.",
+      "updatedAt": "2026-12-09T06:20:54.805Z"
+    },
+    "mxbkjlxkw55umzy": {
+      "vague": "It is a common way to illuminate a scene.",
+      "implicit": "It emits light from a single specific location.",
+      "explicit": "It shares its name with a geometric term for a location.",
+      "updatedAt": "2026-12-09T06:20:54.805Z"
+    },
+    "mxbkjlxnb1kyrd2": {
+      "vague": "It facilitates communication between objects.",
+      "implicit": "It allows for custom signals to be sent.",
+      "explicit": "It is an object used to dispatch signals within a script.",
+      "updatedAt": "2026-12-09T06:20:54.805Z"
+    },
+    "mxbkjlxoi6y7ztv": {
+      "vague": "It is a type of container for code.",
+      "implicit": "It runs only on the user's machine.",
+      "explicit": "It is a script that executes on the player's device rather than the server.",
+      "updatedAt": "2026-12-09T06:20:54.805Z"
+    },
+    "mxbkjlxp67selfk": {
+      "vague": "It is a small integer value.",
+      "implicit": "It is the conversion factor for distance units.",
+      "explicit": "There are five of these units per standard meter.",
+      "updatedAt": "2026-12-09T06:20:54.806Z"
+    },
+    "mxbkjlxtsj8qflc": {
+      "vague": "It is a container for visual elements.",
+      "implicit": "It is the parent object for all graphical interfaces.",
+      "explicit": "It is the root object required for any 2D interface.",
+      "updatedAt": "2026-12-09T06:20:54.806Z"
+    },
+    "mxbkjlxuomyw7z0": {
+      "vague": "It is a data type.",
+      "implicit": "It is how the system identifies specific files.",
+      "explicit": "It is a sequence of digits used to reference content.",
+      "updatedAt": "2026-12-09T06:20:54.806Z"
+    },
+    "mxbkjlxw7qsd70q": {
+      "vague": "It is a core component of avatars.",
+      "implicit": "It manages health, movement, and animations.",
+      "explicit": "It is the object that makes a model behave like a player.",
+      "updatedAt": "2026-12-09T06:20:54.806Z"
+    },
+    "mxbkjlxxgfg5hp7": {
+      "vague": "It is a square dimension.",
+      "implicit": "It is the maximum resolution for textures.",
+      "explicit": "The dimensions are 1024 by 1024 pixels.",
+      "updatedAt": "2026-12-09T06:20:54.806Z"
+    },
+    "mxbkjlxys2t4y2f": {
+      "vague": "It is a fundamental data structure.",
+      "implicit": "It describes position and orientation in 3D space.",
+      "explicit": "It is an abbreviation for a matrix representing spatial transformation.",
+      "updatedAt": "2026-12-09T06:20:54.806Z"
+    },
+    "mxbkk86t208eos3": {
+      "vague": "It relates to the platform's origin.",
+      "implicit": "The platform was launched in the mid-2000s.",
+      "explicit": "The year mentioned is the correct launch year.",
+      "updatedAt": "2026-12-09T06:20:54.807Z"
+    },
+    "mxbkk86vbtqgg6u": {
+      "vague": "It concerns the platform's native currency.",
+      "implicit": "The name mentioned is associated with a different popular game.",
+      "explicit": "The currency has a different name than the one provided.",
+      "updatedAt": "2026-12-09T06:20:54.807Z"
+    },
+    "mxbkk86ysi36aih": {
+      "vague": "It is the primary tool for creation.",
+      "implicit": "This software is used to build and publish games.",
+      "explicit": "The statement accurately describes the purpose of the software.",
+      "updatedAt": "2026-12-09T06:20:54.807Z"
+    },
+    "mxbkk8719h3wjmk": {
+      "vague": "It is a default physics property.",
+      "implicit": "It determines how high an avatar can jump.",
+      "explicit": "The value stated is the engine's default setting.",
+      "updatedAt": "2026-12-09T06:20:54.807Z"
+    },
+    "mxbkk873c7eryq3": {
+      "vague": "It concerns the platform's history.",
+      "implicit": "The person mentioned is a co-founder.",
+      "explicit": "The individual named is indeed the primary founder.",
+      "updatedAt": "2026-12-09T06:20:54.807Z"
+    },
+    "mxbkk875mxz2cpr": {
+      "vague": "It relates to account management.",
+      "implicit": "Users have the right to request data removal.",
+      "explicit": "The platform allows for permanent account closure.",
+      "updatedAt": "2026-12-09T06:20:54.807Z"
+    },
+    "mxbkk876dro1985": {
+      "vague": "It concerns a famous audio file.",
+      "implicit": "The sound was replaced due to licensing issues.",
+      "explicit": "The iconic sound is no longer part of the platform's library.",
+      "updatedAt": "2026-12-09T06:20:54.808Z"
+    },
+    "mxbkk878ibhh7sk": {
+      "vague": "It relates to the platform's naming history.",
+      "implicit": "The name was changed before the public launch.",
+      "explicit": "The name mentioned was the original working title.",
+      "updatedAt": "2026-12-09T06:20:54.808Z"
+    },
+    "mxbkk87ar05me5d": {
+      "vague": "It concerns platform availability.",
+      "implicit": "The platform has expanded to major gaming consoles.",
+      "explicit": "The platform is currently accessible on this console.",
+      "updatedAt": "2026-12-09T06:20:54.808Z"
+    },
+    "mxbkk87b3o747zu": {
+      "vague": "It relates to account identification.",
+      "implicit": "Accounts are typically tied to a single unique name.",
+      "explicit": "The platform does not support multiple primary identifiers.",
+      "updatedAt": "2026-12-09T06:20:54.808Z"
+    },
+    "mxbkk87cdx0ilw5": {
+      "vague": "It concerns social limits.",
+      "implicit": "The actual limit is significantly higher than the number provided.",
+      "explicit": "The number stated is incorrect.",
+      "updatedAt": "2026-12-09T06:20:54.808Z"
+    },
+    "mxbkk87cplvnmpj": {
+      "vague": "It relates to the programming language.",
+      "implicit": "The platform uses a lightweight scripting language.",
+      "explicit": "The language mentioned is the primary one used for development.",
+      "updatedAt": "2026-12-09T06:20:54.808Z"
+    },
+    "mxbkk87dlgtc1uc": {
+      "vague": "It concerns membership branding.",
+      "implicit": "The old subscription service was rebranded.",
+      "explicit": "The name change mentioned is accurate.",
+      "updatedAt": "2026-12-09T06:20:54.808Z"
     }
   }
 }
