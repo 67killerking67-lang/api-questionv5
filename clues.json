@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:21:59.478Z",
+  "publishedAt": "2026-12-09T06:22:28.948Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -35300,6 +35300,156 @@
       "implicit": "Consider how the engine handles multiple tasks simultaneously.",
       "explicit": "The scripting environment does not support true parallel execution for all game logic.",
       "updatedAt": "2026-12-09T06:21:59.205Z"
+    },
+    "mxbkkcoh6q71iv8": {
+      "vague": "Consider the environment setup.",
+      "implicit": "Think about the starting components in a new workspace.",
+      "explicit": "Is the starting floor piece required to exist in every single experience?",
+      "updatedAt": "2026-12-09T06:22:28.621Z"
+    },
+    "mxbkkcohr6ujvgj": {
+      "vague": "Think about how the platform manages its data.",
+      "implicit": "Consider the backend technology used to host experiences.",
+      "explicit": "Does the company rely on its own custom-built network architecture?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkcoi2jweqwb": {
+      "vague": "Think about connectivity features.",
+      "implicit": "Consider how developers interact with external web services.",
+      "explicit": "Is there a built-in service to allow communication with outside web servers?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkcojvkapdky": {
+      "vague": "Consider the spatial limits of the engine.",
+      "implicit": "Think about the maximum distance allowed in the coordinate system.",
+      "explicit": "Is the limit significantly higher than a five-digit number?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgszzhztapo": {
+      "vague": "Think about the platform's history.",
+      "implicit": "Consider the mid-2000s era.",
+      "explicit": "Did the public launch occur in the year following 2005?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgta0ly1dqr": {
+      "vague": "Think about the originators of the platform.",
+      "implicit": "Consider the two individuals credited with the company's start.",
+      "explicit": "Were the founders the duo known for the initial vision in the mid-2000s?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtcuys95p8": {
+      "vague": "Think about server capacity.",
+      "implicit": "Consider the standard limit for concurrent users in a single instance.",
+      "explicit": "Is the maximum capacity higher than the typical triple-digit limit?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtfaog7pqx": {
+      "vague": "Think about the coding language used.",
+      "implicit": "Consider the scripting language integrated into the engine.",
+      "explicit": "Is the language a lightweight, embeddable scripting tool often used in games?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgthod1zr8a": {
+      "vague": "Think about the origin of a famous sound effect.",
+      "implicit": "Consider the creator of the iconic character death noise.",
+      "explicit": "Was the sound sourced from a game created by a specific composer before being licensed?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtjghl19mg": {
+      "vague": "Think about the business status.",
+      "implicit": "Consider if the company is listed on a stock exchange.",
+      "explicit": "Can investors purchase shares of the company on the NYSE?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtlz49q8db": {
+      "vague": "Think about the developer of a popular game.",
+      "implicit": "Consider if the platform owners made the most popular pet-themed game.",
+      "explicit": "Was the game created by an independent studio rather than the platform creators?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtnk608hl2": {
+      "vague": "Think about device compatibility.",
+      "implicit": "Consider if users can play together regardless of their hardware.",
+      "explicit": "Can a computer user join a session with a smartphone user?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtoipahqy0": {
+      "vague": "Think about the history of membership services.",
+      "implicit": "Consider the legacy subscription name.",
+      "explicit": "Was the original paid membership tier known by a name involving 'Builders'?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtqo4i634i": {
+      "vague": "Think about monetization for creators.",
+      "implicit": "Consider the program that allows converting virtual currency to real funds.",
+      "explicit": "Does the platform have a system for developers to exchange virtual earnings for cash?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtsbise22r": {
+      "vague": "Think about account types.",
+      "implicit": "Consider the legacy login method for non-registered users.",
+      "explicit": "Is the option to play without creating an account still available today?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtsfi5qif9": {
+      "vague": "Think about account security and integration.",
+      "implicit": "Consider external authentication methods.",
+      "explicit": "Can you connect your profile to other major digital platforms?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgttaabf0p2": {
+      "vague": "Think about iconic character designs.",
+      "implicit": "Consider the default appearance for new users.",
+      "explicit": "Is the classic yellow-skinned character an official item in the catalog?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtuzuhkd5c": {
+      "vague": "Think about hosting options.",
+      "implicit": "Consider the ability to play alone or with invited friends.",
+      "explicit": "Does the platform offer a way to create a restricted instance of an experience?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtv4bcchv2": {
+      "vague": "Think about the economy system.",
+      "implicit": "Consider the exchange of rare virtual items.",
+      "explicit": "Can users swap specific high-value items with one another?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtwrhpkm24": {
+      "vague": "Think about currency management.",
+      "implicit": "Consider the rules regarding direct peer-to-peer transactions.",
+      "explicit": "Is there a direct button to send virtual currency from one user's balance to another's?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgtz0gqqorz": {
+      "vague": "Think about the brand's visual identity.",
+      "implicit": "Consider when the current minimalist icon was introduced.",
+      "explicit": "Did the rebrand to the current square-based logo happen in the late 2010s?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgu0mgw5wkw": {
+      "vague": "Think about age requirements for creators.",
+      "implicit": "Consider if legal adulthood is necessary to use the development tools.",
+      "explicit": "Can a minor utilize the studio software to build and publish an experience?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgu2a1qtsfq": {
+      "vague": "Think about historical community events.",
+      "implicit": "Consider the annual ceremony celebrating top creators.",
+      "explicit": "Was there an event dedicated to honoring the best games and developers?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgu3jsiv9pq": {
+      "vague": "Think about the engine technology.",
+      "implicit": "Consider the proprietary engine used by the platform.",
+      "explicit": "Is the platform built on a custom engine rather than a third-party commercial one?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
+    },
+    "mxbkkgu47uwcsnd": {
+      "vague": "Think about community safety.",
+      "implicit": "Consider the moderation tools available to users.",
+      "explicit": "Is there a mechanism to flag inappropriate behavior or content?",
+      "updatedAt": "2026-12-09T06:22:28.622Z"
     }
   }
 }
