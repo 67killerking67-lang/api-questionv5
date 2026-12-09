@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:31:12.699Z",
+  "publishedAt": "2026-12-09T06:31:32.457Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -41282,6 +41282,126 @@
       "implicit": "They range from making statements to asking questions or giving commands.",
       "explicit": "There are four types, including the one that ends with an exclamation point.",
       "updatedAt": "2026-12-09T06:31:12.392Z"
+    },
+    "mxe67dtxgdxsrl2": {
+      "vague": "These words connect parts of a sentence.",
+      "implicit": "They are classified by how they join words, phrases, or clauses of equal or unequal rank.",
+      "explicit": "Includes types that link items of equal weight, dependent clauses, or paired elements.",
+      "updatedAt": "2026-12-09T06:31:32.185Z"
+    },
+    "mxe67dtye50vv7v": {
+      "vague": "These describe how sentences are built.",
+      "implicit": "They are defined by the number and type of clauses used.",
+      "explicit": "Includes classifications based on single, joined, or nested independent and dependent clauses.",
+      "updatedAt": "2026-12-09T06:31:32.186Z"
+    },
+    "mxe67dtzr5y02fa": {
+      "vague": "These symbols conclude a written thought.",
+      "implicit": "They indicate the end of a statement, a query, or an emotional expression.",
+      "explicit": "Includes the standard dot, the inquiry mark, and the mark for emphasis.",
+      "updatedAt": "2026-12-09T06:31:32.186Z"
+    },
+    "mxe67du1aw3arn4": {
+      "vague": "These words show where something is located.",
+      "implicit": "They indicate position relative to a surface, a container, or a specific point.",
+      "explicit": "The most common trio used for general location, specific surfaces, and precise spots.",
+      "updatedAt": "2026-12-09T06:31:32.186Z"
+    },
+    "mxe67du40vot47z": {
+      "vague": "These are added to the start of words to change their meaning.",
+      "implicit": "They specifically reverse the meaning of the root word.",
+      "explicit": "Three short prefixes often used to indicate the absence or negation of a quality.",
+      "updatedAt": "2026-12-09T06:31:32.187Z"
+    },
+    "mxe67du6cqeg0xo": {
+      "vague": "These words help ask questions.",
+      "implicit": "They replace the noun being inquired about.",
+      "explicit": "Three common words starting with 'w' used to ask about people, things, or choices.",
+      "updatedAt": "2026-12-09T06:31:32.187Z"
+    },
+    "mxe67du8dtcdpbg": {
+      "vague": "These are creative ways to use language.",
+      "implicit": "They go beyond the literal meaning to add color or emphasis.",
+      "explicit": "Includes comparisons, overstatements, and expressions where the meaning is the opposite of the words used.",
+      "updatedAt": "2026-12-09T06:31:32.187Z"
+    },
+    "mxe67du9xl5k6md": {
+      "vague": "These are the fundamental parts of a story.",
+      "implicit": "They provide the structure and content of a narrative.",
+      "explicit": "Includes the backdrop, the sequence of events, the participants, the struggle, and the message.",
+      "updatedAt": "2026-12-09T06:31:32.188Z"
+    },
+    "mxe67duaot6obp7": {
+      "vague": "This is a literary device involving contrast.",
+      "implicit": "It highlights the gap between expectation and reality.",
+      "explicit": "Includes the type spoken aloud, the type involving a twist of events, and the type known to the audience but not the characters.",
+      "updatedAt": "2026-12-09T06:31:32.188Z"
+    },
+    "mxe67duccy5l105": {
+      "vague": "This describes the arc of a story.",
+      "implicit": "It follows the progression from the beginning to the end.",
+      "explicit": "Includes the introduction, the buildup of tension, the turning point, and the final outcome.",
+      "updatedAt": "2026-12-09T06:31:32.188Z"
+    },
+    "mxe67dudtxgsdcg": {
+      "vague": "This is the perspective of the storyteller.",
+      "implicit": "It determines who is narrating the events.",
+      "explicit": "The three perspectives based on the narrator's relationship to the reader and the characters.",
+      "updatedAt": "2026-12-09T06:31:32.188Z"
+    },
+    "mxe67due5z0kicc": {
+      "vague": "These are groups of words acting as a single unit.",
+      "implicit": "They function as a specific part of speech within a larger sentence.",
+      "explicit": "Includes groups centered around a noun, an action, or a location indicator.",
+      "updatedAt": "2026-12-09T06:31:32.189Z"
+    },
+    "mxe67dufa3sd167": {
+      "vague": "These are grammatical features of an action word.",
+      "implicit": "They indicate time, the relationship between the subject and the action, and the speaker's attitude.",
+      "explicit": "The three categories covering when it happened, who performed it, and the certainty of the statement.",
+      "updatedAt": "2026-12-09T06:31:32.189Z"
+    },
+    "mxe67dug3pxnro6": {
+      "vague": "These are methods used to convince an audience.",
+      "implicit": "They were defined by an ancient Greek philosopher.",
+      "explicit": "The trio focusing on credibility, emotional appeal, and logical reasoning.",
+      "updatedAt": "2026-12-09T06:31:32.189Z"
+    },
+    "mxe67duh6ry9mbm": {
+      "vague": "These are forms of action words that do not show tense.",
+      "implicit": "They function as nouns, adjectives, or adverbs.",
+      "explicit": "Includes the -ing form acting as a noun, the 'to' form, and the form used as an adjective.",
+      "updatedAt": "2026-12-09T06:31:32.189Z"
+    },
+    "mxe67dui4pp03eq": {
+      "vague": "These are broad categories of literature.",
+      "implicit": "They distinguish between invented stories, factual accounts, and rhythmic writing.",
+      "explicit": "The three main divisions covering creative prose, factual writing, and verse.",
+      "updatedAt": "2026-12-09T06:31:32.190Z"
+    },
+    "mxe67duk1wsu6dr": {
+      "vague": "These are rhythmic patterns in verse.",
+      "implicit": "They consist of specific combinations of stressed and unstressed syllables.",
+      "explicit": "Includes patterns like the rising, falling, and double-syllable meters.",
+      "updatedAt": "2026-12-09T06:31:32.190Z"
+    },
+    "mxe67dulnofy5zh": {
+      "vague": "These are specific forms of 14-line poems.",
+      "implicit": "They are named after famous poets or historical eras.",
+      "explicit": "Includes the Italian style, the English style, and the style named after the author of The Faerie Queene.",
+      "updatedAt": "2026-12-09T06:31:32.190Z"
+    },
+    "mxe67dumb903abu": {
+      "vague": "These are old-fashioned ways to address someone.",
+      "implicit": "They were used in earlier stages of the English language.",
+      "explicit": "The four variants of the second-person singular used for subject, object, and possessive forms.",
+      "updatedAt": "2026-12-09T06:31:32.190Z"
+    },
+    "mxe67dunedglxbh": {
+      "vague": "These are the struggles that drive a story.",
+      "implicit": "They involve a protagonist facing an obstacle.",
+      "explicit": "Includes struggles against another person, one's own mind, or the natural world.",
+      "updatedAt": "2026-12-09T06:31:32.190Z"
     }
   }
 }
