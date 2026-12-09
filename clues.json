@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:42:53.754Z",
+  "publishedAt": "2026-12-09T05:43:12.597Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -19106,6 +19106,156 @@
       "implicit": "Think about the river that flows north into the Mediterranean.",
       "explicit": "This river is traditionally recognized as the longest in the world by most geographic sources.",
       "updatedAt": "2026-12-09T05:42:53.498Z"
+    },
+    "mxbjg3qmirgzl59": {
+      "vague": "Consider the location of the world's highest peak.",
+      "implicit": "This mountain range is found in Asia, not South America.",
+      "explicit": "The peak in question is part of the Himalayas.",
+      "updatedAt": "2026-12-09T05:43:12.337Z"
+    },
+    "mxbjg3qp3p8e6n9": {
+      "vague": "Think about the largest nations by total area.",
+      "implicit": "The nation in question is a transcontinental giant in Eurasia.",
+      "explicit": "The country spanning eleven time zones holds the top spot.",
+      "updatedAt": "2026-12-09T05:43:12.338Z"
+    },
+    "mxbjg3qrhhy2q9p": {
+      "vague": "Consider the path of the Earth's central latitude line.",
+      "implicit": "This line passes through the largest nation in South America.",
+      "explicit": "The country is famous for the Amazon basin and its coastal cities.",
+      "updatedAt": "2026-12-09T05:43:12.338Z"
+    },
+    "mxbjg3qtjwafhdq": {
+      "vague": "Think about sovereign entities in Europe.",
+      "implicit": "This is an enclave located entirely within a major capital city.",
+      "explicit": "The Pope resides in this tiny sovereign territory.",
+      "updatedAt": "2026-12-09T05:43:12.338Z"
+    },
+    "mxbjg3qvj8soz0x": {
+      "vague": "Consider the classification of arid regions.",
+      "implicit": "The largest of its kind is actually in the polar region.",
+      "explicit": "The frozen expanse at the bottom of the globe exceeds the size of the one in Northern Africa.",
+      "updatedAt": "2026-12-09T05:43:12.338Z"
+    },
+    "mxbjg3qxp40cnda": {
+      "vague": "Consider major cities in East Asia.",
+      "implicit": "The city mentioned is the seat of government for a different island nation.",
+      "explicit": "The capital of the country in question is Seoul.",
+      "updatedAt": "2026-12-09T05:43:12.338Z"
+    },
+    "mxbjg3qzpqlhwqu": {
+      "vague": "Think about marine ecosystems in the Southern Hemisphere.",
+      "implicit": "This massive biological structure is visible from space.",
+      "explicit": "It stretches along the northeastern shores of the continent down under.",
+      "updatedAt": "2026-12-09T05:43:12.338Z"
+    },
+    "mxbjg3r08urwld7": {
+      "vague": "Consider the tectonic plates of the Northern Hemisphere.",
+      "implicit": "It is geographically closer to the northern landmass than to Europe.",
+      "explicit": "Despite being a territory of Denmark, it sits on the North American tectonic plate.",
+      "updatedAt": "2026-12-09T05:43:12.338Z"
+    },
+    "mxbjg3r3wz7j2ov": {
+      "vague": "Think about the extreme depths of the hydrosphere.",
+      "implicit": "This location is found in the western Pacific Ocean.",
+      "explicit": "It is situated near the islands of Guam and is part of a subduction zone.",
+      "updatedAt": "2026-12-09T05:43:12.338Z"
+    },
+    "mxbjg3r4boks4tw": {
+      "vague": "Consider Nordic island nations.",
+      "implicit": "The nickname refers to volcanic activity and glaciers.",
+      "explicit": "This island sits atop a mid-ocean ridge in the North Atlantic.",
+      "updatedAt": "2026-12-09T05:43:12.339Z"
+    },
+    "mxbjg3r5wb2ffe8": {
+      "vague": "Think about the location of the world's largest tropical basin.",
+      "implicit": "This massive ecosystem is located in the Western Hemisphere.",
+      "explicit": "It is primarily found within the borders of Brazil.",
+      "updatedAt": "2026-12-09T05:43:12.339Z"
+    },
+    "mxbjg3r7rq6k1hw": {
+      "vague": "Consider the standard model of global landmasses.",
+      "implicit": "This number is taught in most primary school geography curricula.",
+      "explicit": "The count includes the landmasses from Antarctica to Asia.",
+      "updatedAt": "2026-12-09T05:43:12.339Z"
+    },
+    "mxbjg3r867ya3w8": {
+      "vague": "Think about prominent peaks on the African continent.",
+      "implicit": "This mountain is a dormant volcano located in Tanzania.",
+      "explicit": "It is the highest free-standing mountain in the world.",
+      "updatedAt": "2026-12-09T05:43:12.340Z"
+    },
+    "mxbjg3ra8kaca92": {
+      "vague": "Consider the political composition of the British Isles.",
+      "implicit": "The nation is a union of distinct historical regions.",
+      "explicit": "The four parts are England, Scotland, Wales, and Northern Ireland.",
+      "updatedAt": "2026-12-09T05:43:12.340Z"
+    },
+    "mxbjg3rbthvj5oh": {
+      "vague": "Consider the largest islands by surface area.",
+      "implicit": "The largest island is located in the North Atlantic, not the Indian Ocean.",
+      "explicit": "The island in the Indian Ocean ranks fourth globally, behind Greenland, New Guinea, and Borneo.",
+      "updatedAt": "2026-12-09T05:43:12.340Z"
+    },
+    "mxbjg3rdu3yu6lm": {
+      "vague": "Think about high-latitude phenomena.",
+      "implicit": "This nickname refers to the summer solstice experience in Scandinavia.",
+      "explicit": "The sun remains visible at midnight due to the Earth's axial tilt in this Nordic nation.",
+      "updatedAt": "2026-12-09T05:43:12.340Z"
+    },
+    "mxbjg3re57mri3i": {
+      "vague": "Consider major waterways in East Asia.",
+      "implicit": "It is the longest river on its continent and flows entirely within one country.",
+      "explicit": "It flows from the Tibetan Plateau to the East China Sea.",
+      "updatedAt": "2026-12-09T05:43:12.340Z"
+    },
+    "mxbjg3rehbddri9": {
+      "vague": "Think about nations known for their high density of inland water bodies.",
+      "implicit": "While a Nordic country is famous for this, another country has a higher total count.",
+      "explicit": "The nation with the most lakes globally is Canada.",
+      "updatedAt": "2026-12-09T05:43:12.340Z"
+    },
+    "mxbjg3rh6xd2ng1": {
+      "vague": "Consider the environmental conditions of the southernmost landmass.",
+      "implicit": "It is a desert due to extremely low precipitation.",
+      "explicit": "This continent is governed by an international treaty and has no permanent human population.",
+      "updatedAt": "2026-12-09T05:43:12.340Z"
+    },
+    "mxbjg3rihyyaal4": {
+      "vague": "Think about international boundaries in North America.",
+      "implicit": "It is often cited as the longest undefended border.",
+      "explicit": "It separates the two largest countries by area in the Western Hemisphere.",
+      "updatedAt": "2026-12-09T05:43:12.340Z"
+    },
+    "mxbjg3rjk19pivk": {
+      "vague": "Consider maritime passages between major seas.",
+      "implicit": "This narrow waterway separates Europe from Africa.",
+      "explicit": "It links the sea that borders Southern Europe to the ocean west of it.",
+      "updatedAt": "2026-12-09T05:43:12.341Z"
+    },
+    "mxbjg3rkocqxaxj": {
+      "vague": "Think about iconic geological landmarks in East Asia.",
+      "implicit": "This mountain is a cultural symbol and a dormant stratovolcano.",
+      "explicit": "It is the highest point in the island nation east of the Korean Peninsula.",
+      "updatedAt": "2026-12-09T05:43:12.341Z"
+    },
+    "mxbjg3rkhmwvp04": {
+      "vague": "Consider the geography of the Mediterranean.",
+      "implicit": "This island is located off the southern tip of the Italian peninsula.",
+      "explicit": "It is the largest island in the Mediterranean and is part of Italy.",
+      "updatedAt": "2026-12-09T05:43:12.341Z"
+    },
+    "mxbjg3rl4bjtw45": {
+      "vague": "Think about Southeast Asian capitals.",
+      "implicit": "The city named in the question was formerly known as Saigon.",
+      "explicit": "The current capital of this nation is Hanoi.",
+      "updatedAt": "2026-12-09T05:43:12.341Z"
+    },
+    "mxbjg3rl8x76q66": {
+      "vague": "Consider major river systems in Southeast Asia.",
+      "implicit": "This river originates in the Tibetan Plateau and flows south.",
+      "explicit": "It traverses countries including China, Myanmar, Laos, Thailand, Cambodia, and Vietnam.",
+      "updatedAt": "2026-12-09T05:43:12.341Z"
     }
   }
 }
