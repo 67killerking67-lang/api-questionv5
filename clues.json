@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:21:55.830Z",
+  "publishedAt": "2026-12-09T05:22:12.101Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -7112,6 +7112,156 @@
       "implicit": "These three countries are located to the west, east, and south of this central nation.",
       "explicit": "They include a major Western European power, a large Central European nation, and a smaller alpine neighbor.",
       "updatedAt": "2026-12-09T05:21:55.589Z"
+    },
+    "mxbi8vulfb3e78n": {
+      "vague": "Think of the cradle of civilization.",
+      "implicit": "These waterways defined the land between them.",
+      "explicit": "One starts with T, the other with E, flowing through modern-day Iraq.",
+      "updatedAt": "2026-12-09T05:22:11.871Z"
+    },
+    "mxbi8vul1r5l4ku": {
+      "vague": "Consider late 18th-century French political upheaval.",
+      "implicit": "One was a radical leader of the Terror, the other a military commander.",
+      "explicit": "The first is associated with the guillotine; the second crowned himself Emperor.",
+      "updatedAt": "2026-12-09T05:22:11.872Z"
+    },
+    "mxbi8vuldc521xr": {
+      "vague": "Look at the main alliance opposing the Allies in the early 20th century.",
+      "implicit": "These two empires were the primary anchors of the Triple Alliance.",
+      "explicit": "One is the nation of Berlin; the other is the dual monarchy centered in Vienna.",
+      "updatedAt": "2026-12-09T05:22:11.872Z"
+    },
+    "mxbi8vumiqt07so": {
+      "vague": "Think of medieval Northern European trade networks.",
+      "implicit": "These are prominent coastal hubs in modern-day Germany.",
+      "explicit": "One is known as the Queen of the League; the other is a major port on the Elbe.",
+      "updatedAt": "2026-12-09T05:22:11.872Z"
+    },
+    "mxbi8vumzu7ux25": {
+      "vague": "Consider the Balkan region in the 20th century.",
+      "implicit": "These nations emerged after the collapse of a socialist federation.",
+      "explicit": "Includes the nations of Belgrade, Zagreb, Ljubljana, and Sarajevo.",
+      "updatedAt": "2026-12-09T05:22:11.872Z"
+    },
+    "mxbi8vumatjndcu": {
+      "vague": "Look at the former superpower of the 20th century.",
+      "implicit": "These three states were the core Slavic republics of the union.",
+      "explicit": "The largest is the successor state, the second is the breadbasket, and the third is known for its capital Minsk.",
+      "updatedAt": "2026-12-09T05:22:11.872Z"
+    },
+    "mxbi8vun2xw2sak": {
+      "vague": "Consider classical antiquity's architectural marvels.",
+      "implicit": "They are located in Egypt and the Mediterranean islands.",
+      "explicit": "One is a Giza monument, one a giant statue on Rhodes, and one a famous beacon in Alexandria.",
+      "updatedAt": "2026-12-09T05:22:11.873Z"
+    },
+    "mxbi8vuny1jpxi4": {
+      "vague": "Think of Japanese military rule periods.",
+      "implicit": "One began in the 12th century, the other in the 17th.",
+      "explicit": "The first is named after a coastal town; the second is named after the family that unified Japan.",
+      "updatedAt": "2026-12-09T05:22:11.873Z"
+    },
+    "mxbi8vuovawn9nz": {
+      "vague": "Consider medieval Norse seafarers.",
+      "implicit": "These two men are father and son.",
+      "explicit": "The father founded a settlement in Greenland; the son is credited with reaching North America.",
+      "updatedAt": "2026-12-09T05:22:11.873Z"
+    },
+    "mxbi8vuom0o2re3": {
+      "vague": "Think of the final two eras of Chinese imperial history.",
+      "implicit": "One followed the Mongols, the other preceded the Republic.",
+      "explicit": "The first is famous for its vases; the second was the Manchu-led final dynasty.",
+      "updatedAt": "2026-12-09T05:22:11.873Z"
+    },
+    "mxbi8vuofbz30h1": {
+      "vague": "Think of the European partition of the African continent.",
+      "implicit": "These three nations were major colonial powers during the late 19th century.",
+      "explicit": "One is the UK, one is the French Republic, and one is the kingdom led by Leopold II.",
+      "updatedAt": "2026-12-09T05:22:11.874Z"
+    },
+    "mxbi8vureuu338y": {
+      "vague": "Think of the 16th-century religious split in Europe.",
+      "implicit": "One wrote the 95 Theses, the other wrote Institutes of the Christian Religion.",
+      "explicit": "The first is a German monk; the second is a French theologian based in Geneva.",
+      "updatedAt": "2026-12-09T05:22:11.874Z"
+    },
+    "mxbi8vurv94o4tr": {
+      "vague": "Consider major maritime clashes of the 1900s.",
+      "implicit": "One occurred in the Pacific theater, the other in the North Sea.",
+      "explicit": "The first was a turning point in WWII; the second was the largest clash of WWI.",
+      "updatedAt": "2026-12-09T05:22:11.874Z"
+    },
+    "mxbi8vusz4mes9x": {
+      "vague": "Think of the founding members of the European Coal and Steel Community.",
+      "implicit": "These four nations were part of the original six signatories in 1951.",
+      "explicit": "Includes the major powers of Western Europe and the Low Countries.",
+      "updatedAt": "2026-12-09T05:22:11.874Z"
+    },
+    "mxbi8vuslvhruwk": {
+      "vague": "Consider the Eastern Roman Empire's urban centers.",
+      "implicit": "One was the capital, one was the capital of the Exarchate, and one was a major Syrian hub.",
+      "explicit": "The capital is modern Istanbul; the others are in modern Italy and Turkey.",
+      "updatedAt": "2026-12-09T05:22:11.874Z"
+    },
+    "mxbi8vuss8ciufm": {
+      "vague": "Think of the peace settlements following the Great War.",
+      "implicit": "These two agreements were signed in suburbs of Paris.",
+      "explicit": "One is the primary treaty with the main aggressor; the other concerned the Austrian state.",
+      "updatedAt": "2026-12-09T05:22:11.874Z"
+    },
+    "mxbi8vutghzk16r": {
+      "vague": "Think of 18th-century thinkers who influenced modern democracy.",
+      "implicit": "One is French, one is Swiss-born, and one is English.",
+      "explicit": "The first is known for wit; the second for the Social Contract; the third for natural rights.",
+      "updatedAt": "2026-12-09T05:22:11.874Z"
+    },
+    "mxbi8vutigi7vor": {
+      "vague": "Consider the military campaigns of the French Emperor.",
+      "implicit": "One was his greatest victory, the other his final defeat.",
+      "explicit": "The first was in Moravia in 1805; the second was in Belgium in 1815.",
+      "updatedAt": "2026-12-09T05:22:11.874Z"
+    },
+    "mxbi8vutz33e1rx": {
+      "vague": "Consider the Bolshevik leadership.",
+      "implicit": "One was the primary head of the state, the other led the Red Army.",
+      "explicit": "The first is the father of the USSR; the second was his rival exiled by Stalin.",
+      "updatedAt": "2026-12-09T05:22:11.874Z"
+    },
+    "mxbi8vuuo4y4opf": {
+      "vague": "Think of pre-Columbian cultures in Mexico and Central America.",
+      "implicit": "These three are the most well-known of the region.",
+      "explicit": "One is the 'mother culture', one built pyramids in the Yucatan, and one founded Tenochtitlan.",
+      "updatedAt": "2026-12-09T05:22:11.875Z"
+    },
+    "mxbi8vuuf973wx5": {
+      "vague": "Consider the era of global maritime expansion.",
+      "implicit": "One sailed for Spain to the Americas, the other led the first circumnavigation.",
+      "explicit": "The first is associated with 1492; the second with the Philippines.",
+      "updatedAt": "2026-12-09T05:22:11.875Z"
+    },
+    "mxbi8vuv5c1b8zh": {
+      "vague": "Think of the Eastern Bloc's military alliance.",
+      "implicit": "These four nations were signatories in Eastern Europe.",
+      "explicit": "Includes the nations of Warsaw, Budapest, Sofia, and Bucharest.",
+      "updatedAt": "2026-12-09T05:22:11.875Z"
+    },
+    "mxbi8vuvsfiefza": {
+      "vague": "Think of Bronze Age settlements in the Indus River valley.",
+      "implicit": "These are the three most famous urban sites of the civilization.",
+      "explicit": "Two are in modern Pakistan; one is a port city in Gujarat, India.",
+      "updatedAt": "2026-12-09T05:22:11.875Z"
+    },
+    "mxbi8vuwd3iuu2c": {
+      "vague": "Think of the 17th-century shift in physics and astronomy.",
+      "implicit": "One formulated gravity, one championed heliocentrism, one defined planetary motion.",
+      "explicit": "The first is English; the second is Italian; the third is German.",
+      "updatedAt": "2026-12-09T05:22:11.875Z"
+    },
+    "mxbi8vuwtpp4c25": {
+      "vague": "Think of the major conflicts of the 1618–1648 war.",
+      "implicit": "These two battles were decisive Swedish victories.",
+      "explicit": "Both took place in Germany; one in 1631, the other in 1632.",
+      "updatedAt": "2026-12-09T05:22:11.875Z"
     }
   }
 }
