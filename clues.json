@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:27:22.466Z",
+  "publishedAt": "2026-12-09T06:27:31.504Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -38930,6 +38930,156 @@
       "implicit": "Consider the current moment.",
       "explicit": "It asks if you are currently asleep.",
       "updatedAt": "2026-12-09T06:27:22.190Z"
+    },
+    "mxbkrbg80sbzsst": {
+      "vague": "Consider personal identity.",
+      "implicit": "Think about how others identify you.",
+      "explicit": "It is the sound people use to address you.",
+      "updatedAt": "2026-12-09T06:27:31.244Z"
+    },
+    "mxbkrbg9xwi1gdx": {
+      "vague": "Look at grooming tools.",
+      "implicit": "It is used for hair maintenance.",
+      "explicit": "It has thin, parallel tines for detangling.",
+      "updatedAt": "2026-12-09T06:27:31.245Z"
+    },
+    "mxbkrbgayuckef4": {
+      "vague": "Think about light and optics.",
+      "implicit": "It is a visual representation of an object.",
+      "explicit": "It is the silhouette cast by a physical form.",
+      "updatedAt": "2026-12-09T06:27:31.245Z"
+    },
+    "mxbkrbgcycp34l5": {
+      "vague": "Consider currency.",
+      "implicit": "It is a metal disc used for trade.",
+      "explicit": "Look at the two sides of a standard minted coin.",
+      "updatedAt": "2026-12-09T06:27:31.245Z"
+    },
+    "mxbkrbgdtlm2xh6": {
+      "vague": "Consider sewing tools.",
+      "implicit": "It has a sharp point for piercing fabric.",
+      "explicit": "It is a thin metal tool with a small hole for thread.",
+      "updatedAt": "2026-12-09T06:27:31.246Z"
+    },
+    "mxbkrbgexi0w3ru": {
+      "vague": "Think about spatial concepts.",
+      "implicit": "It involves removing material from a larger mass.",
+      "explicit": "Consider the empty space created by digging a hole.",
+      "updatedAt": "2026-12-09T06:27:31.246Z"
+    },
+    "mxbkrbgfmtk1g18": {
+      "vague": "Consider basic physics.",
+      "implicit": "Think about what happens to porous materials in water.",
+      "explicit": "The outcome is a simple physical reaction to immersion.",
+      "updatedAt": "2026-12-09T06:27:31.246Z"
+    },
+    "mxbkrbggtou5hb6": {
+      "vague": "Consider board games.",
+      "implicit": "Think about the properties of a Monopoly board.",
+      "explicit": "The location is a specific square on a popular property-trading game.",
+      "updatedAt": "2026-12-09T06:27:31.246Z"
+    },
+    "mxbkrehgy70lzfn": {
+      "vague": "Consider biological facts.",
+      "implicit": "Think about the reproductive capabilities of male birds.",
+      "explicit": "Only females of the species produce eggs.",
+      "updatedAt": "2026-12-09T06:27:31.246Z"
+    },
+    "mxbkrehpix0ii0u": {
+      "vague": "Consider the calendar.",
+      "implicit": "Think about the duration of months.",
+      "explicit": "Every month has at least this many days.",
+      "updatedAt": "2026-12-09T06:27:31.246Z"
+    },
+    "mxbkrehvs1eczj9": {
+      "vague": "Consider the ignition source.",
+      "implicit": "Think about what is needed to start a fire.",
+      "explicit": "You must spark the tool before lighting anything else.",
+      "updatedAt": "2026-12-09T06:27:31.247Z"
+    },
+    "mxbkrehy3kted7p": {
+      "vague": "Consider the timeline of medication.",
+      "implicit": "Think about the intervals between doses.",
+      "explicit": "Calculate the span from the first dose to the final one.",
+      "updatedAt": "2026-12-09T06:27:31.247Z"
+    },
+    "mxbkrei0y8h8mbn": {
+      "vague": "Consider the order of finishers.",
+      "implicit": "Think about who you replace in the hierarchy.",
+      "explicit": "If you overtake the person in the second position, you assume their spot.",
+      "updatedAt": "2026-12-09T06:27:31.247Z"
+    },
+    "mxbkrei3ge3kp46": {
+      "vague": "Consider human life cycles.",
+      "implicit": "Think about the annual recurrence of a birth date.",
+      "explicit": "It happens exactly once every year.",
+      "updatedAt": "2026-12-09T06:27:31.247Z"
+    },
+    "mxbkrei68gr7ncs": {
+      "vague": "Consider musical instruments.",
+      "implicit": "Think about a device played with fingers.",
+      "explicit": "It has black and white levers that produce sound.",
+      "updatedAt": "2026-12-09T06:27:31.247Z"
+    },
+    "mxbkrei9m5p157e": {
+      "vague": "Consider global calendars.",
+      "implicit": "Think about the existence of the date on a calendar.",
+      "explicit": "Every country observes the calendar date between the third and fifth.",
+      "updatedAt": "2026-12-09T06:27:31.247Z"
+    },
+    "mxbkreib7k19yfk": {
+      "vague": "Consider currency values.",
+      "implicit": "Think about coins that add up to a specific amount.",
+      "explicit": "One of the coins is a quarter.",
+      "updatedAt": "2026-12-09T06:27:31.247Z"
+    },
+    "mxbkreicih07d9u": {
+      "vague": "Consider religious historical figures.",
+      "implicit": "Think about the story of the great flood.",
+      "explicit": "The individual mentioned was not the one who built the vessel.",
+      "updatedAt": "2026-12-09T06:27:31.247Z"
+    },
+    "mxbkreidq0uaoai": {
+      "vague": "Consider the name of a horse.",
+      "implicit": "Think about how a rider names their mount.",
+      "explicit": "The animal is named after the day of the week.",
+      "updatedAt": "2026-12-09T06:27:31.247Z"
+    },
+    "mxbkreifa35frok": {
+      "vague": "Consider orthography.",
+      "implicit": "Think about the spelling of specific words.",
+      "explicit": "Look for the letter 'm' in these time-related nouns.",
+      "updatedAt": "2026-12-09T06:27:31.248Z"
+    },
+    "mxbkreigaa7ojms": {
+      "vague": "Consider simple subtraction.",
+      "implicit": "Think about what is in your possession after the action.",
+      "explicit": "You physically hold the items you removed.",
+      "updatedAt": "2026-12-09T06:27:31.248Z"
+    },
+    "mxbkreilswadxgn": {
+      "vague": "Consider the mechanics of the vehicle.",
+      "implicit": "Think about the power source of the train.",
+      "explicit": "This type of transport does not produce combustion exhaust.",
+      "updatedAt": "2026-12-09T06:27:31.248Z"
+    },
+    "mxbkreiojpbevl5": {
+      "vague": "Consider abstract concepts.",
+      "implicit": "Think about something intangible that can be damaged.",
+      "explicit": "It is a spoken agreement or a promise.",
+      "updatedAt": "2026-12-09T06:27:31.248Z"
+    },
+    "mxbkreiqbf8btnh": {
+      "vague": "Consider family relationships.",
+      "implicit": "Think about the subject of the portrait.",
+      "explicit": "The man has no siblings, and the person in the photo is his child.",
+      "updatedAt": "2026-12-09T06:27:31.248Z"
+    },
+    "mxbkreis11nkbaf": {
+      "vague": "Consider common household objects.",
+      "implicit": "Think about something with a small opening.",
+      "explicit": "It is the tool used for threading a needle.",
+      "updatedAt": "2026-12-09T06:27:31.248Z"
     }
   }
 }
