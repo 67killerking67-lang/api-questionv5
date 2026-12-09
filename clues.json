@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:05:07.918Z",
+  "publishedAt": "2026-12-09T06:05:23.513Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -29522,6 +29522,156 @@
       "implicit": "These are the primary ingredients needed for the pan.",
       "explicit": "One is the protein source, the other is the fat used to prevent sticking.",
       "updatedAt": "2026-12-09T06:05:07.587Z"
+    },
+    "mxbk2qsbc5al3xe": {
+      "vague": "Large, fleshy fruits with seeds.",
+      "implicit": "Often enjoyed during the summer season.",
+      "explicit": "One has a green rind and red flesh, the other is often served with prosciutto.",
+      "updatedAt": "2026-12-09T06:05:23.248Z"
+    },
+    "mxbk2qsdako2rbg": {
+      "vague": "Fruits with a single hard pit.",
+      "implicit": "Common in summer desserts and cobblers.",
+      "explicit": "One is fuzzy and orange-pink, the other is smooth-skinned and often purple.",
+      "updatedAt": "2026-12-09T06:05:23.249Z"
+    },
+    "mxbk2qseh50y8jc": {
+      "vague": "Flavorings for baked goods.",
+      "implicit": "Commonly found in holiday cookies and pies.",
+      "explicit": "One is a bark-derived powder, the other is a seed often grated over eggnog.",
+      "updatedAt": "2026-12-09T06:05:23.249Z"
+    },
+    "mxbk2qsgjlmmlnf": {
+      "vague": "Edible seeds from pod-bearing plants.",
+      "implicit": "A staple protein source in many vegetarian diets.",
+      "explicit": "One is small and lens-shaped, the other is round, beige, and used in hummus.",
+      "updatedAt": "2026-12-09T06:05:23.250Z"
+    },
+    "mxbk2qsidx39487": {
+      "vague": "Bulbous vegetables used as flavor bases.",
+      "implicit": "Pungent aromatics found in most kitchens.",
+      "explicit": "One has a papery purple skin, the other is small, elongated, and milder.",
+      "updatedAt": "2026-12-09T06:05:23.250Z"
+    },
+    "mxbk2qsjswlq9lc": {
+      "vague": "Members of the nightshade family.",
+      "implicit": "Varying levels of heat and size.",
+      "explicit": "One is small and spicy, the other is large, mild, and often stuffed.",
+      "updatedAt": "2026-12-09T06:05:23.250Z"
+    },
+    "mxbk2qsk35fe3vo": {
+      "vague": "Marine life used for raw preparations.",
+      "implicit": "Popular choices for nigiri and rolls.",
+      "explicit": "One is a large, meaty red fish, the other is pink and rich in omega-3s.",
+      "updatedAt": "2026-12-09T06:05:23.250Z"
+    },
+    "mxbk2qsm9ttfa6g": {
+      "vague": "Powdered grains for baking.",
+      "implicit": "The foundation of most leavened loaves.",
+      "explicit": "One is the most common base, the other is darker and used in pumpernickel.",
+      "updatedAt": "2026-12-09T06:05:23.251Z"
+    },
+    "mxbk2qsnnus74rm": {
+      "vague": "Beverages made from steeped leaves.",
+      "implicit": "Varieties differ by oxidation levels.",
+      "explicit": "One is fully oxidized and dark, the other is minimally processed and vibrant.",
+      "updatedAt": "2026-12-09T06:05:23.251Z"
+    },
+    "mxbk2qsqx1l8bnm": {
+      "vague": "Leafy vegetables in the brassica family.",
+      "implicit": "Commonly used in stir-fries or slaws.",
+      "explicit": "One is a Chinese variety with white stalks, the other has crinkled, dark green leaves.",
+      "updatedAt": "2026-12-09T06:05:23.251Z"
+    },
+    "mxbk2qsrvhu6ikg": {
+      "vague": "Acidic liquids used for cooking and dressing.",
+      "implicit": "Fermented products with sharp flavor profiles.",
+      "explicit": "One is dark, aged, and Italian, the other is made from fermented fruit juice.",
+      "updatedAt": "2026-12-09T06:05:23.251Z"
+    },
+    "mxbk2qssdfznp1i": {
+      "vague": "Liquid fats used in culinary applications.",
+      "implicit": "Essential for sautéing and frying.",
+      "explicit": "One is pressed from a Mediterranean fruit, the other is extracted from a yellow-flowered crop.",
+      "updatedAt": "2026-12-09T06:05:23.252Z"
+    },
+    "mxbk2qsuqr6696z": {
+      "vague": "Dairy products from caprine sources.",
+      "implicit": "Often noted for a tangy or earthy flavor.",
+      "explicit": "One is a soft, spreadable log, the other is a crumbly, brined variety.",
+      "updatedAt": "2026-12-09T06:05:23.252Z"
+    },
+    "mxbk2qsva6viyyn": {
+      "vague": "Fruits with moisture removed.",
+      "implicit": "Popular snacks and trail mix ingredients.",
+      "explicit": "One is a shriveled grape, the other is a bright orange stone fruit.",
+      "updatedAt": "2026-12-09T06:05:23.252Z"
+    },
+    "mxbk2qsw8li5sv7": {
+      "vague": "Root vegetables with a peppery bite.",
+      "implicit": "Varieties range from small globes to large cylinders.",
+      "explicit": "One is a long white Japanese variety, the other has a flesh pattern resembling a specific melon.",
+      "updatedAt": "2026-12-09T06:05:23.252Z"
+    },
+    "mxbk2qsxgpmjmd6": {
+      "vague": "Popular orchard fruits.",
+      "implicit": "Commonly used in pies and snacking.",
+      "explicit": "One is a sweet, red-yellow variety, the other is tart, green, and firm.",
+      "updatedAt": "2026-12-09T06:05:23.252Z"
+    },
+    "mxbk2qsyavvbvj0": {
+      "vague": "Non-commercial tomato varieties.",
+      "implicit": "Often prized for flavor over shelf-life.",
+      "explicit": "One is a large, brownish-red variety, the other has deep purple-black skin.",
+      "updatedAt": "2026-12-09T06:05:23.253Z"
+    },
+    "mxbk2qszti2g4o3": {
+      "vague": "Foundational culinary preparations.",
+      "implicit": "The basis for many classic French dishes.",
+      "explicit": "One is a white milk-based sauce, the other is a light stock-based sauce.",
+      "updatedAt": "2026-12-09T06:05:23.253Z"
+    },
+    "mxbk2qt0swd9qec": {
+      "vague": "Starchy grains for creamy dishes.",
+      "implicit": "Specific varieties grown in Northern Italy.",
+      "explicit": "One is the most common for the dish, the other is a premium, high-starch variety.",
+      "updatedAt": "2026-12-09T06:05:23.253Z"
+    },
+    "mxbk2qt0lt3pqe3": {
+      "vague": "Dried peppers for complex sauces.",
+      "implicit": "Essential for traditional Mexican cuisine.",
+      "explicit": "One is a dried poblano, the other is a dried chilaca.",
+      "updatedAt": "2026-12-09T06:05:23.254Z"
+    },
+    "mxbk2qt1scr9mum": {
+      "vague": "Edible marine algae.",
+      "implicit": "Commonly used in wraps or salads.",
+      "explicit": "One is a dark, crisp sheet, the other is a bright green, slippery salad ingredient.",
+      "updatedAt": "2026-12-09T06:05:23.254Z"
+    },
+    "mxbk2qt2t3o0e90": {
+      "vague": "Preserved animal proteins.",
+      "implicit": "Often served on charcuterie boards.",
+      "explicit": "One is a thin-sliced, air-dried ham, the other is a seasoned, fermented sausage.",
+      "updatedAt": "2026-12-09T06:05:23.254Z"
+    },
+    "mxbk2qt3tmeofku": {
+      "vague": "Dairy products from a European nation.",
+      "implicit": "Known for a vast diversity of styles.",
+      "explicit": "One is a soft, creamy cow's milk wheel, the other is a pungent, blue-veined variety.",
+      "updatedAt": "2026-12-09T06:05:23.254Z"
+    },
+    "mxbk2qt4yf5wgkz": {
+      "vague": "Aromatic herbs used in Southeast Asian cooking.",
+      "implicit": "Distinct from the Italian variety.",
+      "explicit": "One is spicy and used in stir-fries, the other is the milder, common culinary type.",
+      "updatedAt": "2026-12-09T06:05:23.254Z"
+    },
+    "mxbk2qt50uc9i56": {
+      "vague": "Crops cultivated for thousands of years.",
+      "implicit": "Nutrient-dense alternatives to modern wheat.",
+      "explicit": "One is a South American pseudo-cereal, the other is a colorful, protein-rich seed.",
+      "updatedAt": "2026-12-09T06:05:23.254Z"
     }
   }
 }
