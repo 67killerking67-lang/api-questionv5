@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:06:39.211Z",
+  "publishedAt": "2026-12-09T06:07:06.139Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -29972,6 +29972,156 @@
       "implicit": "The product of energy and time.",
       "explicit": "Joules multiplied by seconds.",
       "updatedAt": "2026-12-09T06:06:38.964Z"
+    },
+    "mxbk6tqzjs5z1xl": {
+      "vague": "Consider the nature of motion at the subatomic scale.",
+      "implicit": "Think about the Heisenberg uncertainty principle and its implications for defined paths.",
+      "explicit": "It is impossible to simultaneously define both the position and momentum of a particle.",
+      "updatedAt": "2026-12-09T06:07:05.908Z"
+    },
+    "mxbk6tr140l7ah6": {
+      "vague": "Relates to how we interpret mathematical descriptions of physical systems.",
+      "implicit": "Focuses on how the square of the amplitude relates to physical outcomes.",
+      "explicit": "It provides a bridge between the mathematical state vector and the likelihood of measurement results.",
+      "updatedAt": "2026-12-09T06:07:05.908Z"
+    },
+    "mxbk6tr307u40qs": {
+      "vague": "Concerns a fundamental wave equation in physics.",
+      "implicit": "It marries the principles of special relativity with the description of spin-1/2 particles.",
+      "explicit": "This equation describes the behavior of fermions while accounting for high-speed motion.",
+      "updatedAt": "2026-12-09T06:07:05.908Z"
+    },
+    "mxbk6tr36838ubt": {
+      "vague": "One of the four fundamental interactions in nature.",
+      "implicit": "It acts over extremely short ranges to overcome electrostatic repulsion.",
+      "explicit": "It is the interaction responsible for binding quarks together into protons and neutrons.",
+      "updatedAt": "2026-12-09T06:07:05.908Z"
+    },
+    "mxbk6tr4zrkik1q": {
+      "vague": "Consider the relationship between conjugate variables.",
+      "implicit": "A state with a perfectly defined momentum has a specific Fourier transform.",
+      "explicit": "If the momentum is known with absolute precision, the spatial distribution is completely spread out.",
+      "updatedAt": "2026-12-09T06:07:05.908Z"
+    },
+    "mxbk6tr5f1oz1b3": {
+      "vague": "Describes the additive nature of quantum states.",
+      "implicit": "Multiple possible states can exist simultaneously until an observation occurs.",
+      "explicit": "This principle allows a system to be in a linear combination of multiple basis states.",
+      "updatedAt": "2026-12-09T06:07:05.909Z"
+    },
+    "mxbk6tr5xlqrgkb": {
+      "vague": "Refers to small corrections in atomic energy levels.",
+      "implicit": "Results from the interaction between an electron's angular momentum and its intrinsic rotation.",
+      "explicit": "It represents the splitting of spectral lines due to internal magnetic interactions within an atom.",
+      "updatedAt": "2026-12-09T06:07:05.909Z"
+    },
+    "mxbk6tr68ubmrh0": {
+      "vague": "A fundamental physical constant involving action.",
+      "implicit": "It is the reduced form of a constant named after a German physicist.",
+      "explicit": "The value is approximately 6.58 times ten to the power of negative sixteen.",
+      "updatedAt": "2026-12-09T06:07:05.909Z"
+    },
+    "mxbk6tr73bcileb": {
+      "vague": "Consider the mathematical domain of state descriptions.",
+      "implicit": "The mathematical representation often requires complex numbers to describe phase information.",
+      "explicit": "The inclusion of an imaginary unit is essential for representing interference patterns.",
+      "updatedAt": "2026-12-09T06:07:05.909Z"
+    },
+    "mxbk6xrhlsp6u58": {
+      "vague": "A constant that sets the scale for quantum effects.",
+      "implicit": "It appears in the relationship between energy and frequency.",
+      "explicit": "Named after the physicist who founded quantum theory.",
+      "updatedAt": "2026-12-09T06:07:05.909Z"
+    },
+    "mxbk6xro3bjp5vf": {
+      "vague": "Relates to the interpretation of the mathematical state.",
+      "implicit": "It tells us where we are likely to find a particle.",
+      "explicit": "The magnitude of the state function indicates the likelihood of detecting a particle at a specific location.",
+      "updatedAt": "2026-12-09T06:07:05.909Z"
+    },
+    "mxbk6xrrgjbwf6r": {
+      "vague": "A common subatomic particle.",
+      "implicit": "It is a lepton that orbits the nucleus.",
+      "explicit": "This fundamental particle is responsible for chemical bonding.",
+      "updatedAt": "2026-12-09T06:07:05.909Z"
+    },
+    "mxbk6xrtdkm6oy7": {
+      "vague": "A fundamental law regarding light energy.",
+      "implicit": "Connects the energy of a quantum of light to its frequency.",
+      "explicit": "It is named after the physicist who introduced the quantum of action.",
+      "updatedAt": "2026-12-09T06:07:05.909Z"
+    },
+    "mxbk6xrvv714kr8": {
+      "vague": "Refers to the bottom of the energy spectrum.",
+      "implicit": "The state with the lowest possible energy for a system.",
+      "explicit": "It is the lowest energy eigenstate of a quantum mechanical system.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xrzw92s3r4": {
+      "vague": "Demonstrates the discrete nature of light.",
+      "implicit": "Involves the ejection of electrons from a surface when hit by light.",
+      "explicit": "Einstein explained this by proposing that light consists of discrete packets or quanta.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs0o75zni2": {
+      "vague": "One of the four identifiers for an electron's state.",
+      "implicit": "It determines the subshell and the geometry of the electron cloud.",
+      "explicit": "It is represented by the letter l and defines the angular momentum of the orbital.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs1ehxs6dl": {
+      "vague": "A property related to the intrinsic rotation of a particle.",
+      "implicit": "The particle is a gauge boson that mediates electromagnetic interactions.",
+      "explicit": "As a vector boson, its intrinsic angular momentum value is an integer.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs2g28je0b": {
+      "vague": "The primary equation for non-relativistic quantum systems.",
+      "implicit": "It plays the same role in quantum mechanics as Newton's second law does in classical mechanics.",
+      "explicit": "It describes how the quantum state of a physical system changes over time.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs4pglotsr": {
+      "vague": "Refers to the dual nature of matter.",
+      "implicit": "Objects can exhibit properties of both localized particles and spread-out waves.",
+      "explicit": "This concept suggests that every quantum entity can be described as both a wave and a particle.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs52qvcjn2": {
+      "vague": "The carrier of the electromagnetic force.",
+      "implicit": "It is a massless particle that travels at the speed of light.",
+      "explicit": "It is the quantum of the electromagnetic field.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs6dzj79rq": {
+      "vague": "Describes a non-local correlation between particles.",
+      "implicit": "Measuring one particle immediately determines the state of the other, regardless of distance.",
+      "explicit": "This phenomenon implies a correlation that persists even across vast distances.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs6fh3ss72": {
+      "vague": "A process where a particle overcomes a potential barrier.",
+      "implicit": "Classically, the particle lacks the energy to cross, but quantum mechanics allows it.",
+      "explicit": "The particle passes through a region that would be forbidden by classical energy conservation.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs7tagig6w": {
+      "vague": "A modified version of a fundamental constant.",
+      "implicit": "It is the original constant divided by two pi.",
+      "explicit": "It is the constant used in the commutation relations of position and momentum.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs844xxrf7": {
+      "vague": "What happens when an observation occurs.",
+      "implicit": "The system transitions from a superposition to a single definite state.",
+      "explicit": "The process where the probabilistic nature of the system is reduced to a single outcome.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xs9xz8p4za": {
+      "vague": "Particles that mediate fundamental interactions.",
+      "implicit": "They follow Bose-Einstein statistics.",
+      "explicit": "These particles have integer spin and are responsible for force transmission.",
+      "updatedAt": "2026-12-09T06:07:05.910Z"
     }
   }
 }
