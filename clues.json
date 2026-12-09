@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:24:20.455Z",
+  "publishedAt": "2026-12-09T06:24:31.926Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -36734,6 +36734,150 @@
       "implicit": "This is the numerical value for the downward force.",
       "explicit": "It is approximately two hundred minus four.",
       "updatedAt": "2026-12-09T06:24:20.158Z"
+    },
+    "mxbklty78c4i7w5": {
+      "vague": "Handles interactions.",
+      "implicit": "Processes mouse and keyboard events.",
+      "explicit": "A core service abbreviated as UIS.",
+      "updatedAt": "2026-12-09T06:24:31.697Z"
+    },
+    "mxbklty8xhsygbz": {
+      "vague": "Code that runs on the player's machine.",
+      "implicit": "Runs specifically in the player's interface or character environment.",
+      "explicit": "A type of object that executes code exclusively on the client side.",
+      "updatedAt": "2026-12-09T06:24:31.697Z"
+    },
+    "mxbkltyavit3rtg": {
+      "vague": "A numerical limit in computing.",
+      "implicit": "The maximum value for a signed 32-bit integer.",
+      "explicit": "Two billion, one hundred forty-seven million, four hundred eighty-three thousand, six hundred forty-seven.",
+      "updatedAt": "2026-12-09T06:24:31.697Z"
+    },
+    "mxbkltybgxb8hfl": {
+      "vague": "Pausing execution.",
+      "implicit": "A common command to yield the current thread.",
+      "explicit": "A built-in function often used to prevent script timeout.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltycrihtucm": {
+      "vague": "The root of the hierarchy.",
+      "implicit": "The top-level container for all instances.",
+      "explicit": "The global singleton representing the entire project.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltyd81dg7x5": {
+      "vague": "Handles monetization.",
+      "implicit": "Manages digital items and transactions.",
+      "explicit": "The primary service for handling developer products and passes.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltyehmnof4b": {
+      "vague": "Visual capabilities.",
+      "implicit": "Allows character models to bend and flex.",
+      "explicit": "The feature that enables organic movement through vertex manipulation.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltyfxry60q2": {
+      "vague": "Fundamental geometry.",
+      "implicit": "The ancestor of all physical objects.",
+      "explicit": "The base class for bricks, spheres, and cylinders.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltygl4be4lh": {
+      "vague": "Connection management.",
+      "implicit": "Triggered when an entity enters the session.",
+      "explicit": "A signal fired by the Players service.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltygt913uez": {
+      "vague": "Spatial positioning.",
+      "implicit": "Defines orientation and location in 3D space.",
+      "explicit": "The system using a 4x4 matrix for position and rotation.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltyhgupfrme": {
+      "vague": "Visual appearance.",
+      "implicit": "Controls how much light passes through an object.",
+      "explicit": "A numerical property ranging from zero to one.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltyinn8p16v": {
+      "vague": "Environment settings.",
+      "implicit": "Used for the background display.",
+      "explicit": "The specific folder name for environment textures.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltyjay7kh0i": {
+      "vague": "Core processing.",
+      "implicit": "The system that manages frame-based execution.",
+      "explicit": "The internal engine component that schedules code execution.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltyjef1mh0z": {
+      "vague": "Duplication.",
+      "implicit": "Creating an identical copy of an instance.",
+      "explicit": "The standard method to duplicate an object.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltykumzlzcm": {
+      "vague": "World boundaries.",
+      "implicit": "The edge of the playable area.",
+      "explicit": "The limit in studs for a single dimension.",
+      "updatedAt": "2026-12-09T06:24:31.698Z"
+    },
+    "mxbkltynaywl414": {
+      "vague": "Communication tools.",
+      "implicit": "Allows data transfer between different server instances.",
+      "explicit": "The service used for inter-server connectivity.",
+      "updatedAt": "2026-12-09T06:24:31.699Z"
+    },
+    "mxbkltysa6rryy9": {
+      "vague": "Memory management.",
+      "implicit": "The process of cleaning up unused objects.",
+      "explicit": "The automatic system that reclaims memory from unreferenced instances.",
+      "updatedAt": "2026-12-09T06:24:31.699Z"
+    },
+    "mxbkltyt48hq73k": {
+      "vague": "Physics limitations.",
+      "implicit": "Used to restrict movement between parts.",
+      "explicit": "A common object type for joints and mechanical links.",
+      "updatedAt": "2026-12-09T06:24:31.699Z"
+    },
+    "mxbkltyv2jluf0g": {
+      "vague": "User identification.",
+      "implicit": "Finding a specific entity by their display name.",
+      "explicit": "A method used to retrieve a player instance from their name string.",
+      "updatedAt": "2026-12-09T06:24:31.699Z"
+    },
+    "mxbkltywcj2ubwf": {
+      "vague": "Physics state.",
+      "implicit": "Prevents movement due to gravity.",
+      "explicit": "A boolean property that fixes an object in world space.",
+      "updatedAt": "2026-12-09T06:24:31.699Z"
+    },
+    "mxbkltyypip2amf": {
+      "vague": "Interface elements.",
+      "implicit": "Displays a graphic in a screen GUI.",
+      "explicit": "The standard UI object used to render images.",
+      "updatedAt": "2026-12-09T06:24:31.699Z"
+    },
+    "mxbkltyzzbq284k": {
+      "vague": "Founder of the platform.",
+      "implicit": "The CEO who started the company.",
+      "explicit": "The individual who co-founded the platform in 2004.",
+      "updatedAt": "2026-12-09T06:24:31.699Z"
+    },
+    "mxbkltz08xdxa83": {
+      "vague": "Early development name.",
+      "implicit": "The project was named this before the final brand.",
+      "explicit": "A name combining physics and building blocks.",
+      "updatedAt": "2026-12-09T06:24:31.699Z"
+    },
+    "mxbkltz1po5ejah": {
+      "vague": "A milestone year.",
+      "implicit": "The year the articulated character system arrived.",
+      "explicit": "The year following 2015.",
+      "updatedAt": "2026-12-09T06:24:31.699Z"
     }
   }
 }
