@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:13:31.259Z",
+  "publishedAt": "2026-12-09T05:13:47.980Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -2216,6 +2216,150 @@
       "implicit": "A sentence needs both an actor and an action to be functional.",
       "explicit": "A grammatical unit requires a predicate and a performer to be considered complete.",
       "updatedAt": "2026-12-09T05:13:31.051Z"
+    },
+    "mxbe43myt7z7l9q": {
+      "vague": "Consider parts of speech.",
+      "implicit": "It describes how an action is performed.",
+      "explicit": "It typically ends in -ly and modifies a verb.",
+      "updatedAt": "2026-12-09T05:13:47.745Z"
+    },
+    "mxbe43my6wnt7o3": {
+      "vague": "Think about sentence structure components.",
+      "implicit": "It acts as a substitute for a specific person, place, or thing.",
+      "explicit": "Words like he, she, and it serve this function.",
+      "updatedAt": "2026-12-09T05:13:47.745Z"
+    },
+    "mxbe43myu2a4pdb": {
+      "vague": "Consider how clauses are joined.",
+      "implicit": "It indicates a reason or cause rather than linking equal elements.",
+      "explicit": "It is a subordinating conjunction, not one of the FANBOYS.",
+      "updatedAt": "2026-12-09T05:13:47.745Z"
+    },
+    "mxbe43mytvu1tzm": {
+      "vague": "Think about sentence types.",
+      "implicit": "This sentence type is used to solicit information.",
+      "explicit": "It requires a specific terminal punctuation mark to be grammatically correct.",
+      "updatedAt": "2026-12-09T05:13:47.745Z"
+    },
+    "mxbe43mzicte3vs": {
+      "vague": "Consider sentence structure and focus.",
+      "implicit": "The subject performs the action in this structure.",
+      "explicit": "The entity doing the action is the focal point, not the one receiving it.",
+      "updatedAt": "2026-12-09T05:13:47.745Z"
+    },
+    "mxbe43mzgc9iryb": {
+      "vague": "Consider sentence complexity.",
+      "implicit": "It involves joining multiple complete thoughts.",
+      "explicit": "It requires at least two clauses that can stand alone, usually joined by a conjunction.",
+      "updatedAt": "2026-12-09T05:13:47.746Z"
+    },
+    "mxbe43mzuwjynh9": {
+      "vague": "Consider literary history.",
+      "implicit": "The author lived in the Elizabethan era.",
+      "explicit": "The epic poem in question was written by John Milton.",
+      "updatedAt": "2026-12-09T05:13:47.746Z"
+    },
+    "mxbe43mzvdenwwk": {
+      "vague": "Consider verb forms.",
+      "implicit": "It acts as a subject or object in a sentence.",
+      "explicit": "It is a verbal that functions as a substantive.",
+      "updatedAt": "2026-12-09T05:13:47.746Z"
+    },
+    "mxbe43mz0eu0913": {
+      "vague": "Think about literary devices.",
+      "implicit": "It pairs two words that have opposite meanings.",
+      "explicit": "An example would be 'deafening silence'.",
+      "updatedAt": "2026-12-09T05:13:47.746Z"
+    },
+    "mxbe43mz9z7q40p": {
+      "vague": "Consider grammatical classification.",
+      "implicit": "It modifies a noun to show ownership.",
+      "explicit": "It functions as a determiner, not a noun substitute.",
+      "updatedAt": "2026-12-09T05:13:47.746Z"
+    },
+    "mxbe43mz3qxt2fz": {
+      "vague": "Consider sentence clarity.",
+      "implicit": "It occurs when a descriptive phrase lacks a clear target.",
+      "explicit": "The phrase incorrectly modifies a word other than the intended subject.",
+      "updatedAt": "2026-12-09T05:13:47.747Z"
+    },
+    "mxbe43n0w0m88yl": {
+      "vague": "Consider poetic forms.",
+      "implicit": "It is a specific structure used in long narrative poems.",
+      "explicit": "It follows a strict nine-line pattern ending with an alexandrine.",
+      "updatedAt": "2026-12-09T05:13:47.747Z"
+    },
+    "mxbe43n0cl07563": {
+      "vague": "Think about figures of speech.",
+      "implicit": "A piece of something is used to refer to the whole entity.",
+      "explicit": "Using 'wheels' to refer to an entire car is an example.",
+      "updatedAt": "2026-12-09T05:13:47.747Z"
+    },
+    "mxbe43n0i4pvdgf": {
+      "vague": "Consider metrical feet.",
+      "implicit": "It involves the pattern of stressed and unstressed syllables.",
+      "explicit": "It consists of two unstressed syllables, not two stressed ones.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe43n0at1fho8": {
+      "vague": "Think about rhetorical devices.",
+      "implicit": "It is a form of ironic understatement.",
+      "explicit": "It uses a negative to express a positive, like 'not bad'.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe45hhojc1rnz": {
+      "vague": "Consider verb conjugations.",
+      "implicit": "The action occurred in the past.",
+      "explicit": "The irregular form describes movement at a high speed.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe45hi63orm6p": {
+      "vague": "Consider parts of speech.",
+      "implicit": "It modifies a person, place, or thing.",
+      "explicit": "It provides detail for a noun, not an action.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe45hi2lh4ohd": {
+      "vague": "Consider sentence requirements.",
+      "implicit": "A sentence needs a subject and a predicate.",
+      "explicit": "A noun is necessary, but a substitute for a noun is not mandatory.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe45hibz1fojd": {
+      "vague": "Think about word classification.",
+      "implicit": "It describes the manner in which an action occurs.",
+      "explicit": "It is a word ending in -ly that modifies a verb.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe45hjz8s7hf2": {
+      "vague": "Consider sentence structure.",
+      "implicit": "It begins with a specific type of relational word.",
+      "explicit": "It starts with a word showing relationship in time or space, not a joining word.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe45hjjtu915t": {
+      "vague": "Consider verb types.",
+      "implicit": "It requires an object to receive the action.",
+      "explicit": "Because it has a direct object, it is transitive.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe45hj4bq3bid": {
+      "vague": "Think about word categories.",
+      "implicit": "It indicates ownership.",
+      "explicit": "It is a word that replaces a noun to show possession.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe45hjlswr0ge": {
+      "vague": "Consider word formation.",
+      "implicit": "It is a short form of a longer phrase.",
+      "explicit": "It is formed from the initial letters and read as a single term.",
+      "updatedAt": "2026-12-09T05:13:47.748Z"
+    },
+    "mxbe45hj1yt2id8": {
+      "vague": "Consider sentence structure.",
+      "implicit": "It requires independent units.",
+      "explicit": "It must have at least two main clauses, not subordinate ones.",
+      "updatedAt": "2026-12-09T05:13:47.749Z"
     }
   }
 }
