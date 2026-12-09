@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:12:36.524Z",
+  "publishedAt": "2026-12-09T06:12:56.625Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -32066,6 +32066,156 @@
       "implicit": "Think about the Pauli exclusion principle.",
       "explicit": "Particles with half-integer spin follow Fermi-Dirac statistics.",
       "updatedAt": "2026-12-09T06:12:36.209Z"
+    },
+    "mxbk8sdzu340dtf": {
+      "vague": "Consider the mathematical nature of quantum states.",
+      "implicit": "Think about the complex plane vs the real line.",
+      "explicit": "The mathematical framework requires an imaginary component.",
+      "updatedAt": "2026-12-09T06:12:56.377Z"
+    },
+    "mxbk8se8z4ykhaf": {
+      "vague": "Consider the capacity of fundamental information units.",
+      "implicit": "Think about the Holevo bound.",
+      "explicit": "The information capacity is limited by the number of basis states.",
+      "updatedAt": "2026-12-09T06:12:56.377Z"
+    },
+    "mxbk8se9an99wcy": {
+      "vague": "Consider the nature of light interaction with matter.",
+      "implicit": "Think about how discrete energy packets behave.",
+      "explicit": "This phenomenon demonstrates the particle-like behavior of light.",
+      "updatedAt": "2026-12-09T06:12:56.378Z"
+    },
+    "mxbk8sebkat55nv": {
+      "vague": "Consider the foundations of quantum locality.",
+      "implicit": "Think about the outcome of local realism experiments.",
+      "explicit": "The experimental results contradict local hidden variable theories.",
+      "updatedAt": "2026-12-09T06:12:56.378Z"
+    },
+    "mxbk8secv5s0br5": {
+      "vague": "Consider the quantization of angular momentum.",
+      "implicit": "Think about discrete eigenvalues.",
+      "explicit": "Angular momentum components are restricted to specific, quantized values.",
+      "updatedAt": "2026-12-09T06:12:56.378Z"
+    },
+    "mxbk8seezmsmro8": {
+      "vague": "Consider the movement of physical objects.",
+      "implicit": "Think about information vs matter.",
+      "explicit": "Only the state of the system is transmitted, not the physical substance.",
+      "updatedAt": "2026-12-09T06:12:56.378Z"
+    },
+    "mxbk8sef5annwki": {
+      "vague": "Consider the lowest possible energy level.",
+      "implicit": "Think about the uncertainty principle.",
+      "explicit": "The system retains residual motion at the absolute minimum state.",
+      "updatedAt": "2026-12-09T06:12:56.378Z"
+    },
+    "mxbk8segh6z39ct": {
+      "vague": "Consider the impact of observation.",
+      "implicit": "Think about the collapse of the state vector.",
+      "explicit": "The act of obtaining information destroys the original superposition.",
+      "updatedAt": "2026-12-09T06:12:56.378Z"
+    },
+    "mxbk8seia6o5ssp": {
+      "vague": "Consider how we interpret quantum mathematics.",
+      "implicit": "Think about the square of the amplitude.",
+      "explicit": "It provides the statistical likelihood of finding a particle at a location.",
+      "updatedAt": "2026-12-09T06:12:56.378Z"
+    },
+    "mxbk8sem8odsiy3": {
+      "vague": "Consider operators that share a common basis.",
+      "implicit": "Think about the relationship between two observables.",
+      "explicit": "If they share the same basis, they can be measured simultaneously without uncertainty.",
+      "updatedAt": "2026-12-09T06:12:56.379Z"
+    },
+    "mxbk8sep7vcvf6u": {
+      "vague": "Consider atomic physics history.",
+      "implicit": "Think about hydrogen emission spectra.",
+      "explicit": "It is a fundamental constant used to calculate the wavelengths of light emitted by atoms.",
+      "updatedAt": "2026-12-09T06:12:56.379Z"
+    },
+    "mxbk8seqdo6m1ee": {
+      "vague": "Consider the forces of the Standard Model.",
+      "implicit": "Think about the force governing subatomic nuclei.",
+      "explicit": "This theory focuses on the strong nuclear force, not the force between charged particles.",
+      "updatedAt": "2026-12-09T06:12:56.379Z"
+    },
+    "mxbk8sesb99kq83": {
+      "vague": "Consider statistical averages in quantum mechanics.",
+      "implicit": "Think about the difference between an average and a specific measurement outcome.",
+      "explicit": "The average of many measurements is rarely equal to a single discrete eigenvalue.",
+      "updatedAt": "2026-12-09T06:12:56.379Z"
+    },
+    "mxbk8setxivul7q": {
+      "vague": "Consider the dimensions of quantum state spaces.",
+      "implicit": "Think about the requirements for representing continuous systems.",
+      "explicit": "These spaces are typically infinite-dimensional to accommodate wave functions.",
+      "updatedAt": "2026-12-09T06:12:56.379Z"
+    },
+    "mxbk8sewb6y7g6k": {
+      "vague": "Consider the properties of evolution operators.",
+      "implicit": "Think about the conservation of probability.",
+      "explicit": "The total probability must always sum to one throughout the process.",
+      "updatedAt": "2026-12-09T06:12:56.379Z"
+    },
+    "mxbk8sezqwgvl1t": {
+      "vague": "Consider phases in cyclic systems.",
+      "implicit": "Think about the path taken in parameter space.",
+      "explicit": "It depends on the geometry of the parameter space rather than just the time elapsed.",
+      "updatedAt": "2026-12-09T06:12:56.379Z"
+    },
+    "mxbk8sf1p6c7ji7": {
+      "vague": "Consider quasiprobability distributions.",
+      "implicit": "Think about the representation of quantum states in phase space.",
+      "explicit": "It can take negative values, which is a hallmark of quantum non-classicality.",
+      "updatedAt": "2026-12-09T06:12:56.380Z"
+    },
+    "mxbk8sf2osuvihg": {
+      "vague": "Consider the effect of constant monitoring.",
+      "implicit": "Think about the transition probability over short time intervals.",
+      "explicit": "Frequent measurements prevent the system from transitioning to a different state.",
+      "updatedAt": "2026-12-09T06:12:56.380Z"
+    },
+    "mxbk8sf4n18zke8": {
+      "vague": "Consider symmetry operators.",
+      "implicit": "Think about the requirement for real eigenvalues.",
+      "explicit": "The operator represents a physical observable, implying it must be self-adjoint.",
+      "updatedAt": "2026-12-09T06:12:56.380Z"
+    },
+    "mxbk8sf5xved444": {
+      "vague": "Consider the representation of quantum states.",
+      "implicit": "Think about statistical mixtures.",
+      "explicit": "They are the standard tool for describing systems with incomplete information or entanglement.",
+      "updatedAt": "2026-12-09T06:12:56.380Z"
+    },
+    "mxbk8sf65vxfn8f": {
+      "vague": "Consider the duplication of quantum information.",
+      "implicit": "Think about the linearity of quantum mechanics.",
+      "explicit": "A universal process cannot copy an arbitrary unknown state without disturbing it.",
+      "updatedAt": "2026-12-09T06:12:56.380Z"
+    },
+    "mxbk8sf7by22oi0": {
+      "vague": "Consider the nature of advanced field theories.",
+      "implicit": "Think about the self-interaction of gauge fields.",
+      "explicit": "These theories involve non-linear field equations due to internal symmetry structures.",
+      "updatedAt": "2026-12-09T06:12:56.380Z"
+    },
+    "mxbk8sf8uxbgmk4": {
+      "vague": "Consider vacuum fluctuations.",
+      "implicit": "Think about the force between uncharged plates.",
+      "explicit": "It arises from the restriction of vacuum modes between two boundaries.",
+      "updatedAt": "2026-12-09T06:12:56.380Z"
+    },
+    "mxbk8sfd9f0oyvt": {
+      "vague": "Consider the behavior of complex quantum systems.",
+      "implicit": "Think about the energy level distribution.",
+      "explicit": "The distribution of gaps between energy levels follows random matrix theory predictions.",
+      "updatedAt": "2026-12-09T06:12:56.380Z"
+    },
+    "mxbk8sfgmorzpm8": {
+      "vague": "Consider fundamental symmetries in nature.",
+      "implicit": "Think about the combined transformation of charge, parity, and time.",
+      "explicit": "This combined symmetry is believed to be a fundamental property of all local Lorentz-invariant theories.",
+      "updatedAt": "2026-12-09T06:12:56.381Z"
     }
   }
 }
