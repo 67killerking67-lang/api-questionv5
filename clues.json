@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:19:35.435Z",
+  "publishedAt": "2026-12-09T05:19:45.845Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -5636,6 +5636,156 @@
       "implicit": "The name of the war is misleading regarding its actual length.",
       "explicit": "The conflict actually spanned nine years, from 1754 to 1763.",
       "updatedAt": "2026-12-09T05:19:35.201Z"
+    },
+    "mxbi1yfkax9wmrz": {
+      "vague": "Consider early colonial maritime expeditions.",
+      "implicit": "Think about the vessel that transported religious separatists across the Atlantic.",
+      "explicit": "Verify if the voyage occurred in the early 17th century.",
+      "updatedAt": "2026-12-09T05:19:45.641Z"
+    },
+    "mxbi1yfkx4262gx": {
+      "vague": "Think about South American mountain civilizations.",
+      "implicit": "Focus on the civilization famous for stone masonry in the Andes.",
+      "explicit": "Consider the origin of the high-altitude site rediscovered by Hiram Bingham.",
+      "updatedAt": "2026-12-09T05:19:45.641Z"
+    },
+    "mxbi1yfkz44mnqg": {
+      "vague": "Think about the intersection of epic poetry and historical reality.",
+      "implicit": "Many scholars debate the archaeological evidence found at Hisarlik.",
+      "explicit": "Determine if modern research classifies this conflict as purely fictional.",
+      "updatedAt": "2026-12-09T05:19:45.641Z"
+    },
+    "mxbi1yfm229q1zt": {
+      "vague": "Consider the conclusion of the Great War.",
+      "implicit": "Think about the 1919 agreement signed in a French palace.",
+      "explicit": "Identify the document that formally ended the state of war between Germany and the Allied Powers.",
+      "updatedAt": "2026-12-09T05:19:45.641Z"
+    },
+    "mxbi1yfoqquq50b": {
+      "vague": "Think about space exploration milestones.",
+      "implicit": "Consider the decade when humans first walked on the lunar surface.",
+      "explicit": "Verify the specific year the lunar module touched down.",
+      "updatedAt": "2026-12-09T05:19:45.641Z"
+    },
+    "mxbi1yfo7nvywja": {
+      "vague": "Think about long-lasting Mediterranean powers.",
+      "implicit": "Consider the dynasty that ruled from Istanbul until the early 20th century.",
+      "explicit": "Assess if this regime spanned from the late 13th century to the 1920s.",
+      "updatedAt": "2026-12-09T05:19:45.642Z"
+    },
+    "mxbi1yfow7e2q1w": {
+      "vague": "Think about the cultural rebirth of Europe.",
+      "implicit": "Consider the country where this intellectual movement originated.",
+      "explicit": "Evaluate if the movement began in the Italian city-states.",
+      "updatedAt": "2026-12-09T05:19:45.642Z"
+    },
+    "mxbi1yfol14qejl": {
+      "vague": "Think about medieval dynastic struggles.",
+      "implicit": "Consider the conflict involving the houses of York and Lancaster.",
+      "explicit": "Determine if the conflict occurred on the British Isles.",
+      "updatedAt": "2026-12-09T05:19:45.642Z"
+    },
+    "mxbi21ihkygeofe": {
+      "vague": "Think about the transition of Roman governance.",
+      "implicit": "Consider the leader who was assassinated on the Ides of March.",
+      "explicit": "Distinguish between the final dictator of the Republic and the first official ruler of the Empire.",
+      "updatedAt": "2026-12-09T05:19:45.642Z"
+    },
+    "mxbi21ij9berjxw": {
+      "vague": "Think about the birth of a nation.",
+      "implicit": "Consider the year the thirteen colonies declared sovereignty.",
+      "explicit": "Verify the date associated with the signing of the document in Philadelphia.",
+      "updatedAt": "2026-12-09T05:19:45.642Z"
+    },
+    "mxbi21ik0t04fr4": {
+      "vague": "Think about linguistic breakthroughs.",
+      "implicit": "Consider the artifact that provided the key to reading ancient pictorial scripts.",
+      "explicit": "Assess if the slab features three different scripts.",
+      "updatedAt": "2026-12-09T05:19:45.643Z"
+    },
+    "mxbi21il5264ffs": {
+      "vague": "Think about Mesoamerican civilizations.",
+      "implicit": "Consider the region where cities like Tikal and Chichen Itza were built.",
+      "explicit": "Contrast the location of these ruins with the Andean region.",
+      "updatedAt": "2026-12-09T05:19:45.643Z"
+    },
+    "mxbi21il55c5e3p": {
+      "vague": "Think about American presidential history.",
+      "implicit": "Consider the leader during the Civil War era.",
+      "explicit": "Verify if the executive was the first to be killed in office.",
+      "updatedAt": "2026-12-09T05:19:45.643Z"
+    },
+    "mxbi21imqwgr9b5": {
+      "vague": "Think about religious shifts in Europe.",
+      "implicit": "Consider the monk who posted his theses on a church door.",
+      "explicit": "Evaluate the early 16th-century timeline of this event.",
+      "updatedAt": "2026-12-09T05:19:45.643Z"
+    },
+    "mxbi21im7sy31lk": {
+      "vague": "Think about feudal military classes.",
+      "implicit": "Consider the culture that followed the Bushido code.",
+      "explicit": "Identify the geographical origin of this warrior caste.",
+      "updatedAt": "2026-12-09T05:19:45.643Z"
+    },
+    "mxbi21im3dt71ll": {
+      "vague": "Think about global trade infrastructure.",
+      "implicit": "Consider the waterway connecting the Mediterranean and the Red Sea.",
+      "explicit": "Verify if the opening occurred in the mid-19th century.",
+      "updatedAt": "2026-12-09T05:19:45.643Z"
+    },
+    "mxbi21ipzsejqa9": {
+      "vague": "Think about major pre-Columbian empires.",
+      "implicit": "Consider the civilization that dominated the Andes mountains.",
+      "explicit": "Verify if this empire was centered in the western part of the southern continent.",
+      "updatedAt": "2026-12-09T05:19:45.643Z"
+    },
+    "mxbi21iqz2r1sxy": {
+      "vague": "Think about constitutional history.",
+      "implicit": "Consider the document that limited royal power at Runnymede.",
+      "explicit": "Identify the monarch forced to seal this charter in 1215.",
+      "updatedAt": "2026-12-09T05:19:45.644Z"
+    },
+    "mxbi21iqvfgveit": {
+      "vague": "Think about imperial palaces.",
+      "implicit": "Consider the location of the home of Chinese emperors.",
+      "explicit": "Determine if the site is located in Beijing or a Japanese city.",
+      "updatedAt": "2026-12-09T05:19:45.644Z"
+    },
+    "mxbi21iqvf14xvr": {
+      "vague": "Think about historical record-keeping.",
+      "implicit": "Consider the 11th-century great survey of land and assets.",
+      "explicit": "Verify if the monarch who ordered the survey was the Norman ruler of England.",
+      "updatedAt": "2026-12-09T05:19:45.644Z"
+    },
+    "mxbi21iqh7tco7m": {
+      "vague": "Think about American executive actions.",
+      "implicit": "Consider the order that changed the legal status of enslaved people.",
+      "explicit": "Verify the year this proclamation was issued during the Civil War.",
+      "updatedAt": "2026-12-09T05:19:45.644Z"
+    },
+    "mxbi21iq8qdqpxl": {
+      "vague": "Think about Japanese historical eras.",
+      "implicit": "Consider the period of isolation led by a military dynasty.",
+      "explicit": "Assess if the rule lasted from the early 1600s to the mid-1800s.",
+      "updatedAt": "2026-12-09T05:19:45.644Z"
+    },
+    "mxbi21iqx9c5k5z": {
+      "vague": "Think about international agreements.",
+      "implicit": "Consider the treaty that concluded the first global conflict.",
+      "explicit": "Distinguish between the 1919 treaty and the geopolitical struggle of the late 20th century.",
+      "updatedAt": "2026-12-09T05:19:45.644Z"
+    },
+    "mxbi21ir2bc6pfb": {
+      "vague": "Think about massive defensive structures.",
+      "implicit": "Consider the dynasty that fortified the northern border of China.",
+      "explicit": "Verify if the majority of the stone construction dates to the 14th-17th centuries.",
+      "updatedAt": "2026-12-09T05:19:45.645Z"
+    },
+    "mxbi21ir97mlhd8": {
+      "vague": "Think about Cold War rhetoric.",
+      "implicit": "Consider the famous speech delivered in Fulton, Missouri.",
+      "explicit": "Identify the British statesman who popularized this metaphorical barrier.",
+      "updatedAt": "2026-12-09T05:19:45.645Z"
     }
   }
 }
