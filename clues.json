@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:09:25.090Z",
+  "publishedAt": "2026-12-09T05:09:33.814Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -452,6 +452,156 @@
       "implicit": "The verb relates to looking for something.",
       "explicit": "A six-letter word starting with 's' and ending in 't'.",
       "updatedAt": "2026-12-09T05:09:24.777Z"
+    },
+    "mxbaaeme8ny4b7u": {
+      "vague": "Consider the difference between a verb and a noun.",
+      "implicit": "The word functions as an action performed upon an object.",
+      "explicit": "It describes an influence exerted on something else.",
+      "updatedAt": "2026-12-09T05:09:33.226Z"
+    },
+    "mxbaaemefjnhgjk": {
+      "vague": "Think about Greek-derived words ending in -is.",
+      "implicit": "The plural form changes the internal vowel sound.",
+      "explicit": "Replace the final 'is' with 'es'.",
+      "updatedAt": "2026-12-09T05:09:33.226Z"
+    },
+    "mxbaaemejwsh92l": {
+      "vague": "Look for a stylistic device involving sound.",
+      "implicit": "The focus is on the repetition of initial consonant sounds.",
+      "explicit": "The phrase features multiple words starting with the same letter.",
+      "updatedAt": "2026-12-09T05:09:33.226Z"
+    },
+    "mxbaaeme4b0i3s3": {
+      "vague": "Consider the frequency of a lunar event.",
+      "implicit": "It describes something that happens with very low probability.",
+      "explicit": "It means something occurs almost never.",
+      "updatedAt": "2026-12-09T05:09:33.226Z"
+    },
+    "mxbaaeme2b9fspo": {
+      "vague": "Identify a verb form acting as a noun.",
+      "implicit": "The word ends in -ing and describes an activity.",
+      "explicit": "It is the noun form of the action of moving through water.",
+      "updatedAt": "2026-12-09T05:09:33.228Z"
+    },
+    "mxbaaeme8mzbb5m": {
+      "vague": "This word is an irregular comparative adjective.",
+      "implicit": "It is not formed by adding -er or using 'more'.",
+      "explicit": "It is the comparative form of the word describing something of poor quality.",
+      "updatedAt": "2026-12-09T05:09:33.228Z"
+    },
+    "mxbaaemer86p5ce": {
+      "vague": "Look for a clause that provides extra information about a noun.",
+      "implicit": "It is introduced by a pronoun like 'who' or 'that'.",
+      "explicit": "The sentence includes a clause describing a specific person.",
+      "updatedAt": "2026-12-09T05:09:33.229Z"
+    },
+    "mxbaaemebrqo60m": {
+      "vague": "Consider words related to providing relief.",
+      "implicit": "It is a formal verb for reducing pain or difficulty.",
+      "explicit": "It starts with an 'A' and means to ease a burden.",
+      "updatedAt": "2026-12-09T05:09:33.229Z"
+    },
+    "mxbaaemeo6286lr": {
+      "vague": "The word contains two vowels that are often confused in spelling.",
+      "implicit": "It features a 'par' in the middle of the word.",
+      "explicit": "Remember the phrase 'there is a rat in this word'.",
+      "updatedAt": "2026-12-09T05:09:33.229Z"
+    },
+    "mxbaaemep2t70ka": {
+      "vague": "Distinguish between countable and uncountable nouns.",
+      "implicit": "Use this term when you can count the items individually.",
+      "explicit": "It is used for items that can be enumerated one by one.",
+      "updatedAt": "2026-12-09T05:09:33.229Z"
+    },
+    "mxbaaemegfya0vs": {
+      "vague": "Consider what happens when letters are removed.",
+      "implicit": "It indicates a missing character in a contraction.",
+      "explicit": "It marks where letters have been taken out to shorten a phrase.",
+      "updatedAt": "2026-12-09T05:09:33.229Z"
+    },
+    "mxbaaemeidgn07q": {
+      "vague": "Identify a word that expresses necessity or advice.",
+      "implicit": "It is an auxiliary verb used before a main verb.",
+      "explicit": "It is often used to suggest what is the right thing to do.",
+      "updatedAt": "2026-12-09T05:09:33.232Z"
+    },
+    "mxbaaemeagn6fn4": {
+      "vague": "Think about accuracy and precision.",
+      "implicit": "The phrase describes someone identifying the core truth.",
+      "explicit": "It means to be perfectly correct in one's assessment.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaemehb4y9ms": {
+      "vague": "Look for a construction involving 'will have'.",
+      "implicit": "It indicates an action completed before a future point.",
+      "explicit": "The verb phrase combines future time with a completed state.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaemeqoygr57": {
+      "vague": "Consider a state of hesitation.",
+      "implicit": "It describes someone who does not want to do something.",
+      "explicit": "It is a synonym for not being prepared or keen.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaeme6i6plzo": {
+      "vague": "Consider foreign loanwords ending in -on.",
+      "implicit": "The plural form ends in -a.",
+      "explicit": "It replaces the 'on' suffix with an 'a'.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaemeza576ij": {
+      "vague": "Look for a sentence with a recipient of an action.",
+      "implicit": "The structure involves a subject, a verb, a recipient, and an object.",
+      "explicit": "The sentence identifies who received the item being given.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaeme9jrvr2m": {
+      "vague": "Think about the absence of something.",
+      "implicit": "This suffix indicates a lack or deficiency.",
+      "explicit": "It means the state of being devoid of a quality.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaemeeqdgko0": {
+      "vague": "Identify the subject pronoun for a person.",
+      "implicit": "Use this word when the person is performing the action.",
+      "explicit": "It is the interrogative pronoun used for the subject of a verb.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaemedsrmc7x": {
+      "vague": "Consider the antonym of something fleeting.",
+      "implicit": "It describes something that is intended to last forever.",
+      "explicit": "It means enduring or lasting indefinitely.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaemend4egfe": {
+      "vague": "Think about words that mimic sounds.",
+      "implicit": "The word sounds like the action it describes.",
+      "explicit": "It is the sound a flying insect makes.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaeme9eoreso": {
+      "vague": "Consider the grammatical number of the subject.",
+      "implicit": "Despite its ending, this noun is treated as singular.",
+      "explicit": "The word refers to a collection of information, not a plural count.",
+      "updatedAt": "2026-12-09T05:09:33.233Z"
+    },
+    "mxbaaemeaikxzo3": {
+      "vague": "Look for two independent clauses joined together.",
+      "implicit": "It uses a coordinating conjunction to link two complete thoughts.",
+      "explicit": "The sentence contains two separate clauses connected by a comma and a conjunction.",
+      "updatedAt": "2026-12-09T05:09:33.234Z"
+    },
+    "mxbaaemea8jq2bk": {
+      "vague": "Think about the mood used for suggestions.",
+      "implicit": "It is the base form of the verb regardless of the subject.",
+      "explicit": "It is the uninflected form used after 'that' in a request.",
+      "updatedAt": "2026-12-09T05:09:33.234Z"
+    },
+    "mxbaaemel7oc3f9": {
+      "vague": "Consider words meaning 'everywhere'.",
+      "implicit": "It describes something found in all places simultaneously.",
+      "explicit": "It is a formal term for being present everywhere.",
+      "updatedAt": "2026-12-09T05:09:33.234Z"
     }
   }
 }
