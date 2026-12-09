@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:11:38.532Z",
+  "publishedAt": "2026-12-09T06:11:58.158Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -31616,6 +31616,156 @@
       "implicit": "It involves the loss of coherence due to environmental interaction.",
       "explicit": "This process explains why large-scale objects do not exhibit superposition.",
       "updatedAt": "2026-12-09T06:11:38.276Z"
+    },
+    "mxbk8kebsnjrsp2": {
+      "vague": "Consider the behavior of systems at absolute zero.",
+      "implicit": "Refers to the baseline vibrational state of a system.",
+      "explicit": "Relates to the residual motion remaining when thermal energy is removed.",
+      "updatedAt": "2026-12-09T06:11:57.908Z"
+    },
+    "mxbk8kecakmzfw5": {
+      "vague": "Think about early 20th-century atomic experiments.",
+      "implicit": "Involves the deflection of silver atoms in a magnetic field.",
+      "explicit": "Named after the two physicists who discovered intrinsic angular momentum.",
+      "updatedAt": "2026-12-09T06:11:57.908Z"
+    },
+    "mxbk8kedqs4uo7a": {
+      "vague": "Consider the mathematical representation of quantum states.",
+      "implicit": "Involves complex numbers in the Schrödinger equation.",
+      "explicit": "The function describing a system often requires an imaginary component.",
+      "updatedAt": "2026-12-09T06:11:57.908Z"
+    },
+    "mxbk8keep39tv5c": {
+      "vague": "Relates to how waves interact with each other.",
+      "implicit": "Constructive and destructive patterns are fundamental to this technology.",
+      "explicit": "The process of combining wave amplitudes to perform calculations.",
+      "updatedAt": "2026-12-09T06:11:57.908Z"
+    },
+    "mxbk8kefsnpsvfs": {
+      "vague": "Think about the structure of an atom.",
+      "implicit": "Energy levels are restricted to specific, discrete values.",
+      "explicit": "Electrons occupy quantized shells rather than a smooth range.",
+      "updatedAt": "2026-12-09T06:11:57.909Z"
+    },
+    "mxbk8kegz2vojnl": {
+      "vague": "Relates to interpreting mathematical formalisms.",
+      "implicit": "Connects the mathematical description to physical observation.",
+      "explicit": "Provides the statistical interpretation of the amplitude squared.",
+      "updatedAt": "2026-12-09T06:11:57.909Z"
+    },
+    "mxbk8kegb2owz8b": {
+      "vague": "Consider how we measure physical properties.",
+      "implicit": "Mathematical objects act upon the state vector to yield values.",
+      "explicit": "Linear transformations represent physical quantities like momentum or position.",
+      "updatedAt": "2026-12-09T06:11:57.909Z"
+    },
+    "mxbk8keh1p9ya32": {
+      "vague": "Refers to limits on measurement precision.",
+      "implicit": "One of the fundamental trade-offs in physical variables.",
+      "explicit": "Relates the duration of a process to the precision of its measurement.",
+      "updatedAt": "2026-12-09T06:11:57.909Z"
+    },
+    "mxbk8keiqshfdh1": {
+      "vague": "Concerns the classification of subatomic particles.",
+      "implicit": "Distinguishes between particles with half-integer and integer spin.",
+      "explicit": "Particles obeying the Pauli principle possess half-integer values.",
+      "updatedAt": "2026-12-09T06:11:57.909Z"
+    },
+    "mxbk8kej4i0zo0v": {
+      "vague": "Relates to fluctuations in empty space.",
+      "implicit": "Arises from the uncertainty principle allowing brief energy violations.",
+      "explicit": "Short-lived entities that manifest due to vacuum energy fluctuations.",
+      "updatedAt": "2026-12-09T06:11:57.909Z"
+    },
+    "mxbk8kej2tm44f9": {
+      "vague": "Concerns the measurement problem in physics.",
+      "implicit": "Suggests that every outcome of a measurement occurs in a distinct reality.",
+      "explicit": "Proposes a branching structure to explain quantum outcomes.",
+      "updatedAt": "2026-12-09T06:11:57.909Z"
+    },
+    "mxbk8kek5ss8gik": {
+      "vague": "Concerns the mathematical framework of quantum systems.",
+      "implicit": "The space is a complex vector space with an inner product.",
+      "explicit": "The formal name for the infinite-dimensional space housing state vectors.",
+      "updatedAt": "2026-12-09T06:11:57.910Z"
+    },
+    "mxbk8kel2e29ut5": {
+      "vague": "Relates to the fundamental speed limit of the universe.",
+      "implicit": "A core postulate of Einstein's theory of relativity.",
+      "explicit": "The velocity of electromagnetic radiation is invariant for all observers.",
+      "updatedAt": "2026-12-09T06:11:57.910Z"
+    },
+    "mxbk8kenk1lx92b": {
+      "vague": "Concerns properties of linear operators.",
+      "implicit": "A specific class of operators used for physical observables.",
+      "explicit": "The spectral theorem dictates the nature of these values for self-adjoint operators.",
+      "updatedAt": "2026-12-09T06:11:57.910Z"
+    },
+    "mxbk8keo9bf3eyn": {
+      "vague": "Describes a non-local connection between particles.",
+      "implicit": "The state of one particle cannot be described independently of the other.",
+      "explicit": "A single composite wavefunction describes the system regardless of distance.",
+      "updatedAt": "2026-12-09T06:11:57.910Z"
+    },
+    "mxbk8keqxuu7elh": {
+      "vague": "Concerns the unification of physical theories.",
+      "implicit": "Merges quantum principles with the geometry of spacetime.",
+      "explicit": "The framework describing interactions via quantized fields in Minkowski space.",
+      "updatedAt": "2026-12-09T06:11:57.910Z"
+    },
+    "mxbk8ker2wkpi7y": {
+      "vague": "Relates to the order of operations in mathematics.",
+      "implicit": "The difference between AB and BA for two operators.",
+      "explicit": "Non-zero results indicate that two properties cannot be measured simultaneously.",
+      "updatedAt": "2026-12-09T06:11:57.910Z"
+    },
+    "mxbk8kes66p1vl6": {
+      "vague": "Concerns the nature of matter and light.",
+      "implicit": "Applies to all particles with mass, not just subatomic ones.",
+      "explicit": "The De Broglie hypothesis extends this property to all matter.",
+      "updatedAt": "2026-12-09T06:11:57.910Z"
+    },
+    "mxbk8ketbym34me": {
+      "vague": "Relates to the statistical nature of quantum mechanics.",
+      "implicit": "The absolute value squared of the amplitude gives the likelihood.",
+      "explicit": "The Born rule defines the relationship between the state and its measurement.",
+      "updatedAt": "2026-12-09T06:11:57.910Z"
+    },
+    "mxbk8keur29eizv": {
+      "vague": "Concerns the current limitations of physics.",
+      "implicit": "The four fundamental forces are not yet fully unified.",
+      "explicit": "General relativity and the quantum framework remain mathematically incompatible.",
+      "updatedAt": "2026-12-09T06:11:57.911Z"
+    },
+    "mxbk8kevzh467ry": {
+      "vague": "Relates to the time evolution of a system.",
+      "implicit": "The system's energy remains constant over time.",
+      "explicit": "An eigenstate of the Hamiltonian where the probability distribution is constant.",
+      "updatedAt": "2026-12-09T06:11:57.911Z"
+    },
+    "mxbk8kew5png2r1": {
+      "vague": "Concerns the arrangement of electrons in atoms.",
+      "implicit": "Restricts the occupancy of quantum states by identical particles.",
+      "explicit": "States that two identical fermions cannot occupy the same quantum state simultaneously.",
+      "updatedAt": "2026-12-09T06:11:57.911Z"
+    },
+    "mxbk8kexrqjb97r": {
+      "vague": "Relates to the security of information.",
+      "implicit": "Prevents the perfect replication of an unknown quantum state.",
+      "explicit": "The fundamental limitation that enables secure quantum key distribution.",
+      "updatedAt": "2026-12-09T06:11:57.911Z"
+    },
+    "mxbk8kez87u5iqu": {
+      "vague": "Concerns the energy of a confined system.",
+      "implicit": "The lowest energy level is not zero due to uncertainty.",
+      "explicit": "The residual energy of a system at its lowest possible state is non-zero.",
+      "updatedAt": "2026-12-09T06:11:57.911Z"
+    },
+    "mxbk8kf21irh5iv": {
+      "vague": "Concerns the coexistence of multiple states.",
+      "implicit": "A linear combination of states is a valid state itself.",
+      "explicit": "The addition of wavefunctions does not imply a change in total system energy.",
+      "updatedAt": "2026-12-09T06:11:57.911Z"
     }
   }
 }
