@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:17:14.396Z",
+  "publishedAt": "2026-12-09T06:17:39.232Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -33224,6 +33224,150 @@
       "implicit": "Complexity classes specific to quantum machines.",
       "explicit": "One is the quantum version of P, the other is the quantum version of NP.",
       "updatedAt": "2026-12-09T06:17:14.127Z"
+    },
+    "mxbk9pff6lazuuo": {
+      "vague": "Consider computational efficiency.",
+      "implicit": "Relates to how quickly a task finishes as input size grows.",
+      "explicit": "Think about algebraic scaling versus power-of-two scaling.",
+      "updatedAt": "2026-12-09T06:17:38.907Z"
+    },
+    "mxbk9pfgtpzq50d": {
+      "vague": "Focus on secure information exchange.",
+      "implicit": "Methods for sharing secret keys using light particles.",
+      "explicit": "One method relies on physical state preparation, the other on non-local correlations.",
+      "updatedAt": "2026-12-09T06:17:38.907Z"
+    },
+    "mxbk9pfg1plrvzf": {
+      "vague": "Architectures for processing information.",
+      "implicit": "How operations are ordered and applied to data.",
+      "explicit": "One uses discrete logic units, the other relies on sequential state manipulation.",
+      "updatedAt": "2026-12-09T06:17:38.907Z"
+    },
+    "mxbk9pfhpsvfun6": {
+      "vague": "How particles influence each other.",
+      "implicit": "Forces acting between microscopic entities.",
+      "explicit": "Relates to particle swapping and magnetic field alignment.",
+      "updatedAt": "2026-12-09T06:17:38.907Z"
+    },
+    "mxbk9pficq8i2nw": {
+      "vague": "Changes in system states.",
+      "implicit": "Discontinuities in thermodynamic properties.",
+      "explicit": "Distinguished by the presence or absence of latent heat.",
+      "updatedAt": "2026-12-09T06:17:38.907Z"
+    },
+    "mxbk9pflc91n1lk": {
+      "vague": "Nanoscale semiconductor structures.",
+      "implicit": "Methods of fabrication for tiny crystals.",
+      "explicit": "One grows naturally in a solution, the other is chemically synthesized.",
+      "updatedAt": "2026-12-09T06:17:38.908Z"
+    },
+    "mxbk9pfnbh5p2jb": {
+      "vague": "Maintenance of phase relationships.",
+      "implicit": "Relates to the persistence of wave-like properties.",
+      "explicit": "One concerns the duration of phase, the other its location.",
+      "updatedAt": "2026-12-09T06:17:38.908Z"
+    },
+    "mxbk9pfotlwca29": {
+      "vague": "Storing information in microscopic systems.",
+      "implicit": "Devices or media for holding quantum states.",
+      "explicit": "One uses collections of gas atoms, the other uses crystal impurities.",
+      "updatedAt": "2026-12-09T06:17:38.908Z"
+    },
+    "mxbk9pfpajvcze0": {
+      "vague": "Converting signals between domains.",
+      "implicit": "Bridging different physical platforms.",
+      "explicit": "One involves light and motion, the other light and electrical fields.",
+      "updatedAt": "2026-12-09T06:17:38.908Z"
+    },
+    "mxbk9pfqcbkxc5s": {
+      "vague": "Global properties of systems.",
+      "implicit": "Features that remain invariant under deformation.",
+      "explicit": "One involves paths of particles, the other a mathematical invariant of curvature.",
+      "updatedAt": "2026-12-09T06:17:38.908Z"
+    },
+    "mxbk9pfrlrym3k9": {
+      "vague": "Unifying fundamental physics.",
+      "implicit": "Attempting to reconcile large and small scale laws.",
+      "explicit": "One uses one-dimensional objects, the other quantizes the geometry of spacetime.",
+      "updatedAt": "2026-12-09T06:17:38.908Z"
+    },
+    "mxbk9pfs1x2y8yu": {
+      "vague": "Quantifying non-classical correlations.",
+      "implicit": "Mathematical metrics for entanglement strength.",
+      "explicit": "One is based on the partial transpose, the other on the overlap of states.",
+      "updatedAt": "2026-12-09T06:17:38.908Z"
+    },
+    "mxbk9pfthyiqc1q": {
+      "vague": "Computational approaches for molecules.",
+      "implicit": "Approximating the behavior of electronic systems.",
+      "explicit": "One is a mean-field approximation, the other focuses on electron density.",
+      "updatedAt": "2026-12-09T06:17:38.908Z"
+    },
+    "mxbk9pfu3d74pdz": {
+      "vague": "Measuring complexity in logic.",
+      "implicit": "Counting specific operations in a sequence.",
+      "explicit": "Focuses on the frequency of specific fundamental logic units.",
+      "updatedAt": "2026-12-09T06:17:38.909Z"
+    },
+    "mxbk9pfv63ilcsm": {
+      "vague": "Classification by operand count.",
+      "implicit": "How many units are involved in an operation.",
+      "explicit": "Distinguishes between acting on one versus acting on multiple items.",
+      "updatedAt": "2026-12-09T06:17:38.909Z"
+    },
+    "mxbk9pfxq0r43af": {
+      "vague": "Movement patterns of particles.",
+      "implicit": "Stochastic processes on a lattice.",
+      "explicit": "One occurs in fixed steps, the other flows through time.",
+      "updatedAt": "2026-12-09T06:17:38.909Z"
+    },
+    "mxbk9pg0nff77so": {
+      "vague": "Improving state quality.",
+      "implicit": "Techniques to remove noise or errors.",
+      "explicit": "One involves extracting pure states, the other is a formal procedure for correction.",
+      "updatedAt": "2026-12-09T06:17:38.909Z"
+    },
+    "mxbk9pg5zex9c1c": {
+      "vague": "Fundamental units of data.",
+      "implicit": "The basic building blocks of information.",
+      "explicit": "One is the standard two-state unit, the other has three states.",
+      "updatedAt": "2026-12-09T06:17:38.909Z"
+    },
+    "mxbk9t6yirnjyq8": {
+      "vague": "Characterizing electron orbitals.",
+      "implicit": "Labels for energy, shape, orientation, and intrinsic property.",
+      "explicit": "Includes the principal, angular momentum, magnetic, and intrinsic angular momentum values.",
+      "updatedAt": "2026-12-09T06:17:38.909Z"
+    },
+    "mxbk9t73t8408xm": {
+      "vague": "Particles following exclusion principles.",
+      "implicit": "Matter particles that cannot occupy the same state.",
+      "explicit": "Includes the building blocks of atomic nuclei and the orbiting negative charges.",
+      "updatedAt": "2026-12-09T06:17:38.910Z"
+    },
+    "mxbk9t76y9tmt1e": {
+      "vague": "Interactions in the universe.",
+      "implicit": "Fundamental ways particles affect one another.",
+      "explicit": "Includes the attraction of mass, the interaction of charges, and the binding of nuclei.",
+      "updatedAt": "2026-12-09T06:17:38.910Z"
+    },
+    "mxbk9t7bee69k1h": {
+      "vague": "Particles with integer spin.",
+      "implicit": "Force-carrying particles.",
+      "explicit": "Includes the carrier of light and the carrier of the strong force.",
+      "updatedAt": "2026-12-09T06:17:38.910Z"
+    },
+    "mxbk9t7gwqhr0c8": {
+      "vague": "Constituents of the atom.",
+      "implicit": "Particles found in the nucleus.",
+      "explicit": "The heavy components that define atomic mass.",
+      "updatedAt": "2026-12-09T06:17:38.910Z"
+    },
+    "mxbk9t7jlo2nzdn": {
+      "vague": "Direction of angular momentum.",
+      "implicit": "Binary states of particle orientation.",
+      "explicit": "The two primary orientations relative to a magnetic field.",
+      "updatedAt": "2026-12-09T06:17:38.910Z"
     }
   }
 }
