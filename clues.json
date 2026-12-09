@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:36:02.290Z",
+  "publishedAt": "2026-12-09T05:36:17.734Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -16436,6 +16436,156 @@
       "implicit": "The narrative is told through the internal monologues of six characters.",
       "explicit": "The author is a key figure in the Bloomsbury Group.",
       "updatedAt": "2026-12-09T05:36:02.020Z"
+    },
+    "mxbjb9m57r4m2tg": {
+      "vague": "Consider a famous semiotician and philosopher.",
+      "implicit": "This work is a historical murder mystery set in a 14th-century monastery.",
+      "explicit": "The author is an Italian academic known for his scholarly approach to medieval fiction.",
+      "updatedAt": "2026-12-09T05:36:17.407Z"
+    },
+    "mxbjb9m6xopmgu8": {
+      "vague": "Think of a Nobel Prize-winning Portuguese author.",
+      "implicit": "The story depicts a sudden, inexplicable epidemic affecting a city's population.",
+      "explicit": "This writer is famous for his unique punctuation style and allegorical narratives.",
+      "updatedAt": "2026-12-09T05:36:17.407Z"
+    },
+    "mxbjb9m6i1zgeje": {
+      "vague": "Focus on a German-Swiss writer interested in psychoanalysis.",
+      "implicit": "The narrative explores the psyche of a man caught between bourgeois life and his inner animalistic nature.",
+      "explicit": "The protagonist is Harry Haller, a man struggling with his dual identity.",
+      "updatedAt": "2026-12-09T05:36:17.408Z"
+    },
+    "mxbjb9m7i0f4iv3": {
+      "vague": "Consider a Caribbean-born writer.",
+      "implicit": "This work serves as a post-colonial prequel to a famous Victorian classic.",
+      "explicit": "The story focuses on the early life and marriage of Antoinette Cosway.",
+      "updatedAt": "2026-12-09T05:36:17.408Z"
+    },
+    "mxbjb9m8hi63pcl": {
+      "vague": "Think of an Italian author known for existential themes.",
+      "implicit": "The plot involves a soldier waiting for an enemy that never arrives at a remote fortress.",
+      "explicit": "The narrative is a meditation on the passage of time and the futility of military life.",
+      "updatedAt": "2026-12-09T05:36:17.408Z"
+    },
+    "mxbjb9m9h0h8xe9": {
+      "vague": "Consider a seminal work of Mexican literature.",
+      "implicit": "The story follows a man searching for his father in a ghost-filled town.",
+      "explicit": "This short, fragmented masterpiece is a cornerstone of magical realism.",
+      "updatedAt": "2026-12-09T05:36:17.408Z"
+    },
+    "mxbjb9ma7m5pkhr": {
+      "vague": "Look toward a Portuguese modernist poet.",
+      "implicit": "This is a collection of fragmented, introspective journal entries.",
+      "explicit": "The text is attributed to a fictional assistant bookkeeper living in Lisbon.",
+      "updatedAt": "2026-12-09T05:36:17.409Z"
+    },
+    "mxbjb9mazrooofb": {
+      "vague": "Consider a German writer known for his prose on memory and travel.",
+      "implicit": "The narrative follows a man discovering his forgotten Jewish heritage through photographs.",
+      "explicit": "The author is celebrated for blending fiction with historical documentation and images.",
+      "updatedAt": "2026-12-09T05:36:17.409Z"
+    },
+    "mxbjbd1znfwwffj": {
+      "vague": "Think of the foundations of Western literature.",
+      "implicit": "This ancient epic recounts a long journey home after a major war.",
+      "explicit": "The protagonist is a king of Ithaca returning from Troy.",
+      "updatedAt": "2026-12-09T05:36:17.409Z"
+    },
+    "mxbjbd238udwm2y": {
+      "vague": "Consider a famous Victorian detective.",
+      "implicit": "The address is a well-known London residence in fiction.",
+      "explicit": "This street address is shared with the detective's loyal companion, Dr. Watson.",
+      "updatedAt": "2026-12-09T05:36:17.410Z"
+    },
+    "mxbjbd24tc15qx1": {
+      "vague": "Think of a classic Gothic horror story.",
+      "implicit": "The plot centers on a nobleman from Transylvania.",
+      "explicit": "The creator of this epistolary novel was an Irish author.",
+      "updatedAt": "2026-12-09T05:36:17.410Z"
+    },
+    "mxbjbd24o38649n": {
+      "vague": "Consider a fantasy classic set in Middle-earth.",
+      "implicit": "The story follows a small creature on a quest to find a ring.",
+      "explicit": "This work was written by a professor of Anglo-Saxon at Oxford.",
+      "updatedAt": "2026-12-09T05:36:17.410Z"
+    },
+    "mxbjbd258s9dms1": {
+      "vague": "Think of a Pulitzer Prize-winning American novel.",
+      "implicit": "The story centers on racial injustice in a small Southern town.",
+      "explicit": "The setting is the fictional county of Maycomb.",
+      "updatedAt": "2026-12-09T05:36:17.411Z"
+    },
+    "mxbjbd25pyjsncr": {
+      "vague": "Consider a famous Gothic novel written in the early 19th century.",
+      "implicit": "The author was the daughter of two prominent philosophers.",
+      "explicit": "She wrote this while staying at a villa near Lake Geneva.",
+      "updatedAt": "2026-12-09T05:36:17.411Z"
+    },
+    "mxbjbd266ukdyk1": {
+      "vague": "Think of a famous American poet from the 19th century.",
+      "implicit": "The poem is known for its melancholic tone and repeating refrain.",
+      "explicit": "The author is synonymous with macabre short stories and detective fiction.",
+      "updatedAt": "2026-12-09T05:36:17.411Z"
+    },
+    "mxbjbd27e2yzvqr": {
+      "vague": "Consider a dystopian novel about a future society.",
+      "implicit": "The government controls citizens through conditioning and a specific mood-altering substance.",
+      "explicit": "The substance is used to suppress negative emotions in the World State.",
+      "updatedAt": "2026-12-09T05:36:17.411Z"
+    },
+    "mxbjbd28fp61t5n": {
+      "vague": "Think of a Nobel Prize-winning American author.",
+      "implicit": "The story depicts an aging fisherman's struggle with a giant marlin.",
+      "explicit": "This short novel was written by the author of A Farewell to Arms.",
+      "updatedAt": "2026-12-09T05:36:17.411Z"
+    },
+    "mxbjbd2ao2mnzj0": {
+      "vague": "Consider a historical novel by Charles Dickens.",
+      "implicit": "The plot takes place during the French Revolution.",
+      "explicit": "The two cities in the title are London and Paris.",
+      "updatedAt": "2026-12-09T05:36:17.411Z"
+    },
+    "mxbjbd2bsj7m8ds": {
+      "vague": "Think of a classic American novel about migration.",
+      "implicit": "The story follows the Joad family traveling west.",
+      "explicit": "The author is John Steinbeck.",
+      "updatedAt": "2026-12-09T05:36:17.411Z"
+    },
+    "mxbjbd2c2payzpe": {
+      "vague": "Consider a massive Russian epic.",
+      "implicit": "The narrative covers the Napoleonic era in Russia.",
+      "explicit": "The author is the same person who wrote Anna Karenina.",
+      "updatedAt": "2026-12-09T05:36:17.411Z"
+    },
+    "mxbjbd2chibp113": {
+      "vague": "Think of a famous British novelist of the Regency era.",
+      "implicit": "The character is the protagonist of a different novel by the same author.",
+      "explicit": "The heroine of Pride and Prejudice does not appear in the novel about the matchmaker.",
+      "updatedAt": "2026-12-09T05:36:17.412Z"
+    },
+    "mxbjbd2dn3kp7xp": {
+      "vague": "Consider a modernist masterpiece published in 1922.",
+      "implicit": "The entire novel takes place over the course of a single day.",
+      "explicit": "The city is the capital of Ireland.",
+      "updatedAt": "2026-12-09T05:36:17.412Z"
+    },
+    "mxbjbd2dkx6d3i8": {
+      "vague": "Think of a Pulitzer Prize-winning American author.",
+      "implicit": "The story explores the trauma of slavery and its lasting effects.",
+      "explicit": "The author is a Nobel laureate known for works like Song of Solomon.",
+      "updatedAt": "2026-12-09T05:36:17.412Z"
+    },
+    "mxbjbd2el0m4bcf": {
+      "vague": "Consider a satirical war novel.",
+      "implicit": "The title refers to a bureaucratic paradox.",
+      "explicit": "The author is Joseph Heller.",
+      "updatedAt": "2026-12-09T05:36:17.412Z"
+    },
+    "mxbjbd2gag4x9ez": {
+      "vague": "Think of a classic Spanish novel.",
+      "implicit": "The protagonist is a deluded knight-errant.",
+      "explicit": "The title character is the knight, while the other person mentioned is his squire.",
+      "updatedAt": "2026-12-09T05:36:17.412Z"
     }
   }
 }
