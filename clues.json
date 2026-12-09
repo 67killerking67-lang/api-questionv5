@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:12:27.680Z",
+  "publishedAt": "2026-12-09T05:13:22.226Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -1916,6 +1916,156 @@
       "implicit": "The actor and the action.",
       "explicit": "The naming part and the telling part.",
       "updatedAt": "2026-12-09T05:12:27.476Z"
+    },
+    "mxbe3givwdaot9p": {
+      "vague": "Think about how we modify words to show intensity.",
+      "implicit": "These terms relate to how we scale qualities from basic to extreme.",
+      "explicit": "One is used for two items, the other for three or more.",
+      "updatedAt": "2026-12-09T05:13:21.947Z"
+    },
+    "mxbe3givt1mknkh": {
+      "vague": "Consider the building blocks of a sentence.",
+      "implicit": "Think about whether a word group can stand alone or requires more context.",
+      "explicit": "One type is self-sufficient, while the other relies on a partner to complete its meaning.",
+      "updatedAt": "2026-12-09T05:13:21.947Z"
+    },
+    "mxbe3giwzng8ify": {
+      "vague": "These are essential helping words in verb phrases.",
+      "implicit": "They are the most frequent tools for forming tenses and questions.",
+      "explicit": "The trio includes the most common state-of-being verb, the action-based helper, and the possession indicator.",
+      "updatedAt": "2026-12-09T05:13:21.947Z"
+    },
+    "mxbe3giwyqppujz": {
+      "vague": "These are classical methods of persuasion.",
+      "implicit": "They focus on the speaker's credibility, the audience's feelings, and logical reasoning.",
+      "explicit": "The terms are Greek, focusing on character, emotion, and reason.",
+      "updatedAt": "2026-12-09T05:13:21.948Z"
+    },
+    "mxbe3giwnq4s4ao": {
+      "vague": "These are words used to link parts of speech.",
+      "implicit": "They connect words, phrases, or clauses based on their relationship.",
+      "explicit": "Categories include those that join equals, those that show hierarchy, and those that work in pairs.",
+      "updatedAt": "2026-12-09T05:13:21.948Z"
+    },
+    "mxbe3giwf0hubse": {
+      "vague": "Think of ancient stage performance categories.",
+      "implicit": "These genres were defined by the Greeks to categorize theatrical tone.",
+      "explicit": "They include the serious downfall of a hero, the humorous play, and the mocking critique.",
+      "updatedAt": "2026-12-09T05:13:21.948Z"
+    },
+    "mxbe3giwrtc3j88": {
+      "vague": "These relate to the rhythmic patterns in verse.",
+      "implicit": "They describe the arrangement of stressed and unstressed syllables.",
+      "explicit": "Common patterns include the 'da-DUM', 'DUM-da', and 'da-da-DUM' sequences.",
+      "updatedAt": "2026-12-09T05:13:21.948Z"
+    },
+    "mxbe3gixyhjrneb": {
+      "vague": "These categories describe how clauses are combined.",
+      "implicit": "Think about the number and type of clauses used to build a full thought.",
+      "explicit": "The list includes the basic unit, the joined units, the dependent-heavy unit, and the combination of both.",
+      "updatedAt": "2026-12-09T05:13:21.948Z"
+    },
+    "mxbe3gixtxscmcj": {
+      "vague": "These are the fundamental building blocks of vocabulary.",
+      "implicit": "They represent the primary categories of words that carry meaning.",
+      "explicit": "These four identify things, actions, qualities, and modifications of actions.",
+      "updatedAt": "2026-12-09T05:13:21.949Z"
+    },
+    "mxbe3gix3kzt8cr": {
+      "vague": "Think about who is telling the story.",
+      "implicit": "These categories define the relationship between the narrator and the reader.",
+      "explicit": "They range from the participant, the addressed, to the observer with varying levels of knowledge.",
+      "updatedAt": "2026-12-09T05:13:21.949Z"
+    },
+    "mxbe3gixl0hhbnl": {
+      "vague": "Think about the life cycle of a story.",
+      "implicit": "These are the sequential phases of a narrative structure.",
+      "explicit": "It starts with setup, builds tension, hits the peak, eases off, and concludes.",
+      "updatedAt": "2026-12-09T05:13:21.949Z"
+    },
+    "mxbe3gixcr8sy5m": {
+      "vague": "These are the primary building blocks of written words.",
+      "implicit": "They are the letters that represent open sounds.",
+      "explicit": "They are the five letters that are not consonants.",
+      "updatedAt": "2026-12-09T05:13:21.950Z"
+    },
+    "mxbe3lvxi8r1yrg": {
+      "vague": "These are small words used to connect equal parts of a sentence.",
+      "implicit": "Think of the most common words used to add information or show contrast.",
+      "explicit": "One is for addition, the other is for showing a contradiction.",
+      "updatedAt": "2026-12-09T05:13:21.951Z"
+    },
+    "mxbe3lvxvo6vkp7": {
+      "vague": "These are short words that precede nouns to specify them.",
+      "implicit": "They define whether a noun is general or specific.",
+      "explicit": "One is for a non-specific item, the other is for a definite item.",
+      "updatedAt": "2026-12-09T05:13:21.951Z"
+    },
+    "mxbe3lvxqqrww8s": {
+      "vague": "These words point to specific things.",
+      "implicit": "They indicate proximity or distance.",
+      "explicit": "One refers to something nearby, the other to something further away.",
+      "updatedAt": "2026-12-09T05:13:21.951Z"
+    },
+    "mxbe3lvx8hz07yn": {
+      "vague": "These are the most common helping verbs.",
+      "implicit": "They are used to form perfect tenses and continuous aspects.",
+      "explicit": "They represent existence, action, and possession.",
+      "updatedAt": "2026-12-09T05:13:21.951Z"
+    },
+    "mxbe3lvx4jiq3h1": {
+      "vague": "These words join two equal parts of a sentence.",
+      "implicit": "They are part of the 'FANBOYS' group.",
+      "explicit": "They represent addition, contrast, and choice.",
+      "updatedAt": "2026-12-09T05:13:21.951Z"
+    },
+    "mxbe3lvyryjppaq": {
+      "vague": "These describe the intensity of a quality.",
+      "implicit": "They show how a word changes to compare items.",
+      "explicit": "The base form, the form for two items, and the form for the highest degree.",
+      "updatedAt": "2026-12-09T05:13:21.951Z"
+    },
+    "mxbe3lvzry6gmrc": {
+      "vague": "These marks indicate the end of a thought.",
+      "implicit": "They dictate the tone of the sentence.",
+      "explicit": "One is for a statement, one for an inquiry, and one for strong emotion.",
+      "updatedAt": "2026-12-09T05:13:21.952Z"
+    },
+    "mxbe3lvz1w11lex": {
+      "vague": "These are ways to classify sentences based on clause count.",
+      "implicit": "They distinguish between single thoughts and connected thoughts.",
+      "explicit": "The list includes the basic, the joined, and the one with a dependent clause.",
+      "updatedAt": "2026-12-09T05:13:21.952Z"
+    },
+    "mxbe3lvzv6iu57c": {
+      "vague": "These are the primary building blocks of language.",
+      "implicit": "They categorize words by their function in a sentence.",
+      "explicit": "The list includes words for things, actions, descriptions, and modifiers.",
+      "updatedAt": "2026-12-09T05:13:21.952Z"
+    },
+    "mxbe3lvzkm7rsm1": {
+      "vague": "These are verbs that express possibility or necessity.",
+      "implicit": "They are auxiliary verbs that do not change form.",
+      "explicit": "They express ability, potential, and permission.",
+      "updatedAt": "2026-12-09T05:13:21.952Z"
+    },
+    "mxbe3lvz8tu6apv": {
+      "vague": "These words connect a dependent clause to an independent one.",
+      "implicit": "They indicate relationships like cause, time, or condition.",
+      "explicit": "They include words for reason, contrast, time, and exception.",
+      "updatedAt": "2026-12-09T05:13:21.952Z"
+    },
+    "mxbe3lvzah7kvto": {
+      "vague": "These are the letters that represent open sounds.",
+      "implicit": "They are the first four in the standard set of five.",
+      "explicit": "They are the letters between B and P.",
+      "updatedAt": "2026-12-09T05:13:21.952Z"
+    },
+    "mxbe3lw2jycvkc5": {
+      "vague": "These are the letters that are not consonants.",
+      "implicit": "They are the primary sounds used in the English alphabet.",
+      "explicit": "The set of five letters that are essential for forming syllables.",
+      "updatedAt": "2026-12-09T05:13:21.952Z"
     }
   }
 }
