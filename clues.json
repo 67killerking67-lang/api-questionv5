@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:29:29.430Z",
+  "publishedAt": "2026-12-09T06:29:41.346Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -40574,6 +40574,156 @@
       "implicit": "Think about words that sound identical.",
       "explicit": "These words have the same pronunciation but different meanings and spellings.",
       "updatedAt": "2026-12-09T06:29:29.166Z"
+    },
+    "mxe62lq76fg242c": {
+      "vague": "Consider the structure of classic literature.",
+      "implicit": "Think about literary works that focus on legendary figures.",
+      "explicit": "Does this term refer to lengthy compositions centered on grand, legendary adventures?",
+      "updatedAt": "2026-12-09T06:29:41.037Z"
+    },
+    "mxe62lq8x508buc": {
+      "vague": "Consider the grammatical function of common words.",
+      "implicit": "Think about the distinction between actions and entities.",
+      "explicit": "Is this term primarily categorized as a verb in standard usage?",
+      "updatedAt": "2026-12-09T06:29:41.037Z"
+    },
+    "mxe62lq9qenprwe": {
+      "vague": "Consider how new vocabulary is formed.",
+      "implicit": "Think about combining two existing terms into one.",
+      "explicit": "Does this term describe a linguistic fusion of two distinct words into a single unit?",
+      "updatedAt": "2026-12-09T06:29:41.037Z"
+    },
+    "mxe62lqbe77mbwp": {
+      "vague": "Consider the study of rhythm in verse.",
+      "implicit": "Think about how syllables are weighted in a specific metrical unit.",
+      "explicit": "Does this term specifically denote a pair of syllables that are both heavily emphasized?",
+      "updatedAt": "2026-12-09T06:29:41.037Z"
+    },
+    "mxe62lqcj1w6vab": {
+      "vague": "Consider indirect ways of expressing ideas.",
+      "implicit": "Think about using negation to affirm a positive.",
+      "explicit": "Does this device rely on double negatives to create an understated effect?",
+      "updatedAt": "2026-12-09T06:29:41.037Z"
+    },
+    "mxe62lqdrwm0xe9": {
+      "vague": "Consider sentence construction and word relationships.",
+      "implicit": "Think about a single term governing multiple parts of a sentence.",
+      "explicit": "Does this term describe a situation where one verb or preposition applies to two different nouns?",
+      "updatedAt": "2026-12-09T06:29:41.038Z"
+    },
+    "mxe62lqevxs2jgr": {
+      "vague": "Consider how we refer to things indirectly.",
+      "implicit": "Think about substituting a related concept for the thing itself.",
+      "explicit": "Does this device use a closely associated attribute to represent an object or person?",
+      "updatedAt": "2026-12-09T06:29:41.038Z"
+    },
+    "mxe62lqfeyiiv30": {
+      "vague": "Consider the rhythmic patterns in poetry.",
+      "implicit": "Think about the sequence of emphasis within a two-syllable foot.",
+      "explicit": "Is this foot defined as having a light emphasis followed by a heavy one?",
+      "updatedAt": "2026-12-09T06:29:41.038Z"
+    },
+    "mxe62lqgwigu1p0": {
+      "vague": "Consider stylistic repetition in language.",
+      "implicit": "Think about using different forms of the same root word.",
+      "explicit": "Does this term involve repeating words that share a common etymological origin?",
+      "updatedAt": "2026-12-09T06:29:41.038Z"
+    },
+    "mxe62lqhz8vv2cb": {
+      "vague": "Consider the arrangement of ideas in a sentence.",
+      "implicit": "Think about the order of elements in a mirrored structure.",
+      "explicit": "Does this device involve reversing the order of concepts in a balanced phrase?",
+      "updatedAt": "2026-12-09T06:29:41.038Z"
+    },
+    "mxe62lqij628kwb": {
+      "vague": "Consider how sentences conclude or break off.",
+      "implicit": "Think about an intentional silence in communication.",
+      "explicit": "Does this term describe the act of leaving a thought unfinished for dramatic effect?",
+      "updatedAt": "2026-12-09T06:29:41.039Z"
+    },
+    "mxe62lqj1tyftmq": {
+      "vague": "Consider how words change their grammatical roles.",
+      "implicit": "Think about using a noun as if it were an action.",
+      "explicit": "Does this term describe the process of shifting a word into a different part of speech?",
+      "updatedAt": "2026-12-09T06:29:41.039Z"
+    },
+    "mxe62lqk2caq2ou": {
+      "vague": "Consider rhetorical strategies for persuasion.",
+      "implicit": "Think about mentioning something by claiming you will not discuss it.",
+      "explicit": "Does this device emphasize a subject by pretending to pass over it?",
+      "updatedAt": "2026-12-09T06:29:41.039Z"
+    },
+    "mxe62lqk2qipo8n": {
+      "vague": "Consider the use of scale in descriptions.",
+      "implicit": "Think about how a speaker might downplay something.",
+      "explicit": "Does this term refer to the act of diminishing the significance of a subject?",
+      "updatedAt": "2026-12-09T06:29:41.039Z"
+    },
+    "mxe62lqlqimwyyo": {
+      "vague": "Consider the placement of repeated words.",
+      "implicit": "Think about where repetition occurs in a sequence of clauses.",
+      "explicit": "Does this term describe repeating a word at the start of consecutive phrases?",
+      "updatedAt": "2026-12-09T06:29:41.039Z"
+    },
+    "mxe62lqmddo9w34": {
+      "vague": "Consider how sentences are built.",
+      "implicit": "Think about the relationship between main and dependent ideas.",
+      "explicit": "Does this term describe a style where clauses are layered through subordination?",
+      "updatedAt": "2026-12-09T06:29:41.039Z"
+    },
+    "mxe62lqne4i9zuj": {
+      "vague": "Consider the rhythm of poetic lines.",
+      "implicit": "Think about the weight of syllables in a specific foot.",
+      "explicit": "Does this term denote a foot consisting of two heavily emphasized syllables?",
+      "updatedAt": "2026-12-09T06:29:41.040Z"
+    },
+    "mxe62lqozdthl1a": {
+      "vague": "Consider the structure of words and idioms.",
+      "implicit": "Think about breaking a word apart to insert something else.",
+      "explicit": "Does this term refer to splitting a word by placing another element inside it?",
+      "updatedAt": "2026-12-09T06:29:41.040Z"
+    },
+    "mxe62lqp2yhrpq9": {
+      "vague": "Consider the intentional misuse of language.",
+      "implicit": "Think about creating a strained or illogical comparison.",
+      "explicit": "Does this term describe the deliberate, often awkward, application of a word in a new context?",
+      "updatedAt": "2026-12-09T06:29:41.040Z"
+    },
+    "mxe62lqq76c91t5": {
+      "vague": "Consider the rhythmic structure of verse.",
+      "implicit": "Think about the sequence of emphasis in a three-syllable foot.",
+      "explicit": "Does this term refer to a foot starting with a heavy emphasis followed by two light ones?",
+      "updatedAt": "2026-12-09T06:29:41.040Z"
+    },
+    "mxe62lqrd7p0ljr": {
+      "vague": "Consider the connection between phrases.",
+      "implicit": "Think about what is missing between items in a list.",
+      "explicit": "Does this term describe the deliberate removal of connecting words between clauses?",
+      "updatedAt": "2026-12-09T06:29:41.040Z"
+    },
+    "mxe631bharacwcv": {
+      "vague": "Consider how we modify actions.",
+      "implicit": "Think about the part of speech that describes how something is done.",
+      "explicit": "Does this term identify a word that provides detail about an action?",
+      "updatedAt": "2026-12-09T06:29:41.040Z"
+    },
+    "mxe631bnhrutjug": {
+      "vague": "Consider the function of descriptive words.",
+      "implicit": "Think about what kind of word modifies a noun.",
+      "explicit": "Is this term incorrectly defined as modifying an action or another descriptor?",
+      "updatedAt": "2026-12-09T06:29:41.041Z"
+    },
+    "mxe631bp77fevkg": {
+      "vague": "Consider how we avoid repeating names.",
+      "implicit": "Think about words that stand in for entities.",
+      "explicit": "Does this term refer to words used as substitutes for specific names?",
+      "updatedAt": "2026-12-09T06:29:41.041Z"
+    },
+    "mxe631bszzotvvp": {
+      "vague": "Consider how we connect ideas.",
+      "implicit": "Think about the role of words that join clauses.",
+      "explicit": "Is this term incorrectly defined as a word used to express sudden emotion?",
+      "updatedAt": "2026-12-09T06:29:41.041Z"
     }
   }
 }
