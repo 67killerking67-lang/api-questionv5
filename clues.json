@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:29:15.778Z",
+  "publishedAt": "2026-12-09T06:29:29.430Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -40424,6 +40424,156 @@
       "implicit": "Consider the combination of clauses.",
       "explicit": "Evaluate the requirement for independent clauses in a complex sentence structure.",
       "updatedAt": "2026-12-09T06:29:15.537Z"
+    },
+    "mxe62cz5f8jimle": {
+      "vague": "Consider the most common type of sentence.",
+      "implicit": "Think about how standard communication is structured.",
+      "explicit": "This sentence type conveys facts and concludes with a dot.",
+      "updatedAt": "2026-12-09T06:29:29.162Z"
+    },
+    "mxe62cz54zyusdu": {
+      "vague": "Reflect on the purpose of asking things.",
+      "implicit": "Consider if a question can also be a directive.",
+      "explicit": "This sentence type seeks information rather than issuing orders.",
+      "updatedAt": "2026-12-09T06:29:29.162Z"
+    },
+    "mxe62cz6pl97uab": {
+      "vague": "Think about how we express intense feelings.",
+      "implicit": "Consider the punctuation used for high energy.",
+      "explicit": "This sentence type uses a specific vertical mark to show surprise or volume.",
+      "updatedAt": "2026-12-09T06:29:29.162Z"
+    },
+    "mxe62lpb6qpuqq9": {
+      "vague": "Think about parts of speech.",
+      "implicit": "Consider words that provide extra detail.",
+      "explicit": "This part of speech provides specific attributes to a person, place, or thing.",
+      "updatedAt": "2026-12-09T06:29:29.163Z"
+    },
+    "mxe62lpfnekimxs": {
+      "vague": "Consider how actions are modified.",
+      "implicit": "Think about words ending in -ly.",
+      "explicit": "This word describes the manner in which an action is performed.",
+      "updatedAt": "2026-12-09T06:29:29.163Z"
+    },
+    "mxe62lpivlhcr2g": {
+      "vague": "Consider the standard English writing system.",
+      "implicit": "Think about the total count of symbols in the basic set.",
+      "explicit": "The standard set is fewer than twenty-eight.",
+      "updatedAt": "2026-12-09T06:29:29.163Z"
+    },
+    "mxe62lpkk44hlfe": {
+      "vague": "Consider how writing is organized.",
+      "implicit": "Think about how we indicate a complete thought.",
+      "explicit": "A small dot is the most common symbol used to finish a standard sentence.",
+      "updatedAt": "2026-12-09T06:29:29.163Z"
+    },
+    "mxe62lpm8kzo9kw": {
+      "vague": "Consider how we link ideas.",
+      "implicit": "Think about words used to join equal parts of a sentence.",
+      "explicit": "This word is one of the primary members of the FANBOYS group.",
+      "updatedAt": "2026-12-09T06:29:29.163Z"
+    },
+    "mxe62lpokawtapy": {
+      "vague": "Consider the punctuation used for different tones.",
+      "implicit": "Think about which symbol matches a specific emotional output.",
+      "explicit": "The symbol for inquiry is not used for intense feelings.",
+      "updatedAt": "2026-12-09T06:29:29.163Z"
+    },
+    "mxe62lpqcleqm83": {
+      "vague": "Consider vocabulary relationships.",
+      "implicit": "Think about words that share definitions.",
+      "explicit": "These words are interchangeable in many contexts due to shared meaning.",
+      "updatedAt": "2026-12-09T06:29:29.164Z"
+    },
+    "mxe62lps8kgo691": {
+      "vague": "Consider vocabulary relationships.",
+      "implicit": "Think about words that are polar opposites.",
+      "explicit": "These words represent the binary ends of a spectrum.",
+      "updatedAt": "2026-12-09T06:29:29.164Z"
+    },
+    "mxe62lpt3mgrc8v": {
+      "vague": "Consider phonetic rules.",
+      "implicit": "Think about the first sound of the word.",
+      "explicit": "The initial sound matches the category of A, E, I, O, or U.",
+      "updatedAt": "2026-12-09T06:29:29.164Z"
+    },
+    "mxe62lpu948nhlt": {
+      "vague": "Consider sentence structure complexity.",
+      "implicit": "Think about the difference between independent and dependent clauses.",
+      "explicit": "A sentence made of two incomplete thoughts cannot stand alone.",
+      "updatedAt": "2026-12-09T06:29:29.164Z"
+    },
+    "mxe62lpvzgbq87g": {
+      "vague": "Consider relational words.",
+      "implicit": "Think about words that show where or when things happen.",
+      "explicit": "These words often precede a noun to indicate a spatial or temporal link.",
+      "updatedAt": "2026-12-09T06:29:29.164Z"
+    },
+    "mxe62lpwb2m7xl3": {
+      "vague": "Consider pronouns.",
+      "implicit": "Think about words showing ownership.",
+      "explicit": "This word refers to something belonging to a group.",
+      "updatedAt": "2026-12-09T06:29:29.165Z"
+    },
+    "mxe62lpxs7gpdjp": {
+      "vague": "Consider biographical writing.",
+      "implicit": "Think about the prefix 'auto'.",
+      "explicit": "The writer is the subject of the narrative.",
+      "updatedAt": "2026-12-09T06:29:29.165Z"
+    },
+    "mxe62lpynxy1xjv": {
+      "vague": "Consider literary devices.",
+      "implicit": "Think about sound patterns in poetry.",
+      "explicit": "The repetition of the starting sound in consecutive words.",
+      "updatedAt": "2026-12-09T06:29:29.165Z"
+    },
+    "mxe62lpzh4hv8ur": {
+      "vague": "Consider sentence functions.",
+      "implicit": "Think about how we tell someone to do something.",
+      "explicit": "This sentence type is used to issue a request or a demand.",
+      "updatedAt": "2026-12-09T06:29:29.165Z"
+    },
+    "mxe62lq0teiy1xs": {
+      "vague": "Consider sentence components.",
+      "implicit": "Think about the person or thing performing the action.",
+      "explicit": "This is the primary noun or pronoun that the verb describes.",
+      "updatedAt": "2026-12-09T06:29:29.165Z"
+    },
+    "mxe62lq3uqo6wrn": {
+      "vague": "Consider formal grammar rules.",
+      "implicit": "Think about objective versus subjective cases.",
+      "explicit": "This word serves as the object of a verb or preposition, not the performer.",
+      "updatedAt": "2026-12-09T06:29:29.165Z"
+    },
+    "mxe62lq3xl47dxt": {
+      "vague": "Consider literary contradictions.",
+      "implicit": "Think about pairing opposites.",
+      "explicit": "A phrase where two contradictory terms appear together.",
+      "updatedAt": "2026-12-09T06:29:29.165Z"
+    },
+    "mxe62lq4sofnqm4": {
+      "vague": "Consider verb types.",
+      "implicit": "Think about verbs that need a receiver.",
+      "explicit": "The action must be directed toward a specific recipient.",
+      "updatedAt": "2026-12-09T06:29:29.166Z"
+    },
+    "mxe62lq5gjvp9mo": {
+      "vague": "Consider sentence focus.",
+      "implicit": "Think about where the actor is placed in the structure.",
+      "explicit": "The receiver of the action is often the focus, not the performer.",
+      "updatedAt": "2026-12-09T06:29:29.166Z"
+    },
+    "mxe62lq6qs7cb7g": {
+      "vague": "Consider verb moods.",
+      "implicit": "Think about non-reality scenarios.",
+      "explicit": "Used for hypothetical situations or expressions of desire.",
+      "updatedAt": "2026-12-09T06:29:29.166Z"
+    },
+    "mxe62lq6j0bv5gx": {
+      "vague": "Consider word sounds.",
+      "implicit": "Think about words that sound identical.",
+      "explicit": "These words have the same pronunciation but different meanings and spellings.",
+      "updatedAt": "2026-12-09T06:29:29.166Z"
     }
   }
 }
