@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:17:53.358Z",
+  "publishedAt": "2026-12-09T05:18:43.223Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -4748,6 +4748,150 @@
       "implicit": "He converted to Catholicism, uniting his people.",
       "explicit": "The first ruler to unite all Frankish tribes under one dynasty.",
       "updatedAt": "2026-12-09T05:17:53.114Z"
+    },
+    "mxbemge27y04cvg": {
+      "vague": "Relates to Mesoamerican timekeeping.",
+      "implicit": "Used for tracking vast spans of eras rather than just solar or ritual years.",
+      "explicit": "The system measuring time in baktuns and katuns.",
+      "updatedAt": "2026-12-09T05:18:42.976Z"
+    },
+    "mxbemge22g9wbqy": {
+      "vague": "South American administrative tool.",
+      "implicit": "Used knotted strings for accounting and data storage.",
+      "explicit": "Utilized by the civilization centered in Cusco.",
+      "updatedAt": "2026-12-09T05:18:42.976Z"
+    },
+    "mxbemge4megbywq": {
+      "vague": "Nautical vessel of the Norse people.",
+      "implicit": "Designed for both raiding and exploration with a dragon-headed prow.",
+      "explicit": "A warship type often associated with Scandinavian seafaring legends.",
+      "updatedAt": "2026-12-09T05:18:42.976Z"
+    },
+    "mxbi1jnxczz9wiv": {
+      "vague": "A common belief about a massive architectural feat.",
+      "implicit": "Low Earth orbit observations confirm the difficulty of spotting this structure without aid.",
+      "explicit": "The claim regarding naked-eye visibility from space is a popular misconception.",
+      "updatedAt": "2026-12-09T05:18:42.976Z"
+    },
+    "mxbi1jny3dcil1b": {
+      "vague": "Geographic origin of a famous French leader.",
+      "implicit": "An island in the Mediterranean that became French shortly before his birth.",
+      "explicit": "Born in Ajaccio on the island that was once a Genoese territory.",
+      "updatedAt": "2026-12-09T05:18:42.976Z"
+    },
+    "mxbi1jnz2p9fz52": {
+      "vague": "Maritime tragedy involving a famous ocean liner.",
+      "implicit": "The vessel famously struck an iceberg during its first trip across the Atlantic.",
+      "explicit": "The event occurred in the North Atlantic during the spring of 1912.",
+      "updatedAt": "2026-12-09T05:18:42.976Z"
+    },
+    "mxbi1jo0yccwtnu": {
+      "vague": "A famous political assassination in ancient Rome.",
+      "implicit": "Occurred in the middle of the third month of the Roman calendar.",
+      "explicit": "The dictator was betrayed by senators on the 15th of March.",
+      "updatedAt": "2026-12-09T05:18:42.977Z"
+    },
+    "mxbi1jo1uq8cxbk": {
+      "vague": "A long-running conflict between two European powers.",
+      "implicit": "Spanned from the 14th to the 15th century despite its name.",
+      "explicit": "The duration of the conflict between England and France exceeded a century.",
+      "updatedAt": "2026-12-09T05:18:42.977Z"
+    },
+    "mxbi1jo1xu8nr2o": {
+      "vague": "Historical lineage of a famous Egyptian queen.",
+      "implicit": "Her family originated from a Macedonian Greek general under Alexander.",
+      "explicit": "Her ancestry traces back to the Ptolemaic dynasty of Greek origin.",
+      "updatedAt": "2026-12-09T05:18:42.977Z"
+    },
+    "mxbi1jo2nvmjnrd": {
+      "vague": "A foundational document of English law.",
+      "implicit": "Signed at Runnymede by King John.",
+      "explicit": "The charter was sealed in the early 13th century to limit royal power.",
+      "updatedAt": "2026-12-09T05:18:42.977Z"
+    },
+    "mxbi1jo2naicff5": {
+      "vague": "Cold War era barrier in Germany.",
+      "implicit": "The collapse of this structure signaled the end of divided Berlin.",
+      "explicit": "The barrier was dismantled in 1989, not in the mid-eighties.",
+      "updatedAt": "2026-12-09T05:18:42.978Z"
+    },
+    "mxbi1jo3h1crxo4": {
+      "vague": "Famous medieval explorer.",
+      "implicit": "Traveled the Silk Road to the court of the Yuan dynasty.",
+      "explicit": "The Venetian merchant served the grandson of Genghis Khan.",
+      "updatedAt": "2026-12-09T05:18:42.978Z"
+    },
+    "mxbi1jo34d1gq9h": {
+      "vague": "Iconic landmark in Paris.",
+      "implicit": "Constructed for the 1889 World's Fair.",
+      "explicit": "The iron structure was initially intended to be dismantled after twenty years.",
+      "updatedAt": "2026-12-09T05:18:42.978Z"
+    },
+    "mxbi1jo3japjmn4": {
+      "vague": "Early 20th-century space exploration milestone.",
+      "implicit": "A Soviet pilot completed an orbit around the Earth.",
+      "explicit": "The first human to reach outer space flew in 1961.",
+      "updatedAt": "2026-12-09T05:18:42.978Z"
+    },
+    "mxbi1jo3l86pdx3": {
+      "vague": "Global conflict in the early 20th century.",
+      "implicit": "Triggered by events in the Balkans involving an archduke.",
+      "explicit": "The global war broke out in the summer of 1914.",
+      "updatedAt": "2026-12-09T05:18:42.978Z"
+    },
+    "mxbi1jo3be1zk4u": {
+      "vague": "Geographic location of a major pre-Columbian civilization.",
+      "implicit": "This empire was based in the Valley of Mexico, not the Andes.",
+      "explicit": "The civilization was centered in Tenochtitlan, far north of the Andes region.",
+      "updatedAt": "2026-12-09T05:18:42.979Z"
+    },
+    "mxbi1jo3gqrf8fy": {
+      "vague": "Life span of a famous Macedonian conqueror.",
+      "implicit": "He died young after creating one of the largest empires in history.",
+      "explicit": "He passed away in Babylon at the age of thirty-two.",
+      "updatedAt": "2026-12-09T05:18:42.979Z"
+    },
+    "mxbi1jo3dk60h0b": {
+      "vague": "Revolutionary invention for mass communication.",
+      "implicit": "Developed in Mainz, Germany, during the 15th century.",
+      "explicit": "The device utilized movable metal type to replicate texts.",
+      "updatedAt": "2026-12-09T05:18:42.979Z"
+    },
+    "mxbi1jo4ux2mpbx": {
+      "vague": "Territorial expansion of the United States.",
+      "implicit": "The land was acquired from the Russian Empire.",
+      "explicit": "The purchase was finalized with Russia, not the French state.",
+      "updatedAt": "2026-12-09T05:18:42.979Z"
+    },
+    "mxbi1jo49smo461": {
+      "vague": "Major political upheaval in Europe.",
+      "implicit": "Resulted in the end of the Bourbon monarchy.",
+      "explicit": "The uprising began with the storming of the Bastille in the late 18th century.",
+      "updatedAt": "2026-12-09T05:18:42.979Z"
+    },
+    "mxbi1jo4xvgi4hs": {
+      "vague": "Founder of a massive Central Asian empire.",
+      "implicit": "Unified nomadic tribes to create the largest contiguous land empire.",
+      "explicit": "The leader was born Temujin and later took a title meaning universal ruler.",
+      "updatedAt": "2026-12-09T05:18:42.979Z"
+    },
+    "mxbi1jo4cmxudug": {
+      "vague": "Devastating pandemic in the 14th century.",
+      "implicit": "Spread across Europe, causing massive population decline.",
+      "explicit": "The disease caused by Yersinia pestis is commonly referred to by this grim name.",
+      "updatedAt": "2026-12-09T05:18:42.979Z"
+    },
+    "mxbi1jo4g78ax2d": {
+      "vague": "Mathematical system used by an ancient civilization.",
+      "implicit": "Their counting relied on multiples of twenty rather than ten.",
+      "explicit": "This vigesimal system was central to their complex astronomical calculations.",
+      "updatedAt": "2026-12-09T05:18:42.979Z"
+    },
+    "mxbi1jo41wnm1ow": {
+      "vague": "Pioneering achievement in aviation.",
+      "implicit": "The first controlled, powered, heavier-than-air flight.",
+      "explicit": "The brothers achieved this feat at Kitty Hawk in the early 20th century.",
+      "updatedAt": "2026-12-09T05:18:42.979Z"
     }
   }
 }
