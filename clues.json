@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:50:55.125Z",
+  "publishedAt": "2026-12-09T05:51:09.148Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -22772,6 +22772,150 @@
       "implicit": "Think about the composition of the central nervous system.",
       "explicit": "The organ is roughly three-quarters liquid.",
       "updatedAt": "2026-12-09T05:50:54.875Z"
+    },
+    "mxbjkcvfmjxyjts": {
+      "vague": "Consider the thermal conditions of various celestial bodies.",
+      "implicit": "Think about which world has the most intense greenhouse effect.",
+      "explicit": "Despite not being closest to the sun, this planet traps the most heat.",
+      "updatedAt": "2026-12-09T05:51:08.914Z"
+    },
+    "mxbjkcvi4g59b9o": {
+      "vague": "Think about major milestones in space exploration history.",
+      "implicit": "Consider the name of the individual who took the initial step on the lunar surface.",
+      "explicit": "The commander of the Apollo 11 mission is the person in question.",
+      "updatedAt": "2026-12-09T05:51:08.914Z"
+    },
+    "mxbjkcvi72es4sp": {
+      "vague": "Consider the properties of light and transparent geometric objects.",
+      "implicit": "Think about how white light interacts with a triangular glass object.",
+      "explicit": "Refraction through this geometric shape causes dispersion into a rainbow pattern.",
+      "updatedAt": "2026-12-09T05:51:08.914Z"
+    },
+    "mxbjkcvj7cg25oz": {
+      "vague": "Reflect on the timeline of ancient Western civilizations.",
+      "implicit": "Consider the era when the Western administrative center collapsed.",
+      "explicit": "Historians mark the end of the Western imperial era in the late 5th century.",
+      "updatedAt": "2026-12-09T05:51:08.915Z"
+    },
+    "mxbjkcvka0df73h": {
+      "vague": "Consider the periodic table of elements.",
+      "implicit": "Think about a precious, highly conductive, and non-reactive transition metal.",
+      "explicit": "This metal is represented by the symbol Au.",
+      "updatedAt": "2026-12-09T05:51:08.915Z"
+    },
+    "mxbjkcvm314rcoq": {
+      "vague": "Consider the primary administrative center of a large North American nation.",
+      "implicit": "Think about a city that is not the most populous one in the country.",
+      "explicit": "The seat of government is located in Ottawa, not the city mentioned.",
+      "updatedAt": "2026-12-09T05:51:08.915Z"
+    },
+    "mxbjkcvo23y41mc": {
+      "vague": "Think about the orbital characteristics of inner planets.",
+      "implicit": "Consider the natural satellites of the world closest to the sun.",
+      "explicit": "This small, rocky planet lacks any orbiting bodies.",
+      "updatedAt": "2026-12-09T05:51:08.915Z"
+    },
+    "mxbjkcvp9s9x76t": {
+      "vague": "Think about the timeline of the American Revolution.",
+      "implicit": "Consider the decade when the foundational document of the United States was ratified.",
+      "explicit": "The document was finalized in 1776, not the year provided.",
+      "updatedAt": "2026-12-09T05:51:08.915Z"
+    },
+    "mxbjkcvqzwrnl91": {
+      "vague": "Consider the biological classification of common culinary items.",
+      "implicit": "Think about what develops from the ovary of a flowering plant.",
+      "explicit": "Because it contains seeds, this garden staple is scientifically categorized as a reproductive structure.",
+      "updatedAt": "2026-12-09T05:51:08.916Z"
+    },
+    "mxbjkcvrdrrkf9z": {
+      "vague": "Think about how geological events are quantified.",
+      "implicit": "Consider the phenomenon that causes the ground to shake.",
+      "explicit": "This specific scale measures the magnitude of seismic waves, not atmospheric conditions.",
+      "updatedAt": "2026-12-09T05:51:08.916Z"
+    },
+    "mxbjkcvs2sz3k03": {
+      "vague": "Consider the geography of Central Asia.",
+      "implicit": "Think about the city that replaced Almaty as the seat of government.",
+      "explicit": "This city was renamed Nur-Sultan for a period before reverting to its current name.",
+      "updatedAt": "2026-12-09T05:51:08.917Z"
+    },
+    "mxbjkcvsy2vp6k5": {
+      "vague": "Think about the periodic table and its symbols.",
+      "implicit": "Consider the heavy metal known for its high melting point and use in filaments.",
+      "explicit": "The symbol W is derived from the German name for this element, Wolfram.",
+      "updatedAt": "2026-12-09T05:51:08.917Z"
+    },
+    "mxbjkcvtosoea35": {
+      "vague": "Think about European geography and major waterways.",
+      "implicit": "Consider a river that is significantly longer than the one mentioned.",
+      "explicit": "The Volga holds the title for the longest river on the continent.",
+      "updatedAt": "2026-12-09T05:51:08.918Z"
+    },
+    "mxbjkcvusfitigj": {
+      "vague": "Consider the measurement of air pressure at sea level.",
+      "implicit": "Think about the standard unit used by meteorologists.",
+      "explicit": "This value represents the average force exerted by the air column at sea level.",
+      "updatedAt": "2026-12-09T05:51:08.918Z"
+    },
+    "mxbjkcvuhndzsdz": {
+      "vague": "Consider the monetary systems of European nations.",
+      "implicit": "Think about whether a landlocked country in the Alps uses the common currency of the EU.",
+      "explicit": "This nation maintains its own distinct legal tender, not the one used by its neighbors.",
+      "updatedAt": "2026-12-09T05:51:08.918Z"
+    },
+    "mxbjkcvvof8fnh9": {
+      "vague": "Think about the dawn of the aviation age.",
+      "implicit": "Consider the year two brothers achieved sustained flight in North Carolina.",
+      "explicit": "This milestone occurred at the very beginning of the 20th century.",
+      "updatedAt": "2026-12-09T05:51:08.918Z"
+    },
+    "mxbjkcvv1w2rhgw": {
+      "vague": "Think about the anatomy of the human circulatory system.",
+      "implicit": "Consider the number of distinct sections that pump blood through the body.",
+      "explicit": "The organ is divided into two atria and two ventricles.",
+      "updatedAt": "2026-12-09T05:51:08.918Z"
+    },
+    "mxbjkcvwmdryoxe": {
+      "vague": "Think about the location of the world's fourth-largest island.",
+      "implicit": "Consider which major ocean lies to the east of the African continent.",
+      "explicit": "This large island is situated in the Indian Ocean.",
+      "updatedAt": "2026-12-09T05:51:08.918Z"
+    },
+    "mxbjkcvxg4u8xqq": {
+      "vague": "Think about the physics of wave propagation in air.",
+      "implicit": "Consider the velocity at which vibrations travel through the atmosphere at room temperature.",
+      "explicit": "This value is the standard reference speed for acoustic waves in dry air.",
+      "updatedAt": "2026-12-09T05:51:08.918Z"
+    },
+    "mxbjkphn4frv55f": {
+      "vague": "Think about the components of additive color mixing.",
+      "implicit": "Consider the hues used in digital displays and light projection.",
+      "explicit": "These are the three specific wavelengths that combine to create white light.",
+      "updatedAt": "2026-12-09T05:51:08.918Z"
+    },
+    "mxbjkphp58xu4e1": {
+      "vague": "Think about basic navigational orientation.",
+      "implicit": "Consider the points on a compass used for mapping.",
+      "explicit": "These four labels represent the primary points of the compass rose.",
+      "updatedAt": "2026-12-09T05:51:08.918Z"
+    },
+    "mxbjkphr08ft8d0": {
+      "vague": "Think about the major bodies of salt water covering the Earth.",
+      "implicit": "Consider the names of the vast basins that separate the continents.",
+      "explicit": "There are five distinct global basins recognized by oceanographers.",
+      "updatedAt": "2026-12-09T05:51:08.919Z"
+    },
+    "mxbjkpht318kje7": {
+      "vague": "Think about the physical forms of matter.",
+      "implicit": "Consider the common phases observed in everyday life.",
+      "explicit": "These are the three fundamental physical states defined by particle arrangement.",
+      "updatedAt": "2026-12-09T05:51:08.919Z"
+    },
+    "mxbjkphvjb9b0bp": {
+      "vague": "Think about the large landmasses of the world.",
+      "implicit": "Consider the major geographical divisions of the Earth's surface.",
+      "explicit": "There are seven distinct landmasses generally recognized by geographers.",
+      "updatedAt": "2026-12-09T05:51:08.919Z"
     }
   }
 }
