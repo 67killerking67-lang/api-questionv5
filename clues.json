@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:55:58.438Z",
+  "publishedAt": "2026-12-09T05:56:13.166Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -25568,6 +25568,150 @@
       "implicit": "One is a vegetable, one is a sewing tool.",
       "explicit": "One is a tuber, the other is a sharp metal tool for thread.",
       "updatedAt": "2026-12-09T05:55:58.196Z"
+    },
+    "mxbjwl26hgsnurf": {
+      "vague": "Consider items with many small projections.",
+      "implicit": "One is used for hair, the other for cutting wood.",
+      "explicit": "Think of grooming tools and carpentry equipment.",
+      "updatedAt": "2026-12-09T05:56:12.931Z"
+    },
+    "mxbjwl27cgdsx9g": {
+      "vague": "Think of furniture items.",
+      "implicit": "These are pieces of furniture used for sitting or dining.",
+      "explicit": "Household items that support people or meals.",
+      "updatedAt": "2026-12-09T05:56:12.931Z"
+    },
+    "mxbjwl29hjvpq0k": {
+      "vague": "Small objects with a top part.",
+      "implicit": "One is for sewing, the other for fire.",
+      "explicit": "A tiny metal fastener and a small wooden stick for ignition.",
+      "updatedAt": "2026-12-09T05:56:12.931Z"
+    },
+    "mxbjwl2bg0i1i51": {
+      "vague": "Think of natural and mechanical resting places.",
+      "implicit": "One is a flowing water path, the other is a large transport vehicle.",
+      "explicit": "A geological formation and a heavy-duty freight carrier.",
+      "updatedAt": "2026-12-09T05:56:12.931Z"
+    },
+    "mxbjwl2ceqzspuv": {
+      "vague": "Think of items with a narrow upper section.",
+      "implicit": "One is clothing, the other is a glass container.",
+      "explicit": "A garment worn on the torso and a vessel for liquids.",
+      "updatedAt": "2026-12-09T05:56:12.931Z"
+    },
+    "mxbjwl2ety217x6": {
+      "vague": "Consider items that make noise or help you move.",
+      "implicit": "One is found on footwear, the other is a metal chime.",
+      "explicit": "A part of a sneaker and a device rung in a tower.",
+      "updatedAt": "2026-12-09T05:56:12.931Z"
+    },
+    "mxbjwl2gop5ewur": {
+      "vague": "Think of structural support systems.",
+      "implicit": "One contains pages, the other is a desert plant.",
+      "explicit": "A literary volume and a prickly succulent.",
+      "updatedAt": "2026-12-09T05:56:12.931Z"
+    },
+    "mxbjwl2j2ek4agb": {
+      "vague": "Think of openings that do not consume food.",
+      "implicit": "One is a geological formation, the other is a water channel.",
+      "explicit": "A dark underground space and a flowing body of water.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl2ldu1wksc": {
+      "vague": "Think of structural borders.",
+      "implicit": "One is a two-wheeled vehicle, the other is a wall opening.",
+      "explicit": "A mode of transport and a glass pane in a wall.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl2npmmegfv": {
+      "vague": "Consider items that display information.",
+      "implicit": "One tells the time, the other is currency.",
+      "explicit": "A circular instrument for hours and a metal piece of money.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl2o141lbff": {
+      "vague": "Think of items with a trailing part.",
+      "implicit": "One is an astronomical object, the other is currency.",
+      "explicit": "A celestial body with a streak and a round metal payment token.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl2qyod9hd8": {
+      "vague": "Think of things that cover or are thin.",
+      "implicit": "One is used for writing, the other is a spectral being.",
+      "explicit": "A thin material for notes and a legendary spirit.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl2sykf9le3": {
+      "vague": "Think of items that have a base measurement.",
+      "implicit": "One is for drawing lines, the other is a large landform.",
+      "explicit": "A tool for measuring length and a giant geological peak.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl2ueekjdm8": {
+      "vague": "Think of items that have a covering at the top.",
+      "implicit": "One is for writing, the other is for liquids.",
+      "explicit": "A stationary tool and a container for beverages.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl2wbshzhku": {
+      "vague": "Think of things that close or secure items.",
+      "implicit": "One is for mail, the other is for a room.",
+      "explicit": "A paper pouch for letters and an entrance barrier.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl2yrskonk5": {
+      "vague": "Think of items that connect two points.",
+      "implicit": "One is worn on the face, the other is a body part.",
+      "explicit": "Vision aids and the central part of the face.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl30dbpmmpr": {
+      "vague": "Think of items that sound or have circular shapes.",
+      "implicit": "One is for communication, the other is a living thing.",
+      "explicit": "A handheld device for calls and a plant with growth rings.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl31wj4w7q3": {
+      "vague": "Think of things with a central, vital part.",
+      "implicit": "One is a planet, the other is a machine.",
+      "explicit": "Our world and a central processing unit.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl335bkd35j": {
+      "vague": "Think of items with a hard outer layer.",
+      "implicit": "One is a food item, the other is a reptile.",
+      "explicit": "A crunchy snack and a slow-moving creature with a shell.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl35wtkz6g7": {
+      "vague": "Think of items associated with curves or tension.",
+      "implicit": "One is used for decoration, the other for music.",
+      "explicit": "A decorative fabric strip and a stringed musical instrument.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl37hpvmop8": {
+      "vague": "Think of things that have an outer covering.",
+      "implicit": "One is a plant, the other is a watercraft.",
+      "explicit": "A tall woody plant and a small boat.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl39g6m988o": {
+      "vague": "Think of items with a large storage space.",
+      "implicit": "One is a plant, the other is a motor vehicle.",
+      "explicit": "A large woody plant and a storage compartment on a vehicle.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl3afowfw88": {
+      "vague": "Think of items that have a thin, sharp part.",
+      "implicit": "One creates air movement, the other is found in a lawn.",
+      "explicit": "A cooling device and green garden growth.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl3bzo5t95f": {
+      "vague": "Think of items that involve a written or liquid request.",
+      "implicit": "One is a banking document, the other is a beverage.",
+      "explicit": "A slip for withdrawing money and a cold alcoholic drink.",
+      "updatedAt": "2026-12-09T05:56:12.932Z"
     }
   }
 }
