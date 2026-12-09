@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:55:02.112Z",
+  "publishedAt": "2026-12-09T05:55:27.092Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -25118,6 +25118,156 @@
       "implicit": "Think about whether a clever person could find more than one solution.",
       "explicit": "Some are intentionally crafted to allow for multiple valid interpretations.",
       "updatedAt": "2026-12-09T05:55:01.877Z"
+    },
+    "mxbjv0ic3igcfjw": {
+      "vague": "Consider a thought experiment regarding object identity.",
+      "implicit": "It involves a vessel being repaired over time.",
+      "explicit": "It asks if a boat remains the same after every part is replaced.",
+      "updatedAt": "2026-12-09T05:55:26.805Z"
+    },
+    "mxbjv0icy8covff": {
+      "vague": "Think about how language functions in puzzles.",
+      "implicit": "Linguistic ambiguity is often the core mechanism.",
+      "explicit": "Many brain teasers rely on puns and double meanings rather than just facts.",
+      "updatedAt": "2026-12-09T05:55:26.806Z"
+    },
+    "mxbjv0icxipbv0y": {
+      "vague": "Consider the stages of biological development.",
+      "implicit": "The limbs mentioned represent different phases of a lifespan.",
+      "explicit": "It tracks the mobility of a person from infancy through old age.",
+      "updatedAt": "2026-12-09T05:55:26.806Z"
+    },
+    "mxbjv0idfx4pcc9": {
+      "vague": "Think about ancient literary traditions.",
+      "implicit": "Many early civilizations utilized metaphorical challenges.",
+      "explicit": "The Vedas and other classical texts include complex metaphorical queries.",
+      "updatedAt": "2026-12-09T05:55:26.806Z"
+    },
+    "mxbjv0idf913e8d": {
+      "vague": "Consider terminology for descriptive puzzles.",
+      "implicit": "This term specifically refers to metaphorical descriptions.",
+      "explicit": "It is the technical classification for a puzzle based on attributes.",
+      "updatedAt": "2026-12-09T05:55:26.806Z"
+    },
+    "mxbjv0iey5y4fq4": {
+      "vague": "Think about the nature of probability.",
+      "implicit": "It is a statistical scenario, not a linguistic puzzle.",
+      "explicit": "It involves choosing between doors based on mathematical outcomes.",
+      "updatedAt": "2026-12-09T05:55:26.806Z"
+    },
+    "mxbjv0ie2ywzqpk": {
+      "vague": "Consider the role of wit in mythology.",
+      "implicit": "Characters often use clever speech to outsmart mythical entities.",
+      "explicit": "Solving a verbal challenge was a common way to bypass a magical guardian.",
+      "updatedAt": "2026-12-09T05:55:26.806Z"
+    },
+    "mxbjv0ie1qxcmmq": {
+      "vague": "Consider the distinction between logic and recreational puzzles.",
+      "implicit": "There is no academic field devoted solely to this pastime.",
+      "explicit": "While logic exists, there is no formal discipline for solving brain teasers.",
+      "updatedAt": "2026-12-09T05:55:26.806Z"
+    },
+    "mxbjv0ifb22do7j": {
+      "vague": "Think about the genre of this famous collection.",
+      "implicit": "These stories are primarily moral lessons.",
+      "explicit": "They are narrative stories with animals, not cryptic puzzles.",
+      "updatedAt": "2026-12-09T05:55:26.806Z"
+    },
+    "mxbjv0if0uljxjt": {
+      "vague": "Consider how phrasing can be deceptive.",
+      "implicit": "The solution is often hidden in plain sight.",
+      "explicit": "The wording itself contains the resolution if read carefully.",
+      "updatedAt": "2026-12-09T05:55:26.806Z"
+    },
+    "mxbjv0iglizpmfl": {
+      "vague": "Think about historical communication methods.",
+      "implicit": "Obscurity was used to protect sensitive information.",
+      "explicit": "Metaphorical language was a common way to hide meanings from outsiders.",
+      "updatedAt": "2026-12-09T05:55:26.807Z"
+    },
+    "mxbjv0igj8wvbvp": {
+      "vague": "Consider the antiquity of human expression.",
+      "implicit": "These have existed for millennia.",
+      "explicit": "They are found in the earliest written records of humanity.",
+      "updatedAt": "2026-12-09T05:55:26.807Z"
+    },
+    "mxbjv0igwvd2raf": {
+      "vague": "Consider a notorious historical criminal case.",
+      "implicit": "The perpetrator sent cryptic messages to the press.",
+      "explicit": "A famous 1960s California serial killer used complex codes to communicate.",
+      "updatedAt": "2026-12-09T05:55:26.807Z"
+    },
+    "mxbjv0ikys6kqkq": {
+      "vague": "Think about word-based puzzles.",
+      "implicit": "It involves manipulating letters or words.",
+      "explicit": "It is a specific term for a puzzle where words are hidden or transformed.",
+      "updatedAt": "2026-12-09T05:55:26.807Z"
+    },
+    "mxbjv0im17tl8fl": {
+      "vague": "Consider the breadth of academic inquiry.",
+      "implicit": "Scholars often analyze these as cultural artifacts.",
+      "explicit": "Linguistics and anthropology journals frequently study these structures.",
+      "updatedAt": "2026-12-09T05:55:26.807Z"
+    },
+    "mxbjv0ip04cno1f": {
+      "vague": "Consider a famous unsolved historical document.",
+      "implicit": "Its meaning remains elusive to modern cryptographers.",
+      "explicit": "This mysterious medieval text is far more complex than a simple brain teaser.",
+      "updatedAt": "2026-12-09T05:55:26.807Z"
+    },
+    "mxbjv0iq320zxb0": {
+      "vague": "Think about the cradle of civilization.",
+      "implicit": "Some of the first writing systems included these.",
+      "explicit": "Clay tablets from Mesopotamia contain some of the oldest recorded examples.",
+      "updatedAt": "2026-12-09T05:55:26.808Z"
+    },
+    "mxbjv0itjr8bw5x": {
+      "vague": "Consider the philosophy of negation.",
+      "implicit": "It describes something by saying what it is not.",
+      "explicit": "It uses negative definitions to guide the listener to the truth.",
+      "updatedAt": "2026-12-09T05:55:26.808Z"
+    },
+    "mxbjv0ivxfm42b9": {
+      "vague": "Think about cultural interpretation.",
+      "implicit": "Meaning can shift based on context and society.",
+      "explicit": "Different cultures may interpret the same imagery in various ways.",
+      "updatedAt": "2026-12-09T05:55:26.808Z"
+    },
+    "mxbjv0iyxio7rfy": {
+      "vague": "Consider historical secret societies.",
+      "implicit": "They used symbolic systems to hide their activities.",
+      "explicit": "These medieval documents used specific coding methods for protection.",
+      "updatedAt": "2026-12-09T05:55:26.808Z"
+    },
+    "mxbjv0izgssy7eu": {
+      "vague": "Consider the potential scale of a narrative.",
+      "implicit": "There is no limit to how long a text can be.",
+      "explicit": "Length is determined by the author, not by the definition of the genre.",
+      "updatedAt": "2026-12-09T05:55:26.808Z"
+    },
+    "mxbjv0j3xgrd5qy": {
+      "vague": "Think about rites of passage.",
+      "implicit": "Knowledge was tested as a requirement for entry.",
+      "explicit": "Proving wisdom through verbal challenges was common in traditional societies.",
+      "updatedAt": "2026-12-09T05:55:26.808Z"
+    },
+    "mxbjwhnlb7tle1g": {
+      "vague": "Think about an object used for music.",
+      "implicit": "It has many black and white parts.",
+      "explicit": "It is a large instrument with many strings and a keyboard.",
+      "updatedAt": "2026-12-09T05:55:26.808Z"
+    },
+    "mxbjwhno46taa3d": {
+      "vague": "Consider an object that measures time.",
+      "implicit": "It is found on walls or wrists.",
+      "explicit": "It has a face and rotating indicators that show the hour and minutes.",
+      "updatedAt": "2026-12-09T05:55:26.808Z"
+    },
+    "mxbjwhnq8r542sv": {
+      "vague": "Think about a tool used for sewing.",
+      "implicit": "It is thin, sharp, and made of metal.",
+      "explicit": "It is a small, slender instrument used to pull thread through fabric.",
+      "updatedAt": "2026-12-09T05:55:26.808Z"
     }
   }
 }
