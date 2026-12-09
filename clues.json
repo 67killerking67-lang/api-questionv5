@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:18:55.277Z",
+  "publishedAt": "2026-12-09T06:19:12.030Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -33962,6 +33962,150 @@
       "implicit": "A former currency that was phased out years ago.",
       "explicit": "A plural noun for the paper slips used as currency.",
       "updatedAt": "2026-12-09T06:18:54.989Z"
+    },
+    "mxbkj7jtscjhku1": {
+      "vague": "Think about audio assets.",
+      "implicit": "Relates to the audio file that played when a character lost health.",
+      "explicit": "The specific file name for the standard character expiration audio.",
+      "updatedAt": "2026-12-09T06:19:11.781Z"
+    },
+    "mxbkj7juhkbg0ov": {
+      "vague": "Refers to a classic character model.",
+      "implicit": "The default appearance for a new player.",
+      "explicit": "A term often used to describe a beginner or inexperienced user.",
+      "updatedAt": "2026-12-09T06:19:11.781Z"
+    },
+    "mxbkj7jykkbbcdn": {
+      "vague": "Relates to grid measurements.",
+      "implicit": "The size of the default square floor in the editor.",
+      "explicit": "The numeric value representing the total length of one side of the default flat plane.",
+      "updatedAt": "2026-12-09T06:19:11.781Z"
+    },
+    "mxbkj7k0cunfswv": {
+      "vague": "A system for persistent storage.",
+      "implicit": "A built-in service used to keep player progress between sessions.",
+      "explicit": "The standard service name ending in 'Service' used for database management.",
+      "updatedAt": "2026-12-09T06:19:11.781Z"
+    },
+    "mxbkj7k460s4s7k": {
+      "vague": "Refers to the hierarchy root.",
+      "implicit": "The top-level object in the explorer window.",
+      "explicit": "The global object that contains all other services and items.",
+      "updatedAt": "2026-12-09T06:19:11.781Z"
+    },
+    "mxbkj7k51hhn0k7": {
+      "vague": "A programming language dialect.",
+      "implicit": "A modified version of a popular scripting language used in the engine.",
+      "explicit": "A name that sounds like a tropical island, used for the platform's specific scripting dialect.",
+      "updatedAt": "2026-12-09T06:19:11.781Z"
+    },
+    "mxbkj7k7eyp6x7c": {
+      "vague": "A mathematical limit.",
+      "implicit": "The highest value a signed 32-bit integer can hold.",
+      "explicit": "The number starting with 214 that represents the signed integer limit.",
+      "updatedAt": "2026-12-09T06:19:11.781Z"
+    },
+    "mxbkj7k72q1ikvz": {
+      "vague": "Relates to script execution timing.",
+      "implicit": "Consider if there is a mandatory function for initialization.",
+      "explicit": "The state of having no specific required function name to start a script.",
+      "updatedAt": "2026-12-09T06:19:11.781Z"
+    },
+    "mxbkj7k845ul6df": {
+      "vague": "Relates to physics behavior.",
+      "implicit": "The system responsible for how parts interact and move.",
+      "explicit": "A term used for the object-based physics system within the engine.",
+      "updatedAt": "2026-12-09T06:19:11.782Z"
+    },
+    "mxbkj7k9xy8giz8": {
+      "vague": "A user interface element.",
+      "implicit": "Used to detect clicks on a screen.",
+      "explicit": "The specific class name for a clickable interface component containing text.",
+      "updatedAt": "2026-12-09T06:19:11.782Z"
+    },
+    "mxbkj7kaijd03hm": {
+      "vague": "A visual identifier in the editor.",
+      "implicit": "Look at the icon color for the container of physical objects.",
+      "explicit": "The primary color of the icon representing the main environment container.",
+      "updatedAt": "2026-12-09T06:19:11.782Z"
+    },
+    "mxbkj7kbs6y7l7h": {
+      "vague": "A core character component.",
+      "implicit": "The object that manages health and movement for a character.",
+      "explicit": "The class that defines the physical structure and animation controller for players.",
+      "updatedAt": "2026-12-09T06:19:11.782Z"
+    },
+    "mxbkj7kbackawnt": {
+      "vague": "Handles external interaction.",
+      "implicit": "A service that detects keyboard or mouse events.",
+      "explicit": "The service name that combines input handling into one identifier.",
+      "updatedAt": "2026-12-09T06:19:11.782Z"
+    },
+    "mxbkj7kc2qubfcp": {
+      "vague": "A limit on text length.",
+      "implicit": "The standard character count allowed in a single message.",
+      "explicit": "A round number representing the maximum length of a chat string.",
+      "updatedAt": "2026-12-09T06:19:11.782Z"
+    },
+    "mxbkj7kdeoypocy": {
+      "vague": "Refers to execution location.",
+      "implicit": "A script that runs only on the user's computer.",
+      "explicit": "The specific script type that distinguishes client-side logic from server-side.",
+      "updatedAt": "2026-12-09T06:19:11.783Z"
+    },
+    "mxbkj7kelner3f2": {
+      "vague": "Relates to camera behavior.",
+      "implicit": "The default setting for how the view follows the player.",
+      "explicit": "The setting that allows for developer-defined camera control.",
+      "updatedAt": "2026-12-09T06:19:11.783Z"
+    },
+    "mxbkj7kftdh93o8": {
+      "vague": "A community feature.",
+      "implicit": "A way for players to organize into sub-communities.",
+      "explicit": "The plural term for player-run organizations on the platform.",
+      "updatedAt": "2026-12-09T06:19:11.783Z"
+    },
+    "mxbkj7kgakxht4u": {
+      "vague": "A visual representation of a user.",
+      "implicit": "The term for the 3D model that represents a player.",
+      "explicit": "The common term for a user's digital persona.",
+      "updatedAt": "2026-12-09T06:19:11.783Z"
+    },
+    "mxbkj7kh92gq6g5": {
+      "vague": "A property affecting visibility.",
+      "implicit": "How much light passes through an object.",
+      "explicit": "The property name used to set an object from solid to clear.",
+      "updatedAt": "2026-12-09T06:19:11.783Z"
+    },
+    "mxbkj7kizz42w5b": {
+      "vague": "The main creation tool.",
+      "implicit": "The software used to build and publish experiences.",
+      "explicit": "The name of the platform's official development environment.",
+      "updatedAt": "2026-12-09T06:19:11.783Z"
+    },
+    "mxbkj7kkv418x2d": {
+      "vague": "A physics-related object.",
+      "implicit": "Used to apply movement to a part.",
+      "explicit": "The class name that implies a vector force for movement.",
+      "updatedAt": "2026-12-09T06:19:11.783Z"
+    },
+    "mxbkj7knoo4h73u": {
+      "vague": "A source for news.",
+      "implicit": "The official site for company updates.",
+      "explicit": "The name of the site where official announcements are posted.",
+      "updatedAt": "2026-12-09T06:19:11.784Z"
+    },
+    "mxbkj7kps0f4c55": {
+      "vague": "A file format for 3D models.",
+      "implicit": "A common format used to import animation data.",
+      "explicit": "The three-letter acronym for the Autodesk animation file format.",
+      "updatedAt": "2026-12-09T06:19:11.784Z"
+    },
+    "mxbkj7kr2wdj8ee": {
+      "vague": "A financial program.",
+      "implicit": "The system for converting virtual earnings to real money.",
+      "explicit": "The shorthand name for the developer exchange program.",
+      "updatedAt": "2026-12-09T06:19:11.784Z"
     }
   }
 }
