@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:27:43.374Z",
+  "publishedAt": "2026-12-09T05:27:53.075Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -11246,6 +11246,156 @@
       "implicit": "Think about the definition of a group that cannot be broken down further.",
       "explicit": "This refers to a group that contains no non-trivial normal subgroups.",
       "updatedAt": "2026-12-09T05:27:43.157Z"
+    },
+    "mxbimnud71ow0a9": {
+      "vague": "Consider basic polygon definitions.",
+      "implicit": "Think about the number of vertices and edges in the simplest closed shape.",
+      "explicit": "Compare the prefix of the shape name to the number of sides mentioned.",
+      "updatedAt": "2026-12-09T05:27:52.867Z"
+    },
+    "mxbimnugkkvn11o": {
+      "vague": "Think about circle geometry.",
+      "implicit": "Consider the ratio of a circle's circumference to its diameter.",
+      "explicit": "Recall the common three-digit decimal approximation used in elementary geometry.",
+      "updatedAt": "2026-12-09T05:27:52.868Z"
+    },
+    "mxbimnum8tti5lb": {
+      "vague": "Think about flat, closed shapes with straight edges.",
+      "implicit": "Consider a polygon with four equal-length sides.",
+      "explicit": "Recall the classification of shapes with four vertices and four edges.",
+      "updatedAt": "2026-12-09T05:27:52.868Z"
+    },
+    "mxbimnuovil4fk2": {
+      "vague": "Think about basic arithmetic operations.",
+      "implicit": "Consider multiplying a two-digit integer by itself.",
+      "explicit": "Calculate the result of multiplying the integer between 14 and 16 by itself.",
+      "updatedAt": "2026-12-09T05:27:52.868Z"
+    },
+    "mxbimnupfl1wz17": {
+      "vague": "Think about statistics and data sets.",
+      "implicit": "Consider a measure of spread for a collection of numbers.",
+      "explicit": "Think about the calculation involving the difference between the maximum and minimum values.",
+      "updatedAt": "2026-12-09T05:27:52.868Z"
+    },
+    "mxbimnupp0z4vsp": {
+      "vague": "Think about polygon naming conventions.",
+      "implicit": "Consider the shape defined by the number of fingers on a human hand.",
+      "explicit": "Recall the term for a polygon with exactly five sides.",
+      "updatedAt": "2026-12-09T05:27:52.868Z"
+    },
+    "mxbimnuqt48h82x": {
+      "vague": "Think about calculus operations.",
+      "implicit": "Consider the rate of change for a value that does not vary.",
+      "explicit": "Recall what happens to the slope of a horizontal line on a graph.",
+      "updatedAt": "2026-12-09T05:27:52.869Z"
+    },
+    "mxbimnurm6ft9q5": {
+      "vague": "Think about inverse exponentiation.",
+      "implicit": "Consider the power to which 10 must be raised to reach a specific value.",
+      "explicit": "Identify the exponent required to transform 10 into 100.",
+      "updatedAt": "2026-12-09T05:27:52.869Z"
+    },
+    "mxbimnus4mjm7vp": {
+      "vague": "Think about non-real numbers.",
+      "implicit": "Consider the solution to the equation x squared plus one equals zero.",
+      "explicit": "Recall the definition of the base unit used in complex number theory.",
+      "updatedAt": "2026-12-09T05:27:52.869Z"
+    },
+    "mxbimnuto39iiej": {
+      "vague": "Think about conic sections.",
+      "implicit": "Consider shapes defined by the locus of points where the difference of distances to two fixed points is constant.",
+      "explicit": "Recall the number of focal points associated with this specific conic section.",
+      "updatedAt": "2026-12-09T05:27:52.869Z"
+    },
+    "mxbimnuvnww6qmw": {
+      "vague": "Think about mathematical constants.",
+      "implicit": "Consider the base of the natural logarithm.",
+      "explicit": "Determine if this constant can be expressed as a ratio of two integers.",
+      "updatedAt": "2026-12-09T05:27:52.870Z"
+    },
+    "mxbimnuvc5mbuvz": {
+      "vague": "Think about trigonometric functions.",
+      "implicit": "Consider the vertical coordinate on a unit circle at the top position.",
+      "explicit": "Evaluate the trigonometric ratio for a right angle.",
+      "updatedAt": "2026-12-09T05:27:52.870Z"
+    },
+    "mxbimnuwdlo87qy": {
+      "vague": "Think about three-dimensional geometry.",
+      "implicit": "Consider the simplest possible solid shape.",
+      "explicit": "Recall the name for a pyramid with a triangular base.",
+      "updatedAt": "2026-12-09T05:27:52.870Z"
+    },
+    "mxbimnuywm59pzn": {
+      "vague": "Think about abstract algebra structures.",
+      "implicit": "Consider the property related to the order of operations in a set.",
+      "explicit": "Recall the specific name for a group where the order of elements does not change the result of the operation.",
+      "updatedAt": "2026-12-09T05:27:52.870Z"
+    },
+    "mxbimnv2sqyzhh0": {
+      "vague": "Think about module theory.",
+      "implicit": "Consider the relationship between torsion-free properties and freeness.",
+      "explicit": "Recall if every module without torsion over a principal ideal domain is necessarily free.",
+      "updatedAt": "2026-12-09T05:27:52.870Z"
+    },
+    "mxbimnv33tlye8x": {
+      "vague": "Think about polynomial roots.",
+      "implicit": "Consider the existence of solutions for non-constant polynomials.",
+      "explicit": "Recall the theorem that guarantees at least one complex root for every non-constant polynomial.",
+      "updatedAt": "2026-12-09T05:27:52.871Z"
+    },
+    "mxbimnv4mcm50f8": {
+      "vague": "Think about algebraic structures.",
+      "implicit": "Consider a ring that allows for division by non-zero elements.",
+      "explicit": "Recall the definition of a structure that combines ring properties with multiplicative inverses.",
+      "updatedAt": "2026-12-09T05:27:52.871Z"
+    },
+    "mxbimnv5tgtehu9": {
+      "vague": "Think about topology concepts.",
+      "implicit": "Consider the behavior of sets under binary operations.",
+      "explicit": "Determine if the overlap of two sets defined by open conditions remains open.",
+      "updatedAt": "2026-12-09T05:27:52.871Z"
+    },
+    "mxbimnv5aa3ye21": {
+      "vague": "Think about infinite series.",
+      "implicit": "Consider the sum of reciprocals of positive integers.",
+      "explicit": "Determine if the sum of one, one-half, one-third, and so on, approaches a finite limit.",
+      "updatedAt": "2026-12-09T05:27:52.871Z"
+    },
+    "mxbimnv7tcdvd5f": {
+      "vague": "Think about formal logic and provability.",
+      "implicit": "Consider the scope of limitations in mathematical systems.",
+      "explicit": "Determine if every conceivable formal system is subject to the limitations described by the theorem.",
+      "updatedAt": "2026-12-09T05:27:52.871Z"
+    },
+    "mxbimnv7pq9qm7f": {
+      "vague": "Think about set theory and infinities.",
+      "implicit": "Consider the size of the set of real numbers.",
+      "explicit": "Compare the size of the real number line to the size of the set of natural numbers.",
+      "updatedAt": "2026-12-09T05:27:52.871Z"
+    },
+    "mxbimnv9y4jfzvb": {
+      "vague": "Think about topology proofs.",
+      "implicit": "Consider the famous problem regarding the characterization of a three-sphere.",
+      "explicit": "Identify the mathematician known for resolving the conjecture regarding the topology of three-dimensional manifolds.",
+      "updatedAt": "2026-12-09T05:27:52.871Z"
+    },
+    "mxbimnvajcx8v0b": {
+      "vague": "Think about fractal geometry.",
+      "implicit": "Consider the size of a set formed by repeatedly removing middle thirds.",
+      "explicit": "Evaluate the total length or measure of the set remaining after the infinite removal process.",
+      "updatedAt": "2026-12-09T05:27:52.871Z"
+    },
+    "mxbimnvboans9hx": {
+      "vague": "Think about group theory classifications.",
+      "implicit": "Consider the definition of a structure with minimal internal symmetry.",
+      "explicit": "Recall how many normal subgroups a group must have to be labeled with this specific term.",
+      "updatedAt": "2026-12-09T05:27:52.871Z"
+    },
+    "mxbj5o726vp2fbg": {
+      "vague": "Think about the periodic table.",
+      "implicit": "Consider the element associated with extreme wealth and value.",
+      "explicit": "Identify the two-letter abbreviation derived from the Latin word for this precious metal.",
+      "updatedAt": "2026-12-09T05:27:52.872Z"
     }
   }
 }
