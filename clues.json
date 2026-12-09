@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:19:17.617Z",
+  "publishedAt": "2026-12-09T05:19:26.410Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -5336,6 +5336,156 @@
       "implicit": "Think about the famous queen involved with Mark Antony.",
       "explicit": "She was the last member of the dynasty founded by a general of Alexander the Great.",
       "updatedAt": "2026-12-09T05:19:17.391Z"
+    },
+    "mxbi1uwr16lzm4m": {
+      "vague": "Consider the late 20th century.",
+      "implicit": "Think about the reunification of a divided nation.",
+      "explicit": "The event occurred two years before the dissolution of the Soviet Union.",
+      "updatedAt": "2026-12-09T05:19:26.190Z"
+    },
+    "mxbi1uwsefd369i": {
+      "vague": "Focus on a medieval conflict between two kingdoms.",
+      "implicit": "The name suggests a century, but the math is slightly off.",
+      "explicit": "The duration spanned from 1337 to 1453.",
+      "updatedAt": "2026-12-09T05:19:26.191Z"
+    },
+    "mxbi1uwvq3oj4x8": {
+      "vague": "Think of a major 14th-century pandemic.",
+      "implicit": "Consider the demographic impact on the European continent.",
+      "explicit": "Historians estimate a massive reduction in the population during this era.",
+      "updatedAt": "2026-12-09T05:19:26.191Z"
+    },
+    "mxbi1uwvad2d78s": {
+      "vague": "Consider ancient defensive architecture in Asia.",
+      "implicit": "Think about the era of the Forbidden City.",
+      "explicit": "The stone and brick fortifications seen today were largely commissioned by rulers between the 14th and 17th centuries.",
+      "updatedAt": "2026-12-09T05:19:26.191Z"
+    },
+    "mxbi1uwv556jacw": {
+      "vague": "Think about British political leadership in the 20th century.",
+      "implicit": "The leader is famous for the second global conflict, not the first.",
+      "explicit": "During the 1914-1918 period, this statesman held positions like First Lord of the Admiralty, not the top executive role.",
+      "updatedAt": "2026-12-09T05:19:26.192Z"
+    },
+    "mxbi1uww99cyzd1": {
+      "vague": "Consider American 19th-century executive actions.",
+      "implicit": "Think about the executive order regarding enslaved people.",
+      "explicit": "The 16th president signed this document during the Civil War.",
+      "updatedAt": "2026-12-09T05:19:26.192Z"
+    },
+    "mxbi1uww3lywk94": {
+      "vague": "Think about ancient linguistic discovery.",
+      "implicit": "Consider the key to unlocking an old civilization's writing.",
+      "explicit": "This artifact features three scripts, allowing scholars to compare Greek with older symbols.",
+      "updatedAt": "2026-12-09T05:19:26.192Z"
+    },
+    "mxbi1uwxcd29zz4": {
+      "vague": "Consider early trans-Atlantic exploration.",
+      "implicit": "Think about Norse voyages before the late 15th century.",
+      "explicit": "Leif Erikson is credited with reaching the northern coast centuries earlier.",
+      "updatedAt": "2026-12-09T05:19:26.192Z"
+    },
+    "mxbi1uwx55sucx9": {
+      "vague": "Think of a famous ancient conqueror.",
+      "implicit": "He was a student of Aristotle.",
+      "explicit": "He ruled the region north of Greece and led campaigns into Persia.",
+      "updatedAt": "2026-12-09T05:19:26.193Z"
+    },
+    "mxbi1uwxv3e35ad": {
+      "vague": "Consider historical military classes.",
+      "implicit": "Think about the feudal era in East Asia.",
+      "explicit": "These warriors followed a code known as Bushido.",
+      "updatedAt": "2026-12-09T05:19:26.193Z"
+    },
+    "mxbi1uwzmd0o6wl": {
+      "vague": "Think about major international agreements.",
+      "implicit": "Consider the conclusion of the first global conflict.",
+      "explicit": "The document was signed in 1919, decades before the mid-century war ended.",
+      "updatedAt": "2026-12-09T05:19:26.194Z"
+    },
+    "mxbi1ux08u5015w": {
+      "vague": "Consider colonial American history.",
+      "implicit": "Think about the Massachusetts Bay Colony.",
+      "explicit": "The events took place in the late 17th century involving accusations of dark magic.",
+      "updatedAt": "2026-12-09T05:19:26.195Z"
+    },
+    "mxbi1ux19cjqd2e": {
+      "vague": "Think about a famous female military figure.",
+      "implicit": "She inspired the French during a long medieval conflict.",
+      "explicit": "She claimed divine guidance and helped lift the siege of Orléans.",
+      "updatedAt": "2026-12-09T05:19:26.195Z"
+    },
+    "mxbi1ux10g3898y": {
+      "vague": "Consider a vast transcontinental power.",
+      "implicit": "The heartland is the Anatolian peninsula.",
+      "explicit": "The capital was Istanbul, formerly Constantinople.",
+      "updatedAt": "2026-12-09T05:19:26.195Z"
+    },
+    "mxbi1ux2o4sfk5q": {
+      "vague": "Consider the cultural rebirth of Europe.",
+      "implicit": "Think about the region where it originated.",
+      "explicit": "The movement began in the Italian city-states, not in the north.",
+      "updatedAt": "2026-12-09T05:19:26.195Z"
+    },
+    "mxbi1ux2layz7wp": {
+      "vague": "Think about the turning point of the second global war.",
+      "implicit": "Consider the coastal region of northern France.",
+      "explicit": "The massive amphibious assault occurred on the beaches of the Calvados department.",
+      "updatedAt": "2026-12-09T05:19:26.195Z"
+    },
+    "mxbi1ux3jh8db0m": {
+      "vague": "Consider ancient Mesopotamian governance.",
+      "implicit": "Think about the ruler of Babylon.",
+      "explicit": "The laws were inscribed on a large diorite stele.",
+      "updatedAt": "2026-12-09T05:19:26.195Z"
+    },
+    "mxbi1ux39w3d5m4": {
+      "vague": "Think about 18th-century European royalty.",
+      "implicit": "She was associated with the French court.",
+      "explicit": "Her origins were Austrian, and she was married to Louis XVI.",
+      "updatedAt": "2026-12-09T05:19:26.196Z"
+    },
+    "mxbi1ux47f4zbos": {
+      "vague": "Consider South American civilizations.",
+      "implicit": "Think about the Andean mountain empire.",
+      "explicit": "They recorded numerical data using a complex system of colored threads.",
+      "updatedAt": "2026-12-09T05:19:26.196Z"
+    },
+    "mxbi1ux47jfvt6l": {
+      "vague": "Think about naval history in the late 16th century.",
+      "implicit": "Consider the conflict between England and Spain.",
+      "explicit": "The fleet was thwarted by a combination of English fire ships and severe weather.",
+      "updatedAt": "2026-12-09T05:19:26.196Z"
+    },
+    "mxbi1ux47cmtiek": {
+      "vague": "Consider the religious transformation of Europe.",
+      "implicit": "Think about the 16th-century challenge to the Catholic Church.",
+      "explicit": "He famously posted his criticisms on a church door in Wittenberg.",
+      "updatedAt": "2026-12-09T05:19:26.196Z"
+    },
+    "mxbi1ux66j1rinv": {
+      "vague": "Consider a famous American monument.",
+      "implicit": "Think about the nation that gifted it.",
+      "explicit": "The copper structure was a collaborative project involving French sculptors and engineers.",
+      "updatedAt": "2026-12-09T05:19:26.196Z"
+    },
+    "mxbi1ux6j0uo22f": {
+      "vague": "Think of a famous marble mausoleum.",
+      "implicit": "Consider the Mughal architecture in India.",
+      "explicit": "The ruler commissioned it as a memorial for his favorite wife.",
+      "updatedAt": "2026-12-09T05:19:26.196Z"
+    },
+    "mxbi1ux6kxld8ts": {
+      "vague": "Consider early English settlement in America.",
+      "implicit": "Think about the ship that carried the Pilgrims.",
+      "explicit": "The vessel arrived in Massachusetts during the early 17th century.",
+      "updatedAt": "2026-12-09T05:19:26.196Z"
+    },
+    "mxbi1ux72cexoge": {
+      "vague": "Think about a major political revolution.",
+      "implicit": "Consider the 18th-century uprising in France.",
+      "explicit": "The event occurred in Paris and represents the start of the revolutionary era.",
+      "updatedAt": "2026-12-09T05:19:26.196Z"
     }
   }
 }
