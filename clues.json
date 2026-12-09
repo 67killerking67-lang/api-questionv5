@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:14:08.284Z",
+  "publishedAt": "2026-12-09T05:14:16.004Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -2660,6 +2660,156 @@
       "implicit": "Consider how negation can be used to emphasize a point.",
       "explicit": "Does this figure of speech use two negative words to make a subtle point?",
       "updatedAt": "2026-12-09T05:14:08.030Z"
+    },
+    "mxbe4b0pweaf8id": {
+      "vague": "Consider the placement of repeated elements in a sentence.",
+      "implicit": "This term refers to a specific stylistic device involving repetition at the start of successive phrases.",
+      "explicit": "The definition provided describes epistrophe, not the term in question.",
+      "updatedAt": "2026-12-09T05:14:15.720Z"
+    },
+    "mxbe4b0qsa4t3ue": {
+      "vague": "Think about linguistic figures of speech.",
+      "implicit": "It involves substituting one term for another closely related concept.",
+      "explicit": "This is a common rhetorical device where a container or associated object stands in for the thing itself.",
+      "updatedAt": "2026-12-09T05:14:15.720Z"
+    },
+    "mxbejj4z9u38z7c": {
+      "vague": "Think of the American Revolutionary era.",
+      "implicit": "He led the Continental Army to victory.",
+      "explicit": "He is often depicted on the one-dollar bill and the quarter.",
+      "updatedAt": "2026-12-09T05:14:15.720Z"
+    },
+    "mxbejj50hmmgbi4": {
+      "vague": "Think of the early 20th century.",
+      "implicit": "It occurred just before the outbreak of the First World War.",
+      "explicit": "The year is famously associated with a maritime disaster in the North Atlantic.",
+      "updatedAt": "2026-12-09T05:14:15.720Z"
+    },
+    "mxbejj518f76yx5": {
+      "vague": "Think of North Africa.",
+      "implicit": "They are known for monumental stone architecture along the Nile.",
+      "explicit": "They were ruled by pharaohs and built iconic triangular tombs.",
+      "updatedAt": "2026-12-09T05:14:15.721Z"
+    },
+    "mxbejj51cmrrfwq": {
+      "vague": "Think of the Cold War era.",
+      "implicit": "Its destruction symbolized the end of a divided Germany.",
+      "explicit": "It stood in the capital city of a nation split between East and West.",
+      "updatedAt": "2026-12-09T05:14:15.721Z"
+    },
+    "mxbejj52zuqlsg3": {
+      "vague": "Think of the Italian Renaissance.",
+      "implicit": "The artist was also a famous inventor and polymath.",
+      "explicit": "He is known for his sketches of flying machines and human anatomy.",
+      "updatedAt": "2026-12-09T05:14:15.721Z"
+    },
+    "mxbejj526q3xrnu": {
+      "vague": "Think of the Mediterranean region.",
+      "implicit": "The leader was a famous general who crossed the Rubicon.",
+      "explicit": "This civilization grew from a city-state on the Italian peninsula.",
+      "updatedAt": "2026-12-09T05:14:15.722Z"
+    },
+    "mxbejj53nxs4s20": {
+      "vague": "Think of the mid-20th century.",
+      "implicit": "The global conflict concluded shortly after the atomic bombings.",
+      "explicit": "It is the year the United Nations was founded.",
+      "updatedAt": "2026-12-09T05:14:15.722Z"
+    },
+    "mxbejj54uzfh9vt": {
+      "vague": "Think of early aviation history.",
+      "implicit": "She disappeared during an attempt to circle the globe.",
+      "explicit": "She was a famous female pilot who vanished over the Pacific.",
+      "updatedAt": "2026-12-09T05:14:15.722Z"
+    },
+    "mxbejj54nlzjt5d": {
+      "vague": "Think of the late 19th century.",
+      "implicit": "This European nation shares a border with Germany and Spain.",
+      "explicit": "The gift was sent to commemorate the centennial of American independence.",
+      "updatedAt": "2026-12-09T05:14:15.723Z"
+    },
+    "mxbejj54rho03hs": {
+      "vague": "Think of early colonial history.",
+      "implicit": "It carried settlers to Massachusetts in the early 17th century.",
+      "explicit": "The name of the vessel is also a common spring flower.",
+      "updatedAt": "2026-12-09T05:14:15.723Z"
+    },
+    "mxbejj55vjgnha6": {
+      "vague": "Think of the American Civil War.",
+      "implicit": "He served as the 16th leader of the nation.",
+      "explicit": "He wore a tall stovepipe hat and delivered the Gettysburg Address.",
+      "updatedAt": "2026-12-09T05:14:15.723Z"
+    },
+    "mxbejj55h6sfxa7": {
+      "vague": "Think of the Italian peninsula.",
+      "implicit": "The disaster was caused by a volcanic eruption in 79 AD.",
+      "explicit": "The site was preserved in ash for centuries until its rediscovery.",
+      "updatedAt": "2026-12-09T05:14:15.723Z"
+    },
+    "mxbejj55uxn03hd": {
+      "vague": "Think of medical breakthroughs.",
+      "implicit": "This discovery led to the development of the first antibiotic.",
+      "explicit": "The scientist observed mold killing bacteria in a petri dish.",
+      "updatedAt": "2026-12-09T05:14:15.723Z"
+    },
+    "mxbejj56iupsbr2": {
+      "vague": "Think of the late 18th century.",
+      "implicit": "It was the year the thirteen colonies declared independence.",
+      "explicit": "It is the year celebrated every July 4th in the United States.",
+      "updatedAt": "2026-12-09T05:14:15.723Z"
+    },
+    "mxbejj56bmi6o4s": {
+      "vague": "Think of the 19th century.",
+      "implicit": "She gave her name to an entire era of British history.",
+      "explicit": "She was the grandmother of many European monarchs.",
+      "updatedAt": "2026-12-09T05:14:15.723Z"
+    },
+    "mxbejj56x606e9p": {
+      "vague": "Think of South America.",
+      "implicit": "They built a massive empire in the Andes mountains.",
+      "explicit": "Their famous stone city was rediscovered in 1911 by Hiram Bingham.",
+      "updatedAt": "2026-12-09T05:14:15.723Z"
+    },
+    "mxbejj56zaf544e": {
+      "vague": "Think of the end of the Great War.",
+      "implicit": "It was signed in a famous palace near Paris.",
+      "explicit": "The terms imposed on Germany are often cited as a cause for later conflict.",
+      "updatedAt": "2026-12-09T05:14:15.724Z"
+    },
+    "mxbejj57m079gan": {
+      "vague": "Think of the mid-20th century.",
+      "implicit": "He led the Soviet Union during the Great Patriotic War.",
+      "explicit": "He was the successor to Lenin and a key Allied leader.",
+      "updatedAt": "2026-12-09T05:14:15.724Z"
+    },
+    "mxbejj5754k2smv": {
+      "vague": "Think of the Age of Discovery.",
+      "implicit": "His expedition proved the world could be circled by sea.",
+      "explicit": "He died in the Philippines before his crew completed the voyage.",
+      "updatedAt": "2026-12-09T05:14:15.724Z"
+    },
+    "mxbejj57frwkcbo": {
+      "vague": "Think of the Middle Ages.",
+      "implicit": "It was a bubonic plague pandemic that arrived on merchant ships.",
+      "explicit": "It is estimated to have killed up to 60 percent of Europe's population.",
+      "updatedAt": "2026-12-09T05:14:15.724Z"
+    },
+    "mxbejj57fp31rfc": {
+      "vague": "Think of the early American republic.",
+      "implicit": "He served as the first Vice President under the first leader.",
+      "explicit": "He was a Founding Father who never lived in the White House.",
+      "updatedAt": "2026-12-09T05:14:15.724Z"
+    },
+    "mxbejj575b144zo": {
+      "vague": "Think of the late 18th century.",
+      "implicit": "It began with the storming of the Bastille.",
+      "explicit": "This political upheaval ended the absolute monarchy in France.",
+      "updatedAt": "2026-12-09T05:14:15.724Z"
+    },
+    "mxbejj5856tkk9y": {
+      "vague": "Think of ancient Egyptian royalty.",
+      "implicit": "His tomb was found nearly intact in the Valley of the Kings.",
+      "explicit": "He ascended to the throne as a child and died in his teens.",
+      "updatedAt": "2026-12-09T05:14:15.724Z"
     }
   }
 }
