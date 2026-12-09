@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:29:55.341Z",
+  "publishedAt": "2026-12-09T06:30:31.566Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -40874,6 +40874,144 @@
       "implicit": "Think about a single word governing multiple items.",
       "explicit": "A single word is used to link two others, but it carries a different meaning for each.",
       "updatedAt": "2026-12-09T06:29:55.074Z"
+    },
+    "mxe631df4ziusg0": {
+      "vague": "Consider the rhythm of poetry.",
+      "implicit": "Think about the stress patterns in a metrical foot.",
+      "explicit": "This term refers to two syllables that are both emphasized, not lacking emphasis.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631dgpdl40jd": {
+      "vague": "Look at how sentences are linked.",
+      "implicit": "Consider the use of connecting words in a list.",
+      "explicit": "This device involves using many connectors like 'and' or 'or' where they might usually be omitted.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631diozk9fli": {
+      "vague": "Consider structural symmetry in language.",
+      "implicit": "Think about reversing the order of corresponding elements.",
+      "explicit": "This rhetorical technique involves an A-B-B-A pattern of concepts.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631dkzkmbpqy": {
+      "vague": "Focus on poetic rhythm.",
+      "implicit": "Consider the arrangement of stressed and unstressed syllables.",
+      "explicit": "This specific foot begins with an emphasized syllable followed by a quiet one.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631dlw0vd3dm": {
+      "vague": "Consider sentence structure styles.",
+      "implicit": "Think about how clauses are connected.",
+      "explicit": "This term describes placing independent clauses side-by-side without using subordinating conjunctions.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631doyatpjuq": {
+      "vague": "Consider word categories.",
+      "implicit": "Think about changing how a word functions in a sentence.",
+      "explicit": "This involves using a noun as a verb or an adjective as a noun.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631dpo8syl83": {
+      "vague": "Look at word formation.",
+      "implicit": "Consider breaking a word apart.",
+      "explicit": "This involves splitting a word by inserting another term into its middle.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631dqko24r9e": {
+      "vague": "Consider figurative language usage.",
+      "implicit": "Think about the intentional misuse of terminology.",
+      "explicit": "This involves using a word in a way that is technically incorrect to create a specific rhetorical effect.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631dsvraogc8": {
+      "vague": "Consider how ideas are expressed.",
+      "implicit": "Think about using pairs to describe a single concept.",
+      "explicit": "This involves joining two nouns with a conjunction to express one complex idea.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631du348fed3": {
+      "vague": "Consider complex figures of speech.",
+      "implicit": "Think about layers of meaning.",
+      "explicit": "This occurs when one figurative expression is built upon another figurative expression.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631dv1w31b5y": {
+      "vague": "Consider conditional grammar.",
+      "implicit": "Think about the two parts of an 'if-then' statement.",
+      "explicit": "This refers to the 'if' part of the sentence, not the result.",
+      "updatedAt": "2026-12-09T06:30:31.315Z"
+    },
+    "mxe631dx8u691hv": {
+      "vague": "Consider descriptive language.",
+      "implicit": "Think about assigning qualities to the wrong objects.",
+      "explicit": "This involves shifting an adjective from the noun it logically describes to a related noun.",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe631dy8jk17od": {
+      "vague": "Consider repetition techniques.",
+      "implicit": "Think about how words are repeated.",
+      "explicit": "This refers to immediate, consecutive repetition, not repetition with other words in between.",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe631e1q35r8tw": {
+      "vague": "Consider rhetorical strategies.",
+      "implicit": "Think about how to mention something by claiming you won't.",
+      "explicit": "This is the act of drawing attention to a subject by explicitly stating you are omitting it.",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe631e3qeqahsl": {
+      "vague": "Consider word usage economy.",
+      "implicit": "Think about unnecessary language.",
+      "explicit": "This refers to using more words than are required to convey a specific meaning.",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe64bad52w24y7": {
+      "vague": "Consider grammar rules.",
+      "implicit": "Think about small words before nouns.",
+      "explicit": "Which word precedes nouns starting with sounds like A, E, I, O, U?",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe64bagnqjavc4": {
+      "vague": "Look at written communication.",
+      "implicit": "Think about the end of a sentence that seeks information.",
+      "explicit": "What symbol is placed at the end of a direct inquiry?",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe64baiivlbc56": {
+      "vague": "Think about art supplies.",
+      "implicit": "Consider the basic colors used to mix others.",
+      "explicit": "Name one of the three colors that cannot be created by mixing others.",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe64bakquiolcs": {
+      "vague": "Consider quantity.",
+      "implicit": "Think about the word for a young human in a group.",
+      "explicit": "What is the irregular plural form of the word for a young person?",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe64bamwy6meva": {
+      "vague": "Consider parts of speech.",
+      "implicit": "Think about words that modify actions.",
+      "explicit": "What is the term for a word that describes how an action is performed?",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe64ban2gnpazt": {
+      "vague": "Consider temperature.",
+      "implicit": "Think about the opposite of a high thermal state.",
+      "explicit": "What is the word for the sensation of low temperature?",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe64baqaioydck": {
+      "vague": "Consider consumption.",
+      "implicit": "Think about the action of eating in the past.",
+      "explicit": "What is the past tense form of the verb 'to eat'?",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
+    },
+    "mxe64bargwkl6bz": {
+      "vague": "Consider the alphabet.",
+      "implicit": "Think about the very beginning of the sequence.",
+      "explicit": "What is the first character in the standard English writing system?",
+      "updatedAt": "2026-12-09T06:30:31.316Z"
     }
   }
 }
