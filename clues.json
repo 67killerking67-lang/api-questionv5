@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:56:13.166Z",
+  "publishedAt": "2026-12-09T05:56:27.676Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -25712,6 +25712,126 @@
       "implicit": "One is a banking document, the other is a beverage.",
       "explicit": "A slip for withdrawing money and a cold alcoholic drink.",
       "updatedAt": "2026-12-09T05:56:12.932Z"
+    },
+    "mxbjwl3bqi2mlkz": {
+      "vague": "Consider items found in a kitchen and a closet.",
+      "implicit": "One is a baked good, the other is hosiery.",
+      "explicit": "Think of a crusty loaf end and a garment worn on the leg.",
+      "updatedAt": "2026-12-09T05:56:27.414Z"
+    },
+    "mxbjwl3dh6ob8hj": {
+      "vague": "Think of things that release air or pressure.",
+      "implicit": "One is a household appliance, the other is a geological feature.",
+      "explicit": "Consider a cooling machine and a mountain that erupts.",
+      "updatedAt": "2026-12-09T05:56:27.414Z"
+    },
+    "mxbjwl3epzk3pd6": {
+      "vague": "Consider things that can be sharp or directional.",
+      "implicit": "One helps with navigation, the other happens in a debate.",
+      "explicit": "Think of a magnetic needle tool and a verbal disagreement.",
+      "updatedAt": "2026-12-09T05:56:27.415Z"
+    },
+    "mxbjwl3fqlmm3gg": {
+      "vague": "Think of imperfections or measurements.",
+      "implicit": "One is a flaw in a material, the other is a rate of movement.",
+      "explicit": "Consider a knot in a board and a unit for nautical velocity.",
+      "updatedAt": "2026-12-09T05:56:27.415Z"
+    },
+    "mxbjwl3gnw9o0jy": {
+      "vague": "Consider foundational elements.",
+      "implicit": "One is a sports object, the other is a military organization.",
+      "explicit": "Think of a ball used in a diamond game and a large group of soldiers.",
+      "updatedAt": "2026-12-09T05:56:27.415Z"
+    },
+    "mxbjwl3gfreiza1": {
+      "vague": "Think of devices that require electricity.",
+      "implicit": "One is a mode of transport, the other is worn on the wrist.",
+      "explicit": "Consider a four-wheeled vehicle and a time-telling accessory.",
+      "updatedAt": "2026-12-09T05:56:27.415Z"
+    },
+    "mxbjwl3hyt1tlhb": {
+      "vague": "Think of objects that allow things to pass through.",
+      "implicit": "One is part of a house, the other is a kitchen tool.",
+      "explicit": "Consider a transparent wall opening and a mesh strainer.",
+      "updatedAt": "2026-12-09T05:56:27.415Z"
+    },
+    "mxbjwl3hikrtf49": {
+      "vague": "Think of connection points.",
+      "implicit": "One is a piece of hardware, the other is a transportation hub.",
+      "explicit": "Consider a socket on a device and a place for planes to land.",
+      "updatedAt": "2026-12-09T05:56:27.416Z"
+    },
+    "mxbjwl3jme248kc": {
+      "vague": "Think of things that connect parts together.",
+      "implicit": "One is a food item, the other is an online location.",
+      "explicit": "Consider a meat casing and a URL destination.",
+      "updatedAt": "2026-12-09T05:56:27.416Z"
+    },
+    "mxbjwl3kyjor1j4": {
+      "vague": "Think of modern technology.",
+      "implicit": "Both refer to the same peripheral device.",
+      "explicit": "Consider the clicking tool used to navigate a screen.",
+      "updatedAt": "2026-12-09T05:56:27.417Z"
+    },
+    "mxbjwl3lovi0l00": {
+      "vague": "Think of biological or digital entities.",
+      "implicit": "One causes illness, the other lives off a host.",
+      "explicit": "Consider a microscopic pathogen and an organism that feeds on others.",
+      "updatedAt": "2026-12-09T05:56:27.418Z"
+    },
+    "mxbjwl3nja8nsl0": {
+      "vague": "Think of things that get stuck.",
+      "implicit": "One involves vehicles, the other involves a barrier.",
+      "explicit": "Consider gridlocked vehicles and a stuck mechanism.",
+      "updatedAt": "2026-12-09T05:56:27.418Z"
+    },
+    "mxbjwl3nff6w9im": {
+      "vague": "Think of flat surfaces.",
+      "implicit": "One is botanical, the other is aeronautical.",
+      "explicit": "Consider a floating plant leaf and a site for rockets.",
+      "updatedAt": "2026-12-09T05:56:27.419Z"
+    },
+    "mxbjwl3own8pp8l": {
+      "vague": "Think of mechanical movement.",
+      "implicit": "Both are components found in machines.",
+      "explicit": "Consider a tool for tightening and a toothed wheel.",
+      "updatedAt": "2026-12-09T05:56:27.419Z"
+    },
+    "mxbjwl3q3qxaj1f": {
+      "vague": "Think of phases or levels.",
+      "implicit": "One is a medical condition, the other is a space vehicle.",
+      "explicit": "Consider a disease progression and a multi-part spacecraft.",
+      "updatedAt": "2026-12-09T05:56:27.419Z"
+    },
+    "mxbjwl3ugkm6wti": {
+      "vague": "Think of things that store or hold.",
+      "implicit": "One is a natural water feature, the other is atmospheric.",
+      "explicit": "Consider the edge of a stream and a mass of condensed vapor.",
+      "updatedAt": "2026-12-09T05:56:27.419Z"
+    },
+    "mxbjwl3z6pavfvw": {
+      "vague": "Think of things that can be abandoned.",
+      "implicit": "One is a course of food, the other is a responsibility.",
+      "explicit": "Consider the final part of a dinner and a task you are assigned.",
+      "updatedAt": "2026-12-09T05:56:27.420Z"
+    },
+    "mxbjwodchhhjg32": {
+      "vague": "Think of musical instruments.",
+      "implicit": "It has many black and white buttons.",
+      "explicit": "A large instrument played by pressing keys.",
+      "updatedAt": "2026-12-09T05:56:27.420Z"
+    },
+    "mxbjwodfoiznak9": {
+      "vague": "Think of navigational tools.",
+      "implicit": "It represents geography on a flat surface.",
+      "explicit": "A printed guide showing roads and borders.",
+      "updatedAt": "2026-12-09T05:56:27.420Z"
+    },
+    "mxbjwodnjn1o3jj": {
+      "vague": "Think of items that measure time.",
+      "implicit": "It sits on a wall or a wrist.",
+      "explicit": "A device with a circular display and rotating pointers.",
+      "updatedAt": "2026-12-09T05:56:27.420Z"
     }
   }
 }
