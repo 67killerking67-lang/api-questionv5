@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:24:42.001Z",
+  "publishedAt": "2026-12-09T06:24:52.763Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -37028,6 +37028,132 @@
       "implicit": "Primary segments of the character.",
       "explicit": "The top segment and the central trunk segment.",
       "updatedAt": "2026-12-09T06:24:41.714Z"
+    },
+    "mxbklxjayo5pju6": {
+      "vague": "Think about how a character looks.",
+      "implicit": "These are items worn on the body.",
+      "explicit": "One sits on the head, the other covers the spine.",
+      "updatedAt": "2026-12-09T06:24:52.495Z"
+    },
+    "mxbklxjbdu7hzgv": {
+      "vague": "Consider the audio experience.",
+      "implicit": "Think about background audio versus specific event triggers.",
+      "explicit": "One is for melodies, the other for brief sound effects.",
+      "updatedAt": "2026-12-09T06:24:52.495Z"
+    },
+    "mxbklxjdlg0m26o": {
+      "vague": "Think about the interface in the development tool.",
+      "implicit": "These are panels used to manage project content and settings.",
+      "explicit": "One shows the object hierarchy, the other shows object attributes.",
+      "updatedAt": "2026-12-09T06:24:52.495Z"
+    },
+    "mxbklxjfyzhmpnq": {
+      "vague": "How does the user control the experience?",
+      "implicit": "Think about the hardware used to interact with the software.",
+      "explicit": "One is a peripheral for typing, the other involves screen contact.",
+      "updatedAt": "2026-12-09T06:24:52.495Z"
+    },
+    "mxbklxjgf2n8m4f": {
+      "vague": "Think about player accomplishments.",
+      "implicit": "These are ways to group recognition items.",
+      "explicit": "One is for a prize received, the other is for a milestone reached.",
+      "updatedAt": "2026-12-09T06:24:52.496Z"
+    },
+    "mxbklxjgunbrj7i": {
+      "vague": "Think about who can join a game instance.",
+      "implicit": "These relate to access permissions for a session.",
+      "explicit": "One is open to everyone, the other is restricted to invited guests.",
+      "updatedAt": "2026-12-09T06:24:52.496Z"
+    },
+    "mxbklxjij7sso2b": {
+      "vague": "Think about maintaining order in the community.",
+      "implicit": "These are disciplinary measures taken against users.",
+      "explicit": "One is a formal notice, the other is a complete loss of access.",
+      "updatedAt": "2026-12-09T06:24:52.496Z"
+    },
+    "mxbklxjo2qnfnkf": {
+      "vague": "Think about the physical dimensions of a character.",
+      "implicit": "These settings adjust the size of the avatar.",
+      "explicit": "One changes how tall they are, the other changes how wide they are.",
+      "updatedAt": "2026-12-09T06:24:52.496Z"
+    },
+    "mxbklxjpa6d0edp": {
+      "vague": "Think about saving progress.",
+      "implicit": "These are classes used for persistent storage.",
+      "explicit": "One is for standard storage, the other is for sorted lists.",
+      "updatedAt": "2026-12-09T06:24:52.496Z"
+    },
+    "mxbklxjqdovk2uz": {
+      "vague": "Think about basic geometric shapes.",
+      "implicit": "These are standard 3D forms used in modeling.",
+      "explicit": "One is a cube-like shape, the other is perfectly round.",
+      "updatedAt": "2026-12-09T06:24:52.497Z"
+    },
+    "mxbklxjry7szexx": {
+      "vague": "Think about visual effects.",
+      "implicit": "These are objects that release small visual elements into the air.",
+      "explicit": "One simulates heat and light, the other simulates grey vapor.",
+      "updatedAt": "2026-12-09T06:24:52.497Z"
+    },
+    "mxbklxjtirn7k31": {
+      "vague": "Think about the items a player carries.",
+      "implicit": "These are broad categories for user-owned objects.",
+      "explicit": "One is for equipment used, the other is for cosmetic items.",
+      "updatedAt": "2026-12-09T06:24:52.497Z"
+    },
+    "mxbklxjubvp9ulc": {
+      "vague": "Think about interacting with others.",
+      "implicit": "These are ways to connect with other players.",
+      "explicit": "One is a list of people you know, the other is a community group.",
+      "updatedAt": "2026-12-09T06:24:52.498Z"
+    },
+    "mxbklxjvjwd3ge5": {
+      "vague": "Think about in-game transactions.",
+      "implicit": "These are items or abilities bought with currency.",
+      "explicit": "One is a basic unit of wealth, the other is a specific item for exchange.",
+      "updatedAt": "2026-12-09T06:24:52.498Z"
+    },
+    "mxbklxjwv39sba5": {
+      "vague": "Think about the core components of the system.",
+      "implicit": "These are fundamental objects that handle specific tasks.",
+      "explicit": "One manages the users, the other manages the update loop.",
+      "updatedAt": "2026-12-09T06:24:52.498Z"
+    },
+    "mxbklxjxxqy9gv7": {
+      "vague": "Think about where developers go for information.",
+      "implicit": "These are sections of the community discussion board.",
+      "explicit": "One is for asking questions, the other is for sharing tools.",
+      "updatedAt": "2026-12-09T06:24:52.498Z"
+    },
+    "mxbklxjzdxtgbjx": {
+      "vague": "Think about pre-made character sets.",
+      "implicit": "These are gendered options for avatar appearance.",
+      "explicit": "One is the male default, the other is the female default.",
+      "updatedAt": "2026-12-09T06:24:52.498Z"
+    },
+    "mxbklxk0jyxwq4b": {
+      "vague": "Think about how motion changes speed.",
+      "implicit": "These are mathematical functions for movement transitions.",
+      "explicit": "One is constant speed, the other follows a wave pattern.",
+      "updatedAt": "2026-12-09T06:24:52.499Z"
+    },
+    "mxbklxk166se351": {
+      "vague": "Think about the result of a line projection.",
+      "implicit": "These are properties returned by a detection check.",
+      "explicit": "One is the object hit, the other is the point of contact.",
+      "updatedAt": "2026-12-09T06:24:52.499Z"
+    },
+    "mxbklxk2tlmjtle": {
+      "vague": "Think about how data moves between machines.",
+      "implicit": "These are the two sides of the network relationship.",
+      "explicit": "One is the user's machine, the other is the host machine.",
+      "updatedAt": "2026-12-09T06:24:52.499Z"
+    },
+    "mxbklxk4ry3c98b": {
+      "vague": "Think about character movement states.",
+      "implicit": "These are physical actions a character can perform.",
+      "explicit": "One involves moving upward, the other involves moving through liquid.",
+      "updatedAt": "2026-12-09T06:24:52.499Z"
     }
   }
 }
