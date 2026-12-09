@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:13:43.026Z",
+  "publishedAt": "2026-12-09T06:15:27.856Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -32516,6 +32516,150 @@
       "implicit": "One represents the total energy, the other relates to motion.",
       "explicit": "One is the H-operator, the other is the P-operator.",
       "updatedAt": "2026-12-09T06:13:42.792Z"
+    },
+    "mxbk9fn1zuxucwm": {
+      "vague": "Consider how light interacts with matter.",
+      "implicit": "Think about the gain or loss of energy in a medium.",
+      "explicit": "One involves light being taken in, the other involves light being released.",
+      "updatedAt": "2026-12-09T06:15:27.522Z"
+    },
+    "mxbk9fn2z8ezgem": {
+      "vague": "Think about how atoms stick together.",
+      "implicit": "Consider the role of electron sharing versus electron transfer.",
+      "explicit": "One involves the sharing of pairs, the other involves electrostatic attraction between ions.",
+      "updatedAt": "2026-12-09T06:15:27.522Z"
+    },
+    "mxbk9fn37ivmfua": {
+      "vague": "Relate to the study of light at the smallest scale.",
+      "implicit": "Consider the particle nature of light and the phase relationship between waves.",
+      "explicit": "One is the fundamental particle of light, the other is the property of maintaining a constant phase relationship.",
+      "updatedAt": "2026-12-09T06:15:27.522Z"
+    },
+    "mxbk9fn3ukcor8w": {
+      "vague": "Consider particles crossing barriers they shouldn't.",
+      "implicit": "Think about nuclear decay and superconducting circuits.",
+      "explicit": "One relates to helium nuclei escaping a nucleus, the other relates to current between superconductors.",
+      "updatedAt": "2026-12-09T06:15:27.523Z"
+    },
+    "mxbk9fn434iq8hw": {
+      "vague": "Relate to the fundamental limits of measurement.",
+      "implicit": "Think about the conjugate variables in Heisenberg's principle.",
+      "explicit": "One refers to where a particle is, the other refers to its motion.",
+      "updatedAt": "2026-12-09T06:15:27.523Z"
+    },
+    "mxbk9fn505r97h2": {
+      "vague": "Consider the states of correlated systems.",
+      "implicit": "Think about the density matrix representation.",
+      "explicit": "One refers to a system in a single definite state, the other is a statistical mixture of states.",
+      "updatedAt": "2026-12-09T06:15:27.523Z"
+    },
+    "mxbk9fn53mnhi8h": {
+      "vague": "Think about tools used to sense radiation.",
+      "implicit": "Consider devices that count ionizing events or convert them to light.",
+      "explicit": "One uses a gas-filled tube, the other uses a crystal that flashes upon impact.",
+      "updatedAt": "2026-12-09T06:15:27.523Z"
+    },
+    "mxbk9j5oxkzzbtb": {
+      "vague": "Think about the labels for electron orbitals.",
+      "implicit": "These define the energy, shape, orientation, and intrinsic angular momentum of an electron.",
+      "explicit": "They are denoted by letters representing principal, angular, magnetic, and spin values.",
+      "updatedAt": "2026-12-09T06:15:27.524Z"
+    },
+    "mxbk9j5r6wpejnm": {
+      "vague": "Consider how particles are categorized by their statistics.",
+      "implicit": "Think about the exclusion principle and the distribution functions.",
+      "explicit": "One obeys the Pauli principle, the other allows multiple particles in the same state.",
+      "updatedAt": "2026-12-09T06:15:27.524Z"
+    },
+    "mxbk9j5xr7dl0k0": {
+      "vague": "Think about the force-carrying particles in the standard model.",
+      "implicit": "These mediate the electromagnetic and strong nuclear forces.",
+      "explicit": "One is the particle of light, one binds quarks, and one is the neutral weak force carrier.",
+      "updatedAt": "2026-12-09T06:15:27.524Z"
+    },
+    "mxbk9j60iyns2qq": {
+      "vague": "Think about operations in a quantum circuit.",
+      "implicit": "One creates superposition, the other performs conditional logic.",
+      "explicit": "One is named after a mathematician, the other is a controlled operation.",
+      "updatedAt": "2026-12-09T06:15:27.526Z"
+    },
+    "mxbk9j63k0le960": {
+      "vague": "Consider the binary basis of quantum information.",
+      "implicit": "These are the two orthogonal vectors in a computational basis.",
+      "explicit": "They are the two integers used to represent the computational basis states.",
+      "updatedAt": "2026-12-09T06:15:27.526Z"
+    },
+    "mxbk9j6541l3cjv": {
+      "vague": "Think about intrinsic characteristics of subatomic entities.",
+      "implicit": "One relates to angular momentum, the other to electromagnetic interaction.",
+      "explicit": "One is measured in units of h-bar, the other is measured in coulombs.",
+      "updatedAt": "2026-12-09T06:15:27.526Z"
+    },
+    "mxbk9j674oxfunb": {
+      "vague": "Think about multi-particle correlated states.",
+      "implicit": "One involves two particles, the other involves more than two.",
+      "explicit": "One is named after an Irish physicist, the other is an acronym for a three-letter group.",
+      "updatedAt": "2026-12-09T06:15:27.526Z"
+    },
+    "mxbk9j6akkz3ec5": {
+      "vague": "Think about thought experiments that challenge quantum interpretations.",
+      "implicit": "One involves a feline, the other involves locality and realism.",
+      "explicit": "One is a famous cat experiment, the other is named after three physicists.",
+      "updatedAt": "2026-12-09T06:15:27.527Z"
+    },
+    "mxbk9j6d1wl72vd": {
+      "vague": "Think about standard models for potential energy in physics.",
+      "implicit": "One describes a restoring force, the other a box with infinite walls.",
+      "explicit": "One is the standard model for vibrations, the other is the simplest confinement model.",
+      "updatedAt": "2026-12-09T06:15:27.527Z"
+    },
+    "mxbk9j6e46sk0cv": {
+      "vague": "Think about the founders of modern physics.",
+      "implicit": "One proposed energy quantization, the other explained the photoelectric effect.",
+      "explicit": "One is known for his constant, the other for relativity.",
+      "updatedAt": "2026-12-09T06:15:27.527Z"
+    },
+    "mxbk9j6ex9uvc4w": {
+      "vague": "Think about the binary orientation of intrinsic angular momentum.",
+      "implicit": "These are the two possible projections along a quantization axis.",
+      "explicit": "One is the positive direction, the other is the negative direction.",
+      "updatedAt": "2026-12-09T06:15:27.527Z"
+    },
+    "mxbk9j6fwkcy4ir": {
+      "vague": "Think about the labels defining electron energy levels.",
+      "implicit": "One relates to the shell, the other to the subshell shape.",
+      "explicit": "One is the primary energy level, the other describes orbital angular momentum.",
+      "updatedAt": "2026-12-09T06:15:27.527Z"
+    },
+    "mxbk9j6g06hlg8l": {
+      "vague": "Think about what happens when matter meets its counterpart.",
+      "implicit": "One is the destruction of both, the other is the creation of both from energy.",
+      "explicit": "One results in energy release, the other results in particle creation.",
+      "updatedAt": "2026-12-09T06:15:27.527Z"
+    },
+    "mxbk9j6ht4f36wh": {
+      "vague": "Think about physical platforms for quantum bits.",
+      "implicit": "One uses circuits, the other uses atoms in electromagnetic fields.",
+      "explicit": "One relies on Josephson junctions, the other on confined charged atoms.",
+      "updatedAt": "2026-12-09T06:15:27.528Z"
+    },
+    "mxbk9j6h7notvc6": {
+      "vague": "Think about factors that degrade quantum coherence.",
+      "implicit": "One involves loss of phase, the other involves loss of polarization.",
+      "explicit": "One is the decay of off-diagonal elements, the other is the randomization of the state.",
+      "updatedAt": "2026-12-09T06:15:27.528Z"
+    },
+    "mxbk9j6iudllu3d": {
+      "vague": "Think about the forces described by the Standard Model.",
+      "implicit": "One governs light and chemistry, the other holds the nucleus together.",
+      "explicit": "One is the force of magnets/charges, the other is the force between quarks.",
+      "updatedAt": "2026-12-09T06:15:27.528Z"
+    },
+    "mxbk9j6j0a0qmlm": {
+      "vague": "Think about practical uses for the tunneling effect.",
+      "implicit": "One is an imaging technique, the other is a storage technology.",
+      "explicit": "One is a high-resolution surface probe, the other is non-volatile data storage.",
+      "updatedAt": "2026-12-09T06:15:27.528Z"
     }
   }
 }
