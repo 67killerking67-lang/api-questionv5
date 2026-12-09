@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:28:25.387Z",
+  "publishedAt": "2026-12-09T05:28:36.646Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -11846,6 +11846,156 @@
       "implicit": "This type of bond occurs when atoms share pairs of electrons.",
       "explicit": "Common in organic molecules like water and methane.",
       "updatedAt": "2026-12-09T05:28:25.125Z"
+    },
+    "mxbj5s8ek1i82g0": {
+      "vague": "Relates to fundamental chemistry.",
+      "implicit": "Refers to a common element found in organic life.",
+      "explicit": "The value represents the weighted average of isotopes for the element with atomic number six.",
+      "updatedAt": "2026-12-09T05:28:36.401Z"
+    },
+    "mxbj5s8euc9u3fy": {
+      "vague": "A celestial body orbiting a gas giant.",
+      "implicit": "It is the only natural satellite known to have a dense atmosphere.",
+      "explicit": "Named after the mythological giants who preceded the Olympians.",
+      "updatedAt": "2026-12-09T05:28:36.402Z"
+    },
+    "mxbj5s8f425sq3i": {
+      "vague": "Relates to planetary rotation speeds.",
+      "implicit": "The planet is often considered Earth's twin but rotates in the opposite direction.",
+      "explicit": "It takes longer for this planet to complete one full rotation than it does to orbit the Sun.",
+      "updatedAt": "2026-12-09T05:28:36.402Z"
+    },
+    "mxbj5w91urzn8fi": {
+      "vague": "Refers to physical forms of matter.",
+      "implicit": "Includes the three common forms plus one high-energy ionized form.",
+      "explicit": "The count includes solid, liquid, gas, and the state found in stars.",
+      "updatedAt": "2026-12-09T05:28:36.402Z"
+    },
+    "mxbj5w953hj02bh": {
+      "vague": "Refers to the anatomy of small arthropods.",
+      "implicit": "They possess a three-part body structure.",
+      "explicit": "The count matches the number of appendages attached to the thorax.",
+      "updatedAt": "2026-12-09T05:28:36.402Z"
+    },
+    "mxbj5w96hd1y2bl": {
+      "vague": "A universal physical constant.",
+      "implicit": "It represents the maximum speed at which all conventional matter can travel.",
+      "explicit": "Approximately three times ten to the power of five kilometers per second.",
+      "updatedAt": "2026-12-09T05:28:36.402Z"
+    },
+    "mxbj5w96imuhyr2": {
+      "vague": "A component of the air we breathe.",
+      "implicit": "It is an inert gas that makes up the majority of the air.",
+      "explicit": "It is the seventh element on the periodic table.",
+      "updatedAt": "2026-12-09T05:28:36.402Z"
+    },
+    "mxbj5w96x3jhqup": {
+      "vague": "A branch of earth science.",
+      "implicit": "Focuses on evidence of ancient life.",
+      "explicit": "Derived from Greek roots meaning ancient, being, and study.",
+      "updatedAt": "2026-12-09T05:28:36.402Z"
+    },
+    "mxbj5w97k6zwlo3": {
+      "vague": "Describes a geological origin.",
+      "implicit": "Formed through the solidification of molten material.",
+      "explicit": "Derived from the Latin word for fire.",
+      "updatedAt": "2026-12-09T05:28:36.403Z"
+    },
+    "mxbj5w97c50ycm8": {
+      "vague": "Components of the circulatory system.",
+      "implicit": "They are part of the immune system's defense mechanism.",
+      "explicit": "They are distinct from the cells that carry oxygen.",
+      "updatedAt": "2026-12-09T05:28:36.403Z"
+    },
+    "mxbj5w98cmv1ih9": {
+      "vague": "A cellular organelle.",
+      "implicit": "Responsible for generating chemical energy for the cell.",
+      "explicit": "Often described as the site of cellular respiration.",
+      "updatedAt": "2026-12-09T05:28:36.403Z"
+    },
+    "mxbj5w98ln77wgm": {
+      "vague": "A building block of life.",
+      "implicit": "It is the basis for all known organic chemistry.",
+      "explicit": "It is the sixth element on the periodic table.",
+      "updatedAt": "2026-12-09T05:28:36.403Z"
+    },
+    "mxbj5w99aq7o6t9": {
+      "vague": "A fundamental building block of matter.",
+      "implicit": "Consists of a nucleus surrounded by electrons.",
+      "explicit": "The smallest component of an element that retains its chemical properties.",
+      "updatedAt": "2026-12-09T05:28:36.403Z"
+    },
+    "mxbj5w9ab1ccvg9": {
+      "vague": "A method of measuring geological events.",
+      "implicit": "Quantifies the energy released by seismic activity.",
+      "explicit": "Named after the seismologist who developed the scale in 1935.",
+      "updatedAt": "2026-12-09T05:28:36.403Z"
+    },
+    "mxbj5w9a9cd65gw": {
+      "vague": "The primary fuel for stellar fusion.",
+      "implicit": "The lightest and most abundant element in the universe.",
+      "explicit": "It has an atomic number of one.",
+      "updatedAt": "2026-12-09T05:28:36.403Z"
+    },
+    "mxbj5w9b5lodvc0": {
+      "vague": "A biological process involving light.",
+      "implicit": "Converts solar energy into chemical energy.",
+      "explicit": "Occurs in chloroplasts to produce glucose.",
+      "updatedAt": "2026-12-09T05:28:36.403Z"
+    },
+    "mxbj5w9b9khlnxb": {
+      "vague": "The scientific study of wave phenomena.",
+      "implicit": "Focuses on the production, control, and transmission of vibrations.",
+      "explicit": "Often applied in architectural design to manage sound quality.",
+      "updatedAt": "2026-12-09T05:28:36.404Z"
+    },
+    "mxbj5w9d7q4i6g6": {
+      "vague": "A measure of opposition to electric current.",
+      "implicit": "Defined by the ratio of voltage to current.",
+      "explicit": "Represented by the Greek letter omega.",
+      "updatedAt": "2026-12-09T05:28:36.404Z"
+    },
+    "mxbj5w9efxfppu8": {
+      "vague": "A highly valued crystalline substance.",
+      "implicit": "It is a form of pure carbon arranged in a lattice structure.",
+      "explicit": "It ranks at the top of the Mohs scale of mineral hardness.",
+      "updatedAt": "2026-12-09T05:28:36.404Z"
+    },
+    "mxbj5w9f6h7lbqq": {
+      "vague": "A vital organ in the abdominal cavity.",
+      "implicit": "It performs detoxification and produces bile.",
+      "explicit": "It is the largest glandular organ in the human body.",
+      "updatedAt": "2026-12-09T05:28:36.404Z"
+    },
+    "mxbj5w9f5q45chk": {
+      "vague": "A highly corrosive chemical compound.",
+      "implicit": "Commonly used as an electrolyte in lead-acid power storage.",
+      "explicit": "Its chemical formula is H2SO4.",
+      "updatedAt": "2026-12-09T05:28:36.404Z"
+    },
+    "mxbj5w9f1x6r81v": {
+      "vague": "Refers to the skeletal structure of a mature human.",
+      "implicit": "The number is significantly lower than that of an infant.",
+      "explicit": "The sum of all individual calcified structures in the adult frame.",
+      "updatedAt": "2026-12-09T05:28:36.404Z"
+    },
+    "mxbj5w9gpf1bm7l": {
+      "vague": "A rare classification of human blood.",
+      "implicit": "It is a combination of two antigens and a negative Rh factor.",
+      "explicit": "It is the least common of the eight main blood types.",
+      "updatedAt": "2026-12-09T05:28:36.404Z"
+    },
+    "mxbj5w9g8h4xn79": {
+      "vague": "A common mineral used for seasoning food.",
+      "implicit": "An ionic compound consisting of two specific elements.",
+      "explicit": "The chemical name is derived from its two constituent elements.",
+      "updatedAt": "2026-12-09T05:28:36.405Z"
+    },
+    "mxbj5w9h381i03j": {
+      "vague": "A widely used industrial metal.",
+      "implicit": "Found in the Earth's crust in high abundance.",
+      "explicit": "It is the third most common element in the crust, following oxygen and silicon.",
+      "updatedAt": "2026-12-09T05:28:36.405Z"
     }
   }
 }
