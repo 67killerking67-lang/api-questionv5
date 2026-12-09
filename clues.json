@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:09:57.511Z",
+  "publishedAt": "2026-12-09T06:10:26.025Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -31016,6 +31016,156 @@
       "implicit": "It is not limited to subatomic entities.",
       "explicit": "The statement correctly identifies that all matter exhibits both wave and particle characteristics.",
       "updatedAt": "2026-12-09T06:09:57.296Z"
+    },
+    "mxbk8c6f1s8b7go": {
+      "vague": "Consider the rules governing subatomic particle occupancy.",
+      "implicit": "Think about the distribution of particles with half-integer spin.",
+      "explicit": "Relates to the restriction that identical particles cannot occupy the same quantum state simultaneously.",
+      "updatedAt": "2026-12-09T06:10:25.736Z"
+    },
+    "mxbk8c6f7ipmlkb": {
+      "vague": "Think about movement through obstacles.",
+      "implicit": "Consider how wave-like properties allow overcoming energy barriers.",
+      "explicit": "Refers to the phenomenon where a particle penetrates a region that is energetically forbidden by classical mechanics.",
+      "updatedAt": "2026-12-09T06:10:25.736Z"
+    },
+    "mxbk8c6fmisawgp": {
+      "vague": "Consider the capacity of fundamental information units.",
+      "implicit": "Think about states that exist beyond binary limitations.",
+      "explicit": "Relates to the ability to exist in a superposition of multiple values simultaneously.",
+      "updatedAt": "2026-12-09T06:10:25.737Z"
+    },
+    "mxbk8c6gpgva3ng": {
+      "vague": "Think about the nature of light.",
+      "implicit": "Consider how light interacts with electrons on a metal surface.",
+      "explicit": "Refers to the emission of electrons when electromagnetic radiation strikes a material, demonstrating discrete energy packets.",
+      "updatedAt": "2026-12-09T06:10:25.737Z"
+    },
+    "mxbk8c6gubxhaew": {
+      "vague": "Consider a fundamental property of particles.",
+      "implicit": "Think about a property that does not involve physical rotation but acts like momentum.",
+      "explicit": "Refers to a fixed, internal characteristic of particles that contributes to their total angular momentum.",
+      "updatedAt": "2026-12-09T06:10:25.737Z"
+    },
+    "mxbk8c6hkkkquiv": {
+      "vague": "Consider the mathematical representation of a quantum state.",
+      "implicit": "Think about the total likelihood of finding a particle somewhere in space.",
+      "explicit": "Refers to the requirement that the integral of the probability density over all space must sum to unity.",
+      "updatedAt": "2026-12-09T06:10:25.737Z"
+    },
+    "mxbk8c6hnblr7zm": {
+      "vague": "Consider the difference between traditional and advanced computing.",
+      "implicit": "Think about the fundamental units used for processing information.",
+      "explicit": "Contrasts the binary nature of standard transistors with the superposition-based units of advanced systems.",
+      "updatedAt": "2026-12-09T06:10:25.737Z"
+    },
+    "mxbk8c6hznilcef": {
+      "vague": "Think about the relationship between light and energy.",
+      "implicit": "Consider the proportionality factor in the equation E=hf.",
+      "explicit": "Refers to the fundamental physical constant that defines the size of energy quanta.",
+      "updatedAt": "2026-12-09T06:10:25.737Z"
+    },
+    "mxbk8c6il1s6qjn": {
+      "vague": "Consider the role of the person looking at the system.",
+      "implicit": "Think about how looking at a system changes its state.",
+      "explicit": "Refers to the transition from a superposition of states to a single definite state upon interaction.",
+      "updatedAt": "2026-12-09T06:10:25.737Z"
+    },
+    "mxbk8c6ijvt69vr": {
+      "vague": "Consider the relationship between different physical observables.",
+      "implicit": "Think about whether a system can have definite values for all properties at once.",
+      "explicit": "Relates to the fact that non-commuting operators cannot share a complete set of common states.",
+      "updatedAt": "2026-12-09T06:10:25.737Z"
+    },
+    "mxbk8c6imjzs21q": {
+      "vague": "Consider the classification of particles.",
+      "implicit": "Think about the distinction between particles with integer and half-integer spin.",
+      "explicit": "Refers to the statistical distribution followed by particles that do not obey the exclusion principle.",
+      "updatedAt": "2026-12-09T06:10:25.738Z"
+    },
+    "mxbk8c6j16qst47": {
+      "vague": "Consider the state of empty space.",
+      "implicit": "Think about the fluctuations present even in a total vacuum.",
+      "explicit": "Refers to the non-zero energy level that persists due to zero-point fluctuations.",
+      "updatedAt": "2026-12-09T06:10:25.738Z"
+    },
+    "mxbk8c6jm9tk21e": {
+      "vague": "Consider the security of information.",
+      "implicit": "Think about the impossibility of creating an identical copy of an unknown quantum state.",
+      "explicit": "Relates to the fundamental theorem that prevents the duplication of arbitrary quantum information.",
+      "updatedAt": "2026-12-09T06:10:25.738Z"
+    },
+    "mxbk8c6j706xl6m": {
+      "vague": "Consider the behavior of silver atoms in a magnetic field.",
+      "implicit": "Think about the deflection of particles into discrete paths.",
+      "explicit": "Refers to the observation that angular momentum components are restricted to specific, non-continuous values.",
+      "updatedAt": "2026-12-09T06:10:25.738Z"
+    },
+    "mxbk8c6kmhait8m": {
+      "vague": "Consider the speed limit of the universe.",
+      "implicit": "Think about whether correlations imply signal transmission.",
+      "explicit": "Relates to the principle that while states are linked, no usable data can be sent faster than light.",
+      "updatedAt": "2026-12-09T06:10:25.738Z"
+    },
+    "mxbk8c6ko5sa0th": {
+      "vague": "Consider the energy levels of an atom.",
+      "implicit": "Think about whether electrons can exist at any energy level.",
+      "explicit": "Refers to the observation that atomic emission lines appear at specific, distinct energy intervals.",
+      "updatedAt": "2026-12-09T06:10:25.738Z"
+    },
+    "mxbk8c6kuby0oew": {
+      "vague": "Consider the relationship between two mathematical operations.",
+      "implicit": "Think about what happens when the order of operations does not matter.",
+      "explicit": "Refers to the condition where two observables share the same set of basis states.",
+      "updatedAt": "2026-12-09T06:10:25.738Z"
+    },
+    "mxbk8c6lklw15go": {
+      "vague": "Consider the movement of objects over distance.",
+      "implicit": "Think about whether the physical substance itself travels.",
+      "explicit": "Refers to the transfer of quantum information between states, not the transport of matter.",
+      "updatedAt": "2026-12-09T06:10:25.739Z"
+    },
+    "mxbk8c6lzhi4ugp": {
+      "vague": "Consider how we interpret the wave function.",
+      "implicit": "Think about how to derive the likelihood of a particle's position.",
+      "explicit": "Refers to the Born rule, which links the intensity of the wave to the likelihood of detection.",
+      "updatedAt": "2026-12-09T06:10:25.739Z"
+    },
+    "mxbk8c6myccrz29": {
+      "vague": "Consider the operator associated with total energy.",
+      "implicit": "Think about the central operator in the Schrödinger equation.",
+      "explicit": "Refers to the operator that corresponds to the sum of kinetic and potential energy in a system.",
+      "updatedAt": "2026-12-09T06:10:25.739Z"
+    },
+    "mxbk8c6ml2vkors": {
+      "vague": "Consider the limits of local realism.",
+      "implicit": "Think about a test that differentiates classical correlations from quantum ones.",
+      "explicit": "Refers to the mathematical bound that quantum systems exceed, contradicting local hidden variable theories.",
+      "updatedAt": "2026-12-09T06:10:25.739Z"
+    },
+    "mxbk8c6mvaudq33": {
+      "vague": "Consider the lowest possible energy state.",
+      "implicit": "Think about whether a system can ever be perfectly still.",
+      "explicit": "Refers to the fact that quantum systems possess residual energy even at the absolute minimum state.",
+      "updatedAt": "2026-12-09T06:10:25.739Z"
+    },
+    "mxbk8c6n8c3ha3t": {
+      "vague": "Consider why we don't see quantum effects in daily life.",
+      "implicit": "Think about the loss of phase coherence due to environmental interaction.",
+      "explicit": "Refers to the process where a quantum system loses its superposition due to interaction with its surroundings.",
+      "updatedAt": "2026-12-09T06:10:25.739Z"
+    },
+    "mxbk8c6newy1xgk": {
+      "vague": "Consider electromagnetic phenomena in confined regions.",
+      "implicit": "Think about how potentials affect particles even where fields are absent.",
+      "explicit": "Refers to the quantum effect where a charged particle is influenced by potentials in a region where the magnetic field is zero.",
+      "updatedAt": "2026-12-09T06:10:25.739Z"
+    },
+    "mxbk8c6o17t6u1h": {
+      "vague": "Consider the symmetry of energy levels.",
+      "implicit": "Think about systems with time-reversal symmetry.",
+      "explicit": "Refers to the requirement that energy levels are at least twofold degenerate for systems with odd-numbered fermions.",
+      "updatedAt": "2026-12-09T06:10:25.739Z"
     }
   }
 }
