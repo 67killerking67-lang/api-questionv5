@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:01:41.133Z",
+  "publishedAt": "2026-12-09T06:02:28.649Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -28358,6 +28358,150 @@
       "implicit": "Think about how chefs categorize ingredients based on flavor profile.",
       "explicit": "Identify the classification of a fruit that is typically prepared as a savory ingredient.",
       "updatedAt": "2026-12-09T06:01:40.852Z"
+    },
+    "mxbk08kffmc5n8y": {
+      "vague": "Consider the processing of minerals.",
+      "implicit": "Think about how additives are introduced to common kitchen staples.",
+      "explicit": "Most standard kitchen seasonings are fortified by law, whereas natural mineral deposits are not.",
+      "updatedAt": "2026-12-09T06:02:28.377Z"
+    },
+    "mxbk08kgtcueoh7": {
+      "vague": "Consider the oxidation process in leaves.",
+      "implicit": "Think about the color difference between varieties.",
+      "explicit": "The variety in question is known for being unoxidized and retaining its natural green hue.",
+      "updatedAt": "2026-12-09T06:02:28.377Z"
+    },
+    "mxbk08khps1bbl3": {
+      "vague": "Think about historical holiday traditions.",
+      "implicit": "Consider items used for garlands before plastic ornaments.",
+      "explicit": "This snack was often strung together with a needle and thread to adorn evergreen trees.",
+      "updatedAt": "2026-12-09T06:02:28.377Z"
+    },
+    "mxbk08kjp8p4i8v": {
+      "vague": "Consider the chemical properties of certain seeds.",
+      "implicit": "Think about the pits found inside stone fruits.",
+      "explicit": "The inner part of this specific fruit pit contains a compound that releases a toxic gas when ingested.",
+      "updatedAt": "2026-12-09T06:02:28.378Z"
+    },
+    "mxbk08kkfw0oiwj": {
+      "vague": "Think about the source of milk for dairy.",
+      "implicit": "Consider the animal typically associated with this soft, rind-covered product.",
+      "explicit": "This product is traditionally produced using bovine milk, not caprine.",
+      "updatedAt": "2026-12-09T06:02:28.378Z"
+    },
+    "mxbk08kmxfs1us9": {
+      "vague": "Think about botanical origins and geography.",
+      "implicit": "Consider the difference between a tuber and a root from different hemispheres.",
+      "explicit": "These two are often confused in grocery stores, but one is a true tuber while the other is a storage root.",
+      "updatedAt": "2026-12-09T06:02:28.378Z"
+    },
+    "mxbk08knfk00nph": {
+      "vague": "Consider the safety of garden plants.",
+      "implicit": "Think about which parts of the plant are edible versus those that are not.",
+      "explicit": "The stalks are commonly used in pies, but the broad foliage contains high levels of oxalic acid.",
+      "updatedAt": "2026-12-09T06:02:28.378Z"
+    },
+    "mxbk2ea6uoe929n": {
+      "vague": "Think about classic dips.",
+      "implicit": "Consider the main green base and the acidic juice used for flavor.",
+      "explicit": "One is a creamy green fruit, the other is a small, tart, green citrus.",
+      "updatedAt": "2026-12-09T06:02:28.378Z"
+    },
+    "mxbk2ea92vsts3f": {
+      "vague": "Consider the botanical definition of plant parts.",
+      "implicit": "Think about whether it contains seeds.",
+      "explicit": "If it develops from a flower and contains seeds, it fits the scientific classification.",
+      "updatedAt": "2026-12-09T06:02:28.379Z"
+    },
+    "mxbk2eaco6y4avh": {
+      "vague": "Think about Italian cuisine.",
+      "implicit": "Consider wheat-based shapes.",
+      "explicit": "These are all common varieties of dried dough shapes found in most pantries.",
+      "updatedAt": "2026-12-09T06:02:28.379Z"
+    },
+    "mxbk2eahtck539p": {
+      "vague": "Consider the source of the product.",
+      "implicit": "Think about the animal origin.",
+      "explicit": "Because it is produced by insects, it does not meet the criteria for plant-based diets.",
+      "updatedAt": "2026-12-09T06:02:28.380Z"
+    },
+    "mxbk2eajas91ds5": {
+      "vague": "Think about plants that grow underground.",
+      "implicit": "Consider vegetables that store energy in taproots.",
+      "explicit": "These are all crunchy, edible taproots often found in soups or roasted.",
+      "updatedAt": "2026-12-09T06:02:28.380Z"
+    },
+    "mxbk2eal6clteop": {
+      "vague": "Think about small, colorful fruits.",
+      "implicit": "Consider fruits that grow on bushes or vines.",
+      "explicit": "One is red with seeds on the outside, the other is small and blue.",
+      "updatedAt": "2026-12-09T06:02:28.381Z"
+    },
+    "mxbk2eampa5vpef": {
+      "vague": "Think about plant classification.",
+      "implicit": "Consider how the plant grows.",
+      "explicit": "Despite their common name, they grow underground in pods, classifying them with beans and lentils.",
+      "updatedAt": "2026-12-09T06:02:28.381Z"
+    },
+    "mxbk2eana81i7w0": {
+      "vague": "Think about animal-derived liquids and solids.",
+      "implicit": "Consider products made from bovine secretions.",
+      "explicit": "These are all staple items found in the refrigerated section of the grocery store.",
+      "updatedAt": "2026-12-09T06:02:28.381Z"
+    },
+    "mxbk2eao3ojipmx": {
+      "vague": "Think about fruits with a hard center.",
+      "implicit": "Consider the pit at the core.",
+      "explicit": "This fruit is known for its smooth skin and a single, large, hard seed inside.",
+      "updatedAt": "2026-12-09T06:02:28.381Z"
+    },
+    "mxbk2eao105rrup": {
+      "vague": "Think about pungent cooking aromatics.",
+      "implicit": "Consider the botanical genus Allium.",
+      "explicit": "It is a close relative of the common bulb used in almost every savory dish.",
+      "updatedAt": "2026-12-09T06:02:28.381Z"
+    },
+    "mxbk2eap52qjt1b": {
+      "vague": "Think about healthy salad ingredients.",
+      "implicit": "Consider dark-colored foliage.",
+      "explicit": "These are all popular, nutrient-dense varieties of edible greens.",
+      "updatedAt": "2026-12-09T06:02:28.381Z"
+    },
+    "mxbk2eaql78ceep": {
+      "vague": "Think about large, sweet fruits.",
+      "implicit": "Consider fruits with a thick rind and juicy flesh.",
+      "explicit": "One has a netted skin, the other has a smooth, pale exterior.",
+      "updatedAt": "2026-12-09T06:02:28.381Z"
+    },
+    "mxbk2earx5w67bg": {
+      "vague": "Consider botanical definitions of fruits.",
+      "implicit": "Think about the development from a single ovary.",
+      "explicit": "Despite culinary usage, they meet the scientific criteria for a berry because they develop from one flower with one ovary.",
+      "updatedAt": "2026-12-09T06:02:28.382Z"
+    },
+    "mxbk2earhh67w46": {
+      "vague": "Think about fungi used in cooking.",
+      "implicit": "Consider varieties often found in grocery stores.",
+      "explicit": "These are all popular culinary fungi used for their savory, earthy flavor.",
+      "updatedAt": "2026-12-09T06:02:28.382Z"
+    },
+    "mxbk2easaa5bdt5": {
+      "vague": "Think about a specific family of vegetables.",
+      "implicit": "Consider the genus Brassica.",
+      "explicit": "These are all nutrient-rich, dense vegetables often steamed or roasted.",
+      "updatedAt": "2026-12-09T06:02:28.382Z"
+    },
+    "mxbk2eatqkr02wu": {
+      "vague": "Think about labor-intensive crops.",
+      "implicit": "Consider the amount of plant matter needed for a small yield.",
+      "explicit": "It is harvested from the stigmas of a specific flower, requiring thousands of blossoms for a small amount.",
+      "updatedAt": "2026-12-09T06:02:28.382Z"
+    },
+    "mxbk2eatcdkgl92": {
+      "vague": "Think about autumn produce.",
+      "implicit": "Consider the gourd family.",
+      "explicit": "These are all varieties of edible gourds with thick skins and fleshy interiors.",
+      "updatedAt": "2026-12-09T06:02:28.382Z"
     }
   }
 }
