@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:41:32.012Z",
+  "publishedAt": "2026-12-09T05:42:30.923Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -18806,6 +18806,156 @@
       "implicit": "Located in the Himalayas.",
       "explicit": "The peak with the highest altitude above sea level on Earth.",
       "updatedAt": "2026-12-09T05:41:31.779Z"
+    },
+    "mxbjg0hzxzfvms6": {
+      "vague": "Consider global hydrological rankings.",
+      "implicit": "A South American waterway holds the record for volume, but not length.",
+      "explicit": "The title for the most extended watercourse belongs to an African system.",
+      "updatedAt": "2026-12-09T05:42:30.654Z"
+    },
+    "mxbjg0i07n4dyxc": {
+      "vague": "Think about sovereign state dimensions.",
+      "implicit": "This territory is an enclave within a major European city.",
+      "explicit": "It is the smallest independent state globally, governed by the Holy See.",
+      "updatedAt": "2026-12-09T05:42:30.654Z"
+    },
+    "mxbjg0i2qm28ymg": {
+      "vague": "Consider arid regions of the world.",
+      "implicit": "This vast expanse covers much of North Africa.",
+      "explicit": "It is the most extensive non-polar region characterized by extreme heat and sand.",
+      "updatedAt": "2026-12-09T05:42:30.655Z"
+    },
+    "mxbjg0i4cswc0mr": {
+      "vague": "Think about landmass classifications.",
+      "implicit": "It is a sovereign nation that occupies an entire tectonic plate region.",
+      "explicit": "This southern hemisphere territory is defined as both a country and a singular landmass entity.",
+      "updatedAt": "2026-12-09T05:42:30.655Z"
+    },
+    "mxbjg0i6wtmo1h2": {
+      "vague": "Consider North American political centers.",
+      "implicit": "The largest city in the country is a financial hub, but not the seat of government.",
+      "explicit": "The actual administrative capital is located in the province of Ontario, but it is not the city mentioned.",
+      "updatedAt": "2026-12-09T05:42:30.655Z"
+    },
+    "mxbjg0i8lu1fou1": {
+      "vague": "Think about East Asian cultural naming.",
+      "implicit": "This island nation is located at the eastern edge of the Asian continent.",
+      "explicit": "The nickname refers to the country's position relative to the sunrise from a Chinese perspective.",
+      "updatedAt": "2026-12-09T05:42:30.655Z"
+    },
+    "mxbjg0i9shmlvzh": {
+      "vague": "Consider major continental water systems.",
+      "implicit": "This river is iconic to Egypt and northeastern Africa.",
+      "explicit": "It flows through the Sahara and empties into the Mediterranean, not the Americas.",
+      "updatedAt": "2026-12-09T05:42:30.655Z"
+    },
+    "mxbjg0iarc56t80": {
+      "vague": "Consider northern polar geography.",
+      "implicit": "It is a massive territory belonging to the Kingdom of Denmark.",
+      "explicit": "Excluding continental landmasses, this is the most expansive island on the globe.",
+      "updatedAt": "2026-12-09T05:42:30.655Z"
+    },
+    "mxbjg0ich1hbc5x": {
+      "vague": "Think about lines of latitude.",
+      "implicit": "The zero-degree latitude line crosses through South America and Africa.",
+      "explicit": "The United States is situated entirely in the Northern Hemisphere, far from the central latitude line.",
+      "updatedAt": "2026-12-09T05:42:30.656Z"
+    },
+    "mxbjg0id1a4icbg": {
+      "vague": "Consider European territorial sizes.",
+      "implicit": "A country spanning both Europe and Asia is significantly larger in total land area.",
+      "explicit": "While it is the largest within the European Union, it is not the largest on the entire continent.",
+      "updatedAt": "2026-12-09T05:42:30.656Z"
+    },
+    "mxbjg0ienbphp5p": {
+      "vague": "Think about extreme elevations.",
+      "implicit": "This location is a hypersaline lake situated between Jordan and Israel.",
+      "explicit": "It sits hundreds of meters below sea level, marking the lowest point on land.",
+      "updatedAt": "2026-12-09T05:42:30.657Z"
+    },
+    "mxbjg0ifcbub920": {
+      "vague": "Consider East African landmarks.",
+      "implicit": "This peak is the highest point on the African continent.",
+      "explicit": "It is located in Tanzania, which is in East Africa, not the southern tip of the continent.",
+      "updatedAt": "2026-12-09T05:42:30.657Z"
+    },
+    "mxbjg0igtolgdv7": {
+      "vague": "Think about transcontinental nations.",
+      "implicit": "The Ural Mountains serve as a traditional boundary for this country.",
+      "explicit": "This nation's territory stretches across the entirety of Northern Asia and a large portion of Eastern Europe.",
+      "updatedAt": "2026-12-09T05:42:30.657Z"
+    },
+    "mxbjg0ihlvc2xvk": {
+      "vague": "Consider global navigation standards.",
+      "implicit": "This line defines the zero-degree longitude.",
+      "explicit": "It passes through a historic observatory located in a London suburb.",
+      "updatedAt": "2026-12-09T05:42:30.657Z"
+    },
+    "mxbjg0iiug02avf": {
+      "vague": "Consider major mountain ranges.",
+      "implicit": "This range runs along the western edge of the South American continent.",
+      "explicit": "It is the longest continental mountain chain in the world, located south of the Panama Canal.",
+      "updatedAt": "2026-12-09T05:42:30.657Z"
+    },
+    "mxbjg0ijktq6ash": {
+      "vague": "Think about polar extremes.",
+      "implicit": "This landmass is located at the southernmost point of the globe.",
+      "explicit": "It is a frozen, uninhabited desert continent where the lowest temperatures have been recorded.",
+      "updatedAt": "2026-12-09T05:42:30.658Z"
+    },
+    "mxbjg0ikzc7ro2z": {
+      "vague": "Consider maritime connections.",
+      "implicit": "A narrow strait separates this sea from the Atlantic.",
+      "explicit": "The Strait of Gibraltar provides the link between this inland sea and the Atlantic Ocean.",
+      "updatedAt": "2026-12-09T05:42:30.658Z"
+    },
+    "mxbjg0ildr42tqf": {
+      "vague": "Consider northern climates.",
+      "implicit": "This island nation is known for glaciers and volcanic activity.",
+      "explicit": "Its name implies cold, and its climate is subarctic, not tropical.",
+      "updatedAt": "2026-12-09T05:42:30.658Z"
+    },
+    "mxbjg0ilhmfqhm1": {
+      "vague": "Think about major urban centers.",
+      "implicit": "The country's largest city is famous for its opera house, but it is not the capital.",
+      "explicit": "The capital city was specifically chosen as a compromise between two rival cities.",
+      "updatedAt": "2026-12-09T05:42:30.658Z"
+    },
+    "mxbjg0immso0u8h": {
+      "vague": "Consider large islands.",
+      "implicit": "This island is located off the southeastern coast of the African mainland.",
+      "explicit": "It is the fourth largest island in the world and the largest one in the African region.",
+      "updatedAt": "2026-12-09T05:42:30.658Z"
+    },
+    "mxbjg0iml4ip7ww": {
+      "vague": "Consider Asian geography.",
+      "implicit": "This desert is found in the northern part of China and southern Mongolia.",
+      "explicit": "It is a cold desert located in East Asia, far from the South American continent.",
+      "updatedAt": "2026-12-09T05:42:30.658Z"
+    },
+    "mxbjg0in6s8jh29": {
+      "vague": "Think about large water bodies.",
+      "implicit": "It is bordered by Russia, Kazakhstan, Turkmenistan, Iran, and Azerbaijan.",
+      "explicit": "Despite its name, it is a landlocked basin, making it the largest inland body of water.",
+      "updatedAt": "2026-12-09T05:42:30.658Z"
+    },
+    "mxbjg0ind7gk8w2": {
+      "vague": "Consider island nations in the Pacific.",
+      "implicit": "This country is divided into a North Island and a South Island.",
+      "explicit": "The two primary landmasses are separated by the Cook Strait.",
+      "updatedAt": "2026-12-09T05:42:30.658Z"
+    },
+    "mxbjg0iocn1i1ry": {
+      "vague": "Think about marine biodiversity.",
+      "implicit": "This massive structure is located in the Pacific Ocean.",
+      "explicit": "It is situated off the coast of Queensland, Australia, not South America.",
+      "updatedAt": "2026-12-09T05:42:30.659Z"
+    },
+    "mxbjg0io8x3m0vs": {
+      "vague": "Consider Scandinavian capitals.",
+      "implicit": "This city is the capital of Sweden.",
+      "explicit": "The city mentioned is not the capital of the country that borders Sweden to the west.",
+      "updatedAt": "2026-12-09T05:42:30.659Z"
     }
   }
 }
