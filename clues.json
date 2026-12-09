@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:52:45.315Z",
+  "publishedAt": "2026-12-09T05:53:02.606Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -23780,6 +23780,150 @@
       "implicit": "Consider the main structural components of a vascular plant.",
       "explicit": "Name the part that anchors the plant and the part that supports the leaves.",
       "updatedAt": "2026-12-09T05:52:45.058Z"
+    },
+    "mxbjl3cyrzwmxpf": {
+      "vague": "Consider fundamental physics properties.",
+      "implicit": "Think about how opposites interact in electromagnetism.",
+      "explicit": "One is the opposite of the other, often represented by plus and minus signs.",
+      "updatedAt": "2026-12-09T05:53:02.367Z"
+    },
+    "mxbjl3d2ko62yrv": {
+      "vague": "Think about the building blocks of an atom.",
+      "implicit": "These components make up the center and the surrounding space of an atom.",
+      "explicit": "One is found in the nucleus with a neutral charge, one is in the nucleus with a positive charge, and one orbits the nucleus.",
+      "updatedAt": "2026-12-09T05:53:02.367Z"
+    },
+    "mxbjl3d5juj25v4": {
+      "vague": "Consider the national emblem of a Western European nation.",
+      "implicit": "The flag consists of three vertical bands.",
+      "explicit": "The colors are arranged in the order of the sky, purity, and passion.",
+      "updatedAt": "2026-12-09T05:53:02.367Z"
+    },
+    "mxbjl3d91sm9mgw": {
+      "vague": "Think about the body's circulatory system.",
+      "implicit": "These are the pathways through which blood travels.",
+      "explicit": "They include those that carry blood away from the heart, those that return it, and the tiny ones where gas exchange occurs.",
+      "updatedAt": "2026-12-09T05:53:02.368Z"
+    },
+    "mxbjl3dcxm6rixp": {
+      "vague": "Consider the study of the Earth's crust.",
+      "implicit": "These categories are defined by how the material was formed.",
+      "explicit": "One forms from cooling magma, one from compacted particles, and one from heat and pressure transformation.",
+      "updatedAt": "2026-12-09T05:53:02.368Z"
+    },
+    "mxbjl3dealn9ipw": {
+      "vague": "Think about human biological classification.",
+      "implicit": "These are determined by the presence or absence of specific antigens.",
+      "explicit": "They are categorized by letters, including a combination of two and a version that lacks both.",
+      "updatedAt": "2026-12-09T05:53:02.368Z"
+    },
+    "mxbjl3df80x003q": {
+      "vague": "Think about the large landmasses on Earth.",
+      "implicit": "There are seven distinct major land areas.",
+      "explicit": "These include the largest one, the one containing the Sahara, and the one containing France.",
+      "updatedAt": "2026-12-09T05:53:02.368Z"
+    },
+    "mxbjl3dipq4w7f0": {
+      "vague": "Look up at the sky.",
+      "implicit": "These are categorized by their altitude and appearance.",
+      "explicit": "One is wispy and high, one is fluffy and low, and one is a flat, layered sheet.",
+      "updatedAt": "2026-12-09T05:53:02.368Z"
+    },
+    "mxbjl3dkf0zj7zf": {
+      "vague": "Think about metabolic health conditions.",
+      "implicit": "These involve the body's inability to regulate blood sugar properly.",
+      "explicit": "One is typically diagnosed in childhood due to lack of insulin production, and one is often associated with lifestyle factors.",
+      "updatedAt": "2026-12-09T05:53:02.368Z"
+    },
+    "mxbjl3dlywuwxoy": {
+      "vague": "Think of a Mediterranean country's flag.",
+      "implicit": "The flag is a tricolor with vertical stripes.",
+      "explicit": "The colors represent hope, purity, and sacrifice.",
+      "updatedAt": "2026-12-09T05:53:02.369Z"
+    },
+    "mxbjl3dmbqfzce0": {
+      "vague": "Think about how cells divide.",
+      "implicit": "This is the process of somatic cell division.",
+      "explicit": "The stages follow a sequence starting with chromosome condensation and ending with the separation of the cell.",
+      "updatedAt": "2026-12-09T05:53:02.369Z"
+    },
+    "mxbjl3dnma4meg1": {
+      "vague": "Think about what plants need to grow.",
+      "implicit": "These are the three major elements found in fertilizers.",
+      "explicit": "Their chemical symbols are N, P, and K.",
+      "updatedAt": "2026-12-09T05:53:02.369Z"
+    },
+    "mxbjl3doiqcra63": {
+      "vague": "Think about how life continues.",
+      "implicit": "One method involves two parents, the other involves one.",
+      "explicit": "The terms describe the involvement of gametes versus cloning-like processes.",
+      "updatedAt": "2026-12-09T05:53:02.370Z"
+    },
+    "mxbjl3doe3hwt76": {
+      "vague": "Think about the vast bodies of salt water.",
+      "implicit": "There are five major basins on Earth.",
+      "explicit": "These include the largest, the one separating the Americas from Europe, and the one at the North Pole.",
+      "updatedAt": "2026-12-09T05:53:02.370Z"
+    },
+    "mxbjl3dpluh4g8h": {
+      "vague": "Think about the physical world around us.",
+      "implicit": "These define the extent of an object in space.",
+      "explicit": "They are commonly referred to as how far, how wide, and how tall something is.",
+      "updatedAt": "2026-12-09T05:53:02.370Z"
+    },
+    "mxbjl3dqni4pzpq": {
+      "vague": "Think of a Central European nation's flag.",
+      "implicit": "The flag is a horizontal tricolor.",
+      "explicit": "The colors are dark, vibrant, and metallic.",
+      "updatedAt": "2026-12-09T05:53:02.370Z"
+    },
+    "mxbjl3dr3zspvnf": {
+      "vague": "Think about simple machines.",
+      "implicit": "They are categorized by the relative positions of the fulcrum, load, and effort.",
+      "explicit": "The classification depends on which component is in the middle.",
+      "updatedAt": "2026-12-09T05:53:02.370Z"
+    },
+    "mxbjl3dsujh12ll": {
+      "vague": "Think of a prominent European flag.",
+      "implicit": "It is often called the Union Jack.",
+      "explicit": "It uses the same three colors as the French flag.",
+      "updatedAt": "2026-12-09T05:53:02.371Z"
+    },
+    "mxbjl3dsb2tvoac": {
+      "vague": "Think about the phases of H2O.",
+      "implicit": "Consider the substance at different temperatures.",
+      "explicit": "It exists as a solid, a liquid, and a gas.",
+      "updatedAt": "2026-12-09T05:53:02.371Z"
+    },
+    "mxbjl3du611vmxb": {
+      "vague": "Think about how we perceive color.",
+      "implicit": "These are the base colors used in additive color mixing.",
+      "explicit": "They include the color of a stop sign and the color of the clear sky.",
+      "updatedAt": "2026-12-09T05:53:02.371Z"
+    },
+    "mxbjl3dvbtv2m2g": {
+      "vague": "Think about physics concepts regarding movement.",
+      "implicit": "One is stored, the other is in motion.",
+      "explicit": "The terms describe the capacity to do work based on position versus velocity.",
+      "updatedAt": "2026-12-09T05:53:02.371Z"
+    },
+    "mxbjl3dxght54vg": {
+      "vague": "Think about geology and tectonic plates.",
+      "implicit": "These describe how plates interact at their edges.",
+      "explicit": "They include moving apart, moving together, and sliding past each other.",
+      "updatedAt": "2026-12-09T05:53:02.371Z"
+    },
+    "mxbjl3dx3o3f0ex": {
+      "vague": "Think about human anatomy.",
+      "implicit": "These are the tissues responsible for movement.",
+      "explicit": "They include those attached to bone, those in organs, and the one found in the heart.",
+      "updatedAt": "2026-12-09T05:53:02.371Z"
+    },
+    "mxbjl3dzftmwfra": {
+      "vague": "Think about how energy travels.",
+      "implicit": "These are categorized by the direction of particle displacement.",
+      "explicit": "One moves perpendicular to the direction of travel, while the other moves parallel.",
+      "updatedAt": "2026-12-09T05:53:02.371Z"
     }
   }
 }
