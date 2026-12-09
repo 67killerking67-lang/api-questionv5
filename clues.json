@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:27:53.075Z",
+  "publishedAt": "2026-12-09T05:28:03.270Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -11396,6 +11396,156 @@
       "implicit": "Consider the element associated with extreme wealth and value.",
       "explicit": "Identify the two-letter abbreviation derived from the Latin word for this precious metal.",
       "updatedAt": "2026-12-09T05:27:52.872Z"
+    },
+    "mxbj5o74lu6ld34": {
+      "vague": "Look to the night sky.",
+      "implicit": "It is the fourth world from the Sun.",
+      "explicit": "Its surface is covered in iron oxide, giving it a rusty appearance.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o75pwdftje": {
+      "vague": "Think about photosynthesis.",
+      "implicit": "Plants take in this byproduct of animal respiration.",
+      "explicit": "This compound is essential for plants to create food and is released by humans when they exhale.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o751dnhadn": {
+      "vague": "Think about jewelry and industrial tools.",
+      "implicit": "It is a form of pure carbon arranged in a rigid crystal lattice.",
+      "explicit": "It is famous for being virtually indestructible and is often used in engagement rings.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o76nvv8t96": {
+      "vague": "Consider human anatomy.",
+      "implicit": "The number is greater than two hundred.",
+      "explicit": "It is the standard count of skeletal pieces found in a fully developed human frame.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o7762qx44r": {
+      "vague": "Think about the structure of matter.",
+      "implicit": "It is the dense central region of a tiny particle.",
+      "explicit": "It contains almost all of the mass of the building block of matter.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o78z6d1ktw": {
+      "vague": "Consider the circulatory system.",
+      "implicit": "It is a muscular organ located in the chest.",
+      "explicit": "Its rhythmic contractions keep life-sustaining fluid moving throughout the body.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o795k7xe9u": {
+      "vague": "Consider phase changes of liquids.",
+      "implicit": "It is the point where liquid turns to solid.",
+      "explicit": "This is the starting point on the standard metric scale for temperature.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o7bo8xejya": {
+      "vague": "Think about the ocean.",
+      "implicit": "It is a marine giant that breathes air.",
+      "explicit": "It is the largest creature known to have ever existed on the planet.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o7c4rc58gj": {
+      "vague": "Think about what humans require to live.",
+      "implicit": "It is a gas found in the air we inhale.",
+      "explicit": "This element is essential for cellular respiration and is produced by plants.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o7dt1y9f3w": {
+      "vague": "Think about the natural world.",
+      "implicit": "It involves the study of flora and fauna.",
+      "explicit": "This academic field focuses on the processes and structures of living beings.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o7eujo30s1": {
+      "vague": "Think about wellness and outdoor exposure.",
+      "implicit": "The body synthesizes this when skin is exposed to UV rays.",
+      "explicit": "It is often called the sunshine nutrient and is vital for bone health.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o7ewmhn7jb": {
+      "vague": "Think about why things fall.",
+      "implicit": "It is the invisible pull between masses.",
+      "explicit": "This fundamental interaction keeps our feet on the ground and planets in orbit.",
+      "updatedAt": "2026-12-09T05:28:02.999Z"
+    },
+    "mxbj5o7f3k9nexl": {
+      "vague": "Look toward the outer solar system.",
+      "implicit": "It is a gas giant with many moons.",
+      "explicit": "It is the fifth world from the Sun and the most massive in our system.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7gb7v7z39": {
+      "vague": "Think about cooking.",
+      "implicit": "It is the temperature at which liquid water turns to steam.",
+      "explicit": "This is the standard metric benchmark for a liquid reaching its phase change point at sea level.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7guoj8f48": {
+      "vague": "Think about the periodic table.",
+      "implicit": "It is a heavy, silvery element.",
+      "explicit": "It was historically used in thermometers because it remains liquid at standard room temperatures.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7hodxhuux": {
+      "vague": "Consider the composition of the air.",
+      "implicit": "It makes up the majority of the gas we breathe.",
+      "explicit": "It is a colorless, odorless gas that accounts for about 78 percent of the atmosphere.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7i8uyqx4z": {
+      "vague": "Think about dental health.",
+      "implicit": "It is the total number of teeth in a full set for a grown person.",
+      "explicit": "This count includes wisdom teeth and is the standard for a complete adult set.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7iqvc4mzs": {
+      "vague": "Think about the fastest thing in the universe.",
+      "implicit": "The value is expressed in hundreds of millions.",
+      "explicit": "It is approximately three times ten to the eighth power meters per second.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7j313mhju": {
+      "vague": "Think about medical emergencies.",
+      "implicit": "It is a specific blood type that can be given to anyone.",
+      "explicit": "This type lacks A and B antigens and has a negative Rhesus factor.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7j3yx7uxb": {
+      "vague": "Think about kitchen staples.",
+      "implicit": "It is a compound made of two specific elements.",
+      "explicit": "The formula consists of one atom of a soft metal and one atom of a reactive gas.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7k7lfchhv": {
+      "vague": "Think about cellular biology.",
+      "implicit": "It is an organelle responsible for energy production.",
+      "explicit": "It is often referred to as the powerhouse of the cell due to ATP generation.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7kbb0wv3h": {
+      "vague": "Think about the composition of stars.",
+      "implicit": "It is the lightest element on the periodic table.",
+      "explicit": "It is the primary fuel for fusion in stars and the most common substance in the cosmos.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7l649mwby": {
+      "vague": "Think about chemical properties.",
+      "implicit": "It measures how basic or sour a substance is.",
+      "explicit": "This scale indicates the concentration of hydrogen ions in a liquid.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7ldh5z9l7": {
+      "vague": "Think about atomic structure.",
+      "implicit": "It orbits the central part of the atom.",
+      "explicit": "This subatomic particle carries a fundamental negative electrical charge.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
+    },
+    "mxbj5o7mblm7df1": {
+      "vague": "Think about the ocean and celestial bodies.",
+      "implicit": "It is caused by the pull of a nearby satellite.",
+      "explicit": "The gravitational interaction between our planet and its natural satellite causes these daily water level changes.",
+      "updatedAt": "2026-12-09T05:28:03.000Z"
     }
   }
 }
