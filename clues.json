@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:17:58.238Z",
+  "publishedAt": "2026-12-09T06:18:18.963Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -33512,6 +33512,156 @@
       "implicit": "Fundamental symmetries in physical laws.",
       "explicit": "One involves spatial reflection, the other involves reversing the arrow of time.",
       "updatedAt": "2026-12-09T06:17:57.960Z"
+    },
+    "mxbk9t8g4mk0wcu": {
+      "vague": "Consider spatial constraints in wave mechanics.",
+      "implicit": "Think of idealized shapes and singular point-like obstacles.",
+      "explicit": "One is a flat-topped geometry, the other is an infinitely thin spike.",
+      "updatedAt": "2026-12-09T06:18:18.738Z"
+    },
+    "mxbk9t8h0fdbkyv": {
+      "vague": "Think about systems that repeat motion.",
+      "implicit": "Consider the relationship between potential energy and displacement.",
+      "explicit": "One follows a perfect parabolic path, the other deviates from that ideal.",
+      "updatedAt": "2026-12-09T06:18:18.738Z"
+    },
+    "mxbk9t8jo8i29v6": {
+      "vague": "Consider how particles change energy states.",
+      "implicit": "One happens without external influence, the other requires an external field.",
+      "explicit": "One occurs naturally by chance, the other is triggered by an incoming photon.",
+      "updatedAt": "2026-12-09T06:18:18.738Z"
+    },
+    "mxbk9t8l8mde8hs": {
+      "vague": "Think about particle collisions.",
+      "implicit": "Consider whether the total kinetic energy is conserved.",
+      "explicit": "One preserves energy perfectly, the other involves an energy exchange.",
+      "updatedAt": "2026-12-09T06:18:18.739Z"
+    },
+    "mxbk9t8m0b4rtrh": {
+      "vague": "Think about mathematical tools used to describe states.",
+      "implicit": "One relates to spin operators, the other represents statistical ensembles.",
+      "explicit": "One is named after a physicist known for exclusion, the other describes a probability distribution.",
+      "updatedAt": "2026-12-09T06:18:18.739Z"
+    },
+    "mxbk9t8ozkagg3l": {
+      "vague": "Consider how quantum mechanics is formulated.",
+      "implicit": "One focuses on wave evolution over time, the other on operator dynamics.",
+      "explicit": "One is named for the wave equation developer, the other for the pioneer of matrix mechanics.",
+      "updatedAt": "2026-12-09T06:18:18.739Z"
+    },
+    "mxbk9t8p8dt5ibh": {
+      "vague": "Think about the state of a system's energy.",
+      "implicit": "Consider the lowest versus higher energy configurations.",
+      "explicit": "One is the baseline state, the other is a state above that baseline.",
+      "updatedAt": "2026-12-09T06:18:18.739Z"
+    },
+    "mxbk9t8q5vppkx7": {
+      "vague": "Consider the fundamental limits of measurement.",
+      "implicit": "Think about conjugate variables in a system.",
+      "explicit": "One relates to where something is, the other to how fast it is moving.",
+      "updatedAt": "2026-12-09T06:18:18.739Z"
+    },
+    "mxbk9t8rnq9m30z": {
+      "vague": "Think about what we get from a measurement.",
+      "implicit": "One is a specific value, the other is the likelihood of that value.",
+      "explicit": "One is a scalar result, the other is a statistical chance.",
+      "updatedAt": "2026-12-09T06:18:18.740Z"
+    },
+    "mxbk9t8sb2n24il": {
+      "vague": "Think about how information is stored in quantum states.",
+      "implicit": "One concerns the orientation of a wave, the other concerns the cycle of the wave.",
+      "explicit": "One refers to the oscillation plane, the other to the offset of the wave.",
+      "updatedAt": "2026-12-09T06:18:18.740Z"
+    },
+    "mxbkj2beorizgbp": {
+      "vague": "Think about the mid-2000s.",
+      "implicit": "It was launched shortly after the platform moved out of its beta testing phase.",
+      "explicit": "It is the year that follows 2005.",
+      "updatedAt": "2026-12-09T06:18:18.740Z"
+    },
+    "mxbkj2bhs5oujyp": {
+      "vague": "It is the primary medium of exchange on the platform.",
+      "implicit": "The name is a portmanteau of the platform name and a monetary unit.",
+      "explicit": "It rhymes with 'bucks'.",
+      "updatedAt": "2026-12-09T06:18:18.740Z"
+    },
+    "mxbkj2bkm79rmlh": {
+      "vague": "It is a lightweight language designed for the platform.",
+      "implicit": "It is a dialect of a popular scripting language known for its simplicity.",
+      "explicit": "The name sounds like a Hawaiian greeting.",
+      "updatedAt": "2026-12-09T06:18:18.740Z"
+    },
+    "mxbkj2bnrzhwszl": {
+      "vague": "It refers to the number of parts in the character model.",
+      "implicit": "It is the classic blocky design.",
+      "explicit": "The number 6 is part of the designation.",
+      "updatedAt": "2026-12-09T06:18:18.741Z"
+    },
+    "mxbkj2bpohvvxd2": {
+      "vague": "He is a co-founder of the company.",
+      "implicit": "His last name starts with a 'B'.",
+      "explicit": "His first name is David.",
+      "updatedAt": "2026-12-09T06:18:18.741Z"
+    },
+    "mxbkj2bro9p071x": {
+      "vague": "It is the software used to create experiences.",
+      "implicit": "It is the official development environment provided by the company.",
+      "explicit": "It shares the name of the platform followed by the word for a workspace.",
+      "updatedAt": "2026-12-09T06:18:18.741Z"
+    },
+    "mxbkj2bt8w815jz": {
+      "vague": "It is a key located in the top-left corner of the keyboard.",
+      "implicit": "It is used to exit or cancel operations.",
+      "explicit": "The letters stand for Escape.",
+      "updatedAt": "2026-12-09T06:18:18.741Z"
+    },
+    "mxbkj2bxmjakw9p": {
+      "vague": "It is a round number in the hundreds.",
+      "implicit": "It is the current limit for standard experiences.",
+      "explicit": "It is double one hundred.",
+      "updatedAt": "2026-12-09T06:18:18.741Z"
+    },
+    "mxbkj2byr4g1y6x": {
+      "vague": "It is the place where you acquire items for your character.",
+      "implicit": "It is a section of the website for cosmetic customization.",
+      "explicit": "It combines the word for a persona with a place of commerce.",
+      "updatedAt": "2026-12-09T06:18:18.742Z"
+    },
+    "mxbkj2bz3po2w2t": {
+      "vague": "It was a premium subscription service.",
+      "implicit": "It allowed users to create and trade items.",
+      "explicit": "The first word refers to those who construct things.",
+      "updatedAt": "2026-12-09T06:18:18.742Z"
+    },
+    "mxbkj2bz3pcurcp": {
+      "vague": "It is a three-letter acronym for a physics system.",
+      "implicit": "It was the primary solver for many years before newer updates.",
+      "explicit": "It stands for Physics Geometry Solver.",
+      "updatedAt": "2026-12-09T06:18:18.742Z"
+    },
+    "mxbkj2c0jpv6wnu": {
+      "vague": "It is a key on the left side of the keyboard.",
+      "implicit": "It is often used for indentation in text editors.",
+      "explicit": "It is the key that usually has two arrows pointing in opposite directions.",
+      "updatedAt": "2026-12-09T06:18:18.742Z"
+    },
+    "mxbkj2c0c37sbto": {
+      "vague": "It is a double-digit number.",
+      "implicit": "It is exactly one score.",
+      "explicit": "It is the number of fingers on two hands.",
+      "updatedAt": "2026-12-09T06:18:18.742Z"
+    },
+    "mxbkj2c1nsp3kca": {
+      "vague": "It is a popular genre focused on social interaction.",
+      "implicit": "Players take on specific characters and live in a house.",
+      "explicit": "The term describes acting out a fictional life.",
+      "updatedAt": "2026-12-09T06:18:18.742Z"
+    },
+    "mxbkj2c1xnpst3e": {
+      "vague": "It is a limit in the hundreds.",
+      "implicit": "It is the same as the maximum server player capacity.",
+      "explicit": "It is two centuries worth of people.",
+      "updatedAt": "2026-12-09T06:18:18.742Z"
     }
   }
 }
