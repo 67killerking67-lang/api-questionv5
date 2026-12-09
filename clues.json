@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:59:49.758Z",
+  "publishedAt": "2026-12-09T06:00:12.381Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -27458,6 +27458,156 @@
       "implicit": "The plant's reproductive structure does not fit the scientific definition.",
       "explicit": "Botanically, this fruit is an aggregate accessory fruit, not a true berry.",
       "updatedAt": "2026-12-09T05:59:49.526Z"
+    },
+    "mxbjzwzycof8bcg": {
+      "vague": "Consider the origin of common sweets.",
+      "implicit": "Think about tropical plant products.",
+      "explicit": "Look into the source of the bean used for dark confectioneries.",
+      "updatedAt": "2026-12-09T06:00:12.044Z"
+    },
+    "mxbjzx01sd81u0v": {
+      "vague": "Think about regional culinary history.",
+      "implicit": "Consider the Southeast Asian roots of fermented fish dishes.",
+      "explicit": "The dish actually traces back to ancient preservation methods in the Mekong Delta.",
+      "updatedAt": "2026-12-09T06:00:12.045Z"
+    },
+    "mxbjzx036furpdn": {
+      "vague": "Consider the composition of confectioneries.",
+      "implicit": "Think about the difference between cocoa butter and the darker components.",
+      "explicit": "This pale treat is made from the fat of the bean, excluding the dark particles.",
+      "updatedAt": "2026-12-09T06:00:12.045Z"
+    },
+    "mxbjzx06l1bnqzl": {
+      "vague": "Consider the history of garden vegetables.",
+      "implicit": "Think about the agricultural evolution of root crops.",
+      "explicit": "Before selective breeding in the Netherlands, this taproot had a different pigment.",
+      "updatedAt": "2026-12-09T06:00:12.045Z"
+    },
+    "mxbjzx07f4wv7xv": {
+      "vague": "Consider the source of pungent condiments.",
+      "implicit": "Think about the botanical relatives of the plant used for this green paste.",
+      "explicit": "Most commercial versions use a root vegetable commonly paired with roast beef.",
+      "updatedAt": "2026-12-09T06:00:12.045Z"
+    },
+    "mxbjzx09281xx4u": {
+      "vague": "Consider the botanical classification of snacks.",
+      "implicit": "Think about the family that includes beans and lentils.",
+      "explicit": "Despite being called nuts, they grow underground in pods.",
+      "updatedAt": "2026-12-09T06:00:12.045Z"
+    },
+    "mxbjzx0a3x2hkuk": {
+      "vague": "Think about culinary versus scientific definitions.",
+      "implicit": "Consider the presence of seeds within this garden produce.",
+      "explicit": "Because it develops from a flower and contains seeds, it fits the botanical definition of a berry.",
+      "updatedAt": "2026-12-09T06:00:12.045Z"
+    },
+    "mxbjzx0ckbflox1": {
+      "vague": "Consider how tropical fruits grow.",
+      "implicit": "Think about the structure of the plant that produces this curved yellow fruit.",
+      "explicit": "This plant is actually a giant herb, not a woody perennial.",
+      "updatedAt": "2026-12-09T06:00:12.045Z"
+    },
+    "mxbjzx0du2nglwa": {
+      "vague": "Consider the labor required for harvesting.",
+      "implicit": "Think about the tiny floral parts needed to produce this seasoning.",
+      "explicit": "Thousands of crocus stigmas are required to yield a small amount of this crimson dye.",
+      "updatedAt": "2026-12-09T06:00:12.045Z"
+    },
+    "mxbjzx0eynfpyl6": {
+      "vague": "Consider the physical properties of orchard fruits.",
+      "implicit": "Think about the density and air content of this fruit.",
+      "explicit": "The fruit's high air volume allows it to remain buoyant in a basin.",
+      "updatedAt": "2026-12-09T06:00:12.046Z"
+    },
+    "mxbjzx0epfynx5u": {
+      "vague": "Consider the composition of garden vegetables.",
+      "implicit": "Think about the hydration levels in crisp, green produce.",
+      "explicit": "This long, green vegetable has a very high liquid content by weight.",
+      "updatedAt": "2026-12-09T06:00:12.046Z"
+    },
+    "mxbjzx0ff7kmbbo": {
+      "vague": "Consider the origin of common beverages.",
+      "implicit": "Think about the reproductive parts of the plant.",
+      "explicit": "The roasted item used for brewing is actually the embryo of the fruit.",
+      "updatedAt": "2026-12-09T06:00:12.046Z"
+    },
+    "mxbjzx0fn9l30iq": {
+      "vague": "Consider botanical terminology for fruits.",
+      "implicit": "Think about the definition involving a single ovary and fleshy interior.",
+      "explicit": "Despite its large size and single pit, it meets the scientific criteria for this category.",
+      "updatedAt": "2026-12-09T06:00:12.046Z"
+    },
+    "mxbjzx0fnrojobu": {
+      "vague": "Consider the physiological response to ingredients.",
+      "implicit": "Think about the chemical compounds that trigger heat receptors.",
+      "explicit": "Capsaicin induces a thermogenic effect in the human body.",
+      "updatedAt": "2026-12-09T06:00:12.046Z"
+    },
+    "mxbjzx0ghqehx1k": {
+      "vague": "Consider the geographic history of crops.",
+      "implicit": "Think about the continent where this tuber was first domesticated.",
+      "explicit": "This crop originated in the Andes mountains of South America.",
+      "updatedAt": "2026-12-09T06:00:12.046Z"
+    },
+    "mxbjzx0gc7sbpbq": {
+      "vague": "Consider the chemical properties of tropical fruits.",
+      "implicit": "Think about the reaction of this fruit with dairy products.",
+      "explicit": "It contains bromelain, which breaks down peptide bonds.",
+      "updatedAt": "2026-12-09T06:00:12.046Z"
+    },
+    "mxbjzx0gfn7ep88": {
+      "vague": "Consider the botanical family of stone fruits.",
+      "implicit": "Think about the relationship between this nut and the fruit with a fuzzy skin.",
+      "explicit": "Both are members of the genus Prunus.",
+      "updatedAt": "2026-12-09T06:00:12.047Z"
+    },
+    "mxbjzx0gtsynf0i": {
+      "vague": "Consider the safety of wild foraging.",
+      "implicit": "Think about the risks associated with unidentified fungi.",
+      "explicit": "Many varieties contain toxins that can be lethal if ingested.",
+      "updatedAt": "2026-12-09T06:00:12.047Z"
+    },
+    "mxbjzx0h4lvl61i": {
+      "vague": "Consider the botanical classification of nightshades.",
+      "implicit": "Think about the structure of the fruit containing many small seeds.",
+      "explicit": "Despite its savory use, it is scientifically categorized in the same group as grapes.",
+      "updatedAt": "2026-12-09T06:00:12.047Z"
+    },
+    "mxbjzx0hd0p4e8h": {
+      "vague": "Consider the botanical family of aromatic bulbs.",
+      "implicit": "Think about the relationship between this bulb and ornamental garden flowers.",
+      "explicit": "It belongs to the Allium genus, which is part of the Amaryllidaceae family, closely related to the flower group.",
+      "updatedAt": "2026-12-09T06:00:12.047Z"
+    },
+    "mxbjzx0hqedunv0": {
+      "vague": "Consider the preparation of exotic fruits.",
+      "implicit": "Think about the texture of the exterior layer.",
+      "explicit": "The fuzzy outer layer is thin enough to be consumed without peeling.",
+      "updatedAt": "2026-12-09T06:00:12.047Z"
+    },
+    "mxbjzx0ixvlmm0w": {
+      "vague": "Consider the source of common flavorings.",
+      "implicit": "Think about the tropical plant that produces pods.",
+      "explicit": "The flavoring is derived from the seed pod of a climbing vine in the orchid family.",
+      "updatedAt": "2026-12-09T06:00:12.047Z"
+    },
+    "mxbjzx0ieou6drr": {
+      "vague": "Consider the natural color of dairy products.",
+      "implicit": "Think about the additives used to change the appearance of this item.",
+      "explicit": "Without the addition of annatto or other dyes, this dairy product is pale.",
+      "updatedAt": "2026-12-09T06:00:12.047Z"
+    },
+    "mxbjzx0jwlbatgo": {
+      "vague": "Consider the composition of large fruits.",
+      "implicit": "Think about the hydration levels in summer produce.",
+      "explicit": "This large fruit is composed almost entirely of liquid.",
+      "updatedAt": "2026-12-09T06:00:12.047Z"
+    },
+    "mxbjzx0jd0zbx2t": {
+      "vague": "Consider the chemical composition of acidic fruits.",
+      "implicit": "Think about the sugar-to-acid ratio in tart produce.",
+      "explicit": "Despite the sour taste, the citrus fruit has a higher sugar content than the berry.",
+      "updatedAt": "2026-12-09T06:00:12.047Z"
     }
   }
 }
