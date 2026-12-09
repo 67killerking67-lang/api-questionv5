@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:48:39.129Z",
+  "publishedAt": "2026-12-09T05:49:09.028Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -21578,6 +21578,156 @@
       "implicit": "It is a transition metal highly valued for currency and jewelry.",
       "explicit": "The number of protons in the nucleus of this noble metal.",
       "updatedAt": "2026-12-09T05:48:38.899Z"
+    },
+    "mxbjjbcjuu03shh": {
+      "vague": "Consider the components of the air we breathe.",
+      "implicit": "It is the most abundant element in the planetary air mixture.",
+      "explicit": "This diatomic gas makes up about 78 percent of the air.",
+      "updatedAt": "2026-12-09T05:49:08.794Z"
+    },
+    "mxbjjbcnsz9lxao": {
+      "vague": "Think about the body's metabolic center.",
+      "implicit": "It is a large, glandular organ located in the upper right abdomen.",
+      "explicit": "This organ is vital for detoxification and protein synthesis.",
+      "updatedAt": "2026-12-09T05:49:08.794Z"
+    },
+    "mxbjjbco401dh1h": {
+      "vague": "Look toward the highest point above sea level.",
+      "implicit": "It is located in the Himalayas on the border of Nepal and China.",
+      "explicit": "It is part of the Mahalangur Himal sub-range.",
+      "updatedAt": "2026-12-09T05:49:08.794Z"
+    },
+    "mxbjjbcp1sq7klx": {
+      "vague": "Consider the skeletal structure of the lower limbs.",
+      "implicit": "It is the longest and strongest bone in the human frame.",
+      "explicit": "This bone connects the hip to the knee.",
+      "updatedAt": "2026-12-09T05:49:08.794Z"
+    },
+    "mxbjjbcqifjxmb6": {
+      "vague": "Consider a landlocked nation in East Asia.",
+      "implicit": "The name translates to 'Red Hero' in the local language.",
+      "explicit": "It is the primary urban center and political hub of the land of Genghis Khan.",
+      "updatedAt": "2026-12-09T05:49:08.794Z"
+    },
+    "mxbjjbcr9n0pd7o": {
+      "vague": "Think about industrial materials with high heat resistance.",
+      "implicit": "It is a transition metal often used in light bulb filaments.",
+      "explicit": "It has the highest melting point of all pure metals.",
+      "updatedAt": "2026-12-09T05:49:08.795Z"
+    },
+    "mxbjjbcr6ei75g8": {
+      "vague": "Look toward the Horn of Africa.",
+      "implicit": "The name means 'New Flower' in the local Amharic language.",
+      "explicit": "It serves as the headquarters for the African Union.",
+      "updatedAt": "2026-12-09T05:49:08.795Z"
+    },
+    "mxbjjbcs6wtmrn5": {
+      "vague": "Focus on the sensory systems of the head.",
+      "implicit": "It is found within the middle ear cavity.",
+      "explicit": "This tiny ossicle is shaped like a stirrup.",
+      "updatedAt": "2026-12-09T05:49:08.795Z"
+    },
+    "mxbjjbcst0eaj08": {
+      "vague": "Consider the deepest parts of the Pacific floor.",
+      "implicit": "It is a crescent-shaped depression in the Earth's crust.",
+      "explicit": "It contains the Challenger Deep, the lowest point on the seabed.",
+      "updatedAt": "2026-12-09T05:49:08.795Z"
+    },
+    "mxbjjbctgfm1yz9": {
+      "vague": "Think of ancient Greek literature.",
+      "implicit": "This legendary figure is credited with composing two major epic poems.",
+      "explicit": "He is the blind poet traditionally associated with the Iliad.",
+      "updatedAt": "2026-12-09T05:49:08.795Z"
+    },
+    "mxbjjbcty4ftn0u": {
+      "vague": "Think about common water treatment methods.",
+      "implicit": "It is a halogen gas used to disinfect swimming pools.",
+      "explicit": "This element is atomic number 17 on the periodic table.",
+      "updatedAt": "2026-12-09T05:49:08.797Z"
+    },
+    "mxbjjbcuidu2t1t": {
+      "vague": "Consider the rarest combination of antigens.",
+      "implicit": "It involves the absence of the D-antigen and the presence of both A and B.",
+      "explicit": "This blood type is statistically the least common in the population.",
+      "updatedAt": "2026-12-09T05:49:08.797Z"
+    },
+    "mxbjjbcukyf14wv": {
+      "vague": "Consider an archipelago nation in Southeast Asia.",
+      "implicit": "It sits along the Pacific Ring of Fire.",
+      "explicit": "This country has the highest number of historically active volcanic peaks.",
+      "updatedAt": "2026-12-09T05:49:08.797Z"
+    },
+    "mxbjjbcvze6yr54": {
+      "vague": "Think of a silvery, malleable post-transition metal.",
+      "implicit": "The symbol is derived from the Latin word 'stannum'.",
+      "explicit": "It is the two-letter abbreviation for the element used in solder.",
+      "updatedAt": "2026-12-09T05:49:08.797Z"
+    },
+    "mxbjjfq9hixivos": {
+      "vague": "Think of a large, social cat.",
+      "implicit": "The males of this species are known for their impressive manes.",
+      "explicit": "This apex predator is famously associated with the African savanna.",
+      "updatedAt": "2026-12-09T05:49:08.798Z"
+    },
+    "mxbjjfqcbjt4b1q": {
+      "vague": "Consider the calendar adjustment every four years.",
+      "implicit": "It includes an extra day in February.",
+      "explicit": "It is the total number of days in a year that contains February 29th.",
+      "updatedAt": "2026-12-09T05:49:08.798Z"
+    },
+    "mxbjjfqfzactqit": {
+      "vague": "Think of a major European power in the 18th century.",
+      "implicit": "They provided the iconic copper monument in New York Harbor.",
+      "explicit": "The statue was a gift from this nation to the United States.",
+      "updatedAt": "2026-12-09T05:49:08.798Z"
+    },
+    "mxbjjfqj4q7t6ob": {
+      "vague": "Consider the lightest and simplest atom.",
+      "implicit": "It is the primary fuel for stars.",
+      "explicit": "This element sits at the very beginning of the periodic table.",
+      "updatedAt": "2026-12-09T05:49:08.798Z"
+    },
+    "mxbjjfqla44visz": {
+      "vague": "Think about the total count of skeletal pieces in a grown person.",
+      "implicit": "It is slightly more than two hundred.",
+      "explicit": "The number is exactly two hundred plus six.",
+      "updatedAt": "2026-12-09T05:49:08.798Z"
+    },
+    "mxbjjfqnrsdnstr": {
+      "vague": "Consider the longest watercourse in Africa.",
+      "implicit": "It flows northward into the Mediterranean Sea.",
+      "explicit": "It is traditionally considered the longest river on the planet.",
+      "updatedAt": "2026-12-09T05:49:08.798Z"
+    },
+    "mxbjjfqnrz4jnpm": {
+      "vague": "Think of the largest animal currently living.",
+      "implicit": "It is a marine mammal known for its immense size.",
+      "explicit": "This creature is a filter-feeding baleen whale.",
+      "updatedAt": "2026-12-09T05:49:08.798Z"
+    },
+    "mxbjjfqqgz6qxfs": {
+      "vague": "Consider the early 20th century.",
+      "implicit": "It was a famous maritime disaster in the North Atlantic.",
+      "explicit": "The year is the same as the one in which the unsinkable ship went down.",
+      "updatedAt": "2026-12-09T05:49:08.799Z"
+    },
+    "mxbjjfqs8wzizgw": {
+      "vague": "Think of an organ involved in digestion.",
+      "implicit": "It is responsible for regulating blood sugar levels.",
+      "explicit": "This gland secretes hormones directly into the bloodstream.",
+      "updatedAt": "2026-12-09T05:49:08.799Z"
+    },
+    "mxbjjfqtkzk53wn": {
+      "vague": "Consider a common orchestral string instrument.",
+      "implicit": "It is played with a bow and held under the chin.",
+      "explicit": "The number of strings is the same as the number of cardinal directions.",
+      "updatedAt": "2026-12-09T05:49:08.799Z"
+    },
+    "mxbjjfqu6z592zx": {
+      "vague": "Think of a metallic element.",
+      "implicit": "It is the only metal that is liquid at standard room temperature.",
+      "explicit": "It was historically used in thermometers.",
+      "updatedAt": "2026-12-09T05:49:08.799Z"
     }
   }
 }
