@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:29:42.888Z",
+  "publishedAt": "2026-12-09T05:29:53.027Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -12890,6 +12890,156 @@
       "implicit": "Think about the difference between particles that follow Fermi-Dirac and Bose-Einstein statistics.",
       "explicit": "These particles, which mediate forces, possess integer spin values.",
       "updatedAt": "2026-12-09T05:29:42.641Z"
+    },
+    "mxbj8etfbxyehwb": {
+      "vague": "Consider the physics of extreme gravity.",
+      "implicit": "Think about the point of no return for light.",
+      "explicit": "It is the gravitational threshold surrounding a singularity.",
+      "updatedAt": "2026-12-09T05:29:52.776Z"
+    },
+    "mxbj8etf1krtwin": {
+      "vague": "Think about the composition of the cosmos.",
+      "implicit": "Consider the unseen component driving cosmic expansion.",
+      "explicit": "It accounts for the vast majority of the total mass-energy density of the universe.",
+      "updatedAt": "2026-12-09T05:29:52.776Z"
+    },
+    "mxbj8etgvbhh05s": {
+      "vague": "Consider the conditions required for zero electrical resistance.",
+      "implicit": "Think about the thermal requirements for most known materials to exhibit this property.",
+      "explicit": "Most materials require extreme cooling, not ambient conditions.",
+      "updatedAt": "2026-12-09T05:29:52.776Z"
+    },
+    "mxbj8hsh8zpqkjq": {
+      "vague": "Think about human anatomy.",
+      "implicit": "Consider the organs responsible for respiration.",
+      "explicit": "Humans possess a pair of these organs within the thoracic cavity.",
+      "updatedAt": "2026-12-09T05:29:52.776Z"
+    },
+    "mxbj8hsiqpc39z7": {
+      "vague": "Think about phase changes in liquids.",
+      "implicit": "Consider the standard boiling point of H2O at sea level.",
+      "explicit": "Standard atmospheric pressure requires a higher thermal threshold for vaporization.",
+      "updatedAt": "2026-12-09T05:29:52.776Z"
+    },
+    "mxbj8hsijz029ll": {
+      "vague": "Think about wave propagation speeds.",
+      "implicit": "Compare the velocity of electromagnetic waves to mechanical pressure waves.",
+      "explicit": "One is a fundamental constant of the universe, the other requires a medium.",
+      "updatedAt": "2026-12-09T05:29:52.777Z"
+    },
+    "mxbj8hsjd10qcwa": {
+      "vague": "Think about biological classification.",
+      "implicit": "Consider the number of legs and body segments.",
+      "explicit": "These arachnids have eight legs, whereas the group in question has six.",
+      "updatedAt": "2026-12-09T05:29:52.777Z"
+    },
+    "mxbj8hsjefuqeb7": {
+      "vague": "Think about celestial mechanics.",
+      "implicit": "Consider the hierarchy of planetary orbits.",
+      "explicit": "The natural satellite revolves around the planet, not the other way around.",
+      "updatedAt": "2026-12-09T05:29:52.777Z"
+    },
+    "mxbj8hsj1xxsteo": {
+      "vague": "Think about biological gas exchange.",
+      "implicit": "Consider the byproduct of photosynthesis.",
+      "explicit": "These organisms release a vital gas during the conversion of light energy.",
+      "updatedAt": "2026-12-09T05:29:52.777Z"
+    },
+    "mxbj8hskys59cx5": {
+      "vague": "Think about the night sky.",
+      "implicit": "Consider the nature of reflected versus emitted radiation.",
+      "explicit": "The celestial body only reflects rays from the sun.",
+      "updatedAt": "2026-12-09T05:29:52.777Z"
+    },
+    "mxbj8hsk2270nhq": {
+      "vague": "Think about basic geometry.",
+      "implicit": "Consider a quadrilateral with equal sides and angles.",
+      "explicit": "The number of edges on this regular polygon is four.",
+      "updatedAt": "2026-12-09T05:29:52.778Z"
+    },
+    "mxbj8hslsod83t1": {
+      "vague": "Think about wave physics.",
+      "implicit": "Consider the necessity of a medium for mechanical vibrations.",
+      "explicit": "A total absence of matter prevents the transmission of these pressure waves.",
+      "updatedAt": "2026-12-09T05:29:52.778Z"
+    },
+    "mxbj8hslqpgnw21": {
+      "vague": "Think about planetary geometry.",
+      "implicit": "Consider the effect of rotation on a planet's shape.",
+      "explicit": "The rotation causes a slight equatorial bulge, making it an oblate spheroid.",
+      "updatedAt": "2026-12-09T05:29:52.778Z"
+    },
+    "mxbj8hsml4owio9": {
+      "vague": "Think about marine biology.",
+      "implicit": "Consider the largest known organisms to ever exist.",
+      "explicit": "These massive marine mammals surpass all other living creatures in size.",
+      "updatedAt": "2026-12-09T05:29:52.778Z"
+    },
+    "mxbj8hsmaw27qn7": {
+      "vague": "Think about chemical reactions with air.",
+      "implicit": "Consider the oxidation process of metals.",
+      "explicit": "The reaction between the metal and atmospheric gas creates a reddish-brown flaky substance.",
+      "updatedAt": "2026-12-09T05:29:52.778Z"
+    },
+    "mxbj8hsnqugipme": {
+      "vague": "Think about human skeletal anatomy.",
+      "implicit": "Consider the number of bones in an adult skeleton.",
+      "explicit": "The count is significantly lower than the number mentioned.",
+      "updatedAt": "2026-12-09T05:29:52.778Z"
+    },
+    "mxbj8hsno768kow": {
+      "vague": "Think about celestial bodies and mass.",
+      "implicit": "Consider the effect of mass on the surrounding space.",
+      "explicit": "Any object with significant mass exerts an attractive force, including the lunar surface.",
+      "updatedAt": "2026-12-09T05:29:52.778Z"
+    },
+    "mxbj8hsrw0lper3": {
+      "vague": "Think about structural biology.",
+      "implicit": "Consider how small creatures support their body mass.",
+      "explicit": "They rely on a rigid outer covering rather than an internal framework.",
+      "updatedAt": "2026-12-09T05:29:52.779Z"
+    },
+    "mxbj8hsshwk2thg": {
+      "vague": "Think about planetary atmospheres.",
+      "implicit": "Consider the greenhouse effect on our neighboring planets.",
+      "explicit": "The dense, thick atmosphere traps heat, making it the highest temperature in the solar system.",
+      "updatedAt": "2026-12-09T05:29:52.779Z"
+    },
+    "mxbj8hssi9ho5d2": {
+      "vague": "Think about the structure of matter.",
+      "implicit": "Consider the relative size of the nucleus compared to the electron cloud.",
+      "explicit": "The vast majority of the volume is occupied by nothingness.",
+      "updatedAt": "2026-12-09T05:29:52.779Z"
+    },
+    "mxbj8hstrrft4kj": {
+      "vague": "Think about genetic material.",
+      "implicit": "Consider the geometric shape of the molecule.",
+      "explicit": "The structure consists of two strands winding around each other.",
+      "updatedAt": "2026-12-09T05:29:52.779Z"
+    },
+    "mxbj8hsueemq7x4": {
+      "vague": "Think about global geography.",
+      "implicit": "Consider the surface area of the world's major basins.",
+      "explicit": "This basin is actually the largest, not the smallest.",
+      "updatedAt": "2026-12-09T05:29:52.779Z"
+    },
+    "mxbj8hsuj70o870": {
+      "vague": "Think about material properties.",
+      "implicit": "Consider the thermal conductivity of metals.",
+      "explicit": "It is widely used in cookware and wiring due to its efficient heat transfer.",
+      "updatedAt": "2026-12-09T05:29:52.779Z"
+    },
+    "mxbj8hsvruskivr": {
+      "vague": "Think about medical treatments.",
+      "implicit": "Consider the biological target of specific drugs.",
+      "explicit": "These medicines target bacterial processes, not the agents that cause the common cold or flu.",
+      "updatedAt": "2026-12-09T05:29:52.779Z"
+    },
+    "mxbj8hsvibnlfby": {
+      "vague": "Think about planetary layers.",
+      "implicit": "Consider the state of matter at the center of the planet.",
+      "explicit": "The high temperatures maintain a molten metallic state at the center.",
+      "updatedAt": "2026-12-09T05:29:52.779Z"
     }
   }
 }
