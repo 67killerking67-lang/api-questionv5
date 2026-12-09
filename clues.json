@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:13:47.980Z",
+  "publishedAt": "2026-12-09T05:13:58.416Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -2360,6 +2360,156 @@
       "implicit": "It requires independent units.",
       "explicit": "It must have at least two main clauses, not subordinate ones.",
       "updatedAt": "2026-12-09T05:13:47.749Z"
+    },
+    "mxbe45hkvukety8": {
+      "vague": "Consider the grammatical forms used for non-factual scenarios.",
+      "implicit": "It relates to how we express desires, recommendations, or unreal conditions.",
+      "explicit": "This mood is distinct from the indicative and is often used for hypothetical statements.",
+      "updatedAt": "2026-12-09T05:13:58.188Z"
+    },
+    "mxbe45hk00e3h92": {
+      "vague": "Think about common errors in sentence structure.",
+      "implicit": "Consider what happens when a descriptive phrase is placed far from the noun it describes.",
+      "explicit": "This error occurs when a phrase fails to logically attach to the intended performer of the action.",
+      "updatedAt": "2026-12-09T05:13:58.188Z"
+    },
+    "mxbe45hkswgbd17": {
+      "vague": "Consider the case of pronouns in English.",
+      "implicit": "Think about the distinction between object and subject pronouns.",
+      "explicit": "This specific pronoun form is exclusively used as an object, never as a subject.",
+      "updatedAt": "2026-12-09T05:13:58.188Z"
+    },
+    "mxbe45hknfxttzf": {
+      "vague": "Think about how clauses are punctuated.",
+      "implicit": "Consider the difference between information that is essential versus non-essential to the sentence meaning.",
+      "explicit": "Clauses that are vital to identifying the noun they modify are never separated by these marks.",
+      "updatedAt": "2026-12-09T05:13:58.188Z"
+    },
+    "mxbe45hkcvf71wf": {
+      "vague": "Think about linguistic structural phenomena.",
+      "implicit": "Consider the act of splitting a single term by inserting another element inside it.",
+      "explicit": "This term refers to the interruption of a word by another word, often for emphasis or slang.",
+      "updatedAt": "2026-12-09T05:13:58.188Z"
+    },
+    "mxbe45hlsbp0l4x": {
+      "vague": "Think about rhetorical devices involving vocabulary.",
+      "implicit": "Consider the deliberate misuse or strained application of a term.",
+      "explicit": "This term describes a mixed metaphor or a forced, illogical application of a word.",
+      "updatedAt": "2026-12-09T05:13:58.188Z"
+    },
+    "mxbe45hlpzgke1p": {
+      "vague": "Consider rhetorical methods of expression.",
+      "implicit": "Think about the difference between overstating and downplaying.",
+      "explicit": "This device involves expressing a positive through the negation of its opposite, rather than using hyperbole.",
+      "updatedAt": "2026-12-09T05:13:58.189Z"
+    },
+    "mxbe45hlc3fpbkp": {
+      "vague": "Think about repetition in literature.",
+      "implicit": "Consider the location of the repeated phrase within a sentence structure.",
+      "explicit": "This term refers to the repetition of a word at the beginning of successive clauses, not the end.",
+      "updatedAt": "2026-12-09T05:13:58.189Z"
+    },
+    "mxbe45hlonca2ud": {
+      "vague": "Think about how conjunctions are used in lists.",
+      "implicit": "Consider the presence versus the absence of connecting words.",
+      "explicit": "This term refers to the repeated use of conjunctions, whereas the omission of them is called asyndeton.",
+      "updatedAt": "2026-12-09T05:13:58.189Z"
+    },
+    "mxbe47ex2kts5z4": {
+      "vague": "Think about the minimum requirements for a complete thought.",
+      "implicit": "Consider the parts of speech necessary to form a basic sentence.",
+      "explicit": "A sentence requires a subject and a predicate, but the latter is not defined by the presence of a modifier.",
+      "updatedAt": "2026-12-09T05:13:58.189Z"
+    },
+    "mxbe47ey9ki0onr": {
+      "vague": "Think about the function of descriptive words.",
+      "implicit": "Consider which part of speech modifies nouns versus which modifies actions.",
+      "explicit": "The definition provided actually describes an adverb, not the word class that modifies nouns.",
+      "updatedAt": "2026-12-09T05:13:58.190Z"
+    },
+    "mxbe47f0szp1leo": {
+      "vague": "Think about how we connect words and phrases.",
+      "implicit": "Consider the acronym FANBOYS.",
+      "explicit": "This word is a primary member of the group used to link equal grammatical elements.",
+      "updatedAt": "2026-12-09T05:13:58.190Z"
+    },
+    "mxbe47f0721zh0j": {
+      "vague": "Think about how we describe actions.",
+      "implicit": "Consider the suffix -ly and its grammatical role.",
+      "explicit": "Words that describe how an action is performed are classified as adverbs, not modifiers of nouns.",
+      "updatedAt": "2026-12-09T05:13:58.190Z"
+    },
+    "mxbe47f0dqr06iv": {
+      "vague": "Think about sentence types and their purposes.",
+      "implicit": "Consider the difference between asking and exclaiming.",
+      "explicit": "This sentence type is used to elicit information, not to convey strong emotion.",
+      "updatedAt": "2026-12-09T05:13:58.190Z"
+    },
+    "mxbe47f0m8x44ao": {
+      "vague": "Think about irregular noun forms.",
+      "implicit": "Consider how we change a singular noun representing a young human into its plural.",
+      "explicit": "The plural form of this specific noun involves a change in the root word, not just adding a suffix.",
+      "updatedAt": "2026-12-09T05:13:58.190Z"
+    },
+    "mxbe47f123dfzeh": {
+      "vague": "Think about words that establish context.",
+      "implicit": "Consider words that indicate location, time, or direction.",
+      "explicit": "These words link nouns or pronouns to other parts of the sentence to show spatial or temporal relationships.",
+      "updatedAt": "2026-12-09T05:13:58.190Z"
+    },
+    "mxbe47f1cqhxgjk": {
+      "vague": "Think about verbal forms that function as nouns.",
+      "implicit": "Consider a word derived from a verb that acts as the subject or object of a sentence.",
+      "explicit": "This form uses the same suffix as a present participle but serves a nominal function.",
+      "updatedAt": "2026-12-09T05:13:58.190Z"
+    },
+    "mxbe47f184nzc8w": {
+      "vague": "Think about non-literal language.",
+      "implicit": "Consider phrases where the meaning cannot be deduced from the individual words.",
+      "explicit": "This is a classic example of an idiom, which is the opposite of a literal expression.",
+      "updatedAt": "2026-12-09T05:13:58.191Z"
+    },
+    "mxbe47f12lqrxh0": {
+      "vague": "Think about moods that express reality versus possibility.",
+      "implicit": "Consider the mood used for facts versus the mood used for wishes.",
+      "explicit": "The mood described in the statement is the indicative, not the one used for hypothetical scenarios.",
+      "updatedAt": "2026-12-09T05:13:58.191Z"
+    },
+    "mxbe47f10vaelrv": {
+      "vague": "Think about figurative language involving parts and wholes.",
+      "implicit": "Consider referring to a car as a set of wheels.",
+      "explicit": "This device uses a component to represent the entirety of an object or concept.",
+      "updatedAt": "2026-12-09T05:13:58.191Z"
+    },
+    "mxbe47f1ersnsgp": {
+      "vague": "Think about pronoun case usage.",
+      "implicit": "Consider the difference between the subject and object forms of this pronoun.",
+      "explicit": "The form in question is an object pronoun and cannot function as the subject of a clause.",
+      "updatedAt": "2026-12-09T05:13:58.191Z"
+    },
+    "mxbe47f189xzbnv": {
+      "vague": "Think about rhetorical devices involving word economy.",
+      "implicit": "Consider a single verb that links to two different nouns in different ways.",
+      "explicit": "It involves one word governing two others, often creating a contrast between literal and figurative meanings.",
+      "updatedAt": "2026-12-09T05:13:58.191Z"
+    },
+    "mxbe47f14m5y33w": {
+      "vague": "Think about rhetorical ways to downplay something.",
+      "implicit": "Consider expressing a positive by denying its opposite.",
+      "explicit": "This is a form of understatement that uses a double negative, such as saying 'not bad' to mean 'good'.",
+      "updatedAt": "2026-12-09T05:13:58.191Z"
+    },
+    "mxbe47f2udlmbnr": {
+      "vague": "Think about standard terminology in linguistics.",
+      "implicit": "Consider whether this term appears in common grammar textbooks.",
+      "explicit": "This term is not a recognized or standard concept in traditional English syntax analysis.",
+      "updatedAt": "2026-12-09T05:13:58.191Z"
+    },
+    "mxbe499zjdmci7m": {
+      "vague": "Think about how we describe actions.",
+      "implicit": "Consider the difference between a word that describes a noun and one that describes a verb.",
+      "explicit": "Because this word modifies the manner in which an action is done, it is an adverb.",
+      "updatedAt": "2026-12-09T05:13:58.191Z"
     }
   }
 }
