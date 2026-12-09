@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:27:33.792Z",
+  "publishedAt": "2026-12-09T05:27:43.374Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -11096,6 +11096,156 @@
       "implicit": "Think about the prefix related to the number ten.",
       "explicit": "A shape with ten sides is a decagon, not one with twelve.",
       "updatedAt": "2026-12-09T05:27:33.515Z"
+    },
+    "mxbimjubwutbw16": {
+      "vague": "Consider basic exponent rules.",
+      "implicit": "Think about what happens when a base is raised to a null exponent.",
+      "explicit": "The result is the multiplicative identity.",
+      "updatedAt": "2026-12-09T05:27:43.152Z"
+    },
+    "mxbimjue8czufe4": {
+      "vague": "Reflect on geometric measurements.",
+      "implicit": "Consider the classification of angles based on their degree range.",
+      "explicit": "This term describes angles larger than a right angle but smaller than a straight one.",
+      "updatedAt": "2026-12-09T05:27:43.152Z"
+    },
+    "mxbimjuj0jj4svp": {
+      "vague": "Think about numerical representations.",
+      "implicit": "Consider how fractions relate to parts of a whole in decimal form.",
+      "explicit": "This specific fraction represents the midpoint between zero and one.",
+      "updatedAt": "2026-12-09T05:27:43.152Z"
+    },
+    "mxbimjumjox8re4": {
+      "vague": "This involves a famous mathematical constant.",
+      "implicit": "The stated value is actually associated with a different circle-related constant.",
+      "explicit": "The constant mentioned is transcendental and approximately 2.718.",
+      "updatedAt": "2026-12-09T05:27:43.152Z"
+    },
+    "mxbimjuoatxd2ii": {
+      "vague": "Consider triangle classification.",
+      "implicit": "Think about how side lengths define different types of triangles.",
+      "explicit": "This term refers to a shape where every side has a different length.",
+      "updatedAt": "2026-12-09T05:27:43.153Z"
+    },
+    "mxbimjupawrgaq3": {
+      "vague": "Consider the rules of arithmetic operations.",
+      "implicit": "Think about the sign resulting from multiplying two negative values.",
+      "explicit": "The product of two negatives is always positive.",
+      "updatedAt": "2026-12-09T05:27:43.153Z"
+    },
+    "mxbimjutiq8ca5g": {
+      "vague": "This relates to calculus operations.",
+      "implicit": "Consider the power rule for differentiating polynomials.",
+      "explicit": "The derivative of the square of a variable is twice that variable.",
+      "updatedAt": "2026-12-09T05:27:43.153Z"
+    },
+    "mxbimjuvbzpw7ep": {
+      "vague": "Consider linear algebra properties.",
+      "implicit": "Think about the relationship between a matrix's determinant and its inverse.",
+      "explicit": "A matrix cannot be inverted if its determinant is zero.",
+      "updatedAt": "2026-12-09T05:27:43.154Z"
+    },
+    "mxbimjv0i66v0kp": {
+      "vague": "Consider conic sections.",
+      "implicit": "Think about the visual structure of this specific curve.",
+      "explicit": "This shape is defined by two separate curves opening away from each other.",
+      "updatedAt": "2026-12-09T05:27:43.154Z"
+    },
+    "mxbimjv2f2efzze": {
+      "vague": "Think about coordinate geometry.",
+      "implicit": "Consider the steepness of a line that does not rise or fall.",
+      "explicit": "A line with zero change in vertical position has a slope of zero.",
+      "updatedAt": "2026-12-09T05:27:43.154Z"
+    },
+    "mxbimjv279djj2w": {
+      "vague": "Consider matrix terminology.",
+      "implicit": "Think about the matrix that acts like the number one in multiplication.",
+      "explicit": "This square matrix has ones along the main diagonal and zeros elsewhere.",
+      "updatedAt": "2026-12-09T05:27:43.155Z"
+    },
+    "mxbimjv3kbe7jv2": {
+      "vague": "Think about number sets.",
+      "implicit": "Consider the relationship between counting numbers and fractions.",
+      "explicit": "Any whole number can be expressed as itself divided by one.",
+      "updatedAt": "2026-12-09T05:27:43.155Z"
+    },
+    "mxbimjv3w532fis": {
+      "vague": "This involves imaginary numbers.",
+      "implicit": "Consider the definition of the imaginary unit.",
+      "explicit": "The square of the imaginary unit is negative one.",
+      "updatedAt": "2026-12-09T05:27:43.155Z"
+    },
+    "mxbimjv4jl0j4w1": {
+      "vague": "Think about algebraic structures.",
+      "implicit": "Consider the requirements for a set to be a group.",
+      "explicit": "The existence of an identity is a fundamental axiom for all groups, regardless of commutativity.",
+      "updatedAt": "2026-12-09T05:27:43.156Z"
+    },
+    "mxbimjv5l3edbw6": {
+      "vague": "Consider polygon geometry.",
+      "implicit": "Think about the formula for interior angles based on the number of sides.",
+      "explicit": "A six-sided polygon has four triangles within it, each contributing to the total.",
+      "updatedAt": "2026-12-09T05:27:43.156Z"
+    },
+    "mxbimjv515bwqrg": {
+      "vague": "Consider function mapping properties.",
+      "implicit": "Think about functions where each input maps to a unique output.",
+      "explicit": "The term for a function that never maps two different inputs to the same output is injective.",
+      "updatedAt": "2026-12-09T05:27:43.156Z"
+    },
+    "mxbimjv6wpoxw2q": {
+      "vague": "Consider the definition of algebraic structures.",
+      "implicit": "Think about the necessity of the zero vector.",
+      "explicit": "Every vector space must contain at least the additive identity.",
+      "updatedAt": "2026-12-09T05:27:43.156Z"
+    },
+    "mxbimjv7hcmy9gl": {
+      "vague": "Consider functional analysis.",
+      "implicit": "Think about the relationship between vectors and their lengths.",
+      "explicit": "This inequality provides a bound on the absolute value of the inner product.",
+      "updatedAt": "2026-12-09T05:27:43.156Z"
+    },
+    "mxbimjv8hp0d4r5": {
+      "vague": "Think about set theory.",
+      "implicit": "Consider the size of the set of all subsets of the natural numbers.",
+      "explicit": "The power set of an infinite set is strictly larger than the original set.",
+      "updatedAt": "2026-12-09T05:27:43.156Z"
+    },
+    "mxbimjv9y35dtvg": {
+      "vague": "Consider mathematical logic.",
+      "implicit": "Think about the scope of the theorem regarding formal systems.",
+      "explicit": "The theorem only applies to systems capable of expressing basic arithmetic.",
+      "updatedAt": "2026-12-09T05:27:43.156Z"
+    },
+    "mxbimjvafn7hirt": {
+      "vague": "Think about topology.",
+      "implicit": "Consider the separation axioms for spaces.",
+      "explicit": "Every space where distinct points can be separated by disjoint neighborhoods also satisfies the T1 condition.",
+      "updatedAt": "2026-12-09T05:27:43.156Z"
+    },
+    "mxbimjva9fxxvs3": {
+      "vague": "Consider set-theoretic paradoxes.",
+      "implicit": "Think about the non-constructive nature of this geometric result.",
+      "explicit": "This result requires the ability to make an infinite number of arbitrary choices.",
+      "updatedAt": "2026-12-09T05:27:43.157Z"
+    },
+    "mxbimjvb4pa2pfx": {
+      "vague": "Think about abstract algebra.",
+      "implicit": "Consider the requirements for a structure where division is possible.",
+      "explicit": "A field requires that every non-zero element has a multiplicative inverse.",
+      "updatedAt": "2026-12-09T05:27:43.157Z"
+    },
+    "mxbimjvbrftuad6": {
+      "vague": "Consider measure theory.",
+      "implicit": "Think about the size of a set constructed by removing middle thirds.",
+      "explicit": "This set is uncountable yet has a total length of zero.",
+      "updatedAt": "2026-12-09T05:27:43.157Z"
+    },
+    "mxbimjvc7k8sqec": {
+      "vague": "Consider group theory.",
+      "implicit": "Think about the definition of a group that cannot be broken down further.",
+      "explicit": "This refers to a group that contains no non-trivial normal subgroups.",
+      "updatedAt": "2026-12-09T05:27:43.157Z"
     }
   }
 }
