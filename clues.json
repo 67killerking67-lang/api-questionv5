@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:58:58.226Z",
+  "publishedAt": "2026-12-09T05:59:14.680Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -27020,6 +27020,156 @@
       "implicit": "These are fried balls made from ground legumes.",
       "explicit": "The primary ingredient is a specific legume that is soaked, ground, and deep-fried.",
       "updatedAt": "2026-12-09T05:58:57.909Z"
+    },
+    "mxbjzeatzp502on": {
+      "vague": "A small, fuzzy-skinned produce item.",
+      "implicit": "Often associated with New Zealand, though its origin is not there.",
+      "explicit": "Features bright green flesh with tiny black seeds.",
+      "updatedAt": "2026-12-09T05:59:14.393Z"
+    },
+    "mxbjzeaurn89k0x": {
+      "vague": "A common thickening agent in cooking.",
+      "implicit": "Derived from tubers or grains, often used to make translucent noodles.",
+      "explicit": "The main carbohydrate component extracted from plants like mung beans.",
+      "updatedAt": "2026-12-09T05:59:14.394Z"
+    },
+    "mxbjzeavjuchyi9": {
+      "vague": "A popular caffeinated beverage.",
+      "implicit": "This variety undergoes a full chemical transformation during processing.",
+      "explicit": "The darkest variety of Camellia sinensis, often consumed with milk.",
+      "updatedAt": "2026-12-09T05:59:14.394Z"
+    },
+    "mxbjzeawqn2g50x": {
+      "vague": "A dish from a Mediterranean coastal nation.",
+      "implicit": "The name refers to a dark pigment harvested from a cephalopod.",
+      "explicit": "The term translates literally to 'black of the cuttlefish'.",
+      "updatedAt": "2026-12-09T05:59:14.394Z"
+    },
+    "mxbjzeaw9ewlwv8": {
+      "vague": "A preserved vegetable side dish.",
+      "implicit": "A staple of German cuisine involving shredded greens.",
+      "explicit": "Made by salting and pressing shredded leaves to induce lactic acid fermentation.",
+      "updatedAt": "2026-12-09T05:59:14.394Z"
+    },
+    "mxbjzeaxqvqgjag": {
+      "vague": "A culinary coating for fried items.",
+      "implicit": "A fine, milled powder made from a common cereal crop.",
+      "explicit": "The primary refined grain powder used in Japanese frying batters.",
+      "updatedAt": "2026-12-09T05:59:14.394Z"
+    },
+    "mxbjzeaycq8qxld": {
+      "vague": "A pungent, aromatic seasoning.",
+      "implicit": "The shape resembles a small nail.",
+      "explicit": "Harvested from a tropical evergreen tree before the petals open.",
+      "updatedAt": "2026-12-09T05:59:14.395Z"
+    },
+    "mxbjzeazou9e4yr": {
+      "vague": "A plant-based protein source.",
+      "implicit": "Processed into a curd-like substance using a legume.",
+      "explicit": "Made by coagulating the liquid extracted from a specific yellow pulse.",
+      "updatedAt": "2026-12-09T05:59:14.395Z"
+    },
+    "mxbjzeb0xi4jpnc": {
+      "vague": "A savory meat topping.",
+      "implicit": "A cured, spiced sausage sliced into rounds.",
+      "explicit": "The most common cured meat topping in American pizzerias.",
+      "updatedAt": "2026-12-09T05:59:14.395Z"
+    },
+    "mxbjzeb14lsgu1o": {
+      "vague": "A cold-cured seafood dish.",
+      "implicit": "A Scandinavian preparation method for oily fish.",
+      "explicit": "A pink-fleshed fish cured with salt, sugar, and dill.",
+      "updatedAt": "2026-12-09T05:59:14.395Z"
+    },
+    "mxbjzeb2rqskxcf": {
+      "vague": "A snack often found in shells.",
+      "implicit": "Despite its common name, it grows underground.",
+      "explicit": "A member of the Fabaceae family that develops its fruit beneath the soil.",
+      "updatedAt": "2026-12-09T05:59:14.395Z"
+    },
+    "mxbjzeb36abq5m5": {
+      "vague": "A European nation known for high-quality confectioneries.",
+      "implicit": "Famous for its mountainous geography and banking industry.",
+      "explicit": "The Alpine country consistently ranking highest in annual cocoa product consumption.",
+      "updatedAt": "2026-12-09T05:59:14.396Z"
+    },
+    "mxbjzeb42zyowm6": {
+      "vague": "A pungent liquid condiment.",
+      "implicit": "Contains a fermented small, oily fish.",
+      "explicit": "The umami-rich sauce relies on a specific small, silver saltwater fish.",
+      "updatedAt": "2026-12-09T05:59:14.396Z"
+    },
+    "mxbjzeb6jvkosvx": {
+      "vague": "A Mediterranean dip.",
+      "implicit": "Requires roasting a specific purple-skinned vegetable.",
+      "explicit": "A creamy spread made from a nightshade fruit that is charred until soft.",
+      "updatedAt": "2026-12-09T05:59:14.396Z"
+    },
+    "mxbjzeb8xewaj7f": {
+      "vague": "A fine white powder for thickening.",
+      "implicit": "Derived from a cereal grain that is a staple in the Americas.",
+      "explicit": "A refined powder extracted from the endosperm of a yellow grain.",
+      "updatedAt": "2026-12-09T05:59:14.396Z"
+    },
+    "mxbjzeba9bjrm7k": {
+      "vague": "A nutrient essential for immune health.",
+      "implicit": "Found in high concentrations in acidic fruits.",
+      "explicit": "Known as ascorbic acid, abundant in lemons and oranges.",
+      "updatedAt": "2026-12-09T05:59:14.396Z"
+    },
+    "mxbjzig87d5kkn3": {
+      "vague": "A creamy green dip.",
+      "implicit": "A staple of Mexican cuisine.",
+      "explicit": "The primary ingredient is a high-fat fruit with a large central pit.",
+      "updatedAt": "2026-12-09T05:59:14.396Z"
+    },
+    "mxbjzigcmdlsa6j": {
+      "vague": "A tiny pasta variety.",
+      "implicit": "Often used in soups or salads.",
+      "explicit": "The name is the Italian word for 'barley' due to its shape.",
+      "updatedAt": "2026-12-09T05:59:14.397Z"
+    },
+    "mxbjzigfhk1uba7": {
+      "vague": "An East Asian island nation.",
+      "implicit": "Renowned for its meticulous culinary traditions.",
+      "explicit": "The archipelago where raw fish on vinegared rice originated.",
+      "updatedAt": "2026-12-09T05:59:14.397Z"
+    },
+    "mxbjzigke5cz16r": {
+      "vague": "The world's most expensive spice.",
+      "implicit": "It requires thousands of blossoms to produce a small amount.",
+      "explicit": "Harvested from the stigma of a specific purple-flowered plant.",
+      "updatedAt": "2026-12-09T05:59:14.397Z"
+    },
+    "mxbjzigm118pdxs": {
+      "vague": "A green herb-based sauce.",
+      "implicit": "Commonly paired with pasta or bread.",
+      "explicit": "The primary aromatic leaf provides the signature green color.",
+      "updatedAt": "2026-12-09T05:59:14.397Z"
+    },
+    "mxbjzign82wdosq": {
+      "vague": "A plant-based alternative to egg whites.",
+      "implicit": "The liquid drained from canned legumes.",
+      "explicit": "The viscous water found in a can of chickpeas.",
+      "updatedAt": "2026-12-09T05:59:14.397Z"
+    },
+    "mxbjzigpyi6vn2m": {
+      "vague": "A spicy, fermented vegetable dish.",
+      "implicit": "A national staple of the Korean peninsula.",
+      "explicit": "Typically made with salted cabbage and chili seasoning.",
+      "updatedAt": "2026-12-09T05:59:14.398Z"
+    },
+    "mxbjzigq3gusvpt": {
+      "vague": "The botanical classification for a popular plant.",
+      "implicit": "Refers to the source of chocolate.",
+      "explicit": "The formal binomial name meaning 'food of the gods'.",
+      "updatedAt": "2026-12-09T05:59:14.398Z"
+    },
+    "mxbjzigrnvlhmjx": {
+      "vague": "A common plant-based protein.",
+      "implicit": "Made from a legume processed into a block.",
+      "explicit": "Produced by coagulating the milk of a yellow pulse.",
+      "updatedAt": "2026-12-09T05:59:14.398Z"
     }
   }
 }
