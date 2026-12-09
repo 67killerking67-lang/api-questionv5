@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:08:33.218Z",
+  "publishedAt": "2026-12-09T06:08:55.905Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -30566,6 +30566,156 @@
       "implicit": "Spooky action at a distance.",
       "explicit": "A phenomenon where particles share states such that measurements on one instantly affect the other.",
       "updatedAt": "2026-12-09T06:08:32.902Z"
+    },
+    "mxbk776l97stfia": {
+      "vague": "A fundamental unit of information.",
+      "implicit": "Used in advanced computational theory.",
+      "explicit": "The basic building block of a superposition-based processing system.",
+      "updatedAt": "2026-12-09T06:08:55.636Z"
+    },
+    "mxbk776m7rxqm67": {
+      "vague": "A foundational mathematical expression.",
+      "implicit": "Combines special relativity with wave mechanics.",
+      "explicit": "Describes the behavior of a spin-1/2 particle moving near light speed.",
+      "updatedAt": "2026-12-09T06:08:55.636Z"
+    },
+    "mxbk776odv3m65q": {
+      "vague": "A classic demonstration of particle properties.",
+      "implicit": "Involves passing particles through a magnetic field.",
+      "explicit": "Revealed that angular momentum is not continuous but restricted to discrete values.",
+      "updatedAt": "2026-12-09T06:08:55.636Z"
+    },
+    "mxbk776pa3orsb3": {
+      "vague": "A phenomenon involving boundaries.",
+      "implicit": "Particles moving through regions they classically cannot enter.",
+      "explicit": "The ability of a wave function to exist on the other side of a high potential wall.",
+      "updatedAt": "2026-12-09T06:08:55.636Z"
+    },
+    "mxbk776q81z8e3s": {
+      "vague": "A classification of subatomic entities.",
+      "implicit": "Governed by Bose-Einstein statistics.",
+      "explicit": "Particles characterized by whole-number values for their intrinsic angular momentum.",
+      "updatedAt": "2026-12-09T06:08:55.637Z"
+    },
+    "mxbk776s4e2nxog": {
+      "vague": "A mathematical technique for complex problems.",
+      "implicit": "Used when a system is between classical and wave-like regimes.",
+      "explicit": "An approximation method for the wave function using an expansion in powers of Planck's constant.",
+      "updatedAt": "2026-12-09T06:08:55.637Z"
+    },
+    "mxbk776u1d0qaoh": {
+      "vague": "A transformation operation.",
+      "implicit": "Relates to the symmetry of coordinates.",
+      "explicit": "Flips the sign of spatial coordinates in a system.",
+      "updatedAt": "2026-12-09T06:08:55.637Z"
+    },
+    "mxbk776vjlpvfrl": {
+      "vague": "A fundamental mathematical relationship.",
+      "implicit": "Involves position and momentum variables.",
+      "explicit": "The product of the imaginary unit and the reduced Planck constant.",
+      "updatedAt": "2026-12-09T06:08:55.637Z"
+    },
+    "mxbk776w8wyssls": {
+      "vague": "A specific framework for describing change.",
+      "implicit": "Focuses on the evolution of physical variables.",
+      "explicit": "A perspective where state vectors are constant while observables change over time.",
+      "updatedAt": "2026-12-09T06:08:55.637Z"
+    },
+    "mxbk776xsn5o2o2": {
+      "vague": "A specific framework for describing change.",
+      "implicit": "Focuses on the evolution of the system's configuration.",
+      "explicit": "A perspective where observables are constant while the state vector changes over time.",
+      "updatedAt": "2026-12-09T06:08:55.638Z"
+    },
+    "mxbk776yptsp0xi": {
+      "vague": "A mathematical structure.",
+      "implicit": "Provides the setting for all possible system configurations.",
+      "explicit": "A complex vector space containing all possible wave functions of a system.",
+      "updatedAt": "2026-12-09T06:08:55.638Z"
+    },
+    "mxbk776zukvpg3v": {
+      "vague": "A specific configuration of a system.",
+      "implicit": "Associated with a definite value of an observable.",
+      "explicit": "A state that does not change its probability distribution over time.",
+      "updatedAt": "2026-12-09T06:08:55.639Z"
+    },
+    "mxbk7770qig4075": {
+      "vague": "The baseline for a system.",
+      "implicit": "The configuration with the least possible internal activity.",
+      "explicit": "The ground level of a field where potential energy is minimized.",
+      "updatedAt": "2026-12-09T06:08:55.639Z"
+    },
+    "mxbk7772k83zdzd": {
+      "vague": "A famous theoretical debate.",
+      "implicit": "Challenges the completeness of current physical theories.",
+      "explicit": "An argument questioning if physical properties exist independently of observation at a distance.",
+      "updatedAt": "2026-12-09T06:08:55.639Z"
+    },
+    "mxbk7774dzif3n2": {
+      "vague": "A mathematical constraint.",
+      "implicit": "Used to distinguish between hidden variables and standard theory.",
+      "explicit": "A theorem proving that no local theory can reproduce all predictions of standard wave mechanics.",
+      "updatedAt": "2026-12-09T06:08:55.639Z"
+    },
+    "mxbk7775dvue2rl": {
+      "vague": "A central mathematical object.",
+      "implicit": "Determines the total energy of a system.",
+      "explicit": "The sum of kinetic and potential components represented as an operator.",
+      "updatedAt": "2026-12-09T06:08:55.639Z"
+    },
+    "mxbk7776imi46z4": {
+      "vague": "A function describing system dynamics.",
+      "implicit": "Used to derive equations of motion.",
+      "explicit": "The difference between the motion-based and position-based energy terms.",
+      "updatedAt": "2026-12-09T06:08:55.640Z"
+    },
+    "mxbk7777yh6479l": {
+      "vague": "A property of light.",
+      "implicit": "Relates to the intrinsic angular momentum of a massless particle.",
+      "explicit": "Has a value of one unit of reduced Planck constant.",
+      "updatedAt": "2026-12-09T06:08:55.640Z"
+    },
+    "mxbk7778xsgwrsh": {
+      "vague": "A property of force carriers.",
+      "implicit": "Associated with the strong nuclear interaction.",
+      "explicit": "Has a value of one unit of reduced Planck constant.",
+      "updatedAt": "2026-12-09T06:08:55.640Z"
+    },
+    "mxbk77798ney66a": {
+      "vague": "A property of a specific particle.",
+      "implicit": "The particle responsible for mass in the Standard Model.",
+      "explicit": "Has a value of zero units of reduced Planck constant.",
+      "updatedAt": "2026-12-09T06:08:55.640Z"
+    },
+    "mxbk777ao1kzate": {
+      "vague": "A property of a theoretical particle.",
+      "implicit": "Associated with the force of gravity.",
+      "explicit": "Has a value of two units of reduced Planck constant.",
+      "updatedAt": "2026-12-09T06:08:55.640Z"
+    },
+    "mxbk777b98jsapg": {
+      "vague": "A fundamental physical constant.",
+      "implicit": "Used to scale angular momentum in microscopic systems.",
+      "explicit": "Planck's constant divided by two pi.",
+      "updatedAt": "2026-12-09T06:08:55.640Z"
+    },
+    "mxbk777cuok9nx0": {
+      "vague": "A constant related to light and matter.",
+      "implicit": "Essential for calculating wavelengths of emitted light.",
+      "explicit": "Used to determine the energy levels of an electron in a hydrogen atom.",
+      "updatedAt": "2026-12-09T06:08:55.640Z"
+    },
+    "mxbk777dlh5j77y": {
+      "vague": "A type of mathematical transformation.",
+      "implicit": "Maintains the total probability of a system.",
+      "explicit": "An operation where the inner product of vectors remains unchanged.",
+      "updatedAt": "2026-12-09T06:08:55.640Z"
+    },
+    "mxbk777e81fygv1": {
+      "vague": "A type of mathematical transformation.",
+      "implicit": "Ensures measurable physical quantities are observable.",
+      "explicit": "An operator that is equal to its own adjoint, ensuring non-imaginary results.",
+      "updatedAt": "2026-12-09T06:08:55.641Z"
     }
   }
 }
