@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:40:52.136Z",
+  "publishedAt": "2026-12-09T05:41:09.071Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -18506,6 +18506,156 @@
       "implicit": "The capital of the country that shares its name.",
       "explicit": "Located at the entrance to the Gulf of Aden.",
       "updatedAt": "2026-12-09T05:40:51.935Z"
+    },
+    "mxbjeyahd1tdybl": {
+      "vague": "Consider a nation with many overseas territories.",
+      "implicit": "It has landholdings scattered across almost every meridian.",
+      "explicit": "This European state maintains the highest count of distinct solar offsets due to its global island possessions.",
+      "updatedAt": "2026-12-09T05:41:08.828Z"
+    },
+    "mxbjeyahpt3vsv0": {
+      "vague": "Think of a Himalayan kingdom.",
+      "implicit": "It is a city in a landlocked nation known for Gross National Happiness.",
+      "explicit": "The name starts with a 'T' and serves as the administrative hub of the Dragon Kingdom.",
+      "updatedAt": "2026-12-09T05:41:08.828Z"
+    },
+    "mxbjeyaidcjwlz5": {
+      "vague": "Think of a vast, sparsely populated land.",
+      "implicit": "It is a landlocked nation in East Asia.",
+      "explicit": "Known for the Gobi Desert and a nomadic heritage, it has the fewest people per square kilometer.",
+      "updatedAt": "2026-12-09T05:41:08.828Z"
+    },
+    "mxbjeyaj6eg53j7": {
+      "vague": "Look toward West Africa.",
+      "implicit": "This is a coastal city on the Gulf of Guinea.",
+      "explicit": "It is the primary port and administrative center of the nation situated between Ghana and Benin.",
+      "updatedAt": "2026-12-09T05:41:08.828Z"
+    },
+    "mxbjeyajlr3qr6v": {
+      "vague": "Look beyond our own planet.",
+      "implicit": "It is a massive shield volcano on a neighboring planet.",
+      "explicit": "Located on the fourth planet from the sun, this is the largest mountain discovered in the planetary system.",
+      "updatedAt": "2026-12-09T05:41:08.828Z"
+    },
+    "mxbjf2agr05fwnc": {
+      "vague": "This body of water covers the most area.",
+      "implicit": "It borders the Americas and Asia.",
+      "explicit": "It is the largest and deepest basin on the globe.",
+      "updatedAt": "2026-12-09T05:41:08.829Z"
+    },
+    "mxbjf2aqao94mkm": {
+      "vague": "Think of a major East Asian metropolis.",
+      "implicit": "It is the center of a densely populated island nation.",
+      "explicit": "This city is the world's most populous urban area and the seat of the Imperial Palace.",
+      "updatedAt": "2026-12-09T05:41:08.829Z"
+    },
+    "mxbjf2aszp86imt": {
+      "vague": "Consider a large island nation in the Southern Hemisphere.",
+      "implicit": "It is famous for unique wildlife and a vast coral ecosystem.",
+      "explicit": "The structure is visible from space and spans the northeastern coast of this continent-sized country.",
+      "updatedAt": "2026-12-09T05:41:08.829Z"
+    },
+    "mxbjf2avw9yslej": {
+      "vague": "Think of a major American financial hub.",
+      "implicit": "It is the most populous city in the United States.",
+      "explicit": "Home to Wall Street and a famous harbor statue, this city is often nicknamed for its fruit.",
+      "updatedAt": "2026-12-09T05:41:08.829Z"
+    },
+    "mxbjf2awco49bc5": {
+      "vague": "Think of a major waterway in North Africa.",
+      "implicit": "It is the longest river on the continent.",
+      "explicit": "This river flows northward through Egypt to the Mediterranean.",
+      "updatedAt": "2026-12-09T05:41:08.830Z"
+    },
+    "mxbjf2ax9u91ani": {
+      "vague": "Think of a place with very little precipitation.",
+      "implicit": "It is not the hot, sandy type usually imagined.",
+      "explicit": "The coldest and largest frozen wilderness on the planet.",
+      "updatedAt": "2026-12-09T05:41:08.830Z"
+    },
+    "mxbjf2azy9pf4tl": {
+      "vague": "Think of a large island off the coast of Africa.",
+      "implicit": "It is known for unique biodiversity and lemurs.",
+      "explicit": "The fourth-largest island in the world, located in the Indian Ocean.",
+      "updatedAt": "2026-12-09T05:41:08.830Z"
+    },
+    "mxbjf2azblpkkg8": {
+      "vague": "Think of a dry region in the Southern Hemisphere.",
+      "implicit": "It is located along the western coast of the Andes.",
+      "explicit": "Known as the driest non-polar place on Earth, situated in northern Chile.",
+      "updatedAt": "2026-12-09T05:41:08.831Z"
+    },
+    "mxbjf2b0brzwjpt": {
+      "vague": "Think of the lowest point in the Earth's crust.",
+      "implicit": "It is a deep chasm located in the Pacific.",
+      "explicit": "The deepest part of this feature is known as the Challenger Deep.",
+      "updatedAt": "2026-12-09T05:41:08.831Z"
+    },
+    "mxbjf2b1xn6vp7d": {
+      "vague": "Look at a map of Southern Europe.",
+      "implicit": "The peninsula has a distinct shape resembling footwear.",
+      "explicit": "This Mediterranean nation is famous for its history, art, and cuisine.",
+      "updatedAt": "2026-12-09T05:41:08.831Z"
+    },
+    "mxbjf2b2prfuo3h": {
+      "vague": "Look at the bottom of the African continent.",
+      "implicit": "It is a nation with multiple capital cities.",
+      "explicit": "This country is known for its diverse landscapes and the Cape of Good Hope.",
+      "updatedAt": "2026-12-09T05:41:08.831Z"
+    },
+    "mxbjf2b309ce57i": {
+      "vague": "Think of a massive drop in water.",
+      "implicit": "It is located in South America.",
+      "explicit": "Named after a pilot, this is the highest uninterrupted waterfall in the world.",
+      "updatedAt": "2026-12-09T05:41:08.832Z"
+    },
+    "mxbjf2b49zwwamz": {
+      "vague": "Think of a famous river in the United Kingdom.",
+      "implicit": "It flows through the capital city.",
+      "explicit": "This river passes by the Houses of Parliament and the London Eye.",
+      "updatedAt": "2026-12-09T05:41:08.832Z"
+    },
+    "mxbjf2b4tpfxk6f": {
+      "vague": "Look toward the Middle East.",
+      "implicit": "It is a kingdom known for its ancient carved rock architecture.",
+      "explicit": "The site is famous for its Treasury building carved directly into a sandstone cliff.",
+      "updatedAt": "2026-12-09T05:41:08.832Z"
+    },
+    "mxbjf2b6kr3rj9q": {
+      "vague": "Consider a landmass that is also a country.",
+      "implicit": "It is the only nation that covers an entire continent.",
+      "explicit": "Located in the Southern Hemisphere, it is known for kangaroos and the Outback.",
+      "updatedAt": "2026-12-09T05:41:08.832Z"
+    },
+    "mxbjf2b74nm3j86": {
+      "vague": "Think of a long mountain chain.",
+      "implicit": "It acts as a continental boundary.",
+      "explicit": "These mountains run north-to-south through Russia and divide Europe from Asia.",
+      "updatedAt": "2026-12-09T05:41:08.832Z"
+    },
+    "mxbjf2b8ycuethg": {
+      "vague": "Look at the largest nation in Latin America.",
+      "implicit": "It is the only Portuguese-speaking country on its continent.",
+      "explicit": "Famous for the Amazon Rainforest and the Christ the Redeemer statue.",
+      "updatedAt": "2026-12-09T05:41:08.832Z"
+    },
+    "mxbjf2b9a2j1nuu": {
+      "vague": "Think of a European nation known for its low elevation.",
+      "implicit": "It is famous for windmills and colorful flower fields.",
+      "explicit": "This country is world-renowned for its spring bulb blooms.",
+      "updatedAt": "2026-12-09T05:41:08.832Z"
+    },
+    "mxbjf2badpmuc4q": {
+      "vague": "Think of a major South Asian city.",
+      "implicit": "It is the political center of a very populous nation.",
+      "explicit": "This city is distinct from the financial hub of Mumbai.",
+      "updatedAt": "2026-12-09T05:41:08.833Z"
+    },
+    "mxbjf2bap0pbo2z": {
+      "vague": "Consider a body of water in a warm climate.",
+      "implicit": "It separates the Arabian Peninsula from Africa.",
+      "explicit": "This narrow sea connects to the Mediterranean via the Suez Canal.",
+      "updatedAt": "2026-12-09T05:41:08.833Z"
     }
   }
 }
