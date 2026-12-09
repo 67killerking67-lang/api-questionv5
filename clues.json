@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:12:56.625Z",
+  "publishedAt": "2026-12-09T06:13:14.943Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -32216,6 +32216,156 @@
       "implicit": "Think about the combined transformation of charge, parity, and time.",
       "explicit": "This combined symmetry is believed to be a fundamental property of all local Lorentz-invariant theories.",
       "updatedAt": "2026-12-09T06:12:56.381Z"
+    },
+    "mxbk8sfjam3mibr": {
+      "vague": "Consider mathematical frameworks in theoretical physics.",
+      "implicit": "Focus on consistency conditions for solvable systems.",
+      "explicit": "It describes a consistency condition for scattering matrices in 1+1 dimensions.",
+      "updatedAt": "2026-12-09T06:13:14.700Z"
+    },
+    "mxbk8sfkpbsfe16": {
+      "vague": "Think about the relationship between different physical frameworks.",
+      "implicit": "It links a theory of spacetime geometry to a non-gravitational framework.",
+      "explicit": "It proposes a duality between a theory of gravity in bulk space and a boundary theory.",
+      "updatedAt": "2026-12-09T06:13:14.700Z"
+    },
+    "mxbk8sfmi0kf9oc": {
+      "vague": "Consider the classification of elementary particles.",
+      "implicit": "It involves a symmetry relating two distinct statistical classes.",
+      "explicit": "It posits a theoretical symmetry requiring a partner particle for every known matter or force carrier.",
+      "updatedAt": "2026-12-09T06:13:14.700Z"
+    },
+    "mxbk8sfnsief7rw": {
+      "vague": "Relates to how energy changes in systems.",
+      "implicit": "It connects expectation values to parameter variations.",
+      "explicit": "It provides a shortcut for calculating how eigenvalues shift with respect to Hamiltonian parameters.",
+      "updatedAt": "2026-12-09T06:13:14.700Z"
+    },
+    "mxbk8sfphsubrge": {
+      "vague": "Refers to the dimensionality of particle behavior.",
+      "implicit": "These particles are restricted to low-dimensional manifolds.",
+      "explicit": "These entities are mathematically forbidden in standard three-dimensional space.",
+      "updatedAt": "2026-12-09T06:13:14.701Z"
+    },
+    "mxbk8sfv7te3tdl": {
+      "vague": "Concerns the properties of specific materials.",
+      "implicit": "Focus on the interior versus the boundary conductivity.",
+      "explicit": "The interior of these materials is non-conductive, while the surface allows movement.",
+      "updatedAt": "2026-12-09T06:13:14.701Z"
+    },
+    "mxbk8sfylhumh8x": {
+      "vague": "Concerns the nature of measurement.",
+      "implicit": "It highlights the debate over macroscopic states.",
+      "explicit": "It is a thought experiment illustrating the absurdity of applying superposition to large objects.",
+      "updatedAt": "2026-12-09T06:13:14.701Z"
+    },
+    "mxbk9fm2v9kgztw": {
+      "vague": "Consider the building blocks of matter.",
+      "implicit": "These are the smallest constituents defined by current physical theories.",
+      "explicit": "Think of the constituents of atoms and the carriers of electromagnetic force.",
+      "updatedAt": "2026-12-09T06:13:14.701Z"
+    },
+    "mxbk9fm5ex2zqtf": {
+      "vague": "Relates to how particles behave in groups.",
+      "implicit": "These rules define how indistinguishable particles occupy energy levels.",
+      "explicit": "One governs particles with integer spin, the other governs those with half-integer spin.",
+      "updatedAt": "2026-12-09T06:13:14.701Z"
+    },
+    "mxbk9fm7lhscqrj": {
+      "vague": "Describes the state of an electron in an atom.",
+      "implicit": "These values define the orbital and intrinsic characteristics.",
+      "explicit": "They identify the shell, subshell, orientation, and intrinsic angular momentum.",
+      "updatedAt": "2026-12-09T06:13:14.701Z"
+    },
+    "mxbk9fm9jzdtsgo": {
+      "vague": "Refers to how we understand the mathematical formalism.",
+      "implicit": "These represent different philosophical views on the wave function.",
+      "explicit": "One focuses on the observer's role, the other suggests branching realities.",
+      "updatedAt": "2026-12-09T06:13:14.701Z"
+    },
+    "mxbk9fmbbs1qwjd": {
+      "vague": "Refers to fundamental interactions.",
+      "implicit": "These are carried by specific exchange particles.",
+      "explicit": "One governs charged particle interaction, the other governs radioactive processes.",
+      "updatedAt": "2026-12-09T06:13:14.701Z"
+    },
+    "mxbk9fmcg6reht4": {
+      "vague": "Describes physical quantities of a system.",
+      "implicit": "These are observable values in a specific state.",
+      "explicit": "One relates to the system's capacity to do work, the other to its motion.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmeuyzu6kq": {
+      "vague": "Describes the mathematical representation of a state.",
+      "implicit": "These are complex components of the probability description.",
+      "explicit": "One determines the magnitude, the other determines the relative shift.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmfoxhetda": {
+      "vague": "Refers to multi-particle correlations.",
+      "implicit": "These are specific configurations of shared states.",
+      "explicit": "One is a bipartite correlation, the other involves more than two particles.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmg557p1o2": {
+      "vague": "Refers to operations in a computational model.",
+      "implicit": "These manipulate the state of qubits.",
+      "explicit": "One creates superposition, the other performs a conditional flip.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmgragw1u7": {
+      "vague": "Refers to pioneers of the field.",
+      "implicit": "These individuals developed the matrix and wave mechanics formulations.",
+      "explicit": "One formulated the uncertainty principle, the other the wave equation.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmhk74wcf2": {
+      "vague": "Refers to nuclear instability processes.",
+      "implicit": "These involve the emission of particles from a nucleus.",
+      "explicit": "One involves helium nuclei, the other involves high-speed electrons.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmi2fwnj78": {
+      "vague": "Describes the dual nature of radiation.",
+      "implicit": "It behaves as both a field and a discrete packet.",
+      "explicit": "It exhibits both undulatory behavior and corpuscular characteristics.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmj60duspa": {
+      "vague": "Refers to phenomena unique to the small-scale world.",
+      "implicit": "These defy classical intuition regarding barriers and states.",
+      "explicit": "One involves passing through barriers, the other involves existing in multiple states simultaneously.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmjetb9gn0": {
+      "vague": "Refers to components of an atomic nucleus.",
+      "implicit": "These are the massive particles found in the center of an atom.",
+      "explicit": "One is positively charged, the other is neutral.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmkqmjgpk3": {
+      "vague": "Refers to a class of elementary particles.",
+      "implicit": "These are fundamental fermions that do not participate in the strong force.",
+      "explicit": "These are heavy, unstable cousins of the electron.",
+      "updatedAt": "2026-12-09T06:13:14.702Z"
+    },
+    "mxbk9fmlukrkb7s": {
+      "vague": "Refers to interactions defining the universe.",
+      "implicit": "These govern the behavior of matter at extreme scales.",
+      "explicit": "One holds the solar system together, the other binds the nucleus.",
+      "updatedAt": "2026-12-09T06:13:14.703Z"
+    },
+    "mxbk9fmmzzjksmk": {
+      "vague": "Refers to force-carrying particles.",
+      "implicit": "These particles have integer spin.",
+      "explicit": "One mediates the strong interaction, the other gives mass to particles.",
+      "updatedAt": "2026-12-09T06:13:14.703Z"
+    },
+    "mxbk9fmnozc5mla": {
+      "vague": "Refers to labels for quantum states.",
+      "implicit": "These are discrete values defining an electron's configuration.",
+      "explicit": "One defines the energy level, the other defines intrinsic angular momentum.",
+      "updatedAt": "2026-12-09T06:13:14.703Z"
     }
   }
 }
