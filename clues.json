@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:16:06.708Z",
+  "publishedAt": "2026-12-09T05:16:15.658Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -3704,6 +3704,156 @@
       "implicit": "They built an extensive road network and a famous citadel in the clouds.",
       "explicit": "Their empire was centered in Cusco before the Spanish conquest.",
       "updatedAt": "2026-12-09T05:16:06.406Z"
+    },
+    "mxbek8f62wghtzc": {
+      "vague": "A major 20th-century milestone in exploration.",
+      "implicit": "An event involving a lunar module landing.",
+      "explicit": "The commander of the Apollo 11 mission.",
+      "updatedAt": "2026-12-09T05:16:15.444Z"
+    },
+    "mxbek8f6pcuifss": {
+      "vague": "A significant geopolitical shift at the end of the 20th century.",
+      "implicit": "The final year of a major superpower's existence.",
+      "explicit": "Occurred exactly two years after the fall of the Berlin Wall.",
+      "updatedAt": "2026-12-09T05:16:15.444Z"
+    },
+    "mxbek8f8u90kg6n": {
+      "vague": "A foundational text in political philosophy.",
+      "implicit": "Authored by a Florentine diplomat during the Renaissance.",
+      "explicit": "His surname is synonymous with cunning and ruthless political strategy.",
+      "updatedAt": "2026-12-09T05:16:15.445Z"
+    },
+    "mxbek8f8m9m9oks": {
+      "vague": "An iconic vessel from early colonial history.",
+      "implicit": "Transported religious separatists across the Atlantic.",
+      "explicit": "Shares its name with a common spring flower.",
+      "updatedAt": "2026-12-09T05:16:15.445Z"
+    },
+    "mxbek8f9r7x7k8u": {
+      "vague": "A historical channel for global commerce.",
+      "implicit": "Named after a luxury fabric highly valued in the West.",
+      "explicit": "Connected the Han Dynasty to the Roman Empire.",
+      "updatedAt": "2026-12-09T05:16:15.445Z"
+    },
+    "mxbek8f9at3ttym": {
+      "vague": "A pivotal figure in an island nation's fight for freedom.",
+      "implicit": "Led a successful slave revolt in the Caribbean.",
+      "explicit": "Often called the Black Napoleon.",
+      "updatedAt": "2026-12-09T05:16:15.445Z"
+    },
+    "mxbelxc0dximhg7": {
+      "vague": "A global conflict that reshaped borders.",
+      "implicit": "The 'Great War' that concluded in 1918.",
+      "explicit": "Formally ended the state of war between Germany and the Allied Powers.",
+      "updatedAt": "2026-12-09T05:16:15.446Z"
+    },
+    "mxbelxc1rj79a1w": {
+      "vague": "A system of communication from antiquity.",
+      "implicit": "Utilized pictorial symbols carved into stone.",
+      "explicit": "Associated with the civilization of the Nile Valley.",
+      "updatedAt": "2026-12-09T05:16:15.446Z"
+    },
+    "mxbelxc1d83amcm": {
+      "vague": "A breakthrough in medical science.",
+      "implicit": "Discovered by accident in a laboratory setting.",
+      "explicit": "A Scottish scientist who observed mold inhibiting bacterial growth.",
+      "updatedAt": "2026-12-09T05:16:15.446Z"
+    },
+    "mxbelxc1t564kbl": {
+      "vague": "A monument representing international friendship.",
+      "implicit": "A gift to the United States for its centennial.",
+      "explicit": "Created by a sculptor from the nation of the Eiffel Tower.",
+      "updatedAt": "2026-12-09T05:16:15.446Z"
+    },
+    "mxbelxc2ahrnoum": {
+      "vague": "A powerful leader during a global conflict.",
+      "implicit": "Head of the Soviet state during the mid-1940s.",
+      "explicit": "Known for his role in the Yalta and Potsdam conferences.",
+      "updatedAt": "2026-12-09T05:16:15.447Z"
+    },
+    "mxbelxc2o3xhif4": {
+      "vague": "A foundational document in legal history.",
+      "implicit": "Limited the absolute power of a monarch.",
+      "explicit": "Signed at Runnymede in 1215.",
+      "updatedAt": "2026-12-09T05:16:15.447Z"
+    },
+    "mxbelxc2zws5277": {
+      "vague": "A long-lasting period of imperial rule.",
+      "implicit": "Lasted for nearly eight centuries before the Warring States period.",
+      "explicit": "Preceded the unification under the Qin.",
+      "updatedAt": "2026-12-09T05:16:15.447Z"
+    },
+    "mxbelxc3htrr0j6": {
+      "vague": "A social and political upheaval.",
+      "implicit": "Driven by financial instability and food shortages.",
+      "explicit": "The Third Estate revolted against the monarchy due to heavy taxation.",
+      "updatedAt": "2026-12-09T05:16:15.447Z"
+    },
+    "mxbelxc3bp9cnqn": {
+      "vague": "An island in the Mediterranean.",
+      "implicit": "Located southeast of the French mainland.",
+      "explicit": "The birthplace of the famous French emperor.",
+      "updatedAt": "2026-12-09T05:16:15.447Z"
+    },
+    "mxbelxc3rg90pc8": {
+      "vague": "A physical barrier of the 20th century.",
+      "implicit": "Divided a city into two ideological zones.",
+      "explicit": "Built to prevent citizens from fleeing to the West.",
+      "updatedAt": "2026-12-09T05:16:15.447Z"
+    },
+    "mxbelxc3z9ntnd8": {
+      "vague": "An ancient Mediterranean empire.",
+      "implicit": "Famous for engineering marvels and gladiatorial games.",
+      "explicit": "The builders of the Flavian Amphitheatre.",
+      "updatedAt": "2026-12-09T05:16:15.447Z"
+    },
+    "mxbelxc4gtepix8": {
+      "vague": "A pivotal moment in European history.",
+      "implicit": "Symbolized the collapse of the Iron Curtain.",
+      "explicit": "Occurred in the same year as the Velvet Revolution.",
+      "updatedAt": "2026-12-09T05:16:15.448Z"
+    },
+    "mxbelxc4qd031l4": {
+      "vague": "A maritime pioneer of the Age of Discovery.",
+      "implicit": "Sailed around Africa to reach the spice markets.",
+      "explicit": "A Portuguese navigator who arrived in Calicut.",
+      "updatedAt": "2026-12-09T05:16:15.448Z"
+    },
+    "mxbelxc5xghcmxc": {
+      "vague": "A milestone in human space exploration.",
+      "implicit": "The first time a human orbited the Earth.",
+      "explicit": "Launched by the Soviet Union with Yuri Gagarin on board.",
+      "updatedAt": "2026-12-09T05:16:15.448Z"
+    },
+    "mxbelxc5vof5wpz": {
+      "vague": "A decisive military engagement.",
+      "implicit": "Ended the Napoleonic Wars in 1815.",
+      "explicit": "Fought in present-day Belgium against the Duke of Wellington.",
+      "updatedAt": "2026-12-09T05:16:15.448Z"
+    },
+    "mxbelxc5wvt77um": {
+      "vague": "A British monarch during a colonial rebellion.",
+      "implicit": "Reigned during the American War of Independence.",
+      "explicit": "The third English king of the Hanoverian line.",
+      "updatedAt": "2026-12-09T05:16:15.449Z"
+    },
+    "mxbelxc5f0wrbwx": {
+      "vague": "The conclusion of a long-standing geopolitical rivalry.",
+      "implicit": "Marked by the dissolution of the Soviet bloc.",
+      "explicit": "Coincided with the final collapse of the USSR.",
+      "updatedAt": "2026-12-09T05:16:15.449Z"
+    },
+    "mxbelxc5b3h6ahw": {
+      "vague": "The state religion of a medieval empire.",
+      "implicit": "Centered in Constantinople.",
+      "explicit": "The branch of Christianity that split from Rome in 1054.",
+      "updatedAt": "2026-12-09T05:16:15.449Z"
+    },
+    "mxbelxc6o3x0apl": {
+      "vague": "The first ruler of a major ancient empire.",
+      "implicit": "The grandnephew and heir of Julius Caesar.",
+      "explicit": "His reign marked the beginning of the Pax Romana.",
+      "updatedAt": "2026-12-09T05:16:15.449Z"
     }
   }
 }
