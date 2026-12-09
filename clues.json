@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:58:06.147Z",
+  "publishedAt": "2026-12-09T05:58:35.117Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -26726,6 +26726,150 @@
       "implicit": "Located in North America.",
       "explicit": "The nation where the folded tortilla dish originated.",
       "updatedAt": "2026-12-09T05:58:05.914Z"
+    },
+    "mxbjzae1z23kjh9": {
+      "vague": "This dish is a classic comfort food from the British Isles.",
+      "implicit": "It features a base of minced meat topped with mashed potatoes.",
+      "explicit": "The name refers to a person who tends to a flock of sheep.",
+      "updatedAt": "2026-12-09T05:58:34.871Z"
+    },
+    "mxbjzae30i9c1rd": {
+      "vague": "This involves a preservation technique using salt.",
+      "implicit": "It is a staple side dish in German cuisine.",
+      "explicit": "The term translates literally to 'sour vegetable' in German.",
+      "updatedAt": "2026-12-09T05:58:34.872Z"
+    },
+    "mxbjzae4kcz06a7": {
+      "vague": "Botanical definitions often differ from culinary ones.",
+      "implicit": "This long, yellow fruit grows in bunches on large herbaceous plants.",
+      "explicit": "It is a tropical staple that peels from the top down.",
+      "updatedAt": "2026-12-09T05:58:34.872Z"
+    },
+    "mxbjzaefvhi516k": {
+      "vague": "This is a Nordic preparation method for seafood.",
+      "implicit": "The fish is cured using a mixture of salt, sugar, and dill.",
+      "explicit": "It is a popular orange-fleshed fish often found in cold waters.",
+      "updatedAt": "2026-12-09T05:58:34.872Z"
+    },
+    "mxbjzaeh7v2n5c7": {
+      "vague": "This substance is responsible for the tartness in citrus fruits.",
+      "implicit": "It is a common organic compound used as a natural preservative.",
+      "explicit": "The name is derived directly from the fruit family it is most associated with.",
+      "updatedAt": "2026-12-09T05:58:34.872Z"
+    },
+    "mxbjzaehm6ic23w": {
+      "vague": "This is a popular dip found in Middle Eastern cuisine.",
+      "implicit": "The primary vegetable is roasted until soft and smoky.",
+      "explicit": "The vegetable has a glossy, dark purple skin.",
+      "updatedAt": "2026-12-09T05:58:34.872Z"
+    },
+    "mxbjzaeitibib3h": {
+      "vague": "This is a rare and expensive culinary fungus.",
+      "implicit": "It is often hunted with the help of specially trained animals.",
+      "explicit": "It grows underground near the roots of specific trees.",
+      "updatedAt": "2026-12-09T05:58:34.872Z"
+    },
+    "mxbjzaejfhlvst4": {
+      "vague": "This is a bright yellow-orange root powder.",
+      "implicit": "It is a key component in many Indian and Southeast Asian dishes.",
+      "explicit": "It is known for staining fingers and providing a vibrant color to food.",
+      "updatedAt": "2026-12-09T05:58:34.873Z"
+    },
+    "mxbjzaej79ctdqa": {
+      "vague": "This is one of the most widely cultivated cereal crops.",
+      "implicit": "It is the primary grain used in the malting process for brewing.",
+      "explicit": "It is a hardy grass species that is a member of the Poaceae family.",
+      "updatedAt": "2026-12-09T05:58:34.873Z"
+    },
+    "mxbjzaeknpm087e": {
+      "vague": "This is a chilled soup originating from Spain.",
+      "implicit": "It is typically made by blending raw vegetables.",
+      "explicit": "The primary red ingredient is technically a botanical fruit.",
+      "updatedAt": "2026-12-09T05:58:34.873Z"
+    },
+    "mxbjzaekpgvj1z8": {
+      "vague": "This vegetable is part of the cruciferous family.",
+      "implicit": "The part consumed is the immature structure before it blooms.",
+      "explicit": "It resembles a miniature tree with a thick stalk.",
+      "updatedAt": "2026-12-09T05:58:34.874Z"
+    },
+    "mxbjzaelwcdp3k3": {
+      "vague": "This is a light, crispy coating for fried foods.",
+      "implicit": "It is a staple of Japanese cuisine.",
+      "explicit": "The base is a common ground cereal grain used for baking.",
+      "updatedAt": "2026-12-09T05:58:34.875Z"
+    },
+    "mxbjzaema72e6j6": {
+      "vague": "This is a small, edible seed from a coniferous tree.",
+      "implicit": "It is a traditional, albeit expensive, component of Italian green sauce.",
+      "explicit": "It comes from the cones of a specific type of evergreen tree.",
+      "updatedAt": "2026-12-09T05:58:34.875Z"
+    },
+    "mxbjzaenorcit58": {
+      "vague": "This is a fresh salad often served as a mezze.",
+      "implicit": "It features bulgur wheat mixed with many chopped greens.",
+      "explicit": "The main green herb used is curly or flat-leafed and very common.",
+      "updatedAt": "2026-12-09T05:58:34.876Z"
+    },
+    "mxbjzaeoh5geuaz": {
+      "vague": "This is a fermented dish from Korea.",
+      "implicit": "It is made from a specific type of leafy green vegetable.",
+      "explicit": "The vegetable is a variety of Chinese cabbage with a white stalk.",
+      "updatedAt": "2026-12-09T05:58:34.876Z"
+    },
+    "mxbjzaepbv6jg3n": {
+      "vague": "This is a staple fat used in Mediterranean cooking.",
+      "implicit": "It is pressed from the fruit of a tree that symbolizes peace.",
+      "explicit": "The fruit is small, oval, and green or black.",
+      "updatedAt": "2026-12-09T05:58:34.876Z"
+    },
+    "mxbjzaeqqyq9slj": {
+      "vague": "This is a very thin, delicate pancake.",
+      "implicit": "It is a classic French breakfast or dessert item.",
+      "explicit": "The batter is made from a common ground grain used for bread.",
+      "updatedAt": "2026-12-09T05:58:34.876Z"
+    },
+    "mxbjzaeqawm3pfr": {
+      "vague": "This is a popular, round citrus fruit.",
+      "implicit": "It is frequently juiced for breakfast.",
+      "explicit": "It shares its name with a specific color.",
+      "updatedAt": "2026-12-09T05:58:34.876Z"
+    },
+    "mxbjzaertfaeq40": {
+      "vague": "This is a light, airy dessert.",
+      "implicit": "It is created by whipping a specific animal protein until stiff.",
+      "explicit": "It is the clear, viscous part of an egg.",
+      "updatedAt": "2026-12-09T05:58:34.876Z"
+    },
+    "mxbjzaevkn8hwh4": {
+      "vague": "This is a warm, aromatic spice.",
+      "implicit": "It is commonly used in baking and holiday drinks.",
+      "explicit": "It is harvested by peeling the inner layer of a tropical tree.",
+      "updatedAt": "2026-12-09T05:58:34.877Z"
+    },
+    "mxbjzaew8b6xn9t": {
+      "vague": "This is a traditional Japanese preparation.",
+      "implicit": "It consists of a slice of seafood placed over vinegared rice.",
+      "explicit": "The seafood in this specific preparation is never cooked.",
+      "updatedAt": "2026-12-09T05:58:34.877Z"
+    },
+    "mxbjzaex3tn5f2r": {
+      "vague": "This is a colorful, delicate French sandwich cookie.",
+      "implicit": "The shell is made from a fine, ground nut powder.",
+      "explicit": "The nut used is a common snack often associated with marzipan.",
+      "updatedAt": "2026-12-09T05:58:34.877Z"
+    },
+    "mxbjzaexefyo6w5": {
+      "vague": "This is a tall, aromatic tropical grass.",
+      "implicit": "It is a quintessential flavor in Thai soups and curries.",
+      "explicit": "It has a distinct citrus scent despite not being a fruit.",
+      "updatedAt": "2026-12-09T05:58:34.877Z"
+    },
+    "mxbjzaeyfkg8cr1": {
+      "vague": "This is a French dish known for its dramatic rise.",
+      "implicit": "It relies on the structure of whipped proteins to achieve its height.",
+      "explicit": "The key ingredient is the clear, viscous part of an egg.",
+      "updatedAt": "2026-12-09T05:58:34.877Z"
     }
   }
 }
