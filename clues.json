@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:01:24.476Z",
+  "publishedAt": "2026-12-09T06:01:41.133Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -28208,6 +28208,156 @@
       "implicit": "The shape was inspired by a victory in a different country.",
       "explicit": "It was inspired by the Austrian kipferl, which commemorates a victory over the Ottoman Empire.",
       "updatedAt": "2026-12-09T06:01:24.239Z"
+    },
+    "mxbk05sovsr6310": {
+      "vague": "Consider medical emergency fluids.",
+      "implicit": "Think about sterile, isotonic fluids used in life-saving procedures.",
+      "explicit": "Research the historical use of tropical nut liquids in intravenous therapy.",
+      "updatedAt": "2026-12-09T06:01:40.847Z"
+    },
+    "mxbk05so21rdmv8": {
+      "vague": "Think about woodland harvesting.",
+      "implicit": "Consider the liquid collected from trees in late winter.",
+      "explicit": "Identify the source of the sweet, viscous topping used on pancakes.",
+      "updatedAt": "2026-12-09T06:01:40.847Z"
+    },
+    "mxbk05sq8pjn5nh": {
+      "vague": "Consider the history of portable meals.",
+      "implicit": "Think about the aristocratic origins of handheld food items.",
+      "explicit": "Look into the 18th-century nobleman who popularized this meal style.",
+      "updatedAt": "2026-12-09T06:01:40.847Z"
+    },
+    "mxbk05srm3j8myn": {
+      "vague": "Compare common morning beverages.",
+      "implicit": "Consider the stimulant content of brewed leaves versus roasted beans.",
+      "explicit": "Analyze which popular hot drink typically contains a higher concentration of the stimulant per serving.",
+      "updatedAt": "2026-12-09T06:01:40.847Z"
+    },
+    "mxbk05sr65flgzn": {
+      "vague": "Consider authentic versus mass-produced ingredients.",
+      "implicit": "Think about the rarity of the genuine green root.",
+      "explicit": "Research what common, pungent root vegetable is colored green to mimic the real product.",
+      "updatedAt": "2026-12-09T06:01:40.848Z"
+    },
+    "mxbk05ssgdd3qho": {
+      "vague": "Consider botanical classification versus kitchen usage.",
+      "implicit": "Think about the presence of internal seeds.",
+      "explicit": "Identify the botanical group for plants that develop from a flower's ovary.",
+      "updatedAt": "2026-12-09T06:01:40.848Z"
+    },
+    "mxbk05statmmmha": {
+      "vague": "Consider the anatomy of a chili pepper.",
+      "implicit": "Think about where the chemical responsible for heat is concentrated.",
+      "explicit": "Identify the white, spongy tissue inside the pepper where the heat-causing compound resides.",
+      "updatedAt": "2026-12-09T06:01:40.848Z"
+    },
+    "mxbk05stln23knl": {
+      "vague": "Consider the production process of soy products.",
+      "implicit": "Think about how traditional soy curd is solidified.",
+      "explicit": "Research the coagulants used to turn soy milk into a solid block.",
+      "updatedAt": "2026-12-09T06:01:40.848Z"
+    },
+    "mxbk05sur6vhokb": {
+      "vague": "Consider plant family classifications.",
+      "implicit": "Think about the bulbous plants in the garden.",
+      "explicit": "Research the taxonomic relationship between alliums and the ornamental flower family.",
+      "updatedAt": "2026-12-09T06:01:40.848Z"
+    },
+    "mxbk05sv5q93w8x": {
+      "vague": "Consider food preservation.",
+      "implicit": "Think about a substance with high sugar and low moisture content.",
+      "explicit": "Identify the natural sweetener known for its indefinite shelf life.",
+      "updatedAt": "2026-12-09T06:01:40.849Z"
+    },
+    "mxbk08jb2hps72n": {
+      "vague": "Consider botanical definitions.",
+      "implicit": "Think about how a fruit is defined by its seed location.",
+      "explicit": "Note that the external seeds on this fruit disqualify it from being a true member of its category.",
+      "updatedAt": "2026-12-09T06:01:40.849Z"
+    },
+    "mxbk08jivyoo3tf": {
+      "vague": "Consider plant growth habits.",
+      "implicit": "Think about the difference between tree-growing nuts and ground-growing pods.",
+      "explicit": "Identify the plant family characterized by nitrogen-fixing root nodules.",
+      "updatedAt": "2026-12-09T06:01:40.850Z"
+    },
+    "mxbk08jnjc0ouhr": {
+      "vague": "Consider common culinary substitutes.",
+      "implicit": "Think about the difficulty of cultivating the authentic green root.",
+      "explicit": "Identify the common, pungent root used in commercial pastes.",
+      "updatedAt": "2026-12-09T06:01:40.850Z"
+    },
+    "mxbk08jq8ewh9ty": {
+      "vague": "Consider how tropical fruits develop.",
+      "implicit": "Think about the plant structure that supports the fruit.",
+      "explicit": "Identify the ground-level plant type that produces this spiky tropical fruit.",
+      "updatedAt": "2026-12-09T06:01:40.850Z"
+    },
+    "mxbk08jvwx8e0ck": {
+      "vague": "Consider botanical relationships.",
+      "implicit": "Think about the genus Allium.",
+      "explicit": "Identify the pungent bulbous plant related to leeks and chives.",
+      "updatedAt": "2026-12-09T06:01:40.850Z"
+    },
+    "mxbk08jy8swpbu4": {
+      "vague": "Consider the classification of tree fruits.",
+      "implicit": "Think about fruits with a hard endocarp surrounding a seed.",
+      "explicit": "Identify the drupe family that includes this common nut-like snack.",
+      "updatedAt": "2026-12-09T06:01:40.850Z"
+    },
+    "mxbk08jz7kaekvf": {
+      "vague": "Consider cocoa solids content.",
+      "implicit": "Think about the concentration of ingredients in chocolate types.",
+      "explicit": "Compare the stimulant levels in high-percentage cocoa versus dairy-heavy chocolate.",
+      "updatedAt": "2026-12-09T06:01:40.851Z"
+    },
+    "mxbk08k1ft9kwbg": {
+      "vague": "Consider biological kingdoms.",
+      "implicit": "Think about how these organisms obtain energy.",
+      "explicit": "Identify the kingdom of organisms that are heterotrophic and lack chlorophyll.",
+      "updatedAt": "2026-12-09T06:01:40.851Z"
+    },
+    "mxbk08k2e5ih4jt": {
+      "vague": "Consider nutrient density in common fruits.",
+      "implicit": "Compare the mineral content of two popular yellow-fleshed fruits.",
+      "explicit": "Research the potassium levels in a buttery green fruit versus the common yellow curved fruit.",
+      "updatedAt": "2026-12-09T06:01:40.851Z"
+    },
+    "mxbk08k68nroql2": {
+      "vague": "Consider regional naming conventions.",
+      "implicit": "Think about protected designations of origin.",
+      "explicit": "Identify the specific French region required to label a sparkling wine with this name.",
+      "updatedAt": "2026-12-09T06:01:40.851Z"
+    },
+    "mxbk08kakc0edbk": {
+      "vague": "Consider physiological effects of food.",
+      "implicit": "Think about the impact of capsaicin on the body.",
+      "explicit": "Research the thermogenic effect of consuming spicy compounds.",
+      "updatedAt": "2026-12-09T06:01:40.851Z"
+    },
+    "mxbk08kb16tvtsw": {
+      "vague": "Consider the ripening process of olives.",
+      "implicit": "Think about the color change as olives mature.",
+      "explicit": "Identify the color of the fruit when it is harvested for the majority of oil production.",
+      "updatedAt": "2026-12-09T06:01:40.851Z"
+    },
+    "mxbk08kbhzysm10": {
+      "vague": "Consider the variety of vinegar sources.",
+      "implicit": "Think about the diverse raw materials used in fermentation.",
+      "explicit": "Identify if vinegar can be produced from grains, apples, or rice instead of just fruit.",
+      "updatedAt": "2026-12-09T06:01:40.852Z"
+    },
+    "mxbk08kdcvetvsp": {
+      "vague": "Consider the origin of common spices.",
+      "implicit": "Think about harvesting materials from woody plants.",
+      "explicit": "Identify the plant part that is harvested, dried, and rolled into quills.",
+      "updatedAt": "2026-12-09T06:01:40.852Z"
+    },
+    "mxbk08keacu9xsg": {
+      "vague": "Consider culinary versus botanical classification.",
+      "implicit": "Think about how chefs categorize ingredients based on flavor profile.",
+      "explicit": "Identify the classification of a fruit that is typically prepared as a savory ingredient.",
+      "updatedAt": "2026-12-09T06:01:40.852Z"
     }
   }
 }
