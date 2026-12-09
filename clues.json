@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:25:17.313Z",
+  "publishedAt": "2026-12-09T06:25:28.295Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -37448,6 +37448,156 @@
       "implicit": "Consider a personal metric that never decreases.",
       "explicit": "It is the measure of time you have been alive.",
       "updatedAt": "2026-12-09T06:25:17.055Z"
+    },
+    "mxbkqacv0vepxzx": {
+      "vague": "Consider inanimate objects.",
+      "implicit": "It tracks the passage of time.",
+      "explicit": "It features a circular face and rotating indicators.",
+      "updatedAt": "2026-12-09T06:25:28.004Z"
+    },
+    "mxbkqacwhizl0l8": {
+      "vague": "Think about common kitchen items.",
+      "implicit": "It is used for brewing hot beverages.",
+      "explicit": "It has a spout and a handle.",
+      "updatedAt": "2026-12-09T06:25:28.004Z"
+    },
+    "mxbkqacxa8lgil1": {
+      "vague": "Focus on the wording of the action.",
+      "implicit": "The result depends on what you possess after the action.",
+      "explicit": "If you physically seize a specific quantity, that is the amount you now hold.",
+      "updatedAt": "2026-12-09T06:25:28.004Z"
+    },
+    "mxbkqacyu5tcna8": {
+      "vague": "It is a linguistic observation.",
+      "implicit": "Look at the word itself rather than its definition.",
+      "explicit": "The term describing a misspelling is the one being referenced.",
+      "updatedAt": "2026-12-09T06:25:28.004Z"
+    },
+    "mxbkqacy7ze4ya9": {
+      "vague": "It is not a piece of clothing.",
+      "implicit": "It is applied to surfaces for protection or color.",
+      "explicit": "You use a brush to apply this liquid layer.",
+      "updatedAt": "2026-12-09T06:25:28.004Z"
+    },
+    "mxbkqaczjq9d2x7": {
+      "vague": "It is a small household tool.",
+      "implicit": "It is used in sewing.",
+      "explicit": "It has a sharp point and a single opening for thread.",
+      "updatedAt": "2026-12-09T06:25:28.004Z"
+    },
+    "mxbkqacz0lm88gf": {
+      "vague": "Consider your own anatomy.",
+      "implicit": "It is a joint on your arm.",
+      "explicit": "You cannot reach your own joint on the opposite side with the same hand.",
+      "updatedAt": "2026-12-09T06:25:28.004Z"
+    },
+    "mxbkqacz3l0b11s": {
+      "vague": "Focus on the unit of measurement.",
+      "implicit": "The total weight is defined as identical for both.",
+      "explicit": "Both items weigh exactly the same amount.",
+      "updatedAt": "2026-12-09T06:25:28.004Z"
+    },
+    "mxbkqad0w2tmp8y": {
+      "vague": "It is a common container.",
+      "implicit": "It is often made of glass or plastic.",
+      "explicit": "It is used to hold liquids and has a narrow opening at the top.",
+      "updatedAt": "2026-12-09T06:25:28.004Z"
+    },
+    "mxbkqad01y226vl": {
+      "vague": "Consider the man's physical appearance.",
+      "implicit": "He lacks something on his scalp.",
+      "explicit": "There is no hair to get damp.",
+      "updatedAt": "2026-12-09T06:25:28.005Z"
+    },
+    "mxbkqad1z1rti03": {
+      "vague": "It is a natural feature.",
+      "implicit": "It flows across the landscape.",
+      "explicit": "It is a large body of water moving toward the sea.",
+      "updatedAt": "2026-12-09T06:25:28.005Z"
+    },
+    "mxbkqad1cjpcuiz": {
+      "vague": "It is a grooming tool.",
+      "implicit": "It is used to organize hair.",
+      "explicit": "It has a row of thin, rigid prongs.",
+      "updatedAt": "2026-12-09T06:25:28.005Z"
+    },
+    "mxbkqad2rxwv8m3": {
+      "vague": "It is a piece of furniture.",
+      "implicit": "It provides a flat surface for activities.",
+      "explicit": "It stands on four supports but remains stationary.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad235rbbsg": {
+      "vague": "It is a device for measurement.",
+      "implicit": "It displays numbers.",
+      "explicit": "It has two or three moving pointers on a circular dial.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad3ni5buqm": {
+      "vague": "It is a void in the ground.",
+      "implicit": "Removing material creates more of it.",
+      "explicit": "The more earth you excavate, the larger the empty space becomes.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad3njgv6vy": {
+      "vague": "It is a porous cleaning tool.",
+      "implicit": "It absorbs liquid.",
+      "explicit": "It is full of tiny gaps but traps fluid within its structure.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad4z9qsap7": {
+      "vague": "It is a small paper item.",
+      "implicit": "It is used for mailing letters.",
+      "explicit": "It stays in the corner of an envelope while traveling.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad47e0l0qt": {
+      "vague": "It is a food item.",
+      "implicit": "It has a fragile outer shell.",
+      "explicit": "You must crack the exterior to access the contents inside.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad5cxvsnvv": {
+      "vague": "It is a school supply.",
+      "implicit": "It is used for writing with chalk.",
+      "explicit": "It is dark when clear and becomes light-colored when covered in dust.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad5js0giqu": {
+      "vague": "It is a living organism.",
+      "implicit": "It grows in the forest.",
+      "explicit": "It has a cap and a stalk but no architectural features.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad6s7nvj1l": {
+      "vague": "It is an intangible agreement.",
+      "implicit": "It is a verbal or written commitment.",
+      "explicit": "If you fail to keep your commitment, you have violated it.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad7z4yd2iw": {
+      "vague": "It is a clothing accessory.",
+      "implicit": "It covers your hand.",
+      "explicit": "It is shaped to fit your digits individually.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad8pnzvysc": {
+      "vague": "It is an architectural feature.",
+      "implicit": "It connects different levels of a building.",
+      "explicit": "It consists of steps that people traverse.",
+      "updatedAt": "2026-12-09T06:25:28.006Z"
+    },
+    "mxbkqad8zmvimpe": {
+      "vague": "It is a piece of furniture.",
+      "implicit": "It is where you sleep.",
+      "explicit": "It has a headboard, a frame, and four posts or legs.",
+      "updatedAt": "2026-12-09T06:25:28.007Z"
+    },
+    "mxbkqad9fwgw41t": {
+      "vague": "It is something you say.",
+      "implicit": "It relates to your integrity.",
+      "explicit": "Even after you give it to someone, you still possess your reputation for honesty.",
+      "updatedAt": "2026-12-09T06:25:28.007Z"
     }
   }
 }
