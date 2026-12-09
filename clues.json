@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:26:30.564Z",
+  "publishedAt": "2026-12-09T06:26:46.661Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -38336,6 +38336,156 @@
       "implicit": "Consider standing back-to-back.",
       "explicit": "Two people can stand in a circle facing away from each other.",
       "updatedAt": "2026-12-09T06:26:30.289Z"
+    },
+    "mxbkr3g86xzbhcx": {
+      "vague": "Consider linguistic frequency.",
+      "implicit": "Linguists analyze character usage in written texts.",
+      "explicit": "It is the most frequently occurring character in common vocabulary.",
+      "updatedAt": "2026-12-09T06:26:46.392Z"
+    },
+    "mxbkr3g8cgc6z11": {
+      "vague": "Think about aquatic biology.",
+      "implicit": "These animals lack eyelids to close.",
+      "explicit": "They remain vigilant even while resting.",
+      "updatedAt": "2026-12-09T06:26:46.392Z"
+    },
+    "mxbkr3g91hb4tg0": {
+      "vague": "Think about the sequence of ignition.",
+      "implicit": "You must create a spark before anything else can ignite.",
+      "explicit": "The object that creates the flame must be activated first.",
+      "updatedAt": "2026-12-09T06:26:46.393Z"
+    },
+    "mxbkr3gajn8mqo2": {
+      "vague": "Consider botanical classification.",
+      "implicit": "It develops from a flower and contains seeds.",
+      "explicit": "In culinary terms it is a vegetable, but botanically it fits a different category.",
+      "updatedAt": "2026-12-09T06:26:46.393Z"
+    },
+    "mxbkr3gbyyabibr": {
+      "vague": "Think about standard timekeeping devices.",
+      "implicit": "The indicators move around the dial.",
+      "explicit": "These rotating pointers indicate the current hour and minutes.",
+      "updatedAt": "2026-12-09T06:26:46.393Z"
+    },
+    "mxbkr3gcoklbsy7": {
+      "vague": "Consider human longevity.",
+      "implicit": "Medical advancements have extended life expectancy.",
+      "explicit": "Centenarians exist in many populations globally.",
+      "updatedAt": "2026-12-09T06:26:46.393Z"
+    },
+    "mxbkr3gcn1twzk8": {
+      "vague": "Consider mathematical parity.",
+      "implicit": "It follows the pattern of integers divisible by two.",
+      "explicit": "It sits between negative one and positive one on the number line.",
+      "updatedAt": "2026-12-09T06:26:46.393Z"
+    },
+    "mxbkr3gdtp0evwa": {
+      "vague": "Think about wordplay and puns.",
+      "implicit": "The phrase describes a literal action involving a device.",
+      "explicit": "The pun relies on the double meaning of a duration-related term.",
+      "updatedAt": "2026-12-09T06:26:46.393Z"
+    },
+    "mxbkr3ge6mqgxan": {
+      "vague": "Consider lunar composition.",
+      "implicit": "Scientific exploration has revealed the surface makeup.",
+      "explicit": "It is composed of rock and dust, not dairy products.",
+      "updatedAt": "2026-12-09T06:26:46.393Z"
+    },
+    "mxbkr3gftszac29": {
+      "vague": "Consider physical limitations.",
+      "implicit": "The height of a structure is static.",
+      "explicit": "Buildings cannot move, but you can elevate your body.",
+      "updatedAt": "2026-12-09T06:26:46.394Z"
+    },
+    "mxbkr3ggg110l98": {
+      "vague": "Consider marine biology classification.",
+      "implicit": "It is a mammal, not an aquatic vertebrate with gills.",
+      "explicit": "Despite living in the ocean, it breathes air through lungs.",
+      "updatedAt": "2026-12-09T06:26:46.394Z"
+    },
+    "mxbkr3gg79ybx9t": {
+      "vague": "Consider geographic distribution of birds.",
+      "implicit": "These flightless birds are native to the southern hemisphere.",
+      "explicit": "They are found in Antarctica, not the Arctic.",
+      "updatedAt": "2026-12-09T06:26:46.394Z"
+    },
+    "mxbkr3gh6vlnv47": {
+      "vague": "Analyze the word's physical properties.",
+      "implicit": "The length of the letters does not define the meaning.",
+      "explicit": "The term itself is composed of only five letters.",
+      "updatedAt": "2026-12-09T06:26:46.394Z"
+    },
+    "mxbkr3gi0o1w0mt": {
+      "vague": "Consider biological survival instincts.",
+      "implicit": "The body will force an involuntary reaction before that point.",
+      "explicit": "The brain will override the attempt to prevent suffocation.",
+      "updatedAt": "2026-12-09T06:26:46.394Z"
+    },
+    "mxbkr3gj53rlzr8": {
+      "vague": "Consider European geography.",
+      "implicit": "It is the primary administrative center of that nation.",
+      "explicit": "The Eiffel Tower is located in this major city.",
+      "updatedAt": "2026-12-09T06:26:46.394Z"
+    },
+    "mxbkr3gkux0ub6g": {
+      "vague": "Consider sensory perception.",
+      "implicit": "The condition involves a lack of visual input.",
+      "explicit": "Those without the ability to process light cannot perceive images.",
+      "updatedAt": "2026-12-09T06:26:46.394Z"
+    },
+    "mxbkr3gllh83kx3": {
+      "vague": "Consider geometric definitions.",
+      "implicit": "It meets all the criteria for a quadrilateral with four right angles.",
+      "explicit": "A shape with four equal sides is a subset of the four-sided category with right angles.",
+      "updatedAt": "2026-12-09T06:26:46.394Z"
+    },
+    "mxbkr3gn4h6e2xn": {
+      "vague": "Consider the political structure of the nation.",
+      "implicit": "The total count is a well-known federal number.",
+      "explicit": "The number of administrative divisions is exactly five decades.",
+      "updatedAt": "2026-12-09T06:26:46.395Z"
+    },
+    "mxbkr3go3hcpee9": {
+      "vague": "Consider planetary physics.",
+      "implicit": "Gravity pulls matter toward a central point.",
+      "explicit": "The planet is an oblate spheroid.",
+      "updatedAt": "2026-12-09T06:26:46.395Z"
+    },
+    "mxbkr6nxrsi8s91": {
+      "vague": "Analyze the spelling of the word.",
+      "implicit": "Look at the sequence of letters in the specified term.",
+      "explicit": "The final character of the three-letter animal is the one in question.",
+      "updatedAt": "2026-12-09T06:26:46.395Z"
+    },
+    "mxbkr6o4iiew9o9": {
+      "vague": "Consider avian biology.",
+      "implicit": "Only the female of the species produces these.",
+      "explicit": "The male bird does not have the reproductive anatomy for this task.",
+      "updatedAt": "2026-12-09T06:26:46.395Z"
+    },
+    "mxbkr6o7bi4b96w": {
+      "vague": "Consider the logic of possession.",
+      "implicit": "The amount you possess depends on your action.",
+      "explicit": "If you take two items, you are now in possession of those two.",
+      "updatedAt": "2026-12-09T06:26:46.395Z"
+    },
+    "mxbkr6oajihp6ew": {
+      "vague": "Consider the calendar sequence.",
+      "implicit": "Count the months starting from January.",
+      "explicit": "It follows June and precedes August.",
+      "updatedAt": "2026-12-09T06:26:46.395Z"
+    },
+    "mxbkr6odlk15pog": {
+      "vague": "Consider time units.",
+      "implicit": "Compare the total count of daily cycles to the monthly cycles.",
+      "explicit": "There are over three hundred of the smaller units in the larger annual cycle.",
+      "updatedAt": "2026-12-09T06:26:46.395Z"
+    },
+    "mxbkr6ofhfrr4mu": {
+      "vague": "Consider linguistic accuracy.",
+      "implicit": "The two terms have distinct definitions and spellings.",
+      "explicit": "One term implies correctness, the other implies an error.",
+      "updatedAt": "2026-12-09T06:26:46.395Z"
     }
   }
 }
