@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:16:15.658Z",
+  "publishedAt": "2026-12-09T05:16:24.676Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -3854,6 +3854,150 @@
       "implicit": "The grandnephew and heir of Julius Caesar.",
       "explicit": "His reign marked the beginning of the Pax Romana.",
       "updatedAt": "2026-12-09T05:16:15.449Z"
+    },
+    "mxbelxc6xn1m5fc": {
+      "vague": "A peninsula in East Asia.",
+      "implicit": "A Cold War flashpoint.",
+      "explicit": "Divided by a demilitarized zone near the 38th latitude.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxc6xzr5toi": {
+      "vague": "A series of medieval military expeditions.",
+      "implicit": "Motivated by religious fervor and territorial control.",
+      "explicit": "The primary objective was to reclaim a specific holy city in the Levant.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxc7cl0sksz": {
+      "vague": "A prominent 20th-century political leader.",
+      "implicit": "Known for his defiant speeches during a global conflict.",
+      "explicit": "He served as the head of the British government throughout the majority of the second global war.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxc7jaffdrr": {
+      "vague": "An ancient Mesopotamian contribution to governance.",
+      "implicit": "It established the principle of 'an eye for an eye'.",
+      "explicit": "Named after the Babylonian king who inscribed these laws on a stone stele.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxc73mmfzm2": {
+      "vague": "A historical figure from the Central Asian steppes.",
+      "implicit": "He unified nomadic tribes to create a vast land empire.",
+      "explicit": "His birth name was Temujin, and he founded the largest contiguous land empire in history.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxcbceds1yi": {
+      "vague": "A period of transition in European history.",
+      "implicit": "It followed the Middle Ages and focused on classical learning.",
+      "explicit": "Often described as a 'rebirth' of art, science, and philosophy.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxcb858rrf8": {
+      "vague": "A revolutionary mechanical device.",
+      "implicit": "It drastically increased the speed of information dissemination.",
+      "explicit": "A German goldsmith developed this system using movable metal type.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxcbks113ju": {
+      "vague": "A standard unit of exchange in antiquity.",
+      "implicit": "It was the backbone of a sprawling Mediterranean economy.",
+      "explicit": "A small silver coin that became the standard currency for the imperial state.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxcbxuwkv2t": {
+      "vague": "A European island nation.",
+      "implicit": "It led the world in coal production and textile manufacturing.",
+      "explicit": "The birthplace of the steam engine and factory system.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxcbtgu7czn": {
+      "vague": "A long-reigning female monarch.",
+      "implicit": "She gave her name to an entire era of the 19th century.",
+      "explicit": "She held the title of Empress of India during the peak of British imperial power.",
+      "updatedAt": "2026-12-09T05:16:24.418Z"
+    },
+    "mxbelxcbqarxekq": {
+      "vague": "A famous maritime voyage.",
+      "implicit": "It carried early settlers to the New World.",
+      "explicit": "Named after a spring flower, this vessel transported the passengers to Plymouth.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxccpdvfq49": {
+      "vague": "An ancient site frozen in time.",
+      "implicit": "Located near a famous Italian volcano.",
+      "explicit": "The city was buried under volcanic ash in 79 AD.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxcclpohf74": {
+      "vague": "A 20th-century space pioneer.",
+      "implicit": "He was part of the Apollo 11 mission.",
+      "explicit": "The first human to set foot on the lunar surface.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxcc88d4ia1": {
+      "vague": "A metaphorical term for a division.",
+      "implicit": "It separated the Eastern and Western blocs.",
+      "explicit": "Coined by Winston Churchill to describe the ideological barrier in post-WWII Europe.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxccyv6l9sh": {
+      "vague": "A major power in Ancient Greece.",
+      "implicit": "Known for its naval strength and democratic system.",
+      "explicit": "The city-state that led the Delian League against its militaristic rival.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxcc5k4ft2d": {
+      "vague": "A mid-19th-century conflict.",
+      "implicit": "It occurred in the United States.",
+      "explicit": "The year the hostilities commenced at Fort Sumter.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxccdp9kahg": {
+      "vague": "A global superpower.",
+      "implicit": "It developed the Manhattan Project.",
+      "explicit": "The only nation to have deployed nuclear weapons in combat.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxcckcv1gf8": {
+      "vague": "An academic discipline.",
+      "implicit": "It analyzes how the past is recorded and interpreted.",
+      "explicit": "The study of the methodology of historians and the evolution of historical writing.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxccz3urt7t": {
+      "vague": "An ancient Indian ruler.",
+      "implicit": "He established the first pan-Indian empire.",
+      "explicit": "He founded the dynasty that reigned before his grandson Ashoka.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxcdc61ndcq": {
+      "vague": "A major 19th-century internal conflict.",
+      "implicit": "It was fought between the North and South.",
+      "explicit": "The war that included the pivotal 1863 battle in Pennsylvania.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbelxcdcxycnkq": {
+      "vague": "A revolutionary political leader.",
+      "implicit": "He led the Bolshevik party.",
+      "explicit": "The primary figure who returned from exile to lead the October Revolution.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbem2begule9xy": {
+      "vague": "A famous maritime disaster.",
+      "implicit": "The ship was considered unsinkable.",
+      "explicit": "The year the vessel struck an iceberg in the North Atlantic.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbem2bew2129ik": {
+      "vague": "A civilization from the Nile Valley.",
+      "implicit": "They built monumental tombs for their rulers.",
+      "explicit": "The ancient society responsible for the Giza structures.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
+    },
+    "mxbem2bff7kxy29": {
+      "vague": "A foundational legal document.",
+      "implicit": "It limited the power of the English monarchy.",
+      "explicit": "The year King John sealed this charter at Runnymede.",
+      "updatedAt": "2026-12-09T05:16:24.419Z"
     }
   }
 }
