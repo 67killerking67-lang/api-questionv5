@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:07:06.139Z",
+  "publishedAt": "2026-12-09T06:07:52.227Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -30122,6 +30122,150 @@
       "implicit": "They follow Bose-Einstein statistics.",
       "explicit": "These particles have integer spin and are responsible for force transmission.",
       "updatedAt": "2026-12-09T06:07:05.910Z"
+    },
+    "mxbk6xsakgzt9o9": {
+      "vague": "Consider fundamental particle properties.",
+      "implicit": "It is a scalar particle.",
+      "explicit": "It possesses no intrinsic angular momentum.",
+      "updatedAt": "2026-12-09T06:07:51.884Z"
+    },
+    "mxbk6xsb9ysrvmu": {
+      "vague": "Look beyond the four known fundamental interactions.",
+      "implicit": "The theory describes subatomic particles and their interactions.",
+      "explicit": "General relativity remains outside this framework.",
+      "updatedAt": "2026-12-09T06:07:51.885Z"
+    },
+    "mxbk6xscec44yry": {
+      "vague": "Consider the consequences of combining relativity and quantum theory.",
+      "implicit": "It involves a symmetry between particles and their counterparts.",
+      "explicit": "It implies the existence of particles with identical mass but opposite charge.",
+      "updatedAt": "2026-12-09T06:07:51.885Z"
+    },
+    "mxbk6xsd6rzhkw7": {
+      "vague": "Think about the lowest possible energy state.",
+      "implicit": "It represents the ground state of a field.",
+      "explicit": "It is the state of a system where no particles are present.",
+      "updatedAt": "2026-12-09T06:07:51.885Z"
+    },
+    "mxbk6xseflazix3": {
+      "vague": "Think about wave-particle duality demonstrations.",
+      "implicit": "It involves light passing through two openings.",
+      "explicit": "It demonstrates interference patterns from a pair of apertures.",
+      "updatedAt": "2026-12-09T06:07:51.885Z"
+    },
+    "mxbk6xsg8m42bty": {
+      "vague": "Consider the range of values a variable can take.",
+      "implicit": "It relates to the set of eigenvalues of an operator.",
+      "explicit": "It is the term for the full distribution of energy levels in a system.",
+      "updatedAt": "2026-12-09T06:07:51.885Z"
+    },
+    "mxbk6xsh1zj26k0": {
+      "vague": "Think about spatial orientation in a field.",
+      "implicit": "It describes the projection of angular momentum.",
+      "explicit": "It is the quantum number associated with the m subscript.",
+      "updatedAt": "2026-12-09T06:07:51.885Z"
+    },
+    "mxbk6xshjrgwvzy": {
+      "vague": "Consider a state that behaves classically.",
+      "implicit": "It is a special state of a harmonic oscillator.",
+      "explicit": "It satisfies the Heisenberg limit for position and momentum product.",
+      "updatedAt": "2026-12-09T06:07:51.886Z"
+    },
+    "mxbk6xsidbrs3hb": {
+      "vague": "Consider non-commuting observables.",
+      "implicit": "The result is a purely imaginary constant.",
+      "explicit": "It is the product of the imaginary unit and the reduced Planck constant.",
+      "updatedAt": "2026-12-09T06:07:51.886Z"
+    },
+    "mxbk6xsjmwcqqm3": {
+      "vague": "Think about how a system changes during a cycle.",
+      "implicit": "It depends on the path taken in parameter space.",
+      "explicit": "It is a phase shift acquired due to the adiabatic evolution of a system.",
+      "updatedAt": "2026-12-09T06:07:51.886Z"
+    },
+    "mxbk6xsk9piob5u": {
+      "vague": "Consider the relationship between symmetry and physics.",
+      "implicit": "It is a foundational result in theoretical physics.",
+      "explicit": "It links continuous symmetries to conserved currents.",
+      "updatedAt": "2026-12-09T06:07:51.887Z"
+    },
+    "mxbk6xslfrbhjqf": {
+      "vague": "Think about the hypothetical particle of gravity.",
+      "implicit": "It is a massless gauge boson.",
+      "explicit": "It is a tensor field particle with a spin value of two.",
+      "updatedAt": "2026-12-09T06:07:51.887Z"
+    },
+    "mxbk6xsl4i8chbg": {
+      "vague": "Consider electrical behavior in two dimensions.",
+      "implicit": "It involves quantized conductance.",
+      "explicit": "It is characterized by global properties rather than local ones.",
+      "updatedAt": "2026-12-09T06:07:51.887Z"
+    },
+    "mxbk6xsm11apsp9": {
+      "vague": "Think about the philosophical debate on hidden variables.",
+      "implicit": "It distinguishes quantum mechanics from classical physics.",
+      "explicit": "It tests whether objects have definite properties before measurement.",
+      "updatedAt": "2026-12-09T06:07:51.887Z"
+    },
+    "mxbk6xsn58t8pkx": {
+      "vague": "Consider the lowest energy of a vibrating system.",
+      "implicit": "It is not zero.",
+      "explicit": "It is exactly half of the energy spacing between levels.",
+      "updatedAt": "2026-12-09T06:07:51.887Z"
+    },
+    "mxbk6xsog30ry50": {
+      "vague": "Consider gauge bosons.",
+      "implicit": "It is the mediator of the electromagnetic force.",
+      "explicit": "It is a massless particle that serves as its own antiparticle.",
+      "updatedAt": "2026-12-09T06:07:51.888Z"
+    },
+    "mxbk6xspu1okrxz": {
+      "vague": "Consider fine structure in atomic spectra.",
+      "implicit": "It involves the interaction of an electron with vacuum fluctuations.",
+      "explicit": "It is the small difference in energy between two specific atomic states.",
+      "updatedAt": "2026-12-09T06:07:51.888Z"
+    },
+    "mxbk6xsprq2bukt": {
+      "vague": "Think about the interaction between quarks.",
+      "implicit": "It is the theory of the force that binds nuclei.",
+      "explicit": "It describes the interaction mediated by gluons.",
+      "updatedAt": "2026-12-09T06:07:51.888Z"
+    },
+    "mxbk6xsr6q1ormu": {
+      "vague": "Think about a state with multiple possibilities.",
+      "implicit": "It is a combination of two distinct states.",
+      "explicit": "It is the simultaneous existence of multiple mutually exclusive states.",
+      "updatedAt": "2026-12-09T06:07:51.888Z"
+    },
+    "mxbk6xssnzeue42": {
+      "vague": "Consider the energy of empty space.",
+      "implicit": "It is the lowest possible energy state of a quantum field.",
+      "explicit": "It is the energy present even at absolute zero.",
+      "updatedAt": "2026-12-09T06:07:51.888Z"
+    },
+    "mxbk6xstwsbcku4": {
+      "vague": "Think about representing quantum states in phase space.",
+      "implicit": "It can take negative values.",
+      "explicit": "It is a function that behaves like a probability distribution but allows negative values.",
+      "updatedAt": "2026-12-09T06:07:51.888Z"
+    },
+    "mxbk6xsuywjcvaj": {
+      "vague": "Consider a fundamental logic operation in computing.",
+      "implicit": "It involves two qubits.",
+      "explicit": "It flips the target bit based on the state of the control bit.",
+      "updatedAt": "2026-12-09T06:07:51.888Z"
+    },
+    "mxbk6xsvh84qmim": {
+      "vague": "Think about non-local connections.",
+      "implicit": "It requires a shared quantum state between two distant particles.",
+      "explicit": "It is the phenomenon where the state of one particle instantly influences another.",
+      "updatedAt": "2026-12-09T06:07:51.888Z"
+    },
+    "mxbk6xswafrqjs5": {
+      "vague": "Think about the authors of a famous critique.",
+      "implicit": "It challenged the completeness of quantum mechanics.",
+      "explicit": "It is named after the initials of the three physicists who authored it.",
+      "updatedAt": "2026-12-09T06:07:51.888Z"
     }
   }
 }
