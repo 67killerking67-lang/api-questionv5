@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:56:27.676Z",
+  "publishedAt": "2026-12-09T05:56:43.615Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -25832,6 +25832,156 @@
       "implicit": "It sits on a wall or a wrist.",
       "explicit": "A device with a circular display and rotating pointers.",
       "updatedAt": "2026-12-09T05:56:27.420Z"
+    },
+    "mxbjwodsuty4kt0": {
+      "vague": "It is a common household item.",
+      "implicit": "Used for cleaning surfaces.",
+      "explicit": "A porous, squishy object used to soak up liquids.",
+      "updatedAt": "2026-12-09T05:56:43.379Z"
+    },
+    "mxbjwodv4nnr9g7": {
+      "vague": "It is a fragile food item.",
+      "implicit": "It is often cooked for breakfast.",
+      "explicit": "It has a hard shell that must be cracked to access the contents.",
+      "updatedAt": "2026-12-09T05:56:43.379Z"
+    },
+    "mxbjwodwufksdh9": {
+      "vague": "It is a small tool.",
+      "implicit": "It is used in sewing.",
+      "explicit": "A thin, sharp metal instrument with a hole at one end.",
+      "updatedAt": "2026-12-09T05:56:43.379Z"
+    },
+    "mxbjwoe0n531kxu": {
+      "vague": "It is an article of clothing.",
+      "implicit": "It covers your hand.",
+      "explicit": "It has separate sections for each digit.",
+      "updatedAt": "2026-12-09T05:56:43.380Z"
+    },
+    "mxbjwoe0dwwkh6n": {
+      "vague": "It is a biological organism.",
+      "implicit": "It grows in damp, dark places.",
+      "explicit": "It has a cap and a stalk but is not a plant.",
+      "updatedAt": "2026-12-09T05:56:43.380Z"
+    },
+    "mxbjwoe1a15ak1c": {
+      "vague": "It is a bodily function.",
+      "implicit": "It is essential for survival.",
+      "explicit": "A rhythmic intake and output of air.",
+      "updatedAt": "2026-12-09T05:56:43.380Z"
+    },
+    "mxbjwoe1b96rti4": {
+      "vague": "It is an environmental condition.",
+      "implicit": "It occurs when light is absent.",
+      "explicit": "The state of being unable to see due to lack of illumination.",
+      "updatedAt": "2026-12-09T05:56:43.380Z"
+    },
+    "mxbjwoe2p3uezd3": {
+      "vague": "It is an abstract concept.",
+      "implicit": "It involves a verbal commitment.",
+      "explicit": "A spoken or written agreement to do something.",
+      "updatedAt": "2026-12-09T05:56:43.381Z"
+    },
+    "mxbjwoe33ave9z5": {
+      "vague": "It is a man-made structure.",
+      "implicit": "It facilitates travel between locations.",
+      "explicit": "A paved or dirt path for vehicles to traverse.",
+      "updatedAt": "2026-12-09T05:56:43.381Z"
+    },
+    "mxbjwoe41rc4esj": {
+      "vague": "It is something personal.",
+      "implicit": "It is how you are identified.",
+      "explicit": "The unique label given to you by others.",
+      "updatedAt": "2026-12-09T05:56:43.381Z"
+    },
+    "mxbjwoe5b0zm0cw": {
+      "vague": "It is a void or empty space.",
+      "implicit": "It is formed by removing material.",
+      "explicit": "The more of the surrounding earth you remove, the larger this becomes.",
+      "updatedAt": "2026-12-09T05:56:43.381Z"
+    },
+    "mxbjwoe6nqswmao": {
+      "vague": "It is a financial institution.",
+      "implicit": "It deals with money and assets.",
+      "explicit": "A place where you keep your savings or check your balance.",
+      "updatedAt": "2026-12-09T05:56:43.382Z"
+    },
+    "mxbjwoe7i70y5kj": {
+      "vague": "It is a natural feature.",
+      "implicit": "It flows across the landscape.",
+      "explicit": "A large body of moving water that empties into the sea.",
+      "updatedAt": "2026-12-09T05:56:43.382Z"
+    },
+    "mxbjwoe877rtkb3": {
+      "vague": "It is a piece of technology.",
+      "implicit": "It is used for inputting data.",
+      "explicit": "A device filled with buttons for typing characters.",
+      "updatedAt": "2026-12-09T05:56:43.382Z"
+    },
+    "mxbjwoea9xga944": {
+      "vague": "It is an abstract social concept.",
+      "implicit": "It is information meant to be kept private.",
+      "explicit": "If you tell someone else, it ceases to be this.",
+      "updatedAt": "2026-12-09T05:56:43.382Z"
+    },
+    "mxbjwoebb6z7mdv": {
+      "vague": "It is a linguistic element.",
+      "implicit": "Look at the spelling of the months.",
+      "explicit": "The eighteenth character of the alphabet appears in the middle of these words.",
+      "updatedAt": "2026-12-09T05:56:43.382Z"
+    },
+    "mxbjwoebrihezll": {
+      "vague": "It is a part of your body.",
+      "implicit": "It is located on an arm.",
+      "explicit": "The joint that you cannot reach with the hand on the same side of your body.",
+      "updatedAt": "2026-12-09T05:56:43.382Z"
+    },
+    "mxbjwoedj0gtz4t": {
+      "vague": "It is a part of human anatomy.",
+      "implicit": "It is used for walking.",
+      "explicit": "The lower limbs that have feet at the end.",
+      "updatedAt": "2026-12-09T05:56:43.382Z"
+    },
+    "mxbjwoedwi7wzk4": {
+      "vague": "It is an intangible thing.",
+      "implicit": "It is spoken or written.",
+      "explicit": "You can offer this as a guarantee of your honesty.",
+      "updatedAt": "2026-12-09T05:56:43.383Z"
+    },
+    "mxbjwoeertkz19a": {
+      "vague": "It is a unit of weight.",
+      "implicit": "It is a very large amount.",
+      "explicit": "A word for a heavy measurement that spells a different word when reversed.",
+      "updatedAt": "2026-12-09T05:56:43.383Z"
+    },
+    "mxbjwoei5dn05fy": {
+      "vague": "It is a concept of time.",
+      "implicit": "It is what is yet to come.",
+      "explicit": "The period of time that has not happened yet.",
+      "updatedAt": "2026-12-09T05:56:43.383Z"
+    },
+    "mxbjwoejemq8ujp": {
+      "vague": "It is something created by humans.",
+      "implicit": "It is auditory.",
+      "explicit": "A disturbance in the air caused by sound.",
+      "updatedAt": "2026-12-09T05:56:43.383Z"
+    },
+    "mxbjwoeksug8yib": {
+      "vague": "It is a classroom tool.",
+      "implicit": "It is used for writing.",
+      "explicit": "A surface that is dark when clean and covered in white dust when used.",
+      "updatedAt": "2026-12-09T05:56:43.383Z"
+    },
+    "mxbjwoekyhmyap9": {
+      "vague": "It is a food item.",
+      "implicit": "It is a vegetable.",
+      "explicit": "A plant with a fibrous center that is often called a heart.",
+      "updatedAt": "2026-12-09T05:56:43.383Z"
+    },
+    "mxbjwoel9ukme4l": {
+      "vague": "It is a living being.",
+      "implicit": "It changes how it moves over a lifetime.",
+      "explicit": "A creature that crawls as an infant, walks as an adult, and uses a cane in old age.",
+      "updatedAt": "2026-12-09T05:56:43.383Z"
     }
   }
 }
