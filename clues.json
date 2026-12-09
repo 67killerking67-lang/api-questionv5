@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:24:17.317Z",
+  "publishedAt": "2026-12-09T05:24:33.032Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -8588,6 +8588,156 @@
       "implicit": "Dividing by one-quarter is the same as multiplying by four.",
       "explicit": "Four times one hundred.",
       "updatedAt": "2026-12-09T05:24:17.008Z"
+    },
+    "mxbie8ozwjtv6d5": {
+      "vague": "Consider the properties of exponents.",
+      "implicit": "Any non-zero base raised to this exponent results in unity.",
+      "explicit": "The power is the additive identity.",
+      "updatedAt": "2026-12-09T05:24:32.777Z"
+    },
+    "mxbie8oz4ik2jvf": {
+      "vague": "This is a convergent series.",
+      "implicit": "Each term is half the previous one, starting from a half.",
+      "explicit": "The sum approaches the first integer.",
+      "updatedAt": "2026-12-09T05:24:32.777Z"
+    },
+    "mxbie8p0kkjm35o": {
+      "vague": "This relates to base-ten systems.",
+      "implicit": "It asks for the exponent needed to reach a century.",
+      "explicit": "The number of zeros in the target value.",
+      "updatedAt": "2026-12-09T05:24:32.778Z"
+    },
+    "mxbie8p14b36450": {
+      "vague": "This involves non-real numbers.",
+      "implicit": "The result is the basic unit of imaginary numbers.",
+      "explicit": "The symbol used for the square root of negative unity.",
+      "updatedAt": "2026-12-09T05:24:32.778Z"
+    },
+    "mxbie8p1hh9bwom": {
+      "vague": "This is a power of two.",
+      "implicit": "It is the number of bytes in a kilobyte.",
+      "explicit": "A value slightly larger than a thousand.",
+      "updatedAt": "2026-12-09T05:24:32.778Z"
+    },
+    "mxbiefnj9q83le5": {
+      "vague": "Basic arithmetic operation.",
+      "implicit": "How many times does the divisor fit into the dividend?",
+      "explicit": "The result of moving the decimal point one place left.",
+      "updatedAt": "2026-12-09T05:24:32.778Z"
+    },
+    "mxbiefnm968hs04": {
+      "vague": "Geometry basics.",
+      "implicit": "A regular polygon with equal sides and right angles.",
+      "explicit": "The number of corners on a standard quadrilateral.",
+      "updatedAt": "2026-12-09T05:24:32.778Z"
+    },
+    "mxbiefnnaadt5vn": {
+      "vague": "Multiplication of a digit by itself.",
+      "implicit": "The product of three times three.",
+      "explicit": "The integer following eight.",
+      "updatedAt": "2026-12-09T05:24:32.778Z"
+    },
+    "mxbiefnrccrl9mq": {
+      "vague": "Calculating a portion of a whole.",
+      "implicit": "Divide the total amount by two.",
+      "explicit": "Half of a score.",
+      "updatedAt": "2026-12-09T05:24:32.778Z"
+    },
+    "mxbiefntv7er23g": {
+      "vague": "Simple addition.",
+      "implicit": "Combine a dozen with a baker's dozen.",
+      "explicit": "One quarter of a hundred.",
+      "updatedAt": "2026-12-09T05:24:32.778Z"
+    },
+    "mxbiefnu8aw3ns0": {
+      "vague": "A fundamental mathematical constant.",
+      "implicit": "The ratio of a circle's circumference to its diameter.",
+      "explicit": "The constant starting with three point one four.",
+      "updatedAt": "2026-12-09T05:24:32.779Z"
+    },
+    "mxbiefo01zk3bqw": {
+      "vague": "Algebraic equation solving.",
+      "implicit": "Subtract five from both sides, then divide by two.",
+      "explicit": "The result of ten divided by two.",
+      "updatedAt": "2026-12-09T05:24:32.779Z"
+    },
+    "mxbiefo0mzg26aw": {
+      "vague": "Geometry measurement.",
+      "implicit": "Multiply the length by the width.",
+      "explicit": "The product of four and six.",
+      "updatedAt": "2026-12-09T05:24:32.779Z"
+    },
+    "mxbiefo1za0wizj": {
+      "vague": "Conversion between formats.",
+      "implicit": "Representing a decimal as a ratio of two integers.",
+      "explicit": "The simplest form of two over four.",
+      "updatedAt": "2026-12-09T05:24:32.779Z"
+    },
+    "mxbiefo2yipz3kt": {
+      "vague": "Number theory.",
+      "implicit": "A number greater than seven with no divisors other than one and itself.",
+      "explicit": "The integer between ten and twelve.",
+      "updatedAt": "2026-12-09T05:24:32.780Z"
+    },
+    "mxbiefo2fwruhqr": {
+      "vague": "Time conversion.",
+      "implicit": "Multiply the number of hours by sixty.",
+      "explicit": "Three times sixty.",
+      "updatedAt": "2026-12-09T05:24:32.780Z"
+    },
+    "mxbiefo3ca4uxge": {
+      "vague": "Fractional arithmetic.",
+      "implicit": "Combine two equal parts of a whole.",
+      "explicit": "Equivalent to one half expressed as a decimal.",
+      "updatedAt": "2026-12-09T05:24:32.780Z"
+    },
+    "mxbiefo4mv7l7tz": {
+      "vague": "Solving a quadratic equation.",
+      "implicit": "The variable squared equals nine.",
+      "explicit": "The positive and negative roots of nine.",
+      "updatedAt": "2026-12-09T05:24:32.780Z"
+    },
+    "mxbiefo5j2u7y4m": {
+      "vague": "Combinatorial function.",
+      "implicit": "The product of all positive integers up to five.",
+      "explicit": "Five times four times three times two times one.",
+      "updatedAt": "2026-12-09T05:24:32.780Z"
+    },
+    "mxbiefo5x5athy7": {
+      "vague": "Linear equation analysis.",
+      "implicit": "The coefficient of the variable in slope-intercept form.",
+      "explicit": "The number multiplying the independent variable.",
+      "updatedAt": "2026-12-09T05:24:32.780Z"
+    },
+    "mxbiefo7ifujps9": {
+      "vague": "Mathematical constant.",
+      "implicit": "The base of the natural logarithm.",
+      "explicit": "A value beginning with two point seven.",
+      "updatedAt": "2026-12-09T05:24:32.780Z"
+    },
+    "mxbiefo8i85xphk": {
+      "vague": "Calculus concept.",
+      "implicit": "The ratio of a trigonometric function to its argument as it nears zero.",
+      "explicit": "The result is the multiplicative identity.",
+      "updatedAt": "2026-12-09T05:24:32.780Z"
+    },
+    "mxbiefo98seo4wx": {
+      "vague": "Complex number arithmetic.",
+      "implicit": "The product of the imaginary unit with itself.",
+      "explicit": "The definition of the imaginary unit leads to this negative integer.",
+      "updatedAt": "2026-12-09T05:24:32.780Z"
+    },
+    "mxbiefo9wy0m2kp": {
+      "vague": "Summation sequence.",
+      "implicit": "Use the formula n times n plus one divided by two.",
+      "explicit": "Fifty times one hundred one.",
+      "updatedAt": "2026-12-09T05:24:32.781Z"
+    },
+    "mxbiefoaolhfg6s": {
+      "vague": "Exponentiation rules.",
+      "implicit": "A mathematical convention for this specific base and exponent.",
+      "explicit": "The result is the multiplicative identity.",
+      "updatedAt": "2026-12-09T05:24:32.781Z"
     }
   }
 }
