@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:47:57.758Z",
+  "publishedAt": "2026-12-09T05:48:13.338Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -21278,6 +21278,156 @@
       "implicit": "A desert is defined by low precipitation, not just heat.",
       "explicit": "The largest icy landmass at the bottom of the globe qualifies as the biggest desert.",
       "updatedAt": "2026-12-09T05:47:57.524Z"
+    },
+    "mxbjiy2yj6n8h7m": {
+      "vague": "A staple food item.",
+      "implicit": "A legume-based Mediterranean dip.",
+      "explicit": "A round, tan-colored legume is the primary base.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjiy2yppfzz4y": {
+      "vague": "A common orchestral instrument.",
+      "implicit": "It is played with a bow.",
+      "explicit": "The number of strings is equal to the number of seasons in a year.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjiy2zz8xz929": {
+      "vague": "A major North American city.",
+      "implicit": "It is the seat of government for the northernmost country on the continent.",
+      "explicit": "It is located in Ontario, not the largest city in the nation.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjiy2z5h88ck3": {
+      "vague": "An essential part of the torso.",
+      "implicit": "It performs vital metabolic functions.",
+      "explicit": "It is the largest gland in the human body.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjiy2z6f4nzbp": {
+      "vague": "A 19th-century innovator.",
+      "implicit": "He is associated with early voice communication technology.",
+      "explicit": "His surname is synonymous with the ringing sound of his invention.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjiy30s465s8y": {
+      "vague": "A South American nation.",
+      "implicit": "It is the largest country on its continent.",
+      "explicit": "It is famous for the Amazon rainforest and hosted the games in Rio.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjiy30i21074p": {
+      "vague": "A metallic element.",
+      "implicit": "It is derived from the Latin word 'ferrum'.",
+      "explicit": "The symbol consists of the first two letters of its Latin name.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjiy31fa7n7h7": {
+      "vague": "A gas giant.",
+      "implicit": "It is famous for its prominent ring system.",
+      "explicit": "It is the sixth planet from the sun.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjiy31vg1ayf8": {
+      "vague": "A 20th-century physicist.",
+      "implicit": "He is known for the equation E=mc^2.",
+      "explicit": "He is often depicted with wild white hair and a mustache.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjj50wpr8jxqc": {
+      "vague": "A vital liquid compound.",
+      "implicit": "It consists of two hydrogen atoms and one oxygen atom.",
+      "explicit": "The formula is derived from the count of its constituent atoms.",
+      "updatedAt": "2026-12-09T05:48:13.080Z"
+    },
+    "mxbjj514z3gdnoi": {
+      "vague": "An island continent.",
+      "implicit": "It is located in the Southern Hemisphere.",
+      "explicit": "It is the only country that is also a continent.",
+      "updatedAt": "2026-12-09T05:48:13.081Z"
+    },
+    "mxbjj515lzdcmr1": {
+      "vague": "A European language.",
+      "implicit": "It is the official language of a large South American nation.",
+      "explicit": "It is the primary language of the nation that colonized Brazil.",
+      "updatedAt": "2026-12-09T05:48:13.081Z"
+    },
+    "mxbjj517jt6f9bh": {
+      "vague": "A precious metal.",
+      "implicit": "It is a chemical element often used in jewelry.",
+      "explicit": "The symbol is derived from the Latin word 'aurum'.",
+      "updatedAt": "2026-12-09T05:48:13.081Z"
+    },
+    "mxbjj51dmqxk77w": {
+      "vague": "An East Asian metropolis.",
+      "implicit": "It is the most populous urban area in the world.",
+      "explicit": "It replaced Kyoto as the seat of the Emperor.",
+      "updatedAt": "2026-12-09T05:48:13.081Z"
+    },
+    "mxbjj51f5zjvea4": {
+      "vague": "A gas giant.",
+      "implicit": "It is the fifth planet from the Sun.",
+      "explicit": "It is known for its Great Red Spot.",
+      "updatedAt": "2026-12-09T05:48:13.081Z"
+    },
+    "mxbjj51g90oa973": {
+      "vague": "A thermal state.",
+      "implicit": "It is the point where liquid turns to solid.",
+      "explicit": "It is the baseline for the metric temperature scale.",
+      "updatedAt": "2026-12-09T05:48:13.081Z"
+    },
+    "mxbjj51ki4di8dh": {
+      "vague": "A monetary unit.",
+      "implicit": "It is used in a major European island nation.",
+      "explicit": "It is not the Euro, but shares its name with a unit of weight.",
+      "updatedAt": "2026-12-09T05:48:13.081Z"
+    },
+    "mxbjj51kwtf6g8z": {
+      "vague": "A bird of prey.",
+      "implicit": "It is a national emblem.",
+      "explicit": "It is named for the white appearance of its head feathers.",
+      "updatedAt": "2026-12-09T05:48:13.081Z"
+    },
+    "mxbjj51m3es9ynr": {
+      "vague": "A large landmass.",
+      "implicit": "It is the second-largest continent.",
+      "explicit": "The desert spans the northern portion of this continent.",
+      "updatedAt": "2026-12-09T05:48:13.082Z"
+    },
+    "mxbjj51m0n9l5sk": {
+      "vague": "A positive integer.",
+      "implicit": "It is the only even prime number.",
+      "explicit": "It is the smallest integer greater than one that is only divisible by itself and one.",
+      "updatedAt": "2026-12-09T05:48:13.082Z"
+    },
+    "mxbjj51oh0qlrf1": {
+      "vague": "A famous scientist.",
+      "implicit": "He formulated the laws of motion.",
+      "explicit": "Legend says an apple falling inspired his work on this force.",
+      "updatedAt": "2026-12-09T05:48:13.082Z"
+    },
+    "mxbjj51o9axf42z": {
+      "vague": "A high peak.",
+      "implicit": "It is located in the Himalayas.",
+      "explicit": "It is the highest point above sea level on the planet.",
+      "updatedAt": "2026-12-09T05:48:13.082Z"
+    },
+    "mxbjj51qrsznx0a": {
+      "vague": "A musical instrument.",
+      "implicit": "It is a fretted string instrument.",
+      "explicit": "The standard version has one string for every day of the work week plus one.",
+      "updatedAt": "2026-12-09T05:48:13.082Z"
+    },
+    "mxbjj51rc0j50mn": {
+      "vague": "A physical constant.",
+      "implicit": "It is the fastest speed possible in a vacuum.",
+      "explicit": "It is approximately three times ten to the power of eight.",
+      "updatedAt": "2026-12-09T05:48:13.082Z"
+    },
+    "mxbjj51r9fvd1mg": {
+      "vague": "A precious metal.",
+      "implicit": "It is a transition metal.",
+      "explicit": "Its atomic number is 79 on the periodic table.",
+      "updatedAt": "2026-12-09T05:48:13.082Z"
     }
   }
 }
