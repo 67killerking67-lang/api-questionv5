@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:00:12.381Z",
+  "publishedAt": "2026-12-09T06:00:27.020Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -27608,6 +27608,156 @@
       "implicit": "Think about the sugar-to-acid ratio in tart produce.",
       "explicit": "Despite the sour taste, the citrus fruit has a higher sugar content than the berry.",
       "updatedAt": "2026-12-09T06:00:12.047Z"
+    },
+    "mxbjzx0jcbrly4n": {
+      "vague": "Consider the source of natural sweeteners.",
+      "implicit": "Think about fluids tapped from forest giants in cold climates.",
+      "explicit": "It is the sap harvested from a specific Canadian icon.",
+      "updatedAt": "2026-12-09T06:00:26.697Z"
+    },
+    "mxbjzx0k017lfpt": {
+      "vague": "Botanical classification can be surprising.",
+      "implicit": "Despite the name, this fruit belongs to a different biological category.",
+      "explicit": "It is classified as a drupe, not a botanical nut.",
+      "updatedAt": "2026-12-09T06:00:26.697Z"
+    },
+    "mxbjzx0k938tfw5": {
+      "vague": "Consider the origin of common kitchen spices.",
+      "implicit": "This spice begins its life as a small, round fruit on a vine.",
+      "explicit": "The dried fruit of the Piper nigrum vine is the source.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0kx9u2hjd": {
+      "vague": "Think about insect-produced food.",
+      "implicit": "The process involves collecting floral secretions.",
+      "explicit": "It is created by pollinators processing plant nectar.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0l84cpwvw": {
+      "vague": "Consider the history of common condiments.",
+      "implicit": "In the 1830s, it was marketed for digestive ailments.",
+      "explicit": "A physician claimed it could cure diarrhea and indigestion.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0lohgo9zq": {
+      "vague": "Think about tropical fruits with strong reputations.",
+      "implicit": "This fruit is famous for a very intense and polarizing aroma.",
+      "explicit": "It is often banned from public transportation due to its pungent scent.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0mt6n6v9n": {
+      "vague": "Consider the botanical source of popular beverages.",
+      "implicit": "The leaves of a specific evergreen shrub are the primary component.",
+      "explicit": "The plant is native to East Asia and is the source of all non-herbal brews.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0magzeb8l": {
+      "vague": "Think about which parts of garden plants are safe to eat.",
+      "implicit": "Only the stalks of this plant are culinary staples.",
+      "explicit": "The foliage contains high levels of oxalic acid, making it toxic.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0m1gsh1up": {
+      "vague": "Consider the geographic origins of common fruits.",
+      "implicit": "This berry is indigenous to the wild landscapes of the northern continent.",
+      "explicit": "It was a staple for indigenous peoples in the Americas long before cultivation.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0nidtnwbp": {
+      "vague": "Think about preserved fruit snacks.",
+      "implicit": "This is a common snack created by dehydrating a small, round fruit.",
+      "explicit": "It is simply a shriveled, dehydrated Vitis vinifera.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0nw6wcp1v": {
+      "vague": "Consider how we measure intensity in food.",
+      "implicit": "There is a specific scale used to quantify the heat of spicy ingredients.",
+      "explicit": "The measurement is named after the pharmacist who invented it in 1912.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0nu1088wr": {
+      "vague": "Think about botanical family connections.",
+      "implicit": "Despite their different appearances, these two snacks share a common lineage.",
+      "explicit": "They both belong to the Anacardiaceae family.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0obrar0iu": {
+      "vague": "Consider common food myths.",
+      "implicit": "Color is often mistaken for nutritional quality in poultry products.",
+      "explicit": "The shell color depends solely on the breed of the hen, not the nutrient content.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0oxv0jewk": {
+      "vague": "Think about the botanical parts of plants we consume.",
+      "implicit": "While it grows underground, it is not a root.",
+      "explicit": "It is technically a rhizome, which is an underground stem.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0oegwxphh": {
+      "vague": "Consider the specific requirements for food processing.",
+      "implicit": "Not every variety of this grain has the right moisture content to explode.",
+      "explicit": "Only a specific variety with a hard outer hull can be transformed into this snack.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0p6quzteo": {
+      "vague": "Think about the chemical origins of seasoning.",
+      "implicit": "This substance is extracted from the earth or sea, not grown.",
+      "explicit": "It is a crystalline compound known as sodium chloride.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0pod2thbn": {
+      "vague": "Consider the source of aromatic spices.",
+      "implicit": "This spice is harvested by peeling layers from a woody plant.",
+      "explicit": "It consists of the dried inner bark of trees in the Cinnamomum genus.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0qizos4uh": {
+      "vague": "Consider the history of domesticated crops.",
+      "implicit": "This vegetable is the result of selective breeding by humans over centuries.",
+      "explicit": "It was developed from a wild mustard plant ancestor.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0qrb8amw5": {
+      "vague": "Think about unusual fruit anatomy.",
+      "implicit": "The edible part is attached to the bottom of a larger, fleshy structure.",
+      "explicit": "The seed hangs from the base of a false fruit known as an apple.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0qdiijp8o": {
+      "vague": "Consider the physiological effects of certain vegetables.",
+      "implicit": "Consuming this spring vegetable can cause a distinct chemical change in waste.",
+      "explicit": "It contains sulfurous compounds that break down into odorous metabolites.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0rrlvxxou": {
+      "vague": "Think about the characteristics of soft cheeses.",
+      "implicit": "This cheese is known for its white, velvety exterior.",
+      "explicit": "The surface is covered in a specific mold that creates a soft, edible layer.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0r5va21ag": {
+      "vague": "Think about the botanical classification of common tubers.",
+      "implicit": "While it grows underground, it is not a root.",
+      "explicit": "It is actually an enlarged, fleshy underground stem called a tuber.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzx0s3spw5by": {
+      "vague": "Consider the ingredients in plant-based proteins.",
+      "implicit": "This product is created by coagulating the liquid from legumes.",
+      "explicit": "It is made from the curd of processed legume milk.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzzrly9hdoln": {
+      "vague": "Consider the scientific classification of common fruits.",
+      "implicit": "Despite the name, this fruit fails the botanical test for its category.",
+      "explicit": "Botanically, it is an aggregate accessory fruit, not a true berry.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
+    },
+    "mxbjzzroc6x1q5x": {
+      "vague": "Think about the primary components of Mediterranean dips.",
+      "implicit": "This creamy dip is made from a specific type of legume.",
+      "explicit": "The main base is a paste made from mashed garbanzo beans.",
+      "updatedAt": "2026-12-09T06:00:26.698Z"
     }
   }
 }
