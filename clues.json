@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:51:49.923Z",
+  "publishedAt": "2026-12-09T05:52:19.280Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -23354,6 +23354,150 @@
       "implicit": "These are two countries on the Scandinavian Peninsula.",
       "explicit": "One is the western neighbor, the other is the eastern neighbor.",
       "updatedAt": "2026-12-09T05:51:49.674Z"
+    },
+    "mxbjksx188gbpce": {
+      "vague": "Consider major global economic powers.",
+      "implicit": "Think of the world's most industrialized democracies.",
+      "explicit": "These countries meet annually to discuss global policy and economic issues.",
+      "updatedAt": "2026-12-09T05:52:19.051Z"
+    },
+    "mxbjksx1ltgjbj1": {
+      "vague": "Think of dangerous reptiles.",
+      "implicit": "These creatures are known for their toxic bites.",
+      "explicit": "One is often associated with a hood, the other with a specific African region.",
+      "updatedAt": "2026-12-09T05:52:19.051Z"
+    },
+    "mxbjksx2adbm3zu": {
+      "vague": "Consider the internal components of botanical life.",
+      "implicit": "Think of the structural or control centers within a botanical unit.",
+      "explicit": "One acts as the command center, the other as a storage sac.",
+      "updatedAt": "2026-12-09T05:52:19.051Z"
+    },
+    "mxbjksx2lpet8z4": {
+      "vague": "Consider prestigious international awards.",
+      "implicit": "Think of academic and scientific fields of study.",
+      "explicit": "One relates to the study of matter and energy, the other to the study of health.",
+      "updatedAt": "2026-12-09T05:52:19.051Z"
+    },
+    "mxbjksx30brqpxe": {
+      "vague": "Think of large structures in space.",
+      "implicit": "Consider the visual shape of massive star systems.",
+      "explicit": "One shape resembles a pinwheel, the other a flattened circle.",
+      "updatedAt": "2026-12-09T05:52:19.051Z"
+    },
+    "mxbjksx37tqnj6o": {
+      "vague": "Think of creatures that no longer walk the earth.",
+      "implicit": "Consider species lost to history or prehistoric times.",
+      "explicit": "One was a flightless bird from an island, the other a giant hairy relative of the elephant.",
+      "updatedAt": "2026-12-09T05:52:19.051Z"
+    },
+    "mxbjksx4rd86mvc": {
+      "vague": "Consider internal chemical messengers.",
+      "implicit": "These regulate blood sugar levels.",
+      "explicit": "One lowers blood glucose, the other raises it.",
+      "updatedAt": "2026-12-09T05:52:19.052Z"
+    },
+    "mxbjksx432f7ruh": {
+      "vague": "Consider major geological elevations.",
+      "implicit": "Think of large-scale landform chains.",
+      "explicit": "One runs along the western edge of South America, the other is the highest in Asia.",
+      "updatedAt": "2026-12-09T05:52:19.052Z"
+    },
+    "mxbjksx4ti7hc8z": {
+      "vague": "Look up at the sky.",
+      "implicit": "Consider formations found at very high altitudes.",
+      "explicit": "These are thin, wispy, and composed of ice crystals.",
+      "updatedAt": "2026-12-09T05:52:19.052Z"
+    },
+    "mxbjksx5j46jeor": {
+      "vague": "Think of objects orbiting the sun.",
+      "implicit": "Consider rocky or icy wanderers in our solar system.",
+      "explicit": "One is typically a rocky remnant, the other develops a tail when near the sun.",
+      "updatedAt": "2026-12-09T05:52:19.052Z"
+    },
+    "mxbjksx5maho1zb": {
+      "vague": "Consider the highest body of international diplomacy.",
+      "implicit": "Think of the nations with veto power.",
+      "explicit": "These are the five victors of the second global conflict.",
+      "updatedAt": "2026-12-09T05:52:19.053Z"
+    },
+    "mxbjksx6zjcmujg": {
+      "vague": "Think of components of the immune system.",
+      "implicit": "These are specific types of leukocytes.",
+      "explicit": "One is the most abundant type, the other is the least common and involved in allergic responses.",
+      "updatedAt": "2026-12-09T05:52:19.053Z"
+    },
+    "mxbjksx6iu6wksw": {
+      "vague": "Consider the broadest levels of life classification.",
+      "implicit": "Think of the primary groups used in biology.",
+      "explicit": "One encompasses all living organisms that move, the other all that photosynthesize.",
+      "updatedAt": "2026-12-09T05:52:19.053Z"
+    },
+    "mxbjksx7nar4ny0": {
+      "vague": "Think of the building blocks of an atom.",
+      "implicit": "Consider the components found in the nucleus.",
+      "explicit": "One is positively charged, the other has no charge.",
+      "updatedAt": "2026-12-09T05:52:19.053Z"
+    },
+    "mxbjksx7euuo0wb": {
+      "vague": "Consider how atoms stick together.",
+      "implicit": "Think of the transfer versus sharing of electrons.",
+      "explicit": "One involves electrostatic attraction, the other involves sharing electron pairs.",
+      "updatedAt": "2026-12-09T05:52:19.054Z"
+    },
+    "mxbjksx8c8c1k62": {
+      "vague": "Consider the anatomy of a nerve cell.",
+      "implicit": "Think of the input and output structures.",
+      "explicit": "One is the long fiber that transmits signals away, the others are the branching structures that receive them.",
+      "updatedAt": "2026-12-09T05:52:19.054Z"
+    },
+    "mxbjksx81dxsnfb": {
+      "vague": "Think of variations of the simplest element.",
+      "implicit": "Consider atoms with different numbers of neutrons.",
+      "explicit": "One has one neutron, the other has two.",
+      "updatedAt": "2026-12-09T05:52:19.054Z"
+    },
+    "mxbjksx943dkej1": {
+      "vague": "Consider substances that break down food.",
+      "implicit": "Think of biological catalysts in the stomach or mouth.",
+      "explicit": "One is found in saliva, the other is a protease in the stomach.",
+      "updatedAt": "2026-12-09T05:52:19.054Z"
+    },
+    "mxbjksxaszjbqnd": {
+      "vague": "Consider energy traveling through the earth.",
+      "implicit": "Think of the types of waves generated by tremors.",
+      "explicit": "One is a compressional wave, the other is a shear wave.",
+      "updatedAt": "2026-12-09T05:52:19.054Z"
+    },
+    "mxbjkze385di5jb": {
+      "vague": "Think of the physical forms of matter.",
+      "implicit": "Consider how atoms are packed in different environments.",
+      "explicit": "They are characterized by fixed shape, fixed volume, or expanding to fill space.",
+      "updatedAt": "2026-12-09T05:52:19.054Z"
+    },
+    "mxbjkze7prp6dlf": {
+      "vague": "Consider the major landmasses on Earth.",
+      "implicit": "Think of the seven distinct geographical regions.",
+      "explicit": "They range from the largest in the east to the icy southern pole.",
+      "updatedAt": "2026-12-09T05:52:19.054Z"
+    },
+    "mxbjkzea32yer4g": {
+      "vague": "Think of the structure of a national government.",
+      "implicit": "Consider the separation of powers.",
+      "explicit": "They are the law-making, law-enforcing, and law-interpreting groups.",
+      "updatedAt": "2026-12-09T05:52:19.054Z"
+    },
+    "mxbjkzecs6izjlb": {
+      "vague": "Think of the annual cycle of weather.",
+      "implicit": "Consider the four distinct periods of the year.",
+      "explicit": "They are marked by changes in temperature and daylight duration.",
+      "updatedAt": "2026-12-09T05:52:19.055Z"
+    },
+    "mxbjkzefxbwllnf": {
+      "vague": "Consider elements that do not react.",
+      "implicit": "Think of the gases in the final column of the periodic table.",
+      "explicit": "These include the lightest, the one used in glowing signs, and the one common in lightbulbs.",
+      "updatedAt": "2026-12-09T05:52:19.055Z"
     }
   }
 }
