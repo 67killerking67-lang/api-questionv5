@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:59:14.680Z",
+  "publishedAt": "2026-12-09T05:59:30.340Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -27170,6 +27170,150 @@
       "implicit": "Made from a legume processed into a block.",
       "explicit": "Produced by coagulating the milk of a yellow pulse.",
       "updatedAt": "2026-12-09T05:59:14.398Z"
+    },
+    "mxbjzigt8cxiugp": {
+      "vague": "A dairy product.",
+      "implicit": "Clarified milk fat.",
+      "explicit": "The solid component separated from cream.",
+      "updatedAt": "2026-12-09T05:59:30.085Z"
+    },
+    "mxbjziguut3kwoi": {
+      "vague": "A vegetable-based dish.",
+      "implicit": "A roasted nightshade vegetable dip.",
+      "explicit": "A purple-skinned vegetable with a spongy texture.",
+      "updatedAt": "2026-12-09T05:59:30.085Z"
+    },
+    "mxbjzigvyyjx655": {
+      "vague": "A green leafy herb.",
+      "implicit": "Common in Mediterranean and South American cooking.",
+      "explicit": "Flat-leaf variety often paired with garlic and oil.",
+      "updatedAt": "2026-12-09T05:59:30.085Z"
+    },
+    "mxbjzigximmiz5g": {
+      "vague": "A baking technique.",
+      "implicit": "Involves folding fat into layers.",
+      "explicit": "The process creates a flaky, multi-layered structure.",
+      "updatedAt": "2026-12-09T05:59:30.085Z"
+    },
+    "mxbjzigyu0e58qw": {
+      "vague": "A winged insect.",
+      "implicit": "Known for pollination and honey production.",
+      "explicit": "A stinging insect that collects nectar from specific New Zealand shrubs.",
+      "updatedAt": "2026-12-09T05:59:30.085Z"
+    },
+    "mxbjzih0y9xf4h6": {
+      "vague": "A safety procedure.",
+      "implicit": "Involves temperature control for liquids.",
+      "explicit": "Named after a French scientist, it eliminates pathogens in dairy.",
+      "updatedAt": "2026-12-09T05:59:30.085Z"
+    },
+    "mxbjzih00jeznlo": {
+      "vague": "A snack often found in shells.",
+      "implicit": "Botanically, it grows underground.",
+      "explicit": "It is a legume that shares its name with a common school-time snack.",
+      "updatedAt": "2026-12-09T05:59:30.085Z"
+    },
+    "mxbjzih1legid35": {
+      "vague": "A base for a savory soup.",
+      "implicit": "Derived from animal skeletons.",
+      "explicit": "The collagen-rich parts of an animal simmered for a long time.",
+      "updatedAt": "2026-12-09T05:59:30.086Z"
+    },
+    "mxbjzih2w7a2i41": {
+      "vague": "A fuzzy, small fruit.",
+      "implicit": "Commonly associated with New Zealand.",
+      "explicit": "Has a brown, hairy skin and bright green or gold flesh.",
+      "updatedAt": "2026-12-09T05:59:30.086Z"
+    },
+    "mxbjzih3m32ug9i": {
+      "vague": "A staple grain.",
+      "implicit": "A short-grain variety from Italy.",
+      "explicit": "High in starch, essential for a creamy Italian dish.",
+      "updatedAt": "2026-12-09T05:59:30.086Z"
+    },
+    "mxbjzih4n8fa05h": {
+      "vague": "A rising method.",
+      "implicit": "Uses wild yeast and bacteria.",
+      "explicit": "Refers to the fermentation process that creates a tangy flavor.",
+      "updatedAt": "2026-12-09T05:59:30.086Z"
+    },
+    "mxbjzih5gjfx41m": {
+      "vague": "A fruit-based liquid.",
+      "implicit": "The raw juice of crushed grapes.",
+      "explicit": "The unfermented juice, skins, and seeds used to start the aging process.",
+      "updatedAt": "2026-12-09T05:59:30.087Z"
+    },
+    "mxbjzih6wkm1n4y": {
+      "vague": "A fermented condiment.",
+      "implicit": "A pungent, salty, small fish.",
+      "explicit": "A tiny, oily fish that provides the signature umami flavor.",
+      "updatedAt": "2026-12-09T05:59:30.087Z"
+    },
+    "mxbjzih9msyxr25": {
+      "vague": "A part of a flower.",
+      "implicit": "The reproductive organ of the plant.",
+      "explicit": "The female part of the blossom where pollen is received.",
+      "updatedAt": "2026-12-09T05:59:30.087Z"
+    },
+    "mxbjzihbqhjwwot": {
+      "vague": "A vibrant root vegetable.",
+      "implicit": "Known for its deep red color.",
+      "explicit": "An earthy root often associated with Eastern European soups.",
+      "updatedAt": "2026-12-09T05:59:30.087Z"
+    },
+    "mxbjzihehrytt64": {
+      "vague": "A small, oil-rich item.",
+      "implicit": "Used in Middle Eastern pastes.",
+      "explicit": "A tiny, teardrop-shaped seed often used in hummus.",
+      "updatedAt": "2026-12-09T05:59:30.087Z"
+    },
+    "mxbjzihfdaf1d5i": {
+      "vague": "A tropical plant product.",
+      "implicit": "The raw form of a popular sweet treat.",
+      "explicit": "The seed of a tropical fruit used to create confectionery.",
+      "updatedAt": "2026-12-09T05:59:30.087Z"
+    },
+    "mxbjzihg4rnz2tu": {
+      "vague": "A grain-based meal.",
+      "implicit": "A staple of Spanish cuisine.",
+      "explicit": "A short-grain starch that absorbs the flavors of the pan.",
+      "updatedAt": "2026-12-09T05:59:30.087Z"
+    },
+    "mxbjzihhsb8o7s0": {
+      "vague": "A fermented liquid.",
+      "implicit": "Used for seasoning and pickling.",
+      "explicit": "Derived from a grain staple common in Asian cooking.",
+      "updatedAt": "2026-12-09T05:59:30.087Z"
+    },
+    "mxbjzihiwqytjp4": {
+      "vague": "A starchy vegetable.",
+      "implicit": "Grown in tubers underground.",
+      "explicit": "A common root vegetable mashed for dumpling fillings.",
+      "updatedAt": "2026-12-09T05:59:30.087Z"
+    },
+    "mxbjzihj6ky01co": {
+      "vague": "A pungent dairy product.",
+      "implicit": "A type of mold-ripened item.",
+      "explicit": "A French variety known for its distinct green-blue veins.",
+      "updatedAt": "2026-12-09T05:59:30.088Z"
+    },
+    "mxbjzihj2swvmdn": {
+      "vague": "A starchy dumpling.",
+      "implicit": "Often made with a tuber base.",
+      "explicit": "A soft dough dumpling that uses a boiled root vegetable as the primary binder.",
+      "updatedAt": "2026-12-09T05:59:30.088Z"
+    },
+    "mxbjzihkbp4luny": {
+      "vague": "A yellow-colored spice.",
+      "implicit": "Often used for its coloring properties.",
+      "explicit": "A root-based powder often used as a cheaper alternative to a luxury spice.",
+      "updatedAt": "2026-12-09T05:59:30.088Z"
+    },
+    "mxbjzihmau1jm1d": {
+      "vague": "A small, edible seed.",
+      "implicit": "Harvested from a specific type of tree.",
+      "explicit": "The oily, teardrop-shaped seed harvested from a cone-bearing tree.",
+      "updatedAt": "2026-12-09T05:59:30.088Z"
     }
   }
 }
