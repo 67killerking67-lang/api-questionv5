@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:05:23.513Z",
+  "publishedAt": "2026-12-09T06:06:10.120Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -29672,6 +29672,156 @@
       "implicit": "Nutrient-dense alternatives to modern wheat.",
       "explicit": "One is a South American pseudo-cereal, the other is a colorful, protein-rich seed.",
       "updatedAt": "2026-12-09T06:05:23.254Z"
+    },
+    "mxbk2qt6cqssfi1": {
+      "vague": "These are organisms that grow in damp environments.",
+      "implicit": "Some are highly prized by chefs for their earthy flavor.",
+      "explicit": "One is often hunted with pigs or dogs; the other is honeycomb-shaped.",
+      "updatedAt": "2026-12-09T06:06:09.857Z"
+    },
+    "mxbk2qt71dgl8wo": {
+      "vague": "These are seeds from a popular global beverage crop.",
+      "implicit": "They are the two primary commercial varieties grown worldwide.",
+      "explicit": "One is named for a region in the Horn of Africa; the other is known for being hardy and bitter.",
+      "updatedAt": "2026-12-09T06:06:09.858Z"
+    },
+    "mxbk2qt8pajnwl0": {
+      "vague": "These are molecules that provide distinct sensory experiences.",
+      "implicit": "They are commonly used in the food industry to mimic specific scents.",
+      "explicit": "One is the primary component of bean extract; the other gives citrus its characteristic smell.",
+      "updatedAt": "2026-12-09T06:06:09.858Z"
+    },
+    "mxbk2qt9f1j246l": {
+      "vague": "These are marine organisms used in various cuisines.",
+      "implicit": "They are often dried and used to create umami-rich broths or wraps.",
+      "explicit": "One is a staple in Japanese dashi; the other is a red variety often fried or used in salads.",
+      "updatedAt": "2026-12-09T06:06:09.858Z"
+    },
+    "mxbk2qtacujnmxx": {
+      "vague": "These are uncommon fruits belonging to a specific botanical genus.",
+      "implicit": "They are often used as garnishes or for their unique acidic profiles.",
+      "explicit": "One is a Japanese variety used in ponzu; the other is shaped like a small citrus fruit segment.",
+      "updatedAt": "2026-12-09T06:06:09.858Z"
+    },
+    "mxbk2qtan6qtsr4": {
+      "vague": "These are premium finishing agents used to enhance food.",
+      "implicit": "They are harvested through specific artisanal evaporation methods.",
+      "explicit": "One is a delicate top layer from French salt pans; the other is a famous flaky variety from an English coastal town.",
+      "updatedAt": "2026-12-09T06:06:09.859Z"
+    },
+    "mxbk2qtbj0eoaek": {
+      "vague": "These are edible underground plant storage organs.",
+      "implicit": "They are less common than potatoes and often have distinct colors or origins.",
+      "explicit": "One is a South American Andean staple; the other is a vibrant purple root popular in desserts.",
+      "updatedAt": "2026-12-09T06:06:09.859Z"
+    },
+    "mxbk2qtcr07l6h2": {
+      "vague": "These are proteins derived from non-domesticated animals.",
+      "implicit": "They are often sought after by hunters or specialty restaurants.",
+      "explicit": "One is from a deer; the other is from a large, bristly wild swine.",
+      "updatedAt": "2026-12-09T06:06:09.859Z"
+    },
+    "mxbk2qtdv7ip6o1": {
+      "vague": "These are parts of trees used as spices.",
+      "implicit": "They are harvested from the inner layer of specific tropical plants.",
+      "explicit": "One is the common variety from Sri Lanka; the other is a related, often harder variety from China.",
+      "updatedAt": "2026-12-09T06:06:09.859Z"
+    },
+    "mxbk6tq2uguapln": {
+      "vague": "This is a fundamental constant of the universe.",
+      "implicit": "It relates the energy of a photon to its frequency.",
+      "explicit": "The value is approximately 6.6 followed by three digits and a negative 34 exponent.",
+      "updatedAt": "2026-12-09T06:06:09.859Z"
+    },
+    "mxbk6tq4z3c9dj8": {
+      "vague": "This relates to the interpretation of a physical state.",
+      "implicit": "It is the physical meaning of the squared amplitude of a quantum state.",
+      "explicit": "It represents the likelihood of finding a particle in a specific region of space.",
+      "updatedAt": "2026-12-09T06:06:09.860Z"
+    },
+    "mxbk6tq5ztksr64": {
+      "vague": "This is a foundational rule regarding measurement limitations.",
+      "implicit": "It states that precision in one variable limits precision in its conjugate.",
+      "explicit": "Named after the German physicist who won the Nobel Prize in 1932.",
+      "updatedAt": "2026-12-09T06:06:09.861Z"
+    },
+    "mxbk6tq7h46weya": {
+      "vague": "This is an intrinsic angular momentum property.",
+      "implicit": "It is a characteristic value for fermions like the electron.",
+      "explicit": "The value is the smallest non-zero half-integer.",
+      "updatedAt": "2026-12-09T06:06:09.861Z"
+    },
+    "mxbk6tq9pckvaft": {
+      "vague": "This is the basic unit of electromagnetic radiation.",
+      "implicit": "It is a massless particle that carries the force of light.",
+      "explicit": "The name begins with 'P' and is often used in sci-fi weaponry.",
+      "updatedAt": "2026-12-09T06:06:09.861Z"
+    },
+    "mxbk6tqb1pn6uzy": {
+      "vague": "This is the lowest possible energy state of a system.",
+      "implicit": "It is non-zero due to the nature of quantum uncertainty.",
+      "explicit": "The value is half of the product of the reduced constant and the angular frequency.",
+      "updatedAt": "2026-12-09T06:06:09.862Z"
+    },
+    "mxbk6tqckwh7o9x": {
+      "vague": "This is a central mathematical expression in the field.",
+      "implicit": "It describes how the state of a system changes over time.",
+      "explicit": "Named after the Austrian physicist who proposed it in 1925.",
+      "updatedAt": "2026-12-09T06:06:09.862Z"
+    },
+    "mxbk6tqeswkcjei": {
+      "vague": "This is a value that describes electron energy levels.",
+      "implicit": "It determines the size and shell of an orbital.",
+      "explicit": "It is the first of the four quantum numbers, denoted by 'n'.",
+      "updatedAt": "2026-12-09T06:06:09.862Z"
+    },
+    "mxbk6tqfzqjm15d": {
+      "vague": "This describes a special connection between two particles.",
+      "implicit": "The state of one instantly influences the other, regardless of distance.",
+      "explicit": "Named after the famous trio of physicists who challenged the completeness of quantum mechanics.",
+      "updatedAt": "2026-12-09T06:06:09.862Z"
+    },
+    "mxbk6tqfr5h4uei": {
+      "vague": "This happens when a system is observed.",
+      "implicit": "The system transitions from multiple possibilities to a single definite state.",
+      "explicit": "It is the term used to describe the reduction of the state vector.",
+      "updatedAt": "2026-12-09T06:06:09.862Z"
+    },
+    "mxbk6tqgzvur6so": {
+      "vague": "This is a common force encountered in everyday life.",
+      "implicit": "It is not one of the four forces that govern the universe at a fundamental level.",
+      "explicit": "It is the force that resists motion between two surfaces in contact.",
+      "updatedAt": "2026-12-09T06:06:09.862Z"
+    },
+    "mxbk6tqg1hecdg5": {
+      "vague": "This is a characteristic length scale in atomic physics.",
+      "implicit": "It represents the most probable distance between the nucleus and the electron in hydrogen.",
+      "explicit": "The value is approximately 5.29 times 10 to the power of negative 11.",
+      "updatedAt": "2026-12-09T06:06:09.862Z"
+    },
+    "mxbk6tqhs5b3xxi": {
+      "vague": "These particles follow specific statistical rules.",
+      "implicit": "They are characterized by integer spin.",
+      "explicit": "Named after the Indian physicist who collaborated with Einstein on this statistical distribution.",
+      "updatedAt": "2026-12-09T06:06:09.863Z"
+    },
+    "mxbk6tqh7eq7wm3": {
+      "vague": "This is a phenomenon involving light and matter.",
+      "implicit": "It demonstrates the particle nature of light.",
+      "explicit": "It involves the emission of electrons when light hits a material surface.",
+      "updatedAt": "2026-12-09T06:06:09.863Z"
+    },
+    "mxbk6tqi85lp8be": {
+      "vague": "This is a dimensionless constant in physics.",
+      "implicit": "It characterizes the strength of the electromagnetic interaction.",
+      "explicit": "The value is approximately the reciprocal of 137.",
+      "updatedAt": "2026-12-09T06:06:09.863Z"
+    },
+    "mxbk6tqi3m3tm96": {
+      "vague": "This is a mathematical representation of a physical observable.",
+      "implicit": "It acts on the wavefunction to yield momentum values.",
+      "explicit": "It involves the imaginary unit, the reduced constant, and the gradient operator.",
+      "updatedAt": "2026-12-09T06:06:09.863Z"
     }
   }
 }
