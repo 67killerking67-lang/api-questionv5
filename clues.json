@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:58:35.117Z",
+  "publishedAt": "2026-12-09T05:58:58.226Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -26870,6 +26870,156 @@
       "implicit": "It relies on the structure of whipped proteins to achieve its height.",
       "explicit": "The key ingredient is the clear, viscous part of an egg.",
       "updatedAt": "2026-12-09T05:58:34.877Z"
+    },
+    "mxbjzaezan72739": {
+      "vague": "Consider plants that grow from flowers.",
+      "implicit": "It is a common red ingredient in salads and sauces.",
+      "explicit": "Often mistaken for a vegetable, this juicy red item is scientifically classified as a berry.",
+      "updatedAt": "2026-12-09T05:58:57.905Z"
+    },
+    "mxbjzaeziac0u6l": {
+      "vague": "Think about binding agents in Italian pasta dishes.",
+      "implicit": "This ingredient provides a creamy texture without using dairy.",
+      "explicit": "It is the primary protein source derived from a bird, used to emulsify the pasta sauce.",
+      "updatedAt": "2026-12-09T05:58:57.906Z"
+    },
+    "mxbjzaf0vbob26r": {
+      "vague": "Consider the foundation of classic French mother sauces.",
+      "implicit": "This is a white, liquid dairy product.",
+      "explicit": "It is the primary liquid combined with a flour-and-fat mixture to create a thick white sauce.",
+      "updatedAt": "2026-12-09T05:58:57.906Z"
+    },
+    "mxbjzaf0yqk7w5n": {
+      "vague": "Think of vibrant cooking powders.",
+      "implicit": "It is frequently used in curries and has a distinct earthy flavor.",
+      "explicit": "This root-derived powder is famous for staining fingers and cooking surfaces a bright golden hue.",
+      "updatedAt": "2026-12-09T05:58:57.906Z"
+    },
+    "mxbjzaf1mbh66jz": {
+      "vague": "Consider the essential component of confectionery.",
+      "implicit": "This is a crystalline substance used for sweetening.",
+      "explicit": "It is the primary solid component that, when melted or processed, provides the structure for icing and candy.",
+      "updatedAt": "2026-12-09T05:58:57.906Z"
+    },
+    "mxbjze9w37c3qpj": {
+      "vague": "Think of a popular green dip.",
+      "implicit": "This fruit has a large central pit and creamy flesh.",
+      "explicit": "The primary ingredient is a buttery, green-fleshed fruit native to Mexico.",
+      "updatedAt": "2026-12-09T05:58:57.906Z"
+    },
+    "mxbjzea41y9t0gy": {
+      "vague": "Look toward East Asia.",
+      "implicit": "This nation is an island archipelago known for its culinary precision.",
+      "explicit": "This East Asian country is the historical birthplace of this vinegared rice dish.",
+      "updatedAt": "2026-12-09T05:58:57.906Z"
+    },
+    "mxbjzea7pwaoo49": {
+      "vague": "Consider Mediterranean staples.",
+      "implicit": "These are small, round, tan-colored legumes.",
+      "explicit": "This dip is made by blending these specific legumes with tahini, lemon, and garlic.",
+      "updatedAt": "2026-12-09T05:58:57.906Z"
+    },
+    "mxbjzeaarctxjja": {
+      "vague": "Think of life-sustaining liquids.",
+      "implicit": "It is essential for human survival and has no calories.",
+      "explicit": "It is the most abundant and universally consumed liquid on the planet.",
+      "updatedAt": "2026-12-09T05:58:57.906Z"
+    },
+    "mxbjzeaci5lj9xq": {
+      "vague": "Think about poultry terminology.",
+      "implicit": "It is the term for an adult female bird of a specific common farm species.",
+      "explicit": "This is the standard term for the female of the species often associated with Thanksgiving.",
+      "updatedAt": "2026-12-09T05:58:57.906Z"
+    },
+    "mxbjzeaesvu313n": {
+      "vague": "Think of fragrant green herbs.",
+      "implicit": "It is the primary aromatic leaf used in Italian green sauces.",
+      "explicit": "This sweet, peppery herb is the defining flavor of a traditional Genovese sauce.",
+      "updatedAt": "2026-12-09T05:58:57.907Z"
+    },
+    "mxbjzeaftprg0s2": {
+      "vague": "Consider plant biology.",
+      "implicit": "Culinary usage categorizes this as a savory item, but it develops from a flower.",
+      "explicit": "Often found in salads, this red, pulpy item is botanically classified as a fruit.",
+      "updatedAt": "2026-12-09T05:58:57.907Z"
+    },
+    "mxbjzeagmg6y1hh": {
+      "vague": "Think of a famous Mediterranean rice dish.",
+      "implicit": "It is cooked in a wide, shallow pan and often includes seafood.",
+      "explicit": "This iconic Spanish dish is named after the specialized pan it is prepared in.",
+      "updatedAt": "2026-12-09T05:58:57.907Z"
+    },
+    "mxbjzeaiyaqwo89": {
+      "vague": "Consider luxury culinary ingredients.",
+      "implicit": "It comes from the stigma of a specific crocus flower.",
+      "explicit": "It is a vibrant red thread used in tiny amounts to color and flavor dishes like risotto.",
+      "updatedAt": "2026-12-09T05:58:57.907Z"
+    },
+    "mxbjzeaj0c4pk2j": {
+      "vague": "Think of Japanese cuisine.",
+      "implicit": "It involves a paste made from a specific legume.",
+      "explicit": "The base is a salty, savory paste created through the aging of this specific bean.",
+      "updatedAt": "2026-12-09T05:58:57.907Z"
+    },
+    "mxbjzeak02w13io": {
+      "vague": "Think of small, sweet red snacks.",
+      "implicit": "It is the only common fruit with its reproductive parts on the surface.",
+      "explicit": "This red, heart-shaped fruit is covered in tiny yellow specks.",
+      "updatedAt": "2026-12-09T05:58:57.908Z"
+    },
+    "mxbjzeakv4j8d6s": {
+      "vague": "Think of basic kitchen minerals.",
+      "implicit": "It is a white, crystalline substance used to enhance flavor.",
+      "explicit": "This essential seasoning is harvested from the sea or mines and is a chemical compound.",
+      "updatedAt": "2026-12-09T05:58:57.908Z"
+    },
+    "mxbjzealrkxf82q": {
+      "vague": "Think of tropical crops.",
+      "implicit": "This product is derived from the seeds of a specific evergreen tree.",
+      "explicit": "The fruit of this tree contains beans that are roasted and processed into a dark, sweet treat.",
+      "updatedAt": "2026-12-09T05:58:57.908Z"
+    },
+    "mxbjzeam5j5tjwd": {
+      "vague": "Think of small, edible plant products.",
+      "implicit": "It is a miniature version of a common orange-colored fruit.",
+      "explicit": "This tiny, oval-shaped item is unique because you eat the peel along with the tart interior.",
+      "updatedAt": "2026-12-09T05:58:57.908Z"
+    },
+    "mxbjzean1vdfral": {
+      "vague": "Look toward South America.",
+      "implicit": "This country is the largest in its continent.",
+      "explicit": "This South American nation is the world's leading producer of the beans used for morning brews.",
+      "updatedAt": "2026-12-09T05:58:57.908Z"
+    },
+    "mxbjzeaotsmmuku": {
+      "vague": "Think of thickening agents.",
+      "implicit": "It requires a cooked mixture of fat and flour.",
+      "explicit": "The base is a combination of a flour-fat paste and a dairy liquid.",
+      "updatedAt": "2026-12-09T05:58:57.908Z"
+    },
+    "mxbjzeaof5uksvo": {
+      "vague": "Think of European culinary traditions.",
+      "implicit": "It is a thin, breaded cutlet.",
+      "explicit": "The traditional meat for this iconic Austrian dish is from a young bovine.",
+      "updatedAt": "2026-12-09T05:58:57.908Z"
+    },
+    "mxbjzeaqfjv3xub": {
+      "vague": "Think of extreme spice levels.",
+      "implicit": "It is a modern, laboratory-verified record holder.",
+      "explicit": "This hybrid variety holds the current title for the most intense heat measured on the Scoville scale.",
+      "updatedAt": "2026-12-09T05:58:57.908Z"
+    },
+    "mxbjzearo0lp0wx": {
+      "vague": "Look toward Central Europe.",
+      "implicit": "It was inspired by a crescent-shaped pastry from a specific capital city.",
+      "explicit": "While associated with France, this flaky pastry originated in the city of Vienna.",
+      "updatedAt": "2026-12-09T05:58:57.908Z"
+    },
+    "mxbjzeaslic1sez": {
+      "vague": "Think of Middle Eastern street food.",
+      "implicit": "These are fried balls made from ground legumes.",
+      "explicit": "The primary ingredient is a specific legume that is soaked, ground, and deep-fried.",
+      "updatedAt": "2026-12-09T05:58:57.909Z"
     }
   }
 }
