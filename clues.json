@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:19:54.483Z",
+  "publishedAt": "2026-12-09T05:20:04.726Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -5936,6 +5936,156 @@
       "implicit": "Think about the age at which various rulers ascended the throne.",
       "explicit": "The boy king was not the youngest to take the crown in the history of the dynasties.",
       "updatedAt": "2026-12-09T05:19:54.251Z"
+    },
+    "mxbi29wgmmrzqct": {
+      "vague": "Consider the cultural rebirth of Europe.",
+      "implicit": "Think about the birthplace of Da Vinci and Michelangelo.",
+      "explicit": "The Mediterranean peninsula known for its boot shape is the focus.",
+      "updatedAt": "2026-12-09T05:20:04.472Z"
+    },
+    "mxbi29wh8req4hm": {
+      "vague": "Focus on the longevity of foundational government documents.",
+      "implicit": "Consider the supreme law of a North American republic established in the late 18th century.",
+      "explicit": "It remains the oldest active charter of its kind for a sovereign nation.",
+      "updatedAt": "2026-12-09T05:20:04.473Z"
+    },
+    "mxbi29whd6o8rao": {
+      "vague": "Consider the location of a major anti-colonial uprising at the turn of the 20th century.",
+      "implicit": "This movement targeted foreign influence in the Qing Dynasty.",
+      "explicit": "The uprising occurred in the Middle Kingdom, not the island nation mentioned.",
+      "updatedAt": "2026-12-09T05:20:04.473Z"
+    },
+    "mxbi29whh687vgm": {
+      "vague": "Think about the scramble for territorial control in the 19th century.",
+      "implicit": "European powers met to divide a continent among themselves.",
+      "explicit": "The meeting took place in the German capital to regulate colonization of the African landmass.",
+      "updatedAt": "2026-12-09T05:20:04.473Z"
+    },
+    "mxbi29wijx0k9a9": {
+      "vague": "Consider a famous fortification in a major European capital.",
+      "implicit": "It was a symbol of royal authority that fell during a 1789 revolution.",
+      "explicit": "This fortress-prison was located in the heart of the French capital.",
+      "updatedAt": "2026-12-09T05:20:04.473Z"
+    },
+    "mxbi29wi18zwh1g": {
+      "vague": "Think about the destination of 15th-century maritime explorers.",
+      "implicit": "The explorer sought a western route to the East Indies.",
+      "explicit": "He arrived in the Caribbean islands, not the South Asian subcontinent.",
+      "updatedAt": "2026-12-09T05:20:04.473Z"
+    },
+    "mxbi29wjlyovthx": {
+      "vague": "Consider the expansion of political rights in the early 20th century.",
+      "implicit": "This legal change removed gender-based barriers to the ballot box.",
+      "explicit": "It is the specific addition to the US foundational law ratified in 1920.",
+      "updatedAt": "2026-12-09T05:20:04.473Z"
+    },
+    "mxbi29wk2o79nms": {
+      "vague": "Consider the origins of a major Islamic power.",
+      "implicit": "The dynasty was named after its founder, Osman I.",
+      "explicit": "The famous 16th-century ruler who expanded the borders was not the person who established the state.",
+      "updatedAt": "2026-12-09T05:20:04.473Z"
+    },
+    "mxbi2cyroc04le1": {
+      "vague": "Think about the birth of a North American nation.",
+      "implicit": "This document formally severed ties with the British Crown.",
+      "explicit": "The year of its adoption is synonymous with the founding of the United States.",
+      "updatedAt": "2026-12-09T05:20:04.473Z"
+    },
+    "mxbi2cyst1z577j": {
+      "vague": "Consider the era of European exploration.",
+      "implicit": "The navigator reached the Caribbean, not the mainland of the northern continent.",
+      "explicit": "He arrived in the Americas, but the claim of finding the landmass itself is debated due to prior inhabitants.",
+      "updatedAt": "2026-12-09T05:20:04.473Z"
+    },
+    "mxbi2cytoah3slf": {
+      "vague": "Focus on the end of the bipolar world order.",
+      "implicit": "Consider the year the Berlin Wall fell, rather than the total dissolution of the state.",
+      "explicit": "The formal dissolution of the superpower occurred in 1991, not 1989.",
+      "updatedAt": "2026-12-09T05:20:04.474Z"
+    },
+    "mxbi2cyte0tvlfz": {
+      "vague": "Consider the origins of a famous French queen.",
+      "implicit": "She was a member of the House of Habsburg.",
+      "explicit": "She was born in Vienna, the daughter of an Empress, not the ruler of the nation she married into.",
+      "updatedAt": "2026-12-09T05:20:04.474Z"
+    },
+    "mxbi2cyuytnckk2": {
+      "vague": "Think about a historical military caste.",
+      "implicit": "They served under the Shogun and followed a strict code.",
+      "explicit": "They were the elite swordsmen of the Edo period in the archipelago nation.",
+      "updatedAt": "2026-12-09T05:20:04.474Z"
+    },
+    "mxbi2cyv5nt4yyx": {
+      "vague": "Consider a dynastic struggle for the English throne.",
+      "implicit": "The conflict involved two rival branches of the House of Plantagenet.",
+      "explicit": "The struggle was between the houses represented by a white and a red floral symbol, not fought on the continent.",
+      "updatedAt": "2026-12-09T05:20:04.474Z"
+    },
+    "mxbi2cyvjknidzv": {
+      "vague": "Consider a famous monument in New York Harbor.",
+      "implicit": "The copper figure was a gift representing friendship between two republics.",
+      "explicit": "The donor nation was the one that helped during the American Revolution, not the one mentioned.",
+      "updatedAt": "2026-12-09T05:20:04.474Z"
+    },
+    "mxbi2cyw4k5lo7q": {
+      "vague": "Think about non-violent resistance in the 20th century.",
+      "implicit": "The protest focused on a basic commodity taxed by the British.",
+      "explicit": "The leader walked to the coast to protest the monopoly on a mineral essential for cooking.",
+      "updatedAt": "2026-12-09T05:20:04.474Z"
+    },
+    "mxbi2cywfrffml6": {
+      "vague": "Consider the location of a major pre-Columbian empire.",
+      "implicit": "This civilization was centered in the Andes mountains.",
+      "explicit": "They were based in South America, not the northern continent.",
+      "updatedAt": "2026-12-09T05:20:04.475Z"
+    },
+    "mxbi2cyxp8gilji": {
+      "vague": "Think about the end of a vast ancient empire.",
+      "implicit": "The conqueror died in a city that was once the capital of Mesopotamia.",
+      "explicit": "He passed away in the city located in modern-day Iraq.",
+      "updatedAt": "2026-12-09T05:20:04.475Z"
+    },
+    "mxbi2cyx9lyyc0o": {
+      "vague": "Consider the final defeat of a French emperor.",
+      "implicit": "The battle took place in present-day Belgium.",
+      "explicit": "It marked the end of the Hundred Days campaign in 1815.",
+      "updatedAt": "2026-12-09T05:20:04.475Z"
+    },
+    "mxbi2cz0pe55hs5": {
+      "vague": "Think about the dawn of aviation.",
+      "implicit": "The event occurred on the Outer Banks of North Carolina.",
+      "explicit": "The brothers who achieved this feat tested their craft on the dunes of a coastal town.",
+      "updatedAt": "2026-12-09T05:20:04.475Z"
+    },
+    "mxbi2cz0j7b2x19": {
+      "vague": "Consider the duration of a major 18th-century conflict.",
+      "implicit": "The global struggle lasted longer than the name suggests.",
+      "explicit": "It spanned nine years, from 1754 to 1763.",
+      "updatedAt": "2026-12-09T05:20:04.475Z"
+    },
+    "mxbi2cz0i0tmv1j": {
+      "vague": "Consider the geography of a Mesoamerican civilization.",
+      "implicit": "They were located in the Yucatan Peninsula and surrounding areas.",
+      "explicit": "They were not based in the Andean region where the Inca lived.",
+      "updatedAt": "2026-12-09T05:20:04.475Z"
+    },
+    "mxbi2cz0w5hb0xm": {
+      "vague": "Think about international organizations after major wars.",
+      "implicit": "The first failed to prevent a second global conflict.",
+      "explicit": "The successor was established in 1945 to maintain world peace.",
+      "updatedAt": "2026-12-09T05:20:04.475Z"
+    },
+    "mxbi2cz06vqomav": {
+      "vague": "Consider the largest land-based empires in history.",
+      "implicit": "The empire was founded by Genghis Khan.",
+      "explicit": "It stretched from East Asia to Eastern Europe, covering the most territory of any continuous land power.",
+      "updatedAt": "2026-12-09T05:20:04.475Z"
+    },
+    "mxbi2cz1sdrfztv": {
+      "vague": "Think about the nature of the tension between two superpowers.",
+      "implicit": "It was characterized by proxy wars, espionage, and nuclear brinkmanship.",
+      "explicit": "The two rivals avoided direct large-scale combat against each other.",
+      "updatedAt": "2026-12-09T05:20:04.475Z"
     }
   }
 }
