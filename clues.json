@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:15:27.856Z",
+  "publishedAt": "2026-12-09T06:15:45.774Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -32660,6 +32660,156 @@
       "implicit": "One is an imaging technique, the other is a storage technology.",
       "explicit": "One is a high-resolution surface probe, the other is non-volatile data storage.",
       "updatedAt": "2026-12-09T06:15:27.528Z"
+    },
+    "mxbk9j6kqcoana1": {
+      "vague": "Consider the behavior of light at the smallest scales.",
+      "implicit": "Focus on non-classical statistical properties of electromagnetic fields.",
+      "explicit": "Think about noise reduction in fields and the tendency of particles to arrive in clusters.",
+      "updatedAt": "2026-12-09T06:15:45.434Z"
+    },
+    "mxbk9j6ktl04ddq": {
+      "vague": "Think about protecting information from environmental noise.",
+      "implicit": "Focus on methods for encoding logical qubits into physical ones.",
+      "explicit": "Consider a 2D lattice structure and a specific seven-qubit CSS construction.",
+      "updatedAt": "2026-12-09T06:15:45.434Z"
+    },
+    "mxbk9j6luw7yax0": {
+      "vague": "Consider devices used to measure physical quantities with extreme precision.",
+      "implicit": "Focus on tools that rely on energy transitions or magnetic flux quantization.",
+      "explicit": "Think of a device for measuring time via transitions and one for detecting tiny magnetic fields.",
+      "updatedAt": "2026-12-09T06:15:45.434Z"
+    },
+    "mxbk9j6m6tl1ioz": {
+      "vague": "Consider how we mathematically denote vectors in Hilbert space.",
+      "implicit": "Focus on Dirac's notation system.",
+      "explicit": "Think of the symbols used for the left-hand and right-hand components of an inner product.",
+      "updatedAt": "2026-12-09T06:15:45.434Z"
+    },
+    "mxbk9j6n4zaqfqr": {
+      "vague": "Think about the fundamental actions performed on a quantum system.",
+      "implicit": "Consider the distinction between evolution and observation.",
+      "explicit": "One involves reversible transformation, the other involves collapsing the wavefunction.",
+      "updatedAt": "2026-12-09T06:15:45.435Z"
+    },
+    "mxbk9j6opuvq187": {
+      "vague": "Think about how information is securely moved between points.",
+      "implicit": "Focus on methods involving secure key exchange and state transfer.",
+      "explicit": "One is a method for cryptographic key distribution, the other for moving states without physical travel.",
+      "updatedAt": "2026-12-09T06:15:45.435Z"
+    },
+    "mxbk9j6objer7ic": {
+      "vague": "Consider using one system to mimic another's behavior.",
+      "implicit": "Focus on the hardware approach used to model physical systems.",
+      "explicit": "One uses direct physical mapping, the other uses computational logic gates.",
+      "updatedAt": "2026-12-09T06:15:45.435Z"
+    },
+    "mxbk9j6p1rxs1a8": {
+      "vague": "Think about materials with unique electronic properties.",
+      "implicit": "Focus on phases of matter that exhibit non-trivial band structures.",
+      "explicit": "One conducts on the surface but not the interior, the other has nodes in its band structure.",
+      "updatedAt": "2026-12-09T06:15:45.435Z"
+    },
+    "mxbk9j6qqirwgau": {
+      "vague": "Think about changes in the state of a system as a parameter varies.",
+      "implicit": "Focus on the classification based on the analyticity of the free energy.",
+      "explicit": "One involves a discontinuity in the first derivative of the free energy, the other in the second.",
+      "updatedAt": "2026-12-09T06:15:45.435Z"
+    },
+    "mxbk9j6rt7wkwsx": {
+      "vague": "Consider the physical medium used to generate coherent light.",
+      "implicit": "Focus on the state of matter inside the gain medium.",
+      "explicit": "One uses gaseous atoms, the other uses a rigid crystalline or glass structure.",
+      "updatedAt": "2026-12-09T06:15:45.435Z"
+    },
+    "mxbk9j6s66wlo4v": {
+      "vague": "Think about quantifying the degree of correlation between systems.",
+      "implicit": "Focus on metrics used to distinguish separable from non-separable states.",
+      "explicit": "One is based on the overlap of the state with its partial transpose, the other on the minimum decomposition.",
+      "updatedAt": "2026-12-09T06:15:45.436Z"
+    },
+    "mxbk9j6t6csdxkf": {
+      "vague": "Think about famous computational procedures that provide a speed advantage.",
+      "implicit": "Focus on algorithms for factoring large numbers and searching databases.",
+      "explicit": "One is named after a researcher in integer factorization, the other after a researcher in database search.",
+      "updatedAt": "2026-12-09T06:15:45.436Z"
+    },
+    "mxbk9j6u7wc4z72": {
+      "vague": "Consider fundamental frameworks for describing interactions between particles.",
+      "implicit": "Focus on the theories governing electromagnetism and the strong nuclear force.",
+      "explicit": "One is the theory of light-matter interaction, the other describes quarks and gluons.",
+      "updatedAt": "2026-12-09T06:15:45.436Z"
+    },
+    "mxbk9j6ug91w2o3": {
+      "vague": "Think about ways to store quantum information.",
+      "implicit": "Focus on physical systems used to hold states for later retrieval.",
+      "explicit": "One uses a collection of atoms, the other uses doped crystals.",
+      "updatedAt": "2026-12-09T06:15:45.436Z"
+    },
+    "mxbk9j6ve730irl": {
+      "vague": "Consider how we generate light for experiments.",
+      "implicit": "Focus on the number of particles or their relationship.",
+      "explicit": "One produces particles individually, the other produces pairs with shared properties.",
+      "updatedAt": "2026-12-09T06:15:45.436Z"
+    },
+    "mxbk9j6wmm1he2g": {
+      "vague": "Think about the result of overlapping waves.",
+      "implicit": "Focus on the phase relationship between two interfering sources.",
+      "explicit": "One results in amplitude reinforcement, the other in cancellation.",
+      "updatedAt": "2026-12-09T06:15:45.436Z"
+    },
+    "mxbk9j6xg4k7r8h": {
+      "vague": "Think about how information is mapped onto physical degrees of freedom.",
+      "implicit": "Focus on the path or the state of light.",
+      "explicit": "One uses spatial paths, the other uses the orientation of the electric field vector.",
+      "updatedAt": "2026-12-09T06:15:45.436Z"
+    },
+    "mxbk9j6y8j6e5je": {
+      "vague": "Consider how we build a computational process.",
+      "implicit": "Focus on whether the process is defined by logic gates or measurements.",
+      "explicit": "One is the standard model of logic operations, the other relies on sequence of observations.",
+      "updatedAt": "2026-12-09T06:15:45.437Z"
+    },
+    "mxbk9j6zm4ajc3w": {
+      "vague": "Think about how a system evolves over time.",
+      "implicit": "Focus on whether energy is conserved or lost to the environment.",
+      "explicit": "One preserves the norm of the state, the other involves interaction with an environment.",
+      "updatedAt": "2026-12-09T06:15:45.437Z"
+    },
+    "mxbk9j76nmidbzg": {
+      "vague": "Think about why systems lose their quantum properties.",
+      "implicit": "Focus on external physical influences.",
+      "explicit": "One is caused by heat, the other by fluctuating fields.",
+      "updatedAt": "2026-12-09T06:15:45.440Z"
+    },
+    "mxbk9j77d63817p": {
+      "vague": "Think about reconstructing a state from measurements.",
+      "implicit": "Focus on the mathematical approach to estimation.",
+      "explicit": "One uses a direct matrix inversion, the other uses an optimization algorithm to find the most probable state.",
+      "updatedAt": "2026-12-09T06:15:45.440Z"
+    },
+    "mxbk9j78cpzyl1t": {
+      "vague": "Think about the types of relationships between variables.",
+      "implicit": "Focus on the distinction between standard statistics and non-local effects.",
+      "explicit": "One refers to standard probabilistic links, the other involves non-local entanglement.",
+      "updatedAt": "2026-12-09T06:15:45.440Z"
+    },
+    "mxbk9j799l209i1": {
+      "vague": "Think about how systems reach equilibrium.",
+      "implicit": "Focus on the hypothesis regarding individual states versus the whole system.",
+      "explicit": "One relates to the statistics of individual energy levels, the other to the breakdown of transport.",
+      "updatedAt": "2026-12-09T06:15:45.440Z"
+    },
+    "mxbk9j7ape8deb9": {
+      "vague": "Think about the evolution of a particle on a graph.",
+      "implicit": "Focus on the timing of the steps.",
+      "explicit": "One moves in distinct time steps, the other moves continuously.",
+      "updatedAt": "2026-12-09T06:15:45.440Z"
+    },
+    "mxbk9j7azqxfdx6": {
+      "vague": "Think about managing a system's evolution.",
+      "implicit": "Focus on whether there is feedback from the system.",
+      "explicit": "One applies a pre-calculated sequence, the other adjusts based on real-time monitoring.",
+      "updatedAt": "2026-12-09T06:15:45.440Z"
     }
   }
 }
