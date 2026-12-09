@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:28:03.819Z",
+  "publishedAt": "2026-12-09T06:28:17.050Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -39530,6 +39530,156 @@
       "implicit": "It is part of your arm.",
       "explicit": "The joint of your own limb that you cannot touch with the same limb.",
       "updatedAt": "2026-12-09T06:28:03.562Z"
+    },
+    "mxbkv6n84f7m1ou": {
+      "vague": "Think about subtraction.",
+      "implicit": "Consider a void created by removal.",
+      "explicit": "The more material you remove from a solid mass, the larger this empty space becomes.",
+      "updatedAt": "2026-12-09T06:28:16.763Z"
+    },
+    "mxbkv6n8gp8i7ar": {
+      "vague": "Focus on linguistic manipulation.",
+      "implicit": "The answer is a descriptor of length.",
+      "explicit": "Adding a pair of characters to this specific adjective makes it smaller in meaning.",
+      "updatedAt": "2026-12-09T06:28:16.763Z"
+    },
+    "mxbkv6n9p57tux0": {
+      "vague": "Look toward nature.",
+      "implicit": "These rings represent age cycles.",
+      "explicit": "A tall, woody perennial plant marks its growth in concentric circles.",
+      "updatedAt": "2026-12-09T06:28:16.763Z"
+    },
+    "mxbkv6n9yh0pmh2": {
+      "vague": "It is a geographic feature.",
+      "implicit": "It has a channel and a mouth.",
+      "explicit": "A flowing body of water that follows a path toward the sea.",
+      "updatedAt": "2026-12-09T06:28:16.763Z"
+    },
+    "mxbkv6naw43wmm2": {
+      "vague": "It is an intangible social construct.",
+      "implicit": "It involves a verbal commitment.",
+      "explicit": "You violate this by failing to do what you vowed.",
+      "updatedAt": "2026-12-09T06:28:16.764Z"
+    },
+    "mxbkv6nbvwzuis2": {
+      "vague": "It is a common household object.",
+      "implicit": "It helps you manage your schedule.",
+      "explicit": "It features hands that rotate to indicate the passing hours.",
+      "updatedAt": "2026-12-09T06:28:16.764Z"
+    },
+    "mxbkv6nck8p3lk4": {
+      "vague": "It is not a traditional living space.",
+      "implicit": "It is a type of fungus.",
+      "explicit": "A spore-bearing fruiting body that grows in the dark.",
+      "updatedAt": "2026-12-09T06:28:16.764Z"
+    },
+    "mxbkv6ncnylwixv": {
+      "vague": "Think about tropical environments.",
+      "implicit": "It has a hard shell.",
+      "explicit": "A hairy, fruit-bearing drupe often associated with island beaches.",
+      "updatedAt": "2026-12-09T06:28:16.764Z"
+    },
+    "mxbkv6ndt9mo7jy": {
+      "vague": "Think about postal services.",
+      "implicit": "It is a small adhesive square.",
+      "explicit": "Used to pay for delivery, it stays fixed in one corner of an envelope.",
+      "updatedAt": "2026-12-09T06:28:16.764Z"
+    },
+    "mxbkv6nddynfhyb": {
+      "vague": "It is a piece of apparel.",
+      "implicit": "It is worn on the foot.",
+      "explicit": "The part inside that helps secure your foot is named after an animal organ.",
+      "updatedAt": "2026-12-09T06:28:16.764Z"
+    },
+    "mxbkv6ne3kacjn4": {
+      "vague": "Think about navigation.",
+      "implicit": "It is a flat representation of geography.",
+      "explicit": "A visual guide showing locations, boundaries, and urban centers.",
+      "updatedAt": "2026-12-09T06:28:16.765Z"
+    },
+    "mxbkv6nerhsgn7q": {
+      "vague": "It is an abstract state of affairs.",
+      "implicit": "It is often the result of poor decisions.",
+      "explicit": "A predicament or difficult situation that is easy to enter but difficult to escape.",
+      "updatedAt": "2026-12-09T06:28:16.765Z"
+    },
+    "mxbkv6nf1aj3z5c": {
+      "vague": "Think about sports equipment.",
+      "implicit": "It is a round object used in a court game.",
+      "explicit": "In a specific racquet sport, you launch this object over a net.",
+      "updatedAt": "2026-12-09T06:28:16.765Z"
+    },
+    "mxbkv6nf17kxvx7": {
+      "vague": "Think about light sources.",
+      "implicit": "It is consumed as it functions.",
+      "explicit": "A wax cylinder with a wick that diminishes as it burns.",
+      "updatedAt": "2026-12-09T06:28:16.765Z"
+    },
+    "mxbkv6ngawd9edk": {
+      "vague": "Look at the spelling of the words.",
+      "implicit": "Focus on the middle character.",
+      "explicit": "The eighteenth character of the alphabet sits exactly between the two named months.",
+      "updatedAt": "2026-12-09T06:28:16.765Z"
+    },
+    "mxbkv6nh3wm1luu": {
+      "vague": "Think about furniture.",
+      "implicit": "It is where you rest at night.",
+      "explicit": "It has a headboard, a base, and four legs for support.",
+      "updatedAt": "2026-12-09T06:28:16.766Z"
+    },
+    "mxbkv6nhhli012e": {
+      "vague": "It is an item of clothing.",
+      "implicit": "It covers your hand.",
+      "explicit": "Designed with separate sections for each digit to keep your hands warm.",
+      "updatedAt": "2026-12-09T06:28:16.766Z"
+    },
+    "mxbkv6niz6iae0w": {
+      "vague": "It is a physical phenomenon.",
+      "implicit": "It allows for vision.",
+      "explicit": "Illumination that fills a room without occupying volume.",
+      "updatedAt": "2026-12-09T06:28:16.766Z"
+    },
+    "mxbkv6njdq3yil7": {
+      "vague": "Think about mail.",
+      "implicit": "It is a container for correspondence.",
+      "explicit": "The name starts with a specific vowel and contains only one single character inside.",
+      "updatedAt": "2026-12-09T06:28:16.766Z"
+    },
+    "mxbkv6nkxha1z9z": {
+      "vague": "Think about human anatomy.",
+      "implicit": "They are used for locomotion.",
+      "explicit": "The base of these limbs is at the top of the body when standing.",
+      "updatedAt": "2026-12-09T06:28:16.766Z"
+    },
+    "mxbkv6nkznpajm7": {
+      "vague": "Consider the phrasing of the question.",
+      "implicit": "It is a linguistic paradox.",
+      "explicit": "The specific word that describes an incorrect spelling is always written that way.",
+      "updatedAt": "2026-12-09T06:28:16.766Z"
+    },
+    "mxbkv6nl0qyrblr": {
+      "vague": "Think about sanitation.",
+      "implicit": "It is a heavy-duty vehicle.",
+      "explicit": "A municipal vehicle used for waste collection that is often associated with insects.",
+      "updatedAt": "2026-12-09T06:28:16.766Z"
+    },
+    "mxbkv6nlgn3xhba": {
+      "vague": "It is a vital biological function.",
+      "implicit": "It is something you do constantly.",
+      "explicit": "You can retain this for a short time, but you cannot hold it indefinitely.",
+      "updatedAt": "2026-12-09T06:28:16.767Z"
+    },
+    "mxbkva6g1aetjvf": {
+      "vague": "Think about the calendar.",
+      "implicit": "Consider the duration of all months.",
+      "explicit": "Every month on the calendar contains at least twenty-eight days.",
+      "updatedAt": "2026-12-09T06:28:16.767Z"
+    },
+    "mxbkva6imu6xxb3": {
+      "vague": "Consider the definition of weight.",
+      "implicit": "Both items share the same measurement.",
+      "explicit": "When the mass is identical, the gravity acting upon them is the same.",
+      "updatedAt": "2026-12-09T06:28:16.767Z"
     }
   }
 }
