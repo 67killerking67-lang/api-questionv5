@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:09:58.170Z",
+  "publishedAt": "2026-12-09T05:10:07.137Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -1040,6 +1040,156 @@
       "implicit": "Being extremely attentive to moral or practical details.",
       "explicit": "Implies a high level of conscientiousness and precision.",
       "updatedAt": "2026-12-09T05:09:57.192Z"
+    },
+    "mxbaaemfh3p9egx": {
+      "vague": "A figure of speech involving negation.",
+      "implicit": "It is the opposite of an exaggeration.",
+      "explicit": "Often uses double negatives to express a positive.",
+      "updatedAt": "2026-12-09T05:10:06.340Z"
+    },
+    "mxbaaemf21pg2oj": {
+      "vague": "A formal act of giving something up.",
+      "implicit": "Usually involves a public or solemn declaration.",
+      "explicit": "Starts with 'Ab' and implies rejecting a previously held stance.",
+      "updatedAt": "2026-12-09T05:10:06.340Z"
+    },
+    "mxbaaemfm7gbn7z": {
+      "vague": "A part of speech category.",
+      "implicit": "It provides information about how, when, or where an action occurs.",
+      "explicit": "Frequently ends in the suffix '-ly'.",
+      "updatedAt": "2026-12-09T05:10:06.340Z"
+    },
+    "mxbaaemf49mcgw7": {
+      "vague": "A way of mentioning something without naming it directly.",
+      "implicit": "Commonly used in literature to reference historical or cultural works.",
+      "explicit": "A noun starting with 'A' that implies a subtle nod to another source.",
+      "updatedAt": "2026-12-09T05:10:06.340Z"
+    },
+    "mxbaaemfog6wdxw": {
+      "vague": "A linguistic rarity.",
+      "implicit": "Refers to a specific unit of language that appears only once in a text.",
+      "explicit": "A two-word Greek-derived phrase describing a unique occurrence.",
+      "updatedAt": "2026-12-09T05:10:06.340Z"
+    },
+    "mxbaaemfyl2us2t": {
+      "vague": "A phonological change within a word.",
+      "implicit": "Involves the internal removal of a sound.",
+      "explicit": "A medical term that also describes this linguistic shortening.",
+      "updatedAt": "2026-12-09T05:10:06.342Z"
+    },
+    "mxbaaemf7kie6in": {
+      "vague": "A style of communication.",
+      "implicit": "Characterized by brevity and economy of language.",
+      "explicit": "A four-letter adjective describing someone who speaks very little.",
+      "updatedAt": "2026-12-09T05:10:06.342Z"
+    },
+    "mxbaaemfjqjj2l6": {
+      "vague": "A structural pattern in rhetoric.",
+      "implicit": "Involves repeating elements at the conclusion of phrases.",
+      "explicit": "The counterpart to anaphora, focusing on the end of the sentence.",
+      "updatedAt": "2026-12-09T05:10:06.342Z"
+    },
+    "mxbaaemf4c0t08c": {
+      "vague": "A word with a strange property.",
+      "implicit": "The term itself has two meanings that are opposites.",
+      "explicit": "A compound word describing a self-contradictory lexical item.",
+      "updatedAt": "2026-12-09T05:10:06.343Z"
+    },
+    "mxbaaemfba1pfqm": {
+      "vague": "A change in word structure.",
+      "implicit": "Involves the addition of a sound within a word.",
+      "explicit": "Often seen in the development of 'hamster' from 'hamster'.",
+      "updatedAt": "2026-12-09T05:10:06.343Z"
+    },
+    "mxbaaemfuhoiph3": {
+      "vague": "A quality of language.",
+      "implicit": "Describes something that can be interpreted in multiple ways.",
+      "explicit": "Often used to describe a non-committal or vague statement.",
+      "updatedAt": "2026-12-09T05:10:06.343Z"
+    },
+    "mxbaaemf2bz03nf": {
+      "vague": "A stylistic arrangement of words.",
+      "implicit": "Involves a criss-cross pattern of grammatical structures.",
+      "explicit": "Named after the Greek letter Chi for its X-like structure.",
+      "updatedAt": "2026-12-09T05:10:06.343Z"
+    },
+    "mxbaaemf4dncswx": {
+      "vague": "A descriptor for knowledge.",
+      "implicit": "Something that is obscure or difficult to understand.",
+      "explicit": "Often used to describe scholarly topics known only by a few.",
+      "updatedAt": "2026-12-09T05:10:06.343Z"
+    },
+    "mxbaaemfru6mw5z": {
+      "vague": "A linguistic phenomenon.",
+      "implicit": "Relates to the sound of a word matching its meaning.",
+      "explicit": "Think of words like 'buzz' or 'hiss'.",
+      "updatedAt": "2026-12-09T05:10:06.343Z"
+    },
+    "mxbaaemf985toax": {
+      "vague": "A literary device.",
+      "implicit": "Attributes human feelings to the natural world.",
+      "explicit": "Coined by John Ruskin to describe nature reflecting human emotion.",
+      "updatedAt": "2026-12-09T05:10:06.345Z"
+    },
+    "mxbaaemf3tqywd6": {
+      "vague": "A stylistic choice in grammar.",
+      "implicit": "Involves the repeated use of connecting words.",
+      "explicit": "The opposite of asyndeton.",
+      "updatedAt": "2026-12-09T05:10:06.345Z"
+    },
+    "mxbaaemfkntxbxg": {
+      "vague": "A descriptor for speech.",
+      "implicit": "Refers to a high-sounding or pompous way of talking.",
+      "explicit": "A long word starting with 'G' often used to mock pretentious speakers.",
+      "updatedAt": "2026-12-09T05:10:06.346Z"
+    },
+    "mxbaaemf9q2d9c6": {
+      "vague": "A field of study.",
+      "implicit": "Focuses on the history and development of words.",
+      "explicit": "Traces the roots of language back to their earliest forms.",
+      "updatedAt": "2026-12-09T05:10:06.346Z"
+    },
+    "mxbaaemfxvd3tny": {
+      "vague": "A phonological process.",
+      "implicit": "Involves the deletion of a sound within a word.",
+      "explicit": "Often leads to the reduction of words like 'family' to 'famly'.",
+      "updatedAt": "2026-12-09T05:10:06.346Z"
+    },
+    "mxbaaemfdwdzuit": {
+      "vague": "A direct address.",
+      "implicit": "Speaking to someone who is not present or is an inanimate object.",
+      "explicit": "Shares its name with a punctuation mark.",
+      "updatedAt": "2026-12-09T05:10:06.346Z"
+    },
+    "mxbaaemfo9ih4cy": {
+      "vague": "A state of being.",
+      "implicit": "Describes something that cannot be avoided.",
+      "explicit": "A formal adjective starting with 'I' meaning inescapable.",
+      "updatedAt": "2026-12-09T05:10:06.346Z"
+    },
+    "mxbaaemfatvd0p7": {
+      "vague": "A structural consistency.",
+      "implicit": "Requires similar grammatical forms in a list or sequence.",
+      "explicit": "The principle of keeping sentence parts in the same form.",
+      "updatedAt": "2026-12-09T05:10:06.346Z"
+    },
+    "mxbaaemf82zwypn": {
+      "vague": "A mental state.",
+      "implicit": "Feeling two opposing emotions simultaneously.",
+      "explicit": "Often used when someone cannot decide between two choices.",
+      "updatedAt": "2026-12-09T05:10:06.346Z"
+    },
+    "mxbaaemfu09cq3d": {
+      "vague": "A rhetorical technique.",
+      "implicit": "Softens the impact of an unpleasant truth.",
+      "explicit": "Used to make harsh news sound more palatable.",
+      "updatedAt": "2026-12-09T05:10:06.346Z"
+    },
+    "mxbaaemfkin2h89": {
+      "vague": "A linguistic discipline.",
+      "implicit": "Deals with the rules for forming sentences.",
+      "explicit": "The study of how words are arranged to create meaning.",
+      "updatedAt": "2026-12-09T05:10:06.346Z"
     }
   }
 }
