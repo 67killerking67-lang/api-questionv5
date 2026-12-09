@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:31:32.457Z",
+  "publishedAt": "2026-12-09T06:32:27.684Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -41402,6 +41402,150 @@
       "implicit": "They involve a protagonist facing an obstacle.",
       "explicit": "Includes struggles against another person, one's own mind, or the natural world.",
       "updatedAt": "2026-12-09T06:31:32.190Z"
+    },
+    "mxe67duq1w20q5m": {
+      "vague": "Consider the timeline of British writing.",
+      "implicit": "These cover the earliest to the early modern eras.",
+      "explicit": "Think of the eras starting with the Anglo-Saxon, the post-Conquest, and the rebirth of classical learning.",
+      "updatedAt": "2026-12-09T06:32:27.351Z"
+    },
+    "mxe67durofk3j89": {
+      "vague": "Focus on how words sound at the ends of lines.",
+      "implicit": "These involve exact matches, near matches, and visual similarities.",
+      "explicit": "Consider the terms for identical sounds, partial matches, and words that look alike but sound different.",
+      "updatedAt": "2026-12-09T06:32:27.351Z"
+    },
+    "mxe67dus9kv4kqi": {
+      "vague": "Think of words that mimic natural noises.",
+      "implicit": "These represent sounds made by insects, air movement, and liquids.",
+      "explicit": "Consider the sound of a bee, a snake, and water hitting a surface.",
+      "updatedAt": "2026-12-09T06:32:27.352Z"
+    },
+    "mxe67dutuldhuzf": {
+      "vague": "Consider how nouns relate to quantity.",
+      "implicit": "These involve items that can be numbered, those that cannot, and groups treated as single units.",
+      "explicit": "Think of nouns that can be pluralized, those that are mass-based, and those representing a collection.",
+      "updatedAt": "2026-12-09T06:32:27.352Z"
+    },
+    "mxe67duugk9rbbd": {
+      "vague": "Think about how two words combine to form one.",
+      "implicit": "These describe the spacing or punctuation between the joined words.",
+      "explicit": "Consider words joined with no space, words with a space, and words linked by a dash.",
+      "updatedAt": "2026-12-09T06:32:27.352Z"
+    },
+    "mxe67duvug3vmru": {
+      "vague": "Focus on errors in reasoning within arguments.",
+      "implicit": "These involve attacking a person, misrepresenting an opponent, and assuming a chain reaction.",
+      "explicit": "Think of the Latin term for a personal attack, the distortion of an opponent's view, and the assumption of inevitable disaster.",
+      "updatedAt": "2026-12-09T06:32:27.353Z"
+    },
+    "mxe67duw0u1b4nd": {
+      "vague": "Consider stylistic arrangements of words in rhetoric.",
+      "implicit": "These involve repetition at the start, repetition at the end, and contrasting ideas.",
+      "explicit": "Look for terms describing the repetition of initial words, final words, and the juxtaposition of opposing concepts.",
+      "updatedAt": "2026-12-09T06:32:27.353Z"
+    },
+    "mxe67duy232m2jt": {
+      "vague": "Focus on the rhythmic structure of verse lines.",
+      "implicit": "These refer to lines containing three, four, and five feet.",
+      "explicit": "Think of the technical terms ending in -meter that denote three, four, and five rhythmic units.",
+      "updatedAt": "2026-12-09T06:32:27.353Z"
+    },
+    "mxe67duzwlkomcv": {
+      "vague": "Consider the smallest units of meaning in language.",
+      "implicit": "These include units that stand alone, those that must be attached, and those that change word function.",
+      "explicit": "Think of the categories for independent units, dependent units, and those that modify grammatical form.",
+      "updatedAt": "2026-12-09T06:32:27.354Z"
+    },
+    "mxe67dv0hfd74kj": {
+      "vague": "Consider how pronouns change based on their role in a sentence.",
+      "implicit": "These reflect the subject, the object, and the owner.",
+      "explicit": "Think of the terms for the actor, the receiver, and the indicator of belonging.",
+      "updatedAt": "2026-12-09T06:32:27.354Z"
+    },
+    "mxe67dv1qnqtohu": {
+      "vague": "Focus on how verbs express the speaker's attitude.",
+      "implicit": "These cover statements of fact, commands, and hypothetical situations.",
+      "explicit": "Think of the terms for factual statements, direct orders, and wishes or possibilities.",
+      "updatedAt": "2026-12-09T06:32:27.355Z"
+    },
+    "mxe67dv2tgb9fyu": {
+      "vague": "Think of techniques that manipulate the sounds of words.",
+      "implicit": "These involve repeating consonant sounds at the start, vowel sounds inside, and consonant sounds at the end.",
+      "explicit": "Consider the terms for initial consonant repetition, internal vowel matching, and terminal consonant harmony.",
+      "updatedAt": "2026-12-09T06:32:27.355Z"
+    },
+    "mxe67dv43x0ipnp": {
+      "vague": "Consider the traditional requirements for long narrative poetry.",
+      "implicit": "These involve a central legendary figure, a massive scope, and supernatural intervention.",
+      "explicit": "Think of the requirements for a protagonist of high status, a broad geographical scale, and assistance from deities.",
+      "updatedAt": "2026-12-09T06:32:27.355Z"
+    },
+    "mxe67dv5jsxxitv": {
+      "vague": "Focus on different manifestations of irony.",
+      "implicit": "These involve the universe's indifference, a teacher's questioning method, and the arrangement of a story.",
+      "explicit": "Consider the terms for irony of fate, the method of feigned ignorance, and irony embedded in the plot.",
+      "updatedAt": "2026-12-09T06:32:27.356Z"
+    },
+    "mxe67dv6i92gfqa": {
+      "vague": "Think of common ways sentences are incorrectly joined or ended.",
+      "implicit": "These involve misusing commas, joining independent clauses without conjunctions, and incomplete thoughts.",
+      "explicit": "Consider the terms for joining independent clauses with only a comma, linking them with no punctuation, and missing a subject or verb.",
+      "updatedAt": "2026-12-09T06:32:27.356Z"
+    },
+    "mxe68ez8zwdbmew": {
+      "vague": "Think of the small words used to introduce nouns.",
+      "implicit": "There are two indefinite ones and one definite one.",
+      "explicit": "Think of the words used before 'cat', 'apple', and 'the' specific item.",
+      "updatedAt": "2026-12-09T06:32:27.356Z"
+    },
+    "mxe68ezcl3answ4": {
+      "vague": "Consider the fundamental building blocks of sentences.",
+      "implicit": "These include things, actions, and descriptors.",
+      "explicit": "Think of the categories for people/places, actions, and words that modify things.",
+      "updatedAt": "2026-12-09T06:32:27.356Z"
+    },
+    "mxe68ezg8qnu4lq": {
+      "vague": "Think of the letters that are not consonants.",
+      "implicit": "These are the first three letters of the set.",
+      "explicit": "Think of the letters that start the alphabet and the one that follows 'd'.",
+      "updatedAt": "2026-12-09T06:32:27.356Z"
+    },
+    "mxe68ezj2dxyhoy": {
+      "vague": "Think of words used to replace names of people.",
+      "implicit": "These refer to the speaker, a male, and a female.",
+      "explicit": "Think of the first-person singular and the third-person singular gendered pronouns.",
+      "updatedAt": "2026-12-09T06:32:27.357Z"
+    },
+    "mxe68ezlxgc4sa1": {
+      "vague": "Think of the symbols used at the end of a sentence.",
+      "implicit": "These indicate a statement, a query, and strong emotion.",
+      "explicit": "Think of the dot, the hook with a dot, and the vertical line with a dot.",
+      "updatedAt": "2026-12-09T06:32:27.357Z"
+    },
+    "mxe68ezsnrl4ia8": {
+      "vague": "Think of words that join parts of a sentence.",
+      "implicit": "These are three of the seven common joining words.",
+      "explicit": "Think of the words representing a purpose, an addition, and a negative alternative.",
+      "updatedAt": "2026-12-09T06:32:27.357Z"
+    },
+    "mxe68eztnhs9oge": {
+      "vague": "Think of the ways sentences function.",
+      "implicit": "These include stating facts, giving orders, and expressing excitement.",
+      "explicit": "Think of the terms for a statement, a command, and an exclamation.",
+      "updatedAt": "2026-12-09T06:32:27.357Z"
+    },
+    "mxe68ezvjlajatk": {
+      "vague": "Think of how adjectives change to show intensity.",
+      "implicit": "These represent the base form, the comparison of two, and the highest level.",
+      "explicit": "Think of the terms for the basic form, the 'more' form, and the 'most' form.",
+      "updatedAt": "2026-12-09T06:32:27.358Z"
+    },
+    "mxe68ezwoo7cj6w": {
+      "vague": "Think of words that connect clauses to nouns.",
+      "implicit": "These are used to refer to people and things.",
+      "explicit": "Think of the words for a person as subject, a person as object, and a choice between things.",
+      "updatedAt": "2026-12-09T06:32:27.358Z"
     }
   }
 }
