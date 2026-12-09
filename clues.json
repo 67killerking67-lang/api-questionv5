@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:53:47.984Z",
+  "publishedAt": "2026-12-09T05:54:04.379Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -24368,6 +24368,156 @@
       "implicit": "It is meant to make people laugh.",
       "explicit": "It is a short story or statement with a punchline.",
       "updatedAt": "2026-12-09T05:53:47.735Z"
+    },
+    "mxbjpv519gsc3sw": {
+      "vague": "Think about a classroom environment.",
+      "implicit": "It is an object used for writing.",
+      "explicit": "It is a surface that gets dusty when used.",
+      "updatedAt": "2026-12-09T05:54:04.018Z"
+    },
+    "mxbjpv52lrlnll6": {
+      "vague": "Consider human anatomy.",
+      "implicit": "These are essential for standing.",
+      "explicit": "They are located at the base of the body.",
+      "updatedAt": "2026-12-09T05:54:04.018Z"
+    },
+    "mxbjpv52ff70fxt": {
+      "vague": "Think about an abstract concept.",
+      "implicit": "It is the opposite of noise.",
+      "explicit": "Any vocalization immediately destroys it.",
+      "updatedAt": "2026-12-09T05:54:04.018Z"
+    },
+    "mxbjpv53vugchaw": {
+      "vague": "Consider communication tools.",
+      "implicit": "It makes a sound to alert someone.",
+      "explicit": "It is a device used to transmit voice over distances.",
+      "updatedAt": "2026-12-09T05:54:04.018Z"
+    },
+    "mxbjpv53y7cg0hh": {
+      "vague": "Think about something grown in the ground.",
+      "implicit": "It is a common vegetable.",
+      "explicit": "It has small indentations on its skin often referred to as buds.",
+      "updatedAt": "2026-12-09T05:54:04.019Z"
+    },
+    "mxbjpv54p2jli4q": {
+      "vague": "Think about writing instruments.",
+      "implicit": "It is a mineral core encased in wood.",
+      "explicit": "It is used for sketching and writing before being sharpened.",
+      "updatedAt": "2026-12-09T05:54:04.019Z"
+    },
+    "mxbjpv54lk8jyc8": {
+      "vague": "Think about navigation.",
+      "implicit": "It is a flat representation of geography.",
+      "explicit": "It shows borders and terrain on paper.",
+      "updatedAt": "2026-12-09T05:54:04.019Z"
+    },
+    "mxbjpv54i07qx7f": {
+      "vague": "Think about something intangible.",
+      "implicit": "It is a verbal commitment.",
+      "explicit": "Giving this away does not mean losing ownership of it.",
+      "updatedAt": "2026-12-09T05:54:04.019Z"
+    },
+    "mxbjpv55dgvk065": {
+      "vague": "Think about natural features.",
+      "implicit": "It flows from a source to a sea.",
+      "explicit": "It has a bed and banks but no vocal cords.",
+      "updatedAt": "2026-12-09T05:54:04.019Z"
+    },
+    "mxbjpv55u1te7mn": {
+      "vague": "Think about metal objects.",
+      "implicit": "It consists of connected links.",
+      "explicit": "It is a series of loops that can secure heavy loads.",
+      "updatedAt": "2026-12-09T05:54:04.019Z"
+    },
+    "mxbjpv5670zqngh": {
+      "vague": "Think about physics.",
+      "implicit": "It is essential for vision.",
+      "explicit": "It travels at high speeds and is emitted by bulbs or the sun.",
+      "updatedAt": "2026-12-09T05:54:04.020Z"
+    },
+    "mxbjpv56saad3rl": {
+      "vague": "Think about games.",
+      "implicit": "It is used for various gambling or strategy activities.",
+      "explicit": "It is a standard set of 52 items with specific suits.",
+      "updatedAt": "2026-12-09T05:54:04.020Z"
+    },
+    "mxbjpv57uv4mfhz": {
+      "vague": "Think about clothing.",
+      "implicit": "It is worn on the hands.",
+      "explicit": "It has separate compartments for digits but is made of fabric.",
+      "updatedAt": "2026-12-09T05:54:04.020Z"
+    },
+    "mxbjpv57ailrf4t": {
+      "vague": "Think about orthography.",
+      "implicit": "It is a component of written language.",
+      "explicit": "It is located centrally within the names of two specific months.",
+      "updatedAt": "2026-12-09T05:54:04.021Z"
+    },
+    "mxbjpv57zwfz1t1": {
+      "vague": "Think about containers.",
+      "implicit": "It is often used for liquids.",
+      "explicit": "It has a narrow top and is sealed with a stopper.",
+      "updatedAt": "2026-12-09T05:54:04.021Z"
+    },
+    "mxbjpv58oa3jlhp": {
+      "vague": "Think about furniture.",
+      "implicit": "It is used for sleeping.",
+      "explicit": "It has a headboard and rests on supports.",
+      "updatedAt": "2026-12-09T05:54:04.021Z"
+    },
+    "mxbjpv58x46t1oz": {
+      "vague": "Think about property boundaries.",
+      "implicit": "It is a barrier constructed around a yard.",
+      "explicit": "It stays in place while bordering the perimeter of a property.",
+      "updatedAt": "2026-12-09T05:54:04.021Z"
+    },
+    "mxbjpv59krkr0k1": {
+      "vague": "Think about bodily functions.",
+      "implicit": "It is necessary for survival.",
+      "explicit": "You can pause this action for a short time.",
+      "updatedAt": "2026-12-09T05:54:04.021Z"
+    },
+    "mxbjpyzxlx9x4q4": {
+      "vague": "Think about sewing tools.",
+      "implicit": "It is sharp and thin.",
+      "explicit": "It has a small hole at one end for thread.",
+      "updatedAt": "2026-12-09T05:54:04.022Z"
+    },
+    "mxbjpz00q15jc7w": {
+      "vague": "Think about personal grooming.",
+      "implicit": "It is used for hair.",
+      "explicit": "It has many thin, parallel protrusions.",
+      "updatedAt": "2026-12-09T05:54:04.022Z"
+    },
+    "mxbjpz01hm5cq3c": {
+      "vague": "Think about cleaning items.",
+      "implicit": "It is porous and absorbent.",
+      "explicit": "It is commonly used in the kitchen or bath to soak up liquids.",
+      "updatedAt": "2026-12-09T05:54:04.022Z"
+    },
+    "mxbjpz02e9wlqax": {
+      "vague": "Think about apparel.",
+      "implicit": "It is worn to protect the extremities.",
+      "explicit": "It is a garment shaped to fit over fingers.",
+      "updatedAt": "2026-12-09T05:54:04.022Z"
+    },
+    "mxbjpz03kw1ozew": {
+      "vague": "Think about places of knowledge.",
+      "implicit": "It is filled with books.",
+      "explicit": "It is a building that contains thousands of volumes, each with a narrative.",
+      "updatedAt": "2026-12-09T05:54:04.022Z"
+    },
+    "mxbjpz04w5grd1r": {
+      "vague": "Think about mail.",
+      "implicit": "It is a small adhesive item.",
+      "explicit": "It is affixed to an envelope to pay for delivery.",
+      "updatedAt": "2026-12-09T05:54:04.022Z"
+    },
+    "mxbjpz06v7gpn94": {
+      "vague": "Think about home improvement.",
+      "implicit": "It is a liquid applied to walls.",
+      "explicit": "It is applied to a surface and dries into a solid layer.",
+      "updatedAt": "2026-12-09T05:54:04.022Z"
     }
   }
 }
