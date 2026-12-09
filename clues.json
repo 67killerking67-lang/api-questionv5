@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:17:41.466Z",
+  "publishedAt": "2026-12-09T05:17:53.358Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -4598,6 +4598,156 @@
       "implicit": "She was the final active pharaoh of her kingdom.",
       "explicit": "She was known for her alliances with Roman leaders like Caesar and Antony.",
       "updatedAt": "2026-12-09T05:17:41.217Z"
+    },
+    "mxbemgdhxm5czju": {
+      "vague": "A barrier that divided a major European city.",
+      "implicit": "It symbolized the Cold War division between East and West.",
+      "explicit": "Located in the capital of Germany, its removal marked the end of an era.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdilf05g3n": {
+      "vague": "A famous maritime disaster.",
+      "implicit": "It was considered unsinkable during its maiden voyage.",
+      "explicit": "It struck an iceberg in the North Atlantic.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdi2x6zf84": {
+      "vague": "A 20th-century global conflict.",
+      "implicit": "Soldiers spent years living in dugouts on the Western Front.",
+      "explicit": "The conflict began in 1914 and introduced modern industrial warfare.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdjqu7qbgm": {
+      "vague": "An ancient East Asian ruling family.",
+      "implicit": "They established the Mandate of Heaven concept.",
+      "explicit": "This family ruled for nearly 800 years before the rise of the Qin.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdkycfbee9": {
+      "vague": "A famous maritime explorer.",
+      "implicit": "He sailed for the Spanish crown in 1492.",
+      "explicit": "He is credited with opening the door for European contact with the Caribbean.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdm313hlkq": {
+      "vague": "A deep social and economic divide.",
+      "implicit": "The conflict centered on the rights of states versus federal power regarding human labor.",
+      "explicit": "The core issue was the moral and legal status of forced labor in the South.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdnsrwah5s": {
+      "vague": "An ancient writing system using pictures.",
+      "implicit": "It was used along the banks of the Nile.",
+      "explicit": "Often carved into stone monuments and tombs by a civilization of pharaohs.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdolgiwi25": {
+      "vague": "A major imperial hub.",
+      "implicit": "It was formerly known as Byzantium.",
+      "explicit": "Located on the Bosphorus, it was the center of the Eastern Roman Empire.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdo5x8isib": {
+      "vague": "A 19th-century American president.",
+      "implicit": "He led the nation during a period of internal division.",
+      "explicit": "He issued a decree that changed the legal status of millions in the Confederacy.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdp7tj4m31": {
+      "vague": "A decisive 19th-century military engagement.",
+      "implicit": "It occurred in modern-day Belgium.",
+      "explicit": "This defeat forced the French leader into permanent exile.",
+      "updatedAt": "2026-12-09T05:17:53.112Z"
+    },
+    "mxbemgdpkmh6mkd": {
+      "vague": "A Japanese military leader.",
+      "implicit": "He established the first bakufu in Kamakura.",
+      "explicit": "He rose to power after the Genpei War in the late 12th century.",
+      "updatedAt": "2026-12-09T05:17:53.113Z"
+    },
+    "mxbemgdps2w890a": {
+      "vague": "A European island nation.",
+      "implicit": "It had abundant coal and iron resources.",
+      "explicit": "The birthplace of the steam engine and textile factories.",
+      "updatedAt": "2026-12-09T05:17:53.113Z"
+    },
+    "mxbemgdq38xoxz2": {
+      "vague": "A historical network.",
+      "implicit": "It facilitated the exchange of goods and ideas between Asia and Europe.",
+      "explicit": "Named after a luxury fabric, it connected the East to the Mediterranean.",
+      "updatedAt": "2026-12-09T05:17:53.113Z"
+    },
+    "mxbemgdrcrsaudy": {
+      "vague": "A global conflict during the early 20th century.",
+      "implicit": "It was known as the Great War.",
+      "explicit": "The peace agreement was signed in a palace near Paris in 1919.",
+      "updatedAt": "2026-12-09T05:17:53.113Z"
+    },
+    "mxbemgdsc9u05b1": {
+      "vague": "A powerful Soviet leader.",
+      "implicit": "He rose to power in the 1920s.",
+      "explicit": "Known for his Five-Year Plans and consolidation of total control.",
+      "updatedAt": "2026-12-09T05:17:53.113Z"
+    },
+    "mxbemgdtslige4v": {
+      "vague": "A city built on an island in a lake.",
+      "implicit": "It served as the heart of a Mesoamerican empire.",
+      "explicit": "Spanish conquistadors arrived here in the early 16th century.",
+      "updatedAt": "2026-12-09T05:17:53.113Z"
+    },
+    "mxbemgdtzn0f9q3": {
+      "vague": "A series of peace agreements.",
+      "implicit": "It ended a long religious war in the Holy Roman Empire.",
+      "explicit": "Signed in 1648, it established the principle of state sovereignty.",
+      "updatedAt": "2026-12-09T05:17:53.113Z"
+    },
+    "mxbemgduu0q322c": {
+      "vague": "An ancient Middle Eastern ruler.",
+      "implicit": "He established a vast empire by conquering Babylon.",
+      "explicit": "He is famous for his cylinder and policy of religious tolerance.",
+      "updatedAt": "2026-12-09T05:17:53.113Z"
+    },
+    "mxbemgdv7209gxs": {
+      "vague": "A European maritime power.",
+      "implicit": "They claimed territory in South America via the Treaty of Tordesillas.",
+      "explicit": "The language spoken in this South American nation is distinct from its Spanish-speaking neighbors.",
+      "updatedAt": "2026-12-09T05:17:53.114Z"
+    },
+    "mxbemgdwkz2t9gx": {
+      "vague": "The end of a long-standing Middle Eastern caliphate.",
+      "implicit": "It occurred shortly after the conclusion of the Great War.",
+      "explicit": "The year the sultanate was officially abolished.",
+      "updatedAt": "2026-12-09T05:17:53.114Z"
+    },
+    "mxbemgdxjgu0y52": {
+      "vague": "A legendary Greek warrior king.",
+      "implicit": "He led a small force against a massive Persian army.",
+      "explicit": "He died defending a narrow pass in 480 BC.",
+      "updatedAt": "2026-12-09T05:17:53.114Z"
+    },
+    "mxbemgdxauw7de4": {
+      "vague": "A set of laws for a nomadic empire.",
+      "implicit": "It was established by the Great Khan.",
+      "explicit": "This legal code governed the Mongol Empire.",
+      "updatedAt": "2026-12-09T05:17:53.114Z"
+    },
+    "mxbemgdx4ilywqp": {
+      "vague": "A ruler of the Aztec Empire.",
+      "implicit": "He was in power when the Spanish arrived.",
+      "explicit": "He was the leader who famously greeted Cortes.",
+      "updatedAt": "2026-12-09T05:17:53.114Z"
+    },
+    "mxbemge0vekd1h3": {
+      "vague": "A mid-18th-century conflict.",
+      "implicit": "It concerned the legitimacy of a female ruler in the Habsburg lands.",
+      "explicit": "The years during which the conflict over the Austrian throne took place.",
+      "updatedAt": "2026-12-09T05:17:53.114Z"
+    },
+    "mxbemge1ewhfful": {
+      "vague": "A leader of a Germanic tribe.",
+      "implicit": "He converted to Catholicism, uniting his people.",
+      "explicit": "The first ruler to unite all Frankish tribes under one dynasty.",
+      "updatedAt": "2026-12-09T05:17:53.114Z"
     }
   }
 }
