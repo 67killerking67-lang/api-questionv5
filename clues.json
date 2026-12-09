@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:23:58.365Z",
+  "publishedAt": "2026-12-09T06:24:09.830Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -36464,6 +36464,126 @@
       "implicit": "Things you wear on your digital persona.",
       "explicit": "Includes items for your head and clothing for your torso.",
       "updatedAt": "2026-12-09T06:23:58.104Z"
+    },
+    "mxbklps88sswi4d": {
+      "vague": "Consider how objects behave in a 3D environment.",
+      "implicit": "Think about how parts interact with the world and each other.",
+      "explicit": "These are found in the BasePart properties tab regarding movement and material.",
+      "updatedAt": "2026-12-09T06:24:09.567Z"
+    },
+    "mxbklps9qhiwd9t": {
+      "vague": "Think about major occurrences within the platform's history.",
+      "implicit": "These are large-scale celebrations or community gatherings.",
+      "explicit": "These are annual ceremonies that recognize top creators and community milestones.",
+      "updatedAt": "2026-12-09T06:24:09.567Z"
+    },
+    "mxbklps9cxyv2jk": {
+      "vague": "Think about how parts are held together in a build.",
+      "implicit": "These are mechanical links used to connect two objects.",
+      "explicit": "These objects define how parts move relative to each other, such as swinging or sliding.",
+      "updatedAt": "2026-12-09T06:24:09.567Z"
+    },
+    "mxbklpsa04c9n2o": {
+      "vague": "Consider the visual atmosphere of a game environment.",
+      "implicit": "Think about how light rays and shadows are calculated by the engine.",
+      "explicit": "These are selectable options in the Lighting service that determine how realistic the scene looks.",
+      "updatedAt": "2026-12-09T06:24:09.567Z"
+    },
+    "mxbklpsbvv405nl": {
+      "vague": "Look at the top interface of the development software.",
+      "implicit": "These are the main categories for organizing your workflow.",
+      "explicit": "These are the primary ribbons used to manipulate objects, change camera perspectives, or manage user characters.",
+      "updatedAt": "2026-12-09T06:24:09.568Z"
+    },
+    "mxbklpsbehigh8g": {
+      "vague": "Consider how objects interact when they touch.",
+      "implicit": "These settings determine which parts can pass through others.",
+      "explicit": "These are categorized lists used to manage physical interaction layers between different object sets.",
+      "updatedAt": "2026-12-09T06:24:09.568Z"
+    },
+    "mxbklpscji9nudv": {
+      "vague": "Think about audio customization.",
+      "implicit": "These are settings that change how a sound file is played.",
+      "explicit": "These control how loud an audio file is and how quickly it plays back.",
+      "updatedAt": "2026-12-09T06:24:09.568Z"
+    },
+    "mxbklpsdlg50hvp": {
+      "vague": "Think about modifying the landscape.",
+      "implicit": "These are tools used to change the shape of the world.",
+      "explicit": "These are the primary functions for creating, removing, or coloring voxels in the environment.",
+      "updatedAt": "2026-12-09T06:24:09.570Z"
+    },
+    "mxbklpse5kllffz": {
+      "vague": "Consider how information is saved.",
+      "implicit": "Think about persistent storage for player progress.",
+      "explicit": "These are the primary services used to store and retrieve persistent data across game sessions.",
+      "updatedAt": "2026-12-09T06:24:09.570Z"
+    },
+    "mxbklpsfd1a99iy": {
+      "vague": "Think about backend functionality.",
+      "implicit": "These are specialized tools for handling external communication or logic.",
+      "explicit": "These are built-in global objects that handle web requests, animation transitions, or frame-by-frame updates.",
+      "updatedAt": "2026-12-09T06:24:09.571Z"
+    },
+    "mxbklpsgcxb09b8": {
+      "vague": "Think about communication methods.",
+      "implicit": "These categorize who can see your messages.",
+      "explicit": "These are the specific message destinations available in the default chat system.",
+      "updatedAt": "2026-12-09T06:24:09.571Z"
+    },
+    "mxbklpsh9jr13br": {
+      "vague": "Consider spatial orientation.",
+      "implicit": "Think about how locations are measured.",
+      "explicit": "These refer to whether a position is relative to the entire map or a specific part.",
+      "updatedAt": "2026-12-09T06:24:09.571Z"
+    },
+    "mxbklpsiebffc3f": {
+      "vague": "Think about how a user interacts with the game.",
+      "implicit": "These are the hardware devices used to send signals.",
+      "explicit": "These are the primary categories of user control devices supported by the platform.",
+      "updatedAt": "2026-12-09T06:24:09.571Z"
+    },
+    "mxbklpsjaxxenvz": {
+      "vague": "Think about rewards for achievements.",
+      "implicit": "These are categories of virtual tokens.",
+      "explicit": "These are the two main classifications of awards that can be granted to players.",
+      "updatedAt": "2026-12-09T06:24:09.572Z"
+    },
+    "mxbklpsk9dfinb6": {
+      "vague": "Think about business metrics.",
+      "implicit": "These are numbers used to track player engagement.",
+      "explicit": "These are common acronyms for daily and monthly active users or financial earnings.",
+      "updatedAt": "2026-12-09T06:24:09.572Z"
+    },
+    "mxbklpsk8191gyi": {
+      "vague": "Think about character customization.",
+      "implicit": "These are the basic items worn on a character.",
+      "explicit": "These are the specific types of image assets used to skin a character model.",
+      "updatedAt": "2026-12-09T06:24:09.572Z"
+    },
+    "mxbklpsly93904g": {
+      "vague": "Think about who can enter an experience.",
+      "implicit": "These determine the accessibility of a game.",
+      "explicit": "These are the settings that define if everyone, nobody, or only specific people can join.",
+      "updatedAt": "2026-12-09T06:24:09.572Z"
+    },
+    "mxbklpsnqviqifc": {
+      "vague": "Think about character appearance.",
+      "implicit": "These are standard hues for character limbs.",
+      "explicit": "These are the specific named color values used for avatar body parts.",
+      "updatedAt": "2026-12-09T06:24:09.572Z"
+    },
+    "mxbklpsou99qpmu": {
+      "vague": "Think about user interface elements.",
+      "implicit": "These are the objects that hold other UI elements.",
+      "explicit": "These are the primary classes used to display 2D or 3D interface elements on screens or parts.",
+      "updatedAt": "2026-12-09T06:24:09.573Z"
+    },
+    "mxbklpspux1itfi": {
+      "vague": "Think about where code runs.",
+      "implicit": "This relates to the environment where the script is processed.",
+      "explicit": "These are the two distinct sides of the engine where logic can be executed.",
+      "updatedAt": "2026-12-09T06:24:09.573Z"
     }
   }
 }
