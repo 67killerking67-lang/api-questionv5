@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:19:51.549Z",
+  "publishedAt": "2026-12-09T06:20:07.492Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -34406,6 +34406,156 @@
       "implicit": "It is a popular handheld console from a Japanese company.",
       "explicit": "The name includes the brand 'Nintendo'.",
       "updatedAt": "2026-12-09T06:19:51.313Z"
+    },
+    "mxbkjh6n2pywyh2": {
+      "vague": "Refers to a legacy subscription model.",
+      "implicit": "It was the primary premium status before modern iterations.",
+      "explicit": "The name describes the act of constructing within the platform.",
+      "updatedAt": "2026-12-09T06:20:07.187Z"
+    },
+    "mxbkjh6os12ww2q": {
+      "vague": "Refers to a platform-specific playstyle.",
+      "implicit": "Involves navigating complex environments with obstacles.",
+      "explicit": "Commonly abbreviated as a short, catchy term for platforming challenges.",
+      "updatedAt": "2026-12-09T06:20:07.187Z"
+    },
+    "mxbkjh6pfvt4k6z": {
+      "vague": "Relates to numerical constraints.",
+      "implicit": "The length of the unique identifier for assets.",
+      "explicit": "The count of integers required for the asset reference string.",
+      "updatedAt": "2026-12-09T06:20:07.188Z"
+    },
+    "mxbkjh6qcns1wl5": {
+      "vague": "Relates to financial systems.",
+      "implicit": "The currency used in the United States.",
+      "explicit": "The standard global fiat currency used for real-world payouts.",
+      "updatedAt": "2026-12-09T06:20:07.188Z"
+    },
+    "mxbkjh6rkdbq1x6": {
+      "vague": "Relates to environmental settings.",
+      "implicit": "Found on the ground in nature.",
+      "explicit": "The most common green surface material in the engine.",
+      "updatedAt": "2026-12-09T06:20:07.188Z"
+    },
+    "mxbkjh6stcy794j": {
+      "vague": "Relates to classic character aesthetics.",
+      "implicit": "Describes the hue of the middle section of the body.",
+      "explicit": "The iconic bright primary color associated with the default torso.",
+      "updatedAt": "2026-12-09T06:20:07.188Z"
+    },
+    "mxbkjh6u3s3zjx8": {
+      "vague": "Refers to a major annual ceremony.",
+      "implicit": "Celebrates the top-performing experiences.",
+      "explicit": "Named after the iconic square-headed character style.",
+      "updatedAt": "2026-12-09T06:20:07.188Z"
+    },
+    "mxbkjh6voqi5ltk": {
+      "vague": "Relates to image dimensions.",
+      "implicit": "A square aspect ratio.",
+      "explicit": "The number of pixels per side, expressed as a power of two.",
+      "updatedAt": "2026-12-09T06:20:07.188Z"
+    },
+    "mxbkjh6vll4g5qz": {
+      "vague": "Relates to 3D model file types.",
+      "implicit": "A proprietary format often used in 3D software.",
+      "explicit": "A common three-letter extension developed by Autodesk.",
+      "updatedAt": "2026-12-09T06:20:07.188Z"
+    },
+    "mxbkjh6wkprzxgj": {
+      "vague": "Refers to the software used to open games.",
+      "implicit": "The primary executable for the platform.",
+      "explicit": "The standard name for the application that launches experiences.",
+      "updatedAt": "2026-12-09T06:20:07.188Z"
+    },
+    "mxbkjh6x0xwc6wz": {
+      "vague": "Refers to a scripting class.",
+      "implicit": "Handles interaction from the user.",
+      "explicit": "The primary service used for detecting keyboard and mouse actions.",
+      "updatedAt": "2026-12-09T06:20:07.188Z"
+    },
+    "mxbkjh6yhefa75b": {
+      "vague": "Relates to text constraints.",
+      "implicit": "The maximum length for a short message.",
+      "explicit": "A standard limit often used in computing for byte-sized text fields.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh6z8w4zzct": {
+      "vague": "Refers to a technical acronym.",
+      "implicit": "Used for communication between software components.",
+      "explicit": "The standard term for the bridge between different programs.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh7032sqqex": {
+      "vague": "Relates to visual properties.",
+      "implicit": "Controls how much light passes through an object.",
+      "explicit": "A value ranging from zero to one that dictates visibility.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh7119fz5ct": {
+      "vague": "Relates to a legacy currency.",
+      "implicit": "A slip of paper used for entry.",
+      "explicit": "The plural form of the item used to gain admission to a show.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh72059seux": {
+      "vague": "Relates to a historical timeline.",
+      "implicit": "Occurred mid-decade.",
+      "explicit": "The year the secondary currency was officially retired.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh73d4m1wi5": {
+      "vague": "Refers to internal engine management.",
+      "implicit": "Handles the timing of game operations.",
+      "explicit": "The system responsible for managing the execution of game logic.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh73w6d5lfi": {
+      "vague": "Refers to data persistence.",
+      "implicit": "A service for storing persistent information.",
+      "explicit": "The standard service name for saving player progress.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh7477b98a8": {
+      "vague": "Relates to numerical limits.",
+      "implicit": "The maximum for a signed 32-bit integer.",
+      "explicit": "The value starting with two followed by ten digits.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh75xsv4sdb": {
+      "vague": "Relates to physics constants.",
+      "implicit": "Measured in studs per second squared.",
+      "explicit": "The numerical value representing Earth-like acceleration in the engine.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh76q5zjo4k": {
+      "vague": "Refers to object creation.",
+      "implicit": "A method used to generate new elements.",
+      "explicit": "The standard constructor syntax for creating new objects.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh77c3s1p0a": {
+      "vague": "Refers to rendering technology.",
+      "implicit": "Describes the next era of lighting.",
+      "explicit": "The name of the advanced lighting engine setting.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh78ceprti2": {
+      "vague": "Refers to a spatial data type.",
+      "implicit": "Represents position and orientation.",
+      "explicit": "The standard term for a 3D transformation matrix.",
+      "updatedAt": "2026-12-09T06:20:07.189Z"
+    },
+    "mxbkjh78jri9a8j": {
+      "vague": "Refers to script timing.",
+      "implicit": "A function that forces a delay.",
+      "explicit": "The modern, preferred method for waiting in the engine.",
+      "updatedAt": "2026-12-09T06:20:07.190Z"
+    },
+    "mxbkjh790vulls5": {
+      "vague": "Relates to account constraints.",
+      "implicit": "A round number for membership.",
+      "explicit": "The maximum count of groups a single account can join.",
+      "updatedAt": "2026-12-09T06:20:07.190Z"
     }
   }
 }
