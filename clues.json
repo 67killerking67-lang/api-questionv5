@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:42:30.923Z",
+  "publishedAt": "2026-12-09T05:42:53.754Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -18956,6 +18956,156 @@
       "implicit": "This city is the capital of Sweden.",
       "explicit": "The city mentioned is not the capital of the country that borders Sweden to the west.",
       "updatedAt": "2026-12-09T05:42:30.659Z"
+    },
+    "mxbjg0ipe27ju5e": {
+      "vague": "Consider global latitude lines.",
+      "implicit": "Think about the seasonal orientation of the solar cycle.",
+      "explicit": "This specific line of latitude marks the southernmost point where the sun can be directly overhead.",
+      "updatedAt": "2026-12-09T05:42:53.495Z"
+    },
+    "mxbjg0ipts8jd8z": {
+      "vague": "Think about continental divisions.",
+      "implicit": "Consider the landmass spanning Eurasia.",
+      "explicit": "This mountain range is traditionally cited as the border between the two largest continents.",
+      "updatedAt": "2026-12-09T05:42:53.495Z"
+    },
+    "mxbjg0iqxce0oug": {
+      "vague": "Consider high-altitude terrain.",
+      "implicit": "Think about the nations situated within a specific major Asian mountain range.",
+      "explicit": "This landlocked nation is nestled entirely within the world's highest mountain system.",
+      "updatedAt": "2026-12-09T05:42:53.495Z"
+    },
+    "mxbjg0iquam8ny4": {
+      "vague": "Consider Southeast Asian urban centers.",
+      "implicit": "Think about the primary administrative hub of a nation known for its temples.",
+      "explicit": "This city is the primary gateway and seat of government for the nation formerly known as Siam.",
+      "updatedAt": "2026-12-09T05:42:53.495Z"
+    },
+    "mxbjg0irzro3q6a": {
+      "vague": "Consider North American hydrology.",
+      "implicit": "Think about the largest body of water in a specific set of five interconnected lakes.",
+      "explicit": "This is the largest of the Great Lakes by surface area.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0irrgiaciw": {
+      "vague": "Consider maritime passages.",
+      "implicit": "Think about the narrow waterway connecting the Atlantic to the Mediterranean.",
+      "explicit": "This narrow channel sits between the Iberian Peninsula and the African continent.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0irnyl4p2e": {
+      "vague": "Consider European administrative centers.",
+      "implicit": "Think about the city that hosts many international organizations but is not the nation's seat of government.",
+      "explicit": "The actual federal city of this Alpine nation is located further east than the city often mistaken for it.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0isk8ptfg8": {
+      "vague": "Consider arid regions in Asia.",
+      "implicit": "Think about a major basin located in the northwestern part of a large East Asian country.",
+      "explicit": "This desert is famously known for its basin surrounded by the Tian Shan and Kunlun mountains.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0isr4i5nbv": {
+      "vague": "Consider underwater topography.",
+      "implicit": "Think about the deepest oceanic depression.",
+      "explicit": "This crescent-shaped feature is located in the western Pacific Ocean.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0isgya7nof": {
+      "vague": "Consider the Arabian Peninsula.",
+      "implicit": "Think about the nations bordering the southern edge of the peninsula.",
+      "explicit": "This sultanate shares its southwestern border with the nation that occupies the southern tip of the peninsula.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0itgg2pbd7": {
+      "vague": "Consider major cities in Eurasia.",
+      "implicit": "Think about the largest city in a transcontinental nation that is not its administrative center.",
+      "explicit": "The seat of government for this nation was relocated inland during the early 20th century.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0itvd0dg55": {
+      "vague": "Consider major waterways in Southeast Asia.",
+      "implicit": "Think about the river that forms a massive delta in the eastern part of the Indochinese Peninsula.",
+      "explicit": "This river flows through multiple countries before reaching the South China Sea via a large delta.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0iuucdl6e4": {
+      "vague": "Consider South American geography.",
+      "implicit": "Think about the continent where the Amazon rainforest is located.",
+      "explicit": "This nation is located on the northern coast of South America, not across the Atlantic.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0iubjtyxa9": {
+      "vague": "Consider Central Asian capitals.",
+      "implicit": "Think about the city that recently underwent a name change to honor a former leader, then reverted.",
+      "explicit": "This city was renamed to honor the first president of the nation before reverting to its previous name.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0iu9f6ryyt": {
+      "vague": "Consider landlocked nations.",
+      "implicit": "Think about an enclave surrounded by a single country in the southern part of a continent.",
+      "explicit": "This mountainous kingdom is completely encircled by the nation that hosts Cape Town.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0ivhlgn9py": {
+      "vague": "Consider East Asian capitals.",
+      "implicit": "Think about the city that serves as the hub for a nation known for its nomadic history.",
+      "explicit": "This city is the coldest capital in the world and serves as the heart of its nation.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0ivcdhbfgn": {
+      "vague": "Consider Central Asian geography.",
+      "implicit": "Think about the accessibility of this nation to the world's oceans.",
+      "explicit": "This nation is surrounded entirely by other countries, with no direct access to the sea.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0iwi64jq9q": {
+      "vague": "Consider Eastern European capitals.",
+      "implicit": "Think about the administrative center of a nation bordering Poland and Russia.",
+      "explicit": "This city is the largest in its nation and serves as the seat of the Commonwealth of Independent States.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0iwvuu2w9m": {
+      "vague": "Consider West African geography.",
+      "implicit": "Think about the coastal location of a small nation along the Gulf of Guinea.",
+      "explicit": "This nation is situated in West Africa, not on the eastern coast of the continent.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0iwixy6z9h": {
+      "vague": "Consider Central Asian urban centers.",
+      "implicit": "Think about the largest city in a nation that was formerly part of the Soviet Union.",
+      "explicit": "This city is the major hub of a nation known for its Silk Road history.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0ixb8vgank": {
+      "vague": "Consider the Horn of Africa.",
+      "implicit": "Think about the strategic coastal nation located near the Bab-el-Mandeb strait.",
+      "explicit": "This small nation serves as a vital maritime gateway at the entrance to the Red Sea.",
+      "updatedAt": "2026-12-09T05:42:53.496Z"
+    },
+    "mxbjg0ix0kd0b1t": {
+      "vague": "Consider Eastern European capitals.",
+      "implicit": "Think about the administrative center located between Romania and Ukraine.",
+      "explicit": "This city is the primary cultural and economic hub of the nation that lies between the Prut and Dniester rivers.",
+      "updatedAt": "2026-12-09T05:42:53.498Z"
+    },
+    "mxbjg0ixatahdxj": {
+      "vague": "Consider Southeast Asian islands.",
+      "implicit": "Think about the small, wealthy nation located on the northern coast of a massive island.",
+      "explicit": "This sultanate shares the island of Borneo with Malaysia and Indonesia.",
+      "updatedAt": "2026-12-09T05:42:53.498Z"
+    },
+    "mxbjg0iy01nojdl": {
+      "vague": "Consider Central Asian capitals.",
+      "implicit": "Think about the city known for its white marble architecture.",
+      "explicit": "This capital city holds the record for the highest concentration of white marble buildings in the world.",
+      "updatedAt": "2026-12-09T05:42:53.498Z"
+    },
+    "mxbjg3qky43iunh": {
+      "vague": "Consider major African water systems.",
+      "implicit": "Think about the river that flows north into the Mediterranean.",
+      "explicit": "This river is traditionally recognized as the longest in the world by most geographic sources.",
+      "updatedAt": "2026-12-09T05:42:53.498Z"
     }
   }
 }
