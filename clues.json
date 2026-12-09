@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:45:03.665Z",
+  "publishedAt": "2026-12-09T05:45:22.503Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -20288,6 +20288,150 @@
       "implicit": "They are the top three in the world.",
       "explicit": "One is in Eurasia, one is in North America, and one is in East Asia.",
       "updatedAt": "2026-12-09T05:45:03.403Z"
+    },
+    "mxbjgu2pwjhht4s": {
+      "vague": "Look at the map of Asia.",
+      "implicit": "These nations are found in the southern and western parts of the Asian continent.",
+      "explicit": "They are four distinct sovereign states all beginning with the ninth letter of the alphabet.",
+      "updatedAt": "2026-12-09T05:45:22.204Z"
+    },
+    "mxbjgu2p0o8tcvt": {
+      "vague": "Focus on the northern coast of South America.",
+      "implicit": "This region is situated north of the Amazon basin.",
+      "explicit": "The group consists of a sovereign nation, a smaller independent state, and an overseas territory of a European power.",
+      "updatedAt": "2026-12-09T05:45:22.204Z"
+    },
+    "mxbjgu2q01cz4h7": {
+      "vague": "Focus on the bottom half of South America.",
+      "implicit": "These nations are located south of the Tropic of Capricorn.",
+      "explicit": "This cluster includes the largest country on the continent and four of its neighbors to the south and west.",
+      "updatedAt": "2026-12-09T05:45:22.204Z"
+    },
+    "mxbjgu2qdwh1ouq": {
+      "vague": "Think about the world's water bodies.",
+      "implicit": "These are the massive basins that separate the continents.",
+      "explicit": "Rank these by surface area from the largest to the smallest.",
+      "updatedAt": "2026-12-09T05:45:22.204Z"
+    },
+    "mxbjgu2q2e9gqbp": {
+      "vague": "Look at the archipelago off the northwest coast of Europe.",
+      "implicit": "This group includes a large island and its smaller neighbor.",
+      "explicit": "The list comprises the sovereign republic, the kingdom occupying the larger landmass, and a self-governing dependency.",
+      "updatedAt": "2026-12-09T05:45:22.204Z"
+    },
+    "mxbjgu2r0ckjs0z": {
+      "vague": "Think about ancient meteorological mythology.",
+      "implicit": "These represent the directions from which the air currents blow.",
+      "explicit": "Identify the four mythological figures associated with the north, south, east, and west winds.",
+      "updatedAt": "2026-12-09T05:45:22.204Z"
+    },
+    "mxbjgu2rqhici7h": {
+      "vague": "Look at the Great Rift Valley area.",
+      "implicit": "These are massive, deep bodies of water in East Africa.",
+      "explicit": "Name the three largest by surface area, including the one shared by multiple nations.",
+      "updatedAt": "2026-12-09T05:45:22.204Z"
+    },
+    "mxbjgu2sup9ao19": {
+      "vague": "Look at the northwestern corner of Europe.",
+      "implicit": "This is a sovereign state composed of four distinct historical nations.",
+      "explicit": "Name the four constituent parts that form this single kingdom.",
+      "updatedAt": "2026-12-09T05:45:22.205Z"
+    },
+    "mxbjgu2tl9pejfj": {
+      "vague": "Look at Southeast Asia.",
+      "implicit": "These are the land neighbors of a long, S-shaped country.",
+      "explicit": "Name the three countries that share a land boundary with this nation.",
+      "updatedAt": "2026-12-09T05:45:22.205Z"
+    },
+    "mxbjgu2tisi7moc": {
+      "vague": "Look at the islands scattered across the Pacific.",
+      "implicit": "These are the major cultural and geographical divisions of the region.",
+      "explicit": "List the five primary sub-regions that categorize the island chains of this area.",
+      "updatedAt": "2026-12-09T05:45:22.205Z"
+    },
+    "mxbjgu2tw4n8ya7": {
+      "vague": "Look at the desert region between the Red Sea and the Persian Gulf.",
+      "implicit": "These are the primary political entities on this large peninsula.",
+      "explicit": "List the four nations that occupy the majority of this landmass.",
+      "updatedAt": "2026-12-09T05:45:22.205Z"
+    },
+    "mxbjgu2u26g4nv4": {
+      "vague": "Look at the northeastern shore of the Baltic Sea.",
+      "implicit": "These are three small nations that regained independence in the early 1990s.",
+      "explicit": "Name the three sovereign states located between Finland and Poland.",
+      "updatedAt": "2026-12-09T05:45:22.205Z"
+    },
+    "mxbjgu2uwzsod8i": {
+      "vague": "Consider the most populous nations on Earth.",
+      "implicit": "These are the five countries with the highest number of residents.",
+      "explicit": "List the top five by current total human population.",
+      "updatedAt": "2026-12-09T05:45:22.206Z"
+    },
+    "mxbjgu2vz7ikdg8": {
+      "vague": "Look at the Middle East.",
+      "implicit": "These nations have coastlines along a specific gulf.",
+      "explicit": "Name the four countries that share a border with this body of water.",
+      "updatedAt": "2026-12-09T05:45:22.206Z"
+    },
+    "mxbjgu2w7v6r7b4": {
+      "vague": "Look at the arid regions of the African continent.",
+      "implicit": "One is the world's largest hot desert, the others are in the south.",
+      "explicit": "Name the massive northern expanse and the two distinct arid regions in the southern part of the continent.",
+      "updatedAt": "2026-12-09T05:45:22.206Z"
+    },
+    "mxbjgu2x94deb8z": {
+      "vague": "Look at Central Europe.",
+      "implicit": "These are the immediate neighbors sharing a land border with a major European power.",
+      "explicit": "Name five of the nine countries that share a land boundary with this central nation.",
+      "updatedAt": "2026-12-09T05:45:22.206Z"
+    },
+    "mxbjgu2xbz9485n": {
+      "vague": "Think about the continental United States.",
+      "implicit": "These represent the standard time offsets across the country.",
+      "explicit": "List the four primary longitudinal zones used for timekeeping in the lower 48 states.",
+      "updatedAt": "2026-12-09T05:45:22.206Z"
+    },
+    "mxbjgu2ynosz593": {
+      "vague": "Look at the Malay Archipelago.",
+      "implicit": "This is the third-largest island in the world.",
+      "explicit": "Name the three nations that have territory on this specific island.",
+      "updatedAt": "2026-12-09T05:45:22.206Z"
+    },
+    "mxbjgu2y2gmrlqu": {
+      "vague": "Look at the rift valley region of East Africa.",
+      "implicit": "These are the massive freshwater bodies located in the interior.",
+      "explicit": "List the five largest by surface area within the African Great Lakes system.",
+      "updatedAt": "2026-12-09T05:45:22.206Z"
+    },
+    "mxbjgyecj3b9yb9": {
+      "vague": "Think about global geography.",
+      "implicit": "These landmasses are located entirely south of the equator.",
+      "explicit": "Name the two major landmasses that do not cross the zero-degree latitude line.",
+      "updatedAt": "2026-12-09T05:45:22.206Z"
+    },
+    "mxbjgyeef11pdjj": {
+      "vague": "Think about the longest watercourses on the planet.",
+      "implicit": "These are the primary arteries of Africa, South America, and Asia.",
+      "explicit": "Name the top three global rivers ranked by total length.",
+      "updatedAt": "2026-12-09T05:45:22.207Z"
+    },
+    "mxbjgyehbwkjxc6": {
+      "vague": "Look at the border between the USA and Canada.",
+      "implicit": "These are five interconnected massive freshwater bodies.",
+      "explicit": "List the five lakes that form this famous North American system.",
+      "updatedAt": "2026-12-09T05:45:22.207Z"
+    },
+    "mxbjgyekgg9vfcd": {
+      "vague": "Look at the northeastern coast of Europe.",
+      "implicit": "These three nations share a history of Soviet occupation and Baltic Sea access.",
+      "explicit": "Name the three sovereign states situated between the Gulf of Finland and the Kaliningrad exclave.",
+      "updatedAt": "2026-12-09T05:45:22.207Z"
+    },
+    "mxbjgyemynu1y6g": {
+      "vague": "Look at Western Europe.",
+      "implicit": "This country has the most land neighbors in the European Union.",
+      "explicit": "Name the eight distinct sovereign entities that share a land border with this nation.",
+      "updatedAt": "2026-12-09T05:45:22.207Z"
     }
   }
 }
