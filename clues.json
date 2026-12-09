@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:45:40.906Z",
+  "publishedAt": "2026-12-09T05:45:59.768Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -20552,6 +20552,150 @@
       "implicit": "The region lies between the Black Sea and the Caspian Sea.",
       "explicit": "Think of the three sovereign states located in this specific mountain range.",
       "updatedAt": "2026-12-09T05:45:40.320Z"
+    },
+    "mxbjgyfgfe98g8o": {
+      "vague": "Consider the waterway separating Africa from the Arabian Peninsula.",
+      "implicit": "Look at the nations surrounding this narrow sea.",
+      "explicit": "Include territories from both the African and Asian continents along this specific maritime corridor.",
+      "updatedAt": "2026-12-09T05:45:59.512Z"
+    },
+    "mxbjgyfh09sisol": {
+      "vague": "Think about the largest nation by surface area.",
+      "implicit": "Consider the vast stretch from Eastern Europe across Northern Asia.",
+      "explicit": "Identify the numerous neighbors spanning from the Baltic region to the Pacific coast.",
+      "updatedAt": "2026-12-09T05:45:59.512Z"
+    },
+    "mxbjgyfi67fq2w4": {
+      "vague": "Think of the region in Northern Europe.",
+      "implicit": "These nations share historical, cultural, and linguistic ties.",
+      "explicit": "Include the five sovereign states associated with the peninsula and surrounding islands in the far north.",
+      "updatedAt": "2026-12-09T05:45:59.512Z"
+    },
+    "mxbjgyfjpvrezx6": {
+      "vague": "Look at Southeast Asia.",
+      "implicit": "Consider the neighbors surrounding the nation shaped like an elephant head.",
+      "explicit": "Identify the four nations that share a land boundary with this kingdom.",
+      "updatedAt": "2026-12-09T05:45:59.512Z"
+    },
+    "mxbjgyflwxqpw26": {
+      "vague": "Consider the sea surrounded by Northern and Central Europe.",
+      "implicit": "Think of the nations that have coastlines along this inland sea.",
+      "explicit": "Name the nine sovereign states that touch this specific European basin.",
+      "updatedAt": "2026-12-09T05:45:59.513Z"
+    },
+    "mxbjgyfm99swhht": {
+      "vague": "Look at the North American continent.",
+      "implicit": "Consider the nations immediately north and south of this country.",
+      "explicit": "Identify the three sovereign states that share a land border with this Latin American nation.",
+      "updatedAt": "2026-12-09T05:45:59.513Z"
+    },
+    "mxbjgyfnm75p4bc": {
+      "vague": "Consider the region below the Himalayas.",
+      "implicit": "These nations are part of a specific geopolitical association in the southern part of the continent.",
+      "explicit": "List the eight sovereign states that comprise this specific regional grouping.",
+      "updatedAt": "2026-12-09T05:45:59.513Z"
+    },
+    "mxbjgyfnkp5f18h": {
+      "vague": "Consider the geography of this island continent.",
+      "implicit": "Think about its isolation from other landmasses.",
+      "explicit": "Confirm the number of land borders this sovereign nation possesses.",
+      "updatedAt": "2026-12-09T05:45:59.513Z"
+    },
+    "mxbjgyfo7t4pk8b": {
+      "vague": "Look at the North American continent.",
+      "implicit": "Consider the nation located directly to the south.",
+      "explicit": "Identify the single sovereign state that shares a land boundary with this northern country.",
+      "updatedAt": "2026-12-09T05:45:59.513Z"
+    },
+    "mxbjgyfo0azmrq7": {
+      "vague": "Look at the Iberian Peninsula.",
+      "implicit": "Consider the neighbors on the peninsula and across the strait.",
+      "explicit": "Identify the four distinct sovereign entities that touch this European nation.",
+      "updatedAt": "2026-12-09T05:45:59.513Z"
+    },
+    "mxbjgyfpnzfibfp": {
+      "vague": "Consider the geography of this archipelago.",
+      "implicit": "Think about the surrounding bodies of water.",
+      "explicit": "Confirm the number of land borders this island nation possesses.",
+      "updatedAt": "2026-12-09T05:45:59.514Z"
+    },
+    "mxbjgyfq4jemwrn": {
+      "vague": "Look at the western edge of South America.",
+      "implicit": "Consider the neighbors along the Andes mountains.",
+      "explicit": "Identify the three nations that share a land boundary with this long, thin country.",
+      "updatedAt": "2026-12-09T05:45:59.514Z"
+    },
+    "mxbjgyfrmljdsqx": {
+      "vague": "Think of the bridge between Europe and Asia.",
+      "implicit": "Consider the many neighbors surrounding this transcontinental nation.",
+      "explicit": "List the eight sovereign states that share a land border with this republic.",
+      "updatedAt": "2026-12-09T05:45:59.514Z"
+    },
+    "mxbjgyfr83bmb5n": {
+      "vague": "Look at the southern tip of the African continent.",
+      "implicit": "Consider the nations surrounding this country, including those entirely enclosed by it.",
+      "explicit": "List the six sovereign states that share a land border with this nation.",
+      "updatedAt": "2026-12-09T05:45:59.514Z"
+    },
+    "mxbjgyfszg1xs77": {
+      "vague": "Look at West Africa.",
+      "implicit": "Consider the nations surrounding this populous country.",
+      "explicit": "List the four sovereign states that share a land boundary with this nation.",
+      "updatedAt": "2026-12-09T05:45:59.515Z"
+    },
+    "mxbjgyfsdtpzjse": {
+      "vague": "Look at the Scandinavian Peninsula.",
+      "implicit": "Consider the neighbors to the east and northeast.",
+      "explicit": "Identify the three sovereign states that share a land border with this nation.",
+      "updatedAt": "2026-12-09T05:45:59.515Z"
+    },
+    "mxbjgyfuxs1y71h": {
+      "vague": "Look at the northeast corner of Africa.",
+      "implicit": "Consider the neighbors across the desert and the sea border.",
+      "explicit": "List the three sovereign states that share a land boundary with this nation.",
+      "updatedAt": "2026-12-09T05:45:59.515Z"
+    },
+    "mxbjh2l3xoexwwa": {
+      "vague": "Consider the warm end of the light spectrum.",
+      "implicit": "These are the first three hues seen in the traditional sequence.",
+      "explicit": "Name the trio of colors that start the sequence before green.",
+      "updatedAt": "2026-12-09T05:45:59.515Z"
+    },
+    "mxbjh2l68ahem8y": {
+      "vague": "Think of the basic points used for navigation.",
+      "implicit": "These are the primary compass headings.",
+      "explicit": "List the four standard points of the compass.",
+      "updatedAt": "2026-12-09T05:45:59.515Z"
+    },
+    "mxbjh2ldr6o9xfh": {
+      "vague": "Consider the North American and Arctic neighbors.",
+      "implicit": "Think of the countries touching the borders of the USA.",
+      "explicit": "Name the three sovereign states that share a land border with this nation.",
+      "updatedAt": "2026-12-09T05:45:59.516Z"
+    },
+    "mxbjh2lgy9b0iyl": {
+      "vague": "Think of the largest nations by geographic extent.",
+      "implicit": "These are the top three in terms of total area.",
+      "explicit": "List the three sovereign states that occupy the most square kilometers on Earth.",
+      "updatedAt": "2026-12-09T05:45:59.516Z"
+    },
+    "mxbjh2lib4po3kz": {
+      "vague": "Look at the major administrative divisions of the most populous US city.",
+      "implicit": "These are the five distinct sections of the metropolis.",
+      "explicit": "Name the five administrative divisions that make up this city.",
+      "updatedAt": "2026-12-09T05:45:59.516Z"
+    },
+    "mxbjh2lln277s69": {
+      "vague": "Look for the smallest sovereign states by territory.",
+      "implicit": "These are the micro-nations at the bottom of the size list.",
+      "explicit": "List the four sovereign states with the smallest total land area in the world.",
+      "updatedAt": "2026-12-09T05:45:59.516Z"
+    },
+    "mxbjh2lpwp38x8j": {
+      "vague": "Look at the main landmasses of this East Asian archipelago.",
+      "implicit": "These are the primary islands that form the bulk of the nation.",
+      "explicit": "List the four largest islands that comprise the majority of this country's land.",
+      "updatedAt": "2026-12-09T05:45:59.516Z"
     }
   }
 }
