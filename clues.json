@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T05:32:21.814Z",
+  "publishedAt": "2026-12-09T05:32:33.459Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -14648,6 +14648,150 @@
       "implicit": "They rely on host cells to function.",
       "explicit": "They lack the machinery to synthesize their own proteins.",
       "updatedAt": "2026-12-09T05:32:21.570Z"
+    },
+    "mxbj9csqvuin3zs": {
+      "vague": "Consider the elemental composition of minerals.",
+      "implicit": "Think about the allotropes of the element with atomic number six.",
+      "explicit": "It is a crystalline structure composed entirely of a single non-metallic element.",
+      "updatedAt": "2026-12-09T05:32:33.243Z"
+    },
+    "mxbj9csrnvmrhvb": {
+      "vague": "Think about the physical state of the Earth's interior layers.",
+      "implicit": "Consider the behavior of rock under high pressure and temperature.",
+      "explicit": "Despite high temperatures, this layer exhibits plastic deformation rather than a free-flowing fluid state.",
+      "updatedAt": "2026-12-09T05:32:33.243Z"
+    },
+    "mxbj9cssnya3ywd": {
+      "vague": "Consider the nature of space and motion.",
+      "implicit": "Think about how velocity affects the perception of duration.",
+      "explicit": "Experimental data confirms that clocks move at different rates depending on their relative speed.",
+      "updatedAt": "2026-12-09T05:32:33.243Z"
+    },
+    "mxbj9cssqtdpgbs": {
+      "vague": "Consider the fundamental building blocks of matter.",
+      "implicit": "Think about the mechanism that gives mass to elementary entities.",
+      "explicit": "It is an excitation of a field that confirms the standard model of physics.",
+      "updatedAt": "2026-12-09T05:32:33.243Z"
+    },
+    "mxbj9cstttozi33": {
+      "vague": "Consider the laws of thermodynamics.",
+      "implicit": "Think about the limit of thermal energy reduction.",
+      "explicit": "The third law of thermodynamics prevents the attainment of a state where entropy is zero.",
+      "updatedAt": "2026-12-09T05:32:33.243Z"
+    },
+    "mxbj9csts4gl9km": {
+      "vague": "Consider the properties of light.",
+      "implicit": "Think about the rest energy of a gauge boson.",
+      "explicit": "It travels at the universal speed limit because it lacks intrinsic rest mass.",
+      "updatedAt": "2026-12-09T05:32:33.243Z"
+    },
+    "mxbj9csumgiw0tp": {
+      "vague": "Consider the behavior of objects at the subatomic scale.",
+      "implicit": "Think about crossing barriers that would be impassable in classical mechanics.",
+      "explicit": "Wave-particle duality allows entities to pass through potential energy barriers.",
+      "updatedAt": "2026-12-09T05:32:33.243Z"
+    },
+    "mxbja3bqwzy4wq7": {
+      "vague": "Think of an iconic English playwright.",
+      "implicit": "He is the most famous figure of the Elizabethan era.",
+      "explicit": "He is the Bard of Avon, known for his tragedies and comedies.",
+      "updatedAt": "2026-12-09T05:32:33.244Z"
+    },
+    "mxbja3bswzfqdbb": {
+      "vague": "Consider a classic American novel set in the 1920s.",
+      "implicit": "The story revolves around a wealthy man obsessed with a past love.",
+      "explicit": "The title shares the name of the mysterious millionaire protagonist.",
+      "updatedAt": "2026-12-09T05:32:33.244Z"
+    },
+    "mxbja3bu1iruhuc": {
+      "vague": "Think of a legendary nautical animal.",
+      "implicit": "The creature is the central focus of a famous obsession-driven maritime journey.",
+      "explicit": "The title uses the name of the creature itself, which is a giant white marine mammal.",
+      "updatedAt": "2026-12-09T05:32:33.244Z"
+    },
+    "mxbja3bubnwrkh9": {
+      "vague": "Think of a seminal work of dystopian fiction.",
+      "implicit": "It portrays a surveillance state ruled by a figurehead known as Big Brother.",
+      "explicit": "The title is a year that represents a future that has now passed.",
+      "updatedAt": "2026-12-09T05:32:33.244Z"
+    },
+    "mxbja3bvdgdozws": {
+      "vague": "Think of a famous 19th-century American humorist.",
+      "implicit": "He is known for his stories about life along the Mississippi River.",
+      "explicit": "His real name was Samuel Clemens.",
+      "updatedAt": "2026-12-09T05:32:33.244Z"
+    },
+    "mxbja3bvxigmll0": {
+      "vague": "Think of a fictional investigator.",
+      "implicit": "He resides at 221B Baker Street.",
+      "explicit": "He is known for his keen observation and his companion, Dr. Watson.",
+      "updatedAt": "2026-12-09T05:32:33.245Z"
+    },
+    "mxbja3bwdd1rwif": {
+      "vague": "Think of a dark, gothic American poet.",
+      "implicit": "He is famous for his melancholic and macabre themes.",
+      "explicit": "He wrote about a talking bird that repeatedly says a single word.",
+      "updatedAt": "2026-12-09T05:32:33.245Z"
+    },
+    "mxbja3bxshkc9qk": {
+      "vague": "Think of a legendary fantasy realm.",
+      "implicit": "It is the primary setting for J.R.R. Tolkien's epic stories.",
+      "explicit": "This fictional world is inhabited by hobbits, elves, and dwarves.",
+      "updatedAt": "2026-12-09T05:32:33.245Z"
+    },
+    "mxbja3bx4c5efig": {
+      "vague": "Think of a classic American coming-of-age novel.",
+      "implicit": "It follows the lives of four sisters during the Civil War era.",
+      "explicit": "The author is the daughter of a transcendentalist philosopher.",
+      "updatedAt": "2026-12-09T05:32:33.245Z"
+    },
+    "mxbja3bypl6uesx": {
+      "vague": "Think of a modern British fantasy series.",
+      "implicit": "The story follows a young boy discovering his magical heritage.",
+      "explicit": "The author is a billionaire writer who started the series in the 90s.",
+      "updatedAt": "2026-12-09T05:32:33.245Z"
+    },
+    "mxbja3byjz67otj": {
+      "vague": "Think of the administrative division in a dystopian novel.",
+      "implicit": "It is the region encompassing Great Britain in the state of Oceania.",
+      "explicit": "It is the primary setting where the protagonist works for the Ministry of Truth.",
+      "updatedAt": "2026-12-09T05:32:33.246Z"
+    },
+    "mxbja3bzdh6qqqu": {
+      "vague": "Think of a mid-20th-century American novel.",
+      "implicit": "It is a quintessential story about teenage angst and alienation.",
+      "explicit": "The main character is Holden Caulfield.",
+      "updatedAt": "2026-12-09T05:32:33.246Z"
+    },
+    "mxbja3bzsphlxah": {
+      "vague": "Think of a hero from ancient Greek mythology.",
+      "implicit": "He spent ten years trying to return home after a major war.",
+      "explicit": "He is the king of Ithaca and the central figure of Homer's epic poem.",
+      "updatedAt": "2026-12-09T05:32:33.246Z"
+    },
+    "mxbja3bz562csjg": {
+      "vague": "Think of a foundational work of science fiction.",
+      "implicit": "It was written by a female author during a summer in Switzerland.",
+      "explicit": "The story concerns a scientist who creates a sentient being from scavenged parts.",
+      "updatedAt": "2026-12-09T05:32:33.246Z"
+    },
+    "mxbja3c025tfn7o": {
+      "vague": "Think of the beginning of a famous magical series.",
+      "implicit": "It introduces a young boy to a hidden school for wizards.",
+      "explicit": "The title refers to a legendary object sought by the protagonist.",
+      "updatedAt": "2026-12-09T05:32:33.246Z"
+    },
+    "mxbja3c0ypjtgap": {
+      "vague": "Think of a short, powerful American novel.",
+      "implicit": "It features a fisherman's struggle with a giant marlin.",
+      "explicit": "The author is known for his sparse, masculine prose and adventurous life.",
+      "updatedAt": "2026-12-09T05:32:33.246Z"
+    },
+    "mxbja3c1hc26uag": {
+      "vague": "Think of a famous 19th-century Irish playwright.",
+      "implicit": "He was known for his wit and his only novel.",
+      "explicit": "The story is about a man whose portrait ages while he remains young.",
+      "updatedAt": "2026-12-09T05:32:33.246Z"
     }
   }
 }
