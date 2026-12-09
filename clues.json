@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Plus Clues",
   "version": 1,
-  "publishedAt": "2026-12-09T06:26:46.661Z",
+  "publishedAt": "2026-12-09T06:26:59.172Z",
   "clues": {
     "mxbaaemdvr4ch3c": {
       "vague": "Consider parts of speech.",
@@ -38486,6 +38486,156 @@
       "implicit": "The two terms have distinct definitions and spellings.",
       "explicit": "One term implies correctness, the other implies an error.",
       "updatedAt": "2026-12-09T06:26:46.395Z"
+    },
+    "mxbkr6oipssnj5w": {
+      "vague": "Consider the definition of weight.",
+      "implicit": "Think about the mass of the two items compared to the unit of measurement.",
+      "explicit": "Both items are measured by the exact same unit, so their weight is identical.",
+      "updatedAt": "2026-12-09T06:26:58.880Z"
+    },
+    "mxbkr6olqu2korm": {
+      "vague": "Consider the environment where these animals live.",
+      "implicit": "Think about how marine life maintains hydration.",
+      "explicit": "Osmosis requires these creatures to constantly intake fluid to manage salinity.",
+      "updatedAt": "2026-12-09T06:26:58.880Z"
+    },
+    "mxbkr6omlsr2jpm": {
+      "vague": "Consider the timeline of events.",
+      "implicit": "Think about the relationship status of the person mentioned.",
+      "explicit": "A person who has a widow cannot be alive to marry anyone.",
+      "updatedAt": "2026-12-09T06:26:58.881Z"
+    },
+    "mxbkr6onmeh7fvq": {
+      "vague": "Consider the status of the people involved.",
+      "implicit": "Focus on the condition of those who survived the event.",
+      "explicit": "People who are still living do not require a burial.",
+      "updatedAt": "2026-12-09T06:26:58.881Z"
+    },
+    "mxbkr6op91zvfl6": {
+      "vague": "Think about the calendar.",
+      "implicit": "Consider leap years.",
+      "explicit": "Every four years, this month gains an extra day.",
+      "updatedAt": "2026-12-09T06:26:58.881Z"
+    },
+    "mxbkr6oqo509dw6": {
+      "vague": "Think about the duration of months.",
+      "implicit": "Consider if the minimum length of a month covers this number.",
+      "explicit": "Every single month in the calendar has at least this many days.",
+      "updatedAt": "2026-12-09T06:26:58.881Z"
+    },
+    "mxbkr6ori0y9ysi": {
+      "vague": "Consider the purpose of a reference book.",
+      "implicit": "Think about how a book defines its own contents.",
+      "explicit": "Standard reference books contain their own name as a primary entry.",
+      "updatedAt": "2026-12-09T06:26:58.881Z"
+    },
+    "mxbkr6os5y77us5": {
+      "vague": "Think about physical positioning.",
+      "implicit": "Consider a circular arrangement.",
+      "explicit": "If two people stand back-to-back, they are both behind each other.",
+      "updatedAt": "2026-12-09T06:26:58.881Z"
+    },
+    "mxbkr6oujh7w3mv": {
+      "vague": "Think about European geography.",
+      "implicit": "Identify the primary city associated with the country mentioned.",
+      "explicit": "The city named is the capital of the United Kingdom, not the country in question.",
+      "updatedAt": "2026-12-09T06:26:58.881Z"
+    },
+    "mxbkr6oulvayzur": {
+      "vague": "Consider global geography.",
+      "implicit": "Think about the poles where these animals reside.",
+      "explicit": "These two species live at opposite ends of the Earth and never meet.",
+      "updatedAt": "2026-12-09T06:26:58.881Z"
+    },
+    "mxbkr6owarteogx": {
+      "vague": "Think about the definition of a hole.",
+      "implicit": "Consider if a hole can be partial.",
+      "explicit": "A hole that is not all the way through is simply an indentation or a dent.",
+      "updatedAt": "2026-12-09T06:26:58.882Z"
+    },
+    "mxbkr6owuonfkp2": {
+      "vague": "Think about celestial mechanics.",
+      "implicit": "Consider the direction of the Earth's rotation.",
+      "explicit": "The light source appears in the direction opposite to the west.",
+      "updatedAt": "2026-12-09T06:26:58.882Z"
+    },
+    "mxbkr6oxjcczt6v": {
+      "vague": "Consider historical trade customs.",
+      "implicit": "Think about why extra items were added to a standard unit.",
+      "explicit": "Tradition dictated adding one extra item to a set of twelve to avoid penalties.",
+      "updatedAt": "2026-12-09T06:26:58.883Z"
+    },
+    "mxbkr6oyb4e5u9z": {
+      "vague": "Think about the names of days.",
+      "implicit": "Consider terms like yesterday, today, and tomorrow.",
+      "explicit": "The names of the days are not restricted to the specific ones mentioned in the prompt.",
+      "updatedAt": "2026-12-09T06:26:58.883Z"
+    },
+    "mxbkr6ozffj6wrk": {
+      "vague": "Think about logical self-reference.",
+      "implicit": "If the answer were affirmative, it would contradict the statement.",
+      "explicit": "A negative response to this inquiry creates a logical paradox.",
+      "updatedAt": "2026-12-09T06:26:58.883Z"
+    },
+    "mxbkr6p08vs4lss": {
+      "vague": "Think about the sequence of actions.",
+      "implicit": "Consider what must be activated before anything else can be illuminated.",
+      "explicit": "You must strike the source of the flame before you can illuminate a lamp or candle.",
+      "updatedAt": "2026-12-09T06:26:58.883Z"
+    },
+    "mxbkr6p1yhizcds": {
+      "vague": "Think about agricultural products.",
+      "implicit": "Consider the source of common breakfast beverages.",
+      "explicit": "The animal mentioned provides dairy, not citrus products.",
+      "updatedAt": "2026-12-09T06:26:58.883Z"
+    },
+    "mxbkr6p2wnxqll0": {
+      "vague": "Think about language statistics.",
+      "implicit": "Consider frequency analysis of written text.",
+      "explicit": "This specific vowel appears more often than any other character in standard writing.",
+      "updatedAt": "2026-12-09T06:26:58.883Z"
+    },
+    "mxbkr6p48848t3q": {
+      "vague": "Think about biological classification.",
+      "implicit": "Consider the traits of flightless animals.",
+      "explicit": "Despite its inability to fly, it is taxonomically categorized as an avian.",
+      "updatedAt": "2026-12-09T06:26:58.883Z"
+    },
+    "mxbkr6p4tcyyt5j": {
+      "vague": "Think about physical properties in water.",
+      "implicit": "Consider what happens to objects when submerged.",
+      "explicit": "An object becomes saturated and changes its state of dryness upon entering the water.",
+      "updatedAt": "2026-12-09T06:26:58.884Z"
+    },
+    "mxbkr6p54m4fcur": {
+      "vague": "Think about time units.",
+      "implicit": "Consider the standard measurement of a minute.",
+      "explicit": "The conversion between these two units is a universal constant.",
+      "updatedAt": "2026-12-09T06:26:58.884Z"
+    },
+    "mxbkr6p6azut19y": {
+      "vague": "Think about chronological order.",
+      "implicit": "Consider the lifespan of a person.",
+      "explicit": "Birth must precede death in a standard timeline.",
+      "updatedAt": "2026-12-09T06:26:58.884Z"
+    },
+    "mxbkr6p7bks4gmp": {
+      "vague": "Think about anatomy.",
+      "implicit": "Consider the movement style of reptiles.",
+      "explicit": "These creatures move by slithering because they lack limbs.",
+      "updatedAt": "2026-12-09T06:26:58.884Z"
+    },
+    "mxbkr6p80nbarmw": {
+      "vague": "Think about philosophical logic.",
+      "implicit": "Consider the comparison between nothing and a positive state.",
+      "explicit": "If nothing is better than happiness, then happiness is the best thing.",
+      "updatedAt": "2026-12-09T06:26:58.884Z"
+    },
+    "mxbkr6p8gubcx50": {
+      "vague": "Think about biology.",
+      "implicit": "Consider which gender of the species lays eggs.",
+      "explicit": "The animal mentioned is male and therefore incapable of laying eggs.",
+      "updatedAt": "2026-12-09T06:26:58.884Z"
     }
   }
 }
