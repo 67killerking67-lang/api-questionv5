@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Accepted Answers",
   "version": 1,
-  "publishedAt": "2026-12-08T10:39:10.142Z",
+  "publishedAt": "2026-12-10T02:35:27.217Z",
   "acceptedAnswers": [
     {
       "questionId": "mxbe3cfhahiis1e",
@@ -50901,6 +50901,9551 @@
             "Half rhyme",
             "Near rhyme"
           ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgsb23gzzzuvw8",
+      "accepted": [
+        {
+          "answer": "or",
+          "aliases": [
+            "either"
+          ]
+        },
+        {
+          "answer": "so",
+          "aliases": [
+            "therefore"
+          ]
+        },
+        {
+          "answer": "yet",
+          "aliases": [
+            "nevertheless"
+          ]
+        },
+        {
+          "answer": "for",
+          "aliases": [
+            "because"
+          ]
+        },
+        {
+          "answer": "nor",
+          "aliases": [
+            "neither"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgsb3cn91hpx2e",
+      "accepted": [
+        {
+          "answer": "Pronoun",
+          "aliases": [
+            "Personal pronoun"
+          ]
+        },
+        {
+          "answer": "Preposition",
+          "aliases": [
+            "Prepositions"
+          ]
+        },
+        {
+          "answer": "Conjunction",
+          "aliases": [
+            "Conjunctions"
+          ]
+        },
+        {
+          "answer": "Interjection",
+          "aliases": [
+            "Exclamation"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgsb7mwadwicv0",
+      "accepted": [
+        {
+          "answer": "Nor",
+          "aliases": [
+            "neither"
+          ]
+        },
+        {
+          "answer": "But",
+          "aliases": [
+            "yet"
+          ]
+        },
+        {
+          "answer": "Or",
+          "aliases": [
+            "alternatively"
+          ]
+        },
+        {
+          "answer": "So",
+          "aliases": [
+            "therefore"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtckvlyww8mw8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtckw764madf1",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtckwr1bu2jio",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtckxffd8xriy",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtcl14alvhbw9",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtcl1jsey8dvy",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtcl1y8wa0p57",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtcl2cwshumci",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtcl2s3topw9g",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtclamrpe9b0t",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtclbe2l2wiex",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtclcocitwgoq",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtcldh0or9qj3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtdl0fat0gxq1",
+      "accepted": [
+        {
+          "answer": "Quark",
+          "aliases": [
+            "Up quark",
+            "Down quark"
+          ]
+        },
+        {
+          "answer": "Neutrino",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtdl0zd0n7nix",
+      "accepted": [
+        {
+          "answer": "Spin",
+          "aliases": [
+            "Spin projection"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtdl1ij26kdzf",
+      "accepted": [
+        {
+          "answer": "Ensemble",
+          "aliases": []
+        },
+        {
+          "answer": "QBism",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtdl1zzt52hga",
+      "accepted": [
+        {
+          "answer": "Z boson",
+          "aliases": []
+        },
+        {
+          "answer": "Higgs boson",
+          "aliases": [
+            "Higgs"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtdl2hl6e8a35",
+      "accepted": [
+        {
+          "answer": "Pauli-Y",
+          "aliases": []
+        },
+        {
+          "answer": "Pauli-Z",
+          "aliases": []
+        },
+        {
+          "answer": "Phase",
+          "aliases": [
+            "S gate"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtdnc4zocpnul",
+      "accepted": [
+        {
+          "answer": "BallSocketConstraint",
+          "aliases": [
+            "BallSocket"
+          ]
+        },
+        {
+          "answer": "RodConstraint",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtsl2adlale6g",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtsl3f9f8xp43",
+      "accepted": [
+        {
+          "answer": "Exclamation point",
+          "aliases": [
+            "Exclamation mark"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtsr9r96dk8w3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtsyoja37a3s1",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtsyprxq08hca",
+      "accepted": [
+        {
+          "answer": "Ode",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtsyy2aljqv9s",
+      "accepted": [
+        {
+          "answer": "Mesopotamia",
+          "aliases": [
+            "Sumer"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtt6f3rwpi7ah",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtt6gcdwg9gc3",
+      "accepted": [
+        {
+          "answer": "Drama",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgttjwjna1fvuk",
+      "accepted": [
+        {
+          "answer": "Adverb",
+          "aliases": []
+        },
+        {
+          "answer": "Pronoun",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtu3tx6fbypnr",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtwixexebr4a2",
+      "accepted": [
+        {
+          "answer": "Drama",
+          "aliases": [
+            "plays"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtxfrmlw1hbh5",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgtxtbsk0swxy0",
+      "accepted": [
+        {
+          "answer": "Dactyl",
+          "aliases": [
+            "Spondee"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtydpyqxwthet",
+      "accepted": [
+        {
+          "answer": "Reflexive",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtydqxkp9feq1",
+      "accepted": [
+        {
+          "answer": "Second-person",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtydrr05edr92",
+      "accepted": [
+        {
+          "answer": "Memoir",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtye0egdppmdx",
+      "accepted": [
+        {
+          "answer": "China",
+          "aliases": [
+            "Yellow River"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgtzzaly2wsj2c",
+      "accepted": [
+        {
+          "answer": "Dactylic",
+          "aliases": [
+            "Spondaic"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu0czbfys47bt",
+      "accepted": [
+        {
+          "answer": "Omniscient",
+          "aliases": [
+            "Limited"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu1ocvbb6zp19",
+      "accepted": [
+        {
+          "answer": "Omniscient",
+          "aliases": []
+        },
+        {
+          "answer": "Limited",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu1odpxblwmeo",
+      "accepted": [
+        {
+          "answer": "Memoir",
+          "aliases": []
+        },
+        {
+          "answer": "Article",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu324a8w6e95b",
+      "accepted": [
+        {
+          "answer": "Collective",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu3256hxv18n2",
+      "accepted": [
+        {
+          "answer": "Man vs Society",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu32611aotfzd",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgu39o443d5bk9",
+      "accepted": [
+        {
+          "answer": "Dactylic",
+          "aliases": [
+            "Spondaic"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu3glzcgsbqt7",
+      "accepted": [
+        {
+          "answer": "She",
+          "aliases": []
+        },
+        {
+          "answer": "It",
+          "aliases": []
+        },
+        {
+          "answer": "We",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu52d150ru9i4",
+      "accepted": [
+        {
+          "answer": "Man vs Society",
+          "aliases": []
+        },
+        {
+          "answer": "Person vs Fate",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu7ur2jqln5ri",
+      "accepted": [
+        {
+          "answer": "Thesis",
+          "aliases": [
+            "argument"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu7v0hiwrgygm",
+      "accepted": [
+        {
+          "answer": "Renaissance",
+          "aliases": [
+            "Early Modern"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu7v19psfohpy",
+      "accepted": [
+        {
+          "answer": "Militarism",
+          "aliases": [
+            "Arms race"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu7v1tcqmgjut",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu7v526k3tlhn",
+      "accepted": [
+        {
+          "answer": "Rectangle",
+          "aliases": [
+            "box"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu7v5q8nev9ef",
+      "accepted": [
+        {
+          "answer": "Reflex",
+          "aliases": [
+            "straight"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu7v68odfabsx",
+      "accepted": [
+        {
+          "answer": "Division",
+          "aliases": [
+            "splitting"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu7v6pqieyonq",
+      "accepted": [
+        {
+          "answer": "Complex",
+          "aliases": [
+            "imaginary"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgu87l2qplqzv4",
+      "accepted": [
+        {
+          "answer": "Contrapositive",
+          "aliases": [
+            "Reductio"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvaso56iphz51",
+      "accepted": [
+        {
+          "answer": "Abstract",
+          "aliases": []
+        },
+        {
+          "answer": "Concrete",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvaso8pm2p8xv",
+      "accepted": [
+        {
+          "answer": "Conditional",
+          "aliases": []
+        },
+        {
+          "answer": "Interrogative",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvasod1u3hktc",
+      "accepted": [
+        {
+          "answer": "Man vs Society",
+          "aliases": []
+        },
+        {
+          "answer": "Man vs Technology",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvaspil36ytsm",
+      "accepted": [
+        {
+          "answer": "North America",
+          "aliases": []
+        },
+        {
+          "answer": "South America",
+          "aliases": []
+        },
+        {
+          "answer": "Australia",
+          "aliases": []
+        },
+        {
+          "answer": "Antarctica",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvaspjrplfngw",
+      "accepted": [
+        {
+          "answer": "Mesopotamian",
+          "aliases": []
+        },
+        {
+          "answer": "Maya",
+          "aliases": []
+        },
+        {
+          "answer": "Inca",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvasplrv1b8vo",
+      "accepted": [
+        {
+          "answer": "Hungary",
+          "aliases": []
+        },
+        {
+          "answer": "Romania",
+          "aliases": []
+        },
+        {
+          "answer": "Bulgaria",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvaspobb6bi5s",
+      "accepted": [
+        {
+          "answer": "Bull Run",
+          "aliases": [
+            "Manassas"
+          ]
+        },
+        {
+          "answer": "Vicksburg",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvaspr0jxj6k5",
+      "accepted": [
+        {
+          "answer": "Xi'an",
+          "aliases": [
+            "Chang'an"
+          ]
+        },
+        {
+          "answer": "Dunhuang",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvasqgcfubepv",
+      "accepted": [
+        {
+          "answer": "two, four, six",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvasql4au06mx",
+      "accepted": [
+        {
+          "answer": "7",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvasqslic0c4m",
+      "accepted": [
+        {
+          "answer": "Right",
+          "aliases": []
+        },
+        {
+          "answer": "Obtuse",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvasqupv839ju",
+      "accepted": [
+        {
+          "answer": "Secant",
+          "aliases": []
+        },
+        {
+          "answer": "Cosecant",
+          "aliases": []
+        },
+        {
+          "answer": "Cotangent",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvasqv78lx495",
+      "accepted": [
+        {
+          "answer": "Hyperbola",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb17lwhfylzv",
+      "accepted": [
+        {
+          "answer": "Complex",
+          "aliases": [
+            "compound-complex"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb17lserugem",
+      "accepted": [
+        {
+          "answer": "Non-fiction",
+          "aliases": [
+            "prose"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb17mw1t7qsw",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvb181s7dh3uc",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": [
+            "Argos"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb182v3qx6gi",
+      "accepted": [
+        {
+          "answer": "Italy",
+          "aliases": [
+            "Hungary"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb182jpvgwms",
+      "accepted": [
+        {
+          "answer": "Bjorn Ironside",
+          "aliases": [
+            "Harald Hardrada"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb182hx2g7zq",
+      "accepted": [
+        {
+          "answer": "Shah Jahan",
+          "aliases": [
+            "Humayun"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb182n4zu1ax",
+      "accepted": [
+        {
+          "answer": "Robespierre",
+          "aliases": [
+            "Saint-Just"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb186gznd5yq",
+      "accepted": [
+        {
+          "answer": "7",
+          "aliases": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb186gtvw3g7",
+      "accepted": [
+        {
+          "answer": "16",
+          "aliases": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb186hlupveo",
+      "accepted": [
+        {
+          "answer": "Right",
+          "aliases": [
+            "Acute"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb186qrj2etp",
+      "accepted": [
+        {
+          "answer": "Secant",
+          "aliases": [
+            "Cosecant"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvb1860cmre1g",
+      "accepted": [
+        {
+          "answer": "3",
+          "aliases": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbb3c7nfchtd",
+      "accepted": [
+        {
+          "answer": "Man vs Society",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbb3lhbzp1qn",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvbb3ma7ip2ln",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvbb3mnj4qhyh",
+      "accepted": [
+        {
+          "answer": "Qin",
+          "aliases": []
+        },
+        {
+          "answer": "Song",
+          "aliases": []
+        },
+        {
+          "answer": "Qing",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbb3n6203o5h",
+      "accepted": [
+        {
+          "answer": "Borodino",
+          "aliases": []
+        },
+        {
+          "answer": "Jena",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbb3pjbfdkpc",
+      "accepted": [
+        {
+          "answer": "7",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbb3pzjvdts2",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvbb3p75akfof",
+      "accepted": [
+        {
+          "answer": "Rhombus",
+          "aliases": []
+        },
+        {
+          "answer": "Parallelogram",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjs1vfql66q",
+      "accepted": [
+        {
+          "answer": "Abstract",
+          "aliases": [
+            "concrete"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjs2oohwatv",
+      "accepted": [
+        {
+          "answer": "Perfect",
+          "aliases": [
+            "continuous"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjs2farh9w6",
+      "accepted": [
+        {
+          "answer": "Memoir",
+          "aliases": [
+            "autobiography"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjs60nr4hhz",
+      "accepted": [
+        {
+          "answer": "Judaism",
+          "aliases": [
+            "Hinduism"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjs68s6chml",
+      "accepted": [
+        {
+          "answer": "France",
+          "aliases": [
+            "China"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjs7f92ja2k",
+      "accepted": [
+        {
+          "answer": "Cabot",
+          "aliases": [
+            "Cook"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjs7t3ywq97",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": [
+            "Song"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjsattf254m",
+      "accepted": [
+        {
+          "answer": "One",
+          "aliases": [
+            "two",
+            "three"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjsb1vjdykc",
+      "accepted": [
+        {
+          "answer": "Right",
+          "aliases": [
+            "acute",
+            "obtuse"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjsbyf3voa5",
+      "accepted": [
+        {
+          "answer": "Division",
+          "aliases": [
+            "sum"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbjsc3czzak6",
+      "accepted": [
+        {
+          "answer": "19",
+          "aliases": [
+            "nineteen"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbtyjoj86hnt",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbtyjkc33lqm",
+      "accepted": [
+        {
+          "answer": "Drama",
+          "aliases": [
+            "Play"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbtykmjmf72z",
+      "accepted": [
+        {
+          "answer": "Adverb",
+          "aliases": [
+            "Adverbial"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbtyklqdt18v",
+      "accepted": [
+        {
+          "answer": "Hyperbole",
+          "aliases": [
+            "Exaggeration"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbtynebjuuk4",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": [
+            "Boeotia"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbtyo8dmo4gx",
+      "accepted": [
+        {
+          "answer": "Russia",
+          "aliases": [
+            "Russian Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbtyo3h8ncfy",
+      "accepted": [
+        {
+          "answer": "Ming",
+          "aliases": [
+            "Chinese Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbtyxn1j2scv",
+      "accepted": [
+        {
+          "answer": "1",
+          "aliases": [
+            "One"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvbtyyyqixnm7",
+      "accepted": [
+        {
+          "answer": "3",
+          "aliases": [
+            "Three"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvc3dn003odq8",
+      "accepted": [
+        {
+          "answer": "Or",
+          "aliases": []
+        },
+        {
+          "answer": "Yet",
+          "aliases": []
+        },
+        {
+          "answer": "So",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvc3dpu8tzmsy",
+      "accepted": [
+        {
+          "answer": "UK",
+          "aliases": [
+            "United Kingdom"
+          ]
+        },
+        {
+          "answer": "France",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvc3dq52qk8hu",
+      "accepted": [
+        {
+          "answer": "Power loom",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvc3dqzs9t5kz",
+      "accepted": [
+        {
+          "answer": "Austro-Hungarian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvc3dq90z76ru",
+      "accepted": [
+        {
+          "answer": "Xi'an",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvc3dsz6ox7rp",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvc3dtbw9fn5u",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvc3dt4tyhtan",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvc3dtulpr1nh",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvc3dturowomh",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvccgmv4uwexp",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvccgny8ilt8l",
+      "accepted": [
+        {
+          "answer": "George Washington",
+          "aliases": []
+        },
+        {
+          "answer": "Abraham Lincoln",
+          "aliases": []
+        },
+        {
+          "answer": "Thomas Jefferson",
+          "aliases": []
+        },
+        {
+          "answer": "Franklin Roosevelt",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvccgtm4ei7aa",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvccguyaqgbab",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvccguqaewtlh",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvccguhev40bb",
+      "accepted": [
+        {
+          "answer": "Quadrilateral",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvccgum3br8y0",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvcm78qnowabv",
+      "accepted": [
+        {
+          "answer": "O",
+          "aliases": []
+        },
+        {
+          "answer": "U",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm79uphkqhk",
+      "accepted": [
+        {
+          "answer": "an",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm7ans2ycf5",
+      "accepted": [
+        {
+          "answer": "perfect",
+          "aliases": [
+            "full"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm7cqakubx9",
+      "accepted": [
+        {
+          "answer": "Italy",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm7codevmh3",
+      "accepted": [
+        {
+          "answer": "Napoleon",
+          "aliases": [
+            "Napoleon Bonaparte"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm7dnt2oaxv",
+      "accepted": [
+        {
+          "answer": "Vespucci",
+          "aliases": [
+            "Amerigo Vespucci"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm7d8zxdf1k",
+      "accepted": [
+        {
+          "answer": "Alexander I",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm7f6lkz8p5",
+      "accepted": [
+        {
+          "answer": "8",
+          "aliases": []
+        },
+        {
+          "answer": "10",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm7f3jd4j73",
+      "accepted": [
+        {
+          "answer": "7",
+          "aliases": []
+        },
+        {
+          "answer": "11",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm7g5jfw0rr",
+      "accepted": [
+        {
+          "answer": "hyperbola",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcm7g6rvjlfu",
+      "accepted": [
+        {
+          "answer": "gamma",
+          "aliases": [
+            "Euler-Mascheroni"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcw4q7wsaobq",
+      "accepted": [
+        {
+          "answer": "Predicate",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcw4qpr6ximb",
+      "accepted": [
+        {
+          "answer": "Free verse",
+          "aliases": [
+            "none"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcw4tucb0k5t",
+      "accepted": [
+        {
+          "answer": "Colossus of Rhodes",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcw4t7jp554u",
+      "accepted": [
+        {
+          "answer": "Russia",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcw4tu7bad8v",
+      "accepted": [
+        {
+          "answer": "Baha'i",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcw4ua29m8us",
+      "accepted": [
+        {
+          "answer": "Edo",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcw4w8syhbal",
+      "accepted": [
+        {
+          "answer": "Two",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvcw4xxgklq61",
+      "accepted": [
+        {
+          "answer": "Hyperbola",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvd8ycfqkdwmf",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvd8ydhjriduz",
+      "accepted": [
+        {
+          "answer": "Drama",
+          "aliases": [
+            "plays"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvd8ygjh85cw5",
+      "accepted": [
+        {
+          "answer": "Mesopotamian",
+          "aliases": [
+            "Sumerian"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvd8ygcqckl0y",
+      "accepted": [
+        {
+          "answer": "France",
+          "aliases": [
+            "French Republic"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvd8ygppb43jv",
+      "accepted": [
+        {
+          "answer": "Hinduism",
+          "aliases": [
+            "Judaism"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvd8yjz85ymud",
+      "accepted": [
+        {
+          "answer": "Rectangle",
+          "aliases": [
+            "Pentagon"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdiyyrr10mis",
+      "accepted": [
+        {
+          "answer": "Pronoun",
+          "aliases": [
+            "possessive pronoun"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdiz4kqfddu5",
+      "accepted": [
+        {
+          "answer": "Hungary",
+          "aliases": [
+            "Bulgaria"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdiz4cq4j70x",
+      "accepted": [
+        {
+          "answer": "Arctic",
+          "aliases": [
+            "Southern Ocean"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdiz4bz4tiq6",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": [
+            "Memphis"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdiz7de36vp4",
+      "accepted": [
+        {
+          "answer": "9",
+          "aliases": [
+            "nine"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdiz8l9yp5xn",
+      "accepted": [
+        {
+          "answer": "7",
+          "aliases": [
+            "seven"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdiz882630wd",
+      "accepted": [
+        {
+          "answer": "4",
+          "aliases": [
+            "6",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdiz8ghg1dgl",
+      "accepted": [
+        {
+          "answer": "25",
+          "aliases": [
+            "twenty-five"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdiz93ygq2md",
+      "accepted": [
+        {
+          "answer": "Square",
+          "aliases": [
+            "rectangle"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvdt2x4gy7oed",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvdt30v7dsz9k",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvdt30gty3o74",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvdt303aabatn",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvdt3134gf1ab",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvdt33fuyek1o",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvdt3332f3ipv",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvdt33iooj3ec",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgve3aakzuvg1t",
+      "accepted": [
+        {
+          "answer": "So",
+          "aliases": []
+        },
+        {
+          "answer": "Yet",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgve3aaks3qzb3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgve3abt09ws9f",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgve3aby039t29",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgve3an1mgnril",
+      "accepted": [
+        {
+          "answer": "USSR",
+          "aliases": [
+            "Soviet Union"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgve3anqbx3902",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgve3ao8muj3z8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgve3ao97xl6mt",
+      "accepted": [
+        {
+          "answer": "Safavid",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgve3ar468d349",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgve3ar8dazpxu",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgve3arokcc5qj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvef9th668pkj",
+      "accepted": [
+        {
+          "answer": "Exclamatory",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvef9w9eyu8d6",
+      "accepted": [
+        {
+          "answer": "France",
+          "aliases": [
+            "China"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvef9xd3stllv",
+      "accepted": [
+        {
+          "answer": "Renaissance",
+          "aliases": [
+            "Industrial Age"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvef9xt3dvjay",
+      "accepted": [
+        {
+          "answer": "Assyrian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvef9zvm5qn07",
+      "accepted": [
+        {
+          "answer": "8",
+          "aliases": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvefa0a6oq2mz",
+      "accepted": [
+        {
+          "answer": "Right",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvefa061pi1q5",
+      "accepted": [
+        {
+          "answer": "25",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvefa0hh0lawb",
+      "accepted": [
+        {
+          "answer": "37",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgveoztlh65c07",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgveoztkc28yzd",
+      "accepted": [
+        {
+          "answer": "complex",
+          "aliases": [
+            "compound-complex"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgveozu8t1iha0",
+      "accepted": [
+        {
+          "answer": "full stop",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgveozv7ansv78",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgveozyxrzlnib",
+      "accepted": [
+        {
+          "answer": "South America",
+          "aliases": [
+            "Americas"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgveozyvd4ezpn",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgveozzw8msj7r",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgveozzer5h1jq",
+      "accepted": [
+        {
+          "answer": "United States",
+          "aliases": [
+            "USA"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvep03es26kvh",
+      "accepted": [
+        {
+          "answer": "4",
+          "aliases": [
+            "four"
+          ]
+        },
+        {
+          "answer": "6",
+          "aliases": [
+            "six"
+          ]
+        },
+        {
+          "answer": "12",
+          "aliases": [
+            "twelve"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvep04fmv8htb",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvep04s5tsu5n",
+      "accepted": [
+        {
+          "answer": "3",
+          "aliases": [
+            "three"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvf02a5x2hz0v",
+      "accepted": [
+        {
+          "answer": "Nouns",
+          "aliases": [
+            "naming words"
+          ]
+        },
+        {
+          "answer": "Verbs",
+          "aliases": [
+            "action words"
+          ]
+        },
+        {
+          "answer": "Adjectives",
+          "aliases": [
+            "descriptive words"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvf02bqkbnd3v",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvf02cygsumb8",
+      "accepted": [
+        {
+          "answer": "Verbal irony",
+          "aliases": [
+            "sarcasm"
+          ]
+        },
+        {
+          "answer": "Situational irony",
+          "aliases": [
+            "irony of situation"
+          ]
+        },
+        {
+          "answer": "Dramatic irony",
+          "aliases": [
+            "theatrical irony"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvf02f6cxfuc7",
+      "accepted": [
+        {
+          "answer": "Pacific Ocean",
+          "aliases": []
+        },
+        {
+          "answer": "Atlantic Ocean",
+          "aliases": []
+        },
+        {
+          "answer": "Indian Ocean",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvf02fwqn6ess",
+      "accepted": [
+        {
+          "answer": "United States",
+          "aliases": []
+        },
+        {
+          "answer": "United Kingdom",
+          "aliases": []
+        },
+        {
+          "answer": "Soviet Union",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvf02fm809zsd",
+      "accepted": [
+        {
+          "answer": "Ancient Egypt",
+          "aliases": []
+        },
+        {
+          "answer": "Ancient Rome",
+          "aliases": []
+        },
+        {
+          "answer": "Ancient Greece",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvf02fycefsox",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvf02gc2l3q6j",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvf02ipeoa702",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvfb1jewhbn16",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvfb1jfcth7fu",
+      "accepted": [
+        {
+          "answer": "or",
+          "aliases": []
+        },
+        {
+          "answer": "so",
+          "aliases": []
+        },
+        {
+          "answer": "for",
+          "aliases": []
+        },
+        {
+          "answer": "yet",
+          "aliases": []
+        },
+        {
+          "answer": "nor",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvfb1krgfxf0b",
+      "accepted": [
+        {
+          "answer": "colon",
+          "aliases": []
+        },
+        {
+          "answer": "exclamation point",
+          "aliases": [
+            "exclamation mark"
+          ]
+        },
+        {
+          "answer": "question mark",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvfb1ow6pfa39",
+      "accepted": [
+        {
+          "answer": "Benjamin Franklin",
+          "aliases": []
+        },
+        {
+          "answer": "John Adams",
+          "aliases": []
+        },
+        {
+          "answer": "Alexander Hamilton",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvfb1pwfeoaj8",
+      "accepted": [
+        {
+          "answer": "Arctic",
+          "aliases": []
+        },
+        {
+          "answer": "Southern",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvfb1pcrrmmv6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvfb1p5ajxo3l",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": []
+        },
+        {
+          "answer": "Qin",
+          "aliases": []
+        },
+        {
+          "answer": "Yuan",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvfb1sk6cfgqy",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvfb1sxjr2gpe",
+      "accepted": [
+        {
+          "answer": "hexagon",
+          "aliases": []
+        },
+        {
+          "answer": "octagon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvfb1s17v2ipm",
+      "accepted": [
+        {
+          "answer": "19",
+          "aliases": []
+        },
+        {
+          "answer": "23",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvfb1svjsyz5z",
+      "accepted": [
+        {
+          "answer": "golden ratio",
+          "aliases": [
+            "phi"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvg52is0gnh6e",
+      "accepted": [
+        {
+          "answer": "Pronoun",
+          "aliases": []
+        },
+        {
+          "answer": "Adverb",
+          "aliases": []
+        },
+        {
+          "answer": "Preposition",
+          "aliases": []
+        },
+        {
+          "answer": "Conjunction",
+          "aliases": []
+        },
+        {
+          "answer": "Interjection",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvg52j40eh8xa",
+      "accepted": [
+        {
+          "answer": "Third person limited",
+          "aliases": []
+        },
+        {
+          "answer": "Third person omniscient",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvg52mxhqv7mh",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": []
+        },
+        {
+          "answer": "Argos",
+          "aliases": []
+        },
+        {
+          "answer": "Delphi",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvg52mh16kls3",
+      "accepted": [
+        {
+          "answer": "France",
+          "aliases": []
+        },
+        {
+          "answer": "China",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvg52p5mvgvx5",
+      "accepted": [
+        {
+          "answer": "16",
+          "aliases": []
+        },
+        {
+          "answer": "25",
+          "aliases": []
+        },
+        {
+          "answer": "36",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgviq6e5wiwg6q",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgviq6gb7dcz7i",
+      "accepted": [
+        {
+          "answer": "Colossus of Rhodes",
+          "aliases": [
+            "Colossus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgviq6gvddlrj1",
+      "accepted": [
+        {
+          "answer": "United Kingdom",
+          "aliases": [
+            "UK"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgviq6hik0phqw",
+      "accepted": [
+        {
+          "answer": "Ottoman",
+          "aliases": [
+            "Ottoman Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgviq6hzybo7h0",
+      "accepted": [
+        {
+          "answer": "John Adams",
+          "aliases": [
+            "Adams"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvizyaf90snk5",
+      "accepted": [
+        {
+          "answer": "Or",
+          "aliases": []
+        },
+        {
+          "answer": "Yet",
+          "aliases": []
+        },
+        {
+          "answer": "So",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvizybjl5bdtu",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvizyb9zy3a1k",
+      "accepted": [
+        {
+          "answer": "Dwight Eisenhower",
+          "aliases": []
+        },
+        {
+          "answer": "Richard Nixon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvizychfslcfs",
+      "accepted": [
+        {
+          "answer": "Mughal",
+          "aliases": []
+        },
+        {
+          "answer": "Persian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvizyci5b9oaj",
+      "accepted": [
+        {
+          "answer": "Bull Run",
+          "aliases": [
+            "Manassas"
+          ]
+        },
+        {
+          "answer": "Vicksburg",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvj83ofs5cgio",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvj83phmlbrqw",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvj83sbv6bh5r",
+      "accepted": [
+        {
+          "answer": "Athena",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvj83szgkdlt7",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvj83scft1e1b",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvj83sawtpjrq",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvjiofwnvas24",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvjiofjfb4m6u",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvjiofjfhvdxp",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvjiof2ymtyrd",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvjioh4667adt",
+      "accepted": [
+        {
+          "answer": "Mesopotamians",
+          "aliases": [
+            "Sumerians"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvjioh7gvf433",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvjioh7nkrzt5",
+      "accepted": [
+        {
+          "answer": "Christopher Columbus",
+          "aliases": [
+            "Cristoforo Colombo"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvjiohlp8ilxf",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvjioh9ommtvx",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvk9ty3mmle1k",
+      "accepted": [
+        {
+          "answer": "Exclamatory",
+          "aliases": [
+            "exclamative"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvk9tyhin02of",
+      "accepted": [
+        {
+          "answer": "But",
+          "aliases": []
+        },
+        {
+          "answer": "Or",
+          "aliases": []
+        },
+        {
+          "answer": "Yet",
+          "aliases": []
+        },
+        {
+          "answer": "So",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvk9ty53akxr0",
+      "accepted": [
+        {
+          "answer": "Personification",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvk9u0v294xok",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvk9u06efi0td",
+      "accepted": [
+        {
+          "answer": "United Kingdom",
+          "aliases": [
+            "UK"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvk9u050q7hp6",
+      "accepted": [
+        {
+          "answer": "Vespucci",
+          "aliases": []
+        },
+        {
+          "answer": "Cabot",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvk9u0yeblzid",
+      "accepted": [
+        {
+          "answer": "Toltec",
+          "aliases": []
+        },
+        {
+          "answer": "Zapotec",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvkjk713xw18j",
+      "accepted": [
+        {
+          "answer": "Fiction",
+          "aliases": [
+            "narrative"
+          ]
+        },
+        {
+          "answer": "Non-fiction",
+          "aliases": [
+            "factual"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvkjk7wav9ag5",
+      "accepted": [
+        {
+          "answer": "Hyperbole",
+          "aliases": [
+            "exaggeration"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvkjk7m0rb93q",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvkjk9ofxvxy2",
+      "accepted": [
+        {
+          "answer": "Cyprus",
+          "aliases": [
+            "Rhodes"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvkjk9a7vmoja",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvkjk94kka68c",
+      "accepted": [
+        {
+          "answer": "Kazakhstan",
+          "aliases": [
+            "Uzbekistan"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvkjk94mejfr4",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": [
+            "Song"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvkrpxc9npbiy",
+      "accepted": [
+        {
+          "answer": "Yet",
+          "aliases": []
+        },
+        {
+          "answer": "So",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvkrpz1liswqi",
+      "accepted": [
+        {
+          "answer": "United States",
+          "aliases": [
+            "USA"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvkrpzj2xs406",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvl4y7okkdbya",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "Dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvl4y79kwl8m8",
+      "accepted": [
+        {
+          "answer": "Imperative",
+          "aliases": []
+        },
+        {
+          "answer": "Exclamatory",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvl4y7edr77cd",
+      "accepted": [
+        {
+          "answer": "Adverb",
+          "aliases": []
+        },
+        {
+          "answer": "Pronoun",
+          "aliases": []
+        },
+        {
+          "answer": "Preposition",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvl4y9qmt4oj2",
+      "accepted": [
+        {
+          "answer": "Christianity",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvl4y96mtensm",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvl4y998dqttb",
+      "accepted": [
+        {
+          "answer": "China",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvl4y974v4quv",
+      "accepted": [
+        {
+          "answer": "Mongol",
+          "aliases": []
+        },
+        {
+          "answer": "Persian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvlftc7ikv49i",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvlftcd335xft",
+      "accepted": [
+        {
+          "answer": "Exclamation point",
+          "aliases": [
+            "Exclamation mark"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvlftdv548kji",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvlfteoii8rn8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvlfte9cbus44",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvlfte4aac2qo",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvlutiaiazq4u",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvluti8avxrq0",
+      "accepted": [
+        {
+          "answer": "Drama",
+          "aliases": [
+            "plays"
+          ]
+        },
+        {
+          "answer": "Biography",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvlutio2b37hj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvlutk679bmtr",
+      "accepted": [
+        {
+          "answer": "Vespucci",
+          "aliases": []
+        },
+        {
+          "answer": "Cabot",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvlutkouq64ps",
+      "accepted": [
+        {
+          "answer": "UK",
+          "aliases": [
+            "United Kingdom"
+          ]
+        },
+        {
+          "answer": "France",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvlutkxnk4ij0",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": []
+        },
+        {
+          "answer": "Song",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvm575keh3rm6",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvm575hvdwp91",
+      "accepted": [
+        {
+          "answer": "Exclamatory",
+          "aliases": [
+            "exclamative"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvm5753yf90a2",
+      "accepted": [
+        {
+          "answer": "Man vs Society",
+          "aliases": [
+            "person vs society"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvm576f0jn7w1",
+      "accepted": [
+        {
+          "answer": "Dactylic",
+          "aliases": [
+            "dactyl"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvm577t41y01w",
+      "accepted": [
+        {
+          "answer": "Hungary",
+          "aliases": [
+            "Bulgaria"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvm577ojky5zr",
+      "accepted": [
+        {
+          "answer": "Toltec",
+          "aliases": [
+            "Zapotec"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvm57712q5p8q",
+      "accepted": [
+        {
+          "answer": "Finland",
+          "aliases": [
+            "Iceland"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvm578amaprl2",
+      "accepted": [
+        {
+          "answer": "Fatimid",
+          "aliases": [
+            "Ottoman"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvmd84ksbo5ma",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "Dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvmd84dyd2oo0",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvmd85jlv16s6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvmd86uzh52qz",
+      "accepted": [
+        {
+          "answer": "North America",
+          "aliases": [
+            "South America"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvmd86zrz5ldb",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvmd87d6e5bko",
+      "accepted": [
+        {
+          "answer": "Indus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvms05bmq7jeq",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": []
+        },
+        {
+          "answer": "Interrogation point",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvms05kvrggl5",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvms05vcyb4ki",
+      "accepted": [
+        {
+          "answer": "Person vs Person",
+          "aliases": []
+        },
+        {
+          "answer": "Person vs Nature",
+          "aliases": []
+        },
+        {
+          "answer": "Person vs Self",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvms06cnq5buw",
+      "accepted": [
+        {
+          "answer": "Massachusetts",
+          "aliases": []
+        },
+        {
+          "answer": "Pennsylvania",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvms0707yp84w",
+      "accepted": [
+        {
+          "answer": "United States",
+          "aliases": []
+        },
+        {
+          "answer": "Soviet Union",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvms07qxvoeio",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvms07tbfc60b",
+      "accepted": [
+        {
+          "answer": "Inca",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvnkfvou02a2b",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvnkfw65jcrut",
+      "accepted": [
+        {
+          "answer": "Relative",
+          "aliases": [
+            "adjective clause"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvnkfx60lk6c8",
+      "accepted": [
+        {
+          "answer": "South America",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvnkfxofzoffi",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvnkfypwvak1p",
+      "accepted": [
+        {
+          "answer": "Persian",
+          "aliases": [
+            "Achaemenid"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvnkfyxvqyztq",
+      "accepted": [
+        {
+          "answer": "Colossus of Rhodes",
+          "aliases": []
+        },
+        {
+          "answer": "Statue of Zeus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvntrv860h419",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvntrx5flxjf0",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvntrxq38layy",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvntrxikaeuqr",
+      "accepted": [
+        {
+          "answer": "Vasco da Gama",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoje2jalqeo8",
+      "accepted": [
+        {
+          "answer": "Declarative",
+          "aliases": []
+        },
+        {
+          "answer": "Exclamatory",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoje2s4wwvi6",
+      "accepted": [
+        {
+          "answer": "Unless",
+          "aliases": []
+        },
+        {
+          "answer": "While",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoje3fvvwrv8",
+      "accepted": [
+        {
+          "answer": "Personification",
+          "aliases": []
+        },
+        {
+          "answer": "Oxymoron",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoje4hfezvnf",
+      "accepted": [
+        {
+          "answer": "Lighthouse of Alexandria",
+          "aliases": []
+        },
+        {
+          "answer": "Colossus of Rhodes",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoje48vg6hmw",
+      "accepted": [
+        {
+          "answer": "Persian",
+          "aliases": []
+        },
+        {
+          "answer": "Byzantine",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoje5xph1wxr",
+      "accepted": [
+        {
+          "answer": "Han",
+          "aliases": []
+        },
+        {
+          "answer": "Ming",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoou1j7bdna9",
+      "accepted": [
+        {
+          "answer": "she",
+          "aliases": []
+        },
+        {
+          "answer": "it",
+          "aliases": []
+        },
+        {
+          "answer": "we",
+          "aliases": []
+        },
+        {
+          "answer": "they",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoou2i1ls635",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvoou2bb6b2jh",
+      "accepted": [
+        {
+          "answer": "nonfiction",
+          "aliases": []
+        },
+        {
+          "answer": "biography",
+          "aliases": []
+        },
+        {
+          "answer": "mystery",
+          "aliases": []
+        },
+        {
+          "answer": "fantasy",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoou4wrl7h2b",
+      "accepted": [
+        {
+          "answer": "Arctic",
+          "aliases": []
+        },
+        {
+          "answer": "Southern",
+          "aliases": [
+            "Antarctic"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoou5hhzkdbq",
+      "accepted": [
+        {
+          "answer": "Peru",
+          "aliases": []
+        },
+        {
+          "answer": "Colombia",
+          "aliases": []
+        },
+        {
+          "answer": "Ecuador",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoou5i30zdj1",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": []
+        },
+        {
+          "answer": "Argos",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoou5iyg2f5u",
+      "accepted": [
+        {
+          "answer": "Vasco da Gama",
+          "aliases": [
+            "Da Gama"
+          ]
+        },
+        {
+          "answer": "Cabot",
+          "aliases": []
+        },
+        {
+          "answer": "Drake",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoxnvittp9to",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvoxnxx2pd3r7",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvoxnxxctwrke",
+      "accepted": [
+        {
+          "answer": "Kamakura",
+          "aliases": []
+        },
+        {
+          "answer": "Muromachi",
+          "aliases": []
+        },
+        {
+          "answer": "Nara",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvoxnxu65xn3h",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvoxnyptx3sc1",
+      "accepted": [
+        {
+          "answer": "Hohenstaufen",
+          "aliases": []
+        },
+        {
+          "answer": "Luxembourg",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvp4bglwzlpub",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvp4bgyp9cjua",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvp4bhglzir2m",
+      "accepted": [
+        {
+          "answer": "Man vs society",
+          "aliases": [
+            "person vs society"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvp4biu0g4j36",
+      "accepted": [
+        {
+          "answer": "Japan",
+          "aliases": []
+        },
+        {
+          "answer": "France",
+          "aliases": []
+        },
+        {
+          "answer": "Italy",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvp4bjnw9epu6",
+      "accepted": [
+        {
+          "answer": "Akkadians",
+          "aliases": []
+        },
+        {
+          "answer": "Chaldeans",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvp4bjuk276k2",
+      "accepted": [
+        {
+          "answer": "Pennsylvania",
+          "aliases": []
+        },
+        {
+          "answer": "Georgia",
+          "aliases": []
+        },
+        {
+          "answer": "Maryland",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvp4bkwe1v2uk",
+      "accepted": [
+        {
+          "answer": "Ottoman",
+          "aliases": []
+        },
+        {
+          "answer": "Mali",
+          "aliases": []
+        },
+        {
+          "answer": "Inca",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvp4bkvjh11d8",
+      "accepted": [
+        {
+          "answer": "Louis XVI",
+          "aliases": []
+        },
+        {
+          "answer": "Napoleon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvpamwfnbuz0r",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvpamx9kalii3",
+      "accepted": [
+        {
+          "answer": "Exclamatory",
+          "aliases": [
+            "Exclamatory sentence"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvpamx0jrzvpz",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvpamy06adore",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvpamy4gq1ft0",
+      "accepted": [
+        {
+          "answer": "United Kingdom",
+          "aliases": [
+            "UK"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvpamye85xbc5",
+      "accepted": [
+        {
+          "answer": "Inca",
+          "aliases": [
+            "Incan"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvpamyt4ukk3m",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvq5pl0ndwmfj",
+      "accepted": [
+        {
+          "answer": "Green",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvq5plo2xxhqn",
+      "accepted": [
+        {
+          "answer": "Grape",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvq5plylr3ogt",
+      "accepted": [
+        {
+          "answer": "Nimbus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvq5pm2u7xvw4",
+      "accepted": [
+        {
+          "answer": "Romance",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvq5pn7w6o5ba",
+      "accepted": [
+        {
+          "answer": "Arctic",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvq5pn3wal6o1",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqcbqjrdbnme",
+      "accepted": [
+        {
+          "answer": "Memoir",
+          "aliases": [
+            "autobiography"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqcbrn8dqvm9",
+      "accepted": [
+        {
+          "answer": "Couplet",
+          "aliases": [
+            "rhyming pair"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqcbry3jnf2p",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvqcbs36sdy2y",
+      "accepted": [
+        {
+          "answer": "France",
+          "aliases": [
+            "Free France"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqi6m5qsvbwx",
+      "accepted": [
+        {
+          "answer": "Or",
+          "aliases": []
+        },
+        {
+          "answer": "Yet",
+          "aliases": []
+        },
+        {
+          "answer": "So",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqi6o9y7clpu",
+      "accepted": [
+        {
+          "answer": "Epicurus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqi6pnqc0k71",
+      "accepted": [
+        {
+          "answer": "Chichen Itza",
+          "aliases": []
+        },
+        {
+          "answer": "Uxmal",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqqpfonjxe4s",
+      "accepted": [
+        {
+          "answer": "Personification",
+          "aliases": []
+        },
+        {
+          "answer": "Alliteration",
+          "aliases": []
+        },
+        {
+          "answer": "Onomatopoeia",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqqpg64a7buv",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvqqphwwrgae9",
+      "accepted": [
+        {
+          "answer": "Aztec",
+          "aliases": []
+        },
+        {
+          "answer": "Olmec",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqqphk7vgp95",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvqqphl3crskc",
+      "accepted": [
+        {
+          "answer": "Judaism",
+          "aliases": []
+        },
+        {
+          "answer": "Christianity",
+          "aliases": []
+        },
+        {
+          "answer": "Taoism",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqqphmpq5ew9",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvqqpixw22t2d",
+      "accepted": [
+        {
+          "answer": "Danzig",
+          "aliases": []
+        },
+        {
+          "answer": "Riga",
+          "aliases": []
+        },
+        {
+          "answer": "Tallinn",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqy54a59sd1r",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvqy55vgf4zqe",
+      "accepted": [
+        {
+          "answer": "Sumer",
+          "aliases": [
+            "Babylonia"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqy564zi5qyr",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvqy56z36if56",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvqy56n8ybqh1",
+      "accepted": [
+        {
+          "answer": "Manassas",
+          "aliases": [
+            "First Bull Run"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvqy56rnycyfl",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvr4v4vte1fr4",
+      "accepted": [
+        {
+          "answer": "North America",
+          "aliases": []
+        },
+        {
+          "answer": "South America",
+          "aliases": []
+        },
+        {
+          "answer": "Australia",
+          "aliases": []
+        },
+        {
+          "answer": "Antarctica",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvr4v4uyu2f08",
+      "accepted": [
+        {
+          "answer": "Italy",
+          "aliases": []
+        },
+        {
+          "answer": "USA",
+          "aliases": [
+            "United States"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvraggvdvwdfv",
+      "accepted": [
+        {
+          "answer": "mine",
+          "aliases": [
+            "my own"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvraggbrg47s3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvragge05nd3r",
+      "accepted": [
+        {
+          "answer": "omniscient",
+          "aliases": [
+            "all-knowing"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvraggbf7r5sm",
+      "accepted": [
+        {
+          "answer": "journalism",
+          "aliases": [
+            "reporting"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvragh9dr2m0p",
+      "accepted": [
+        {
+          "answer": "Asia",
+          "aliases": [
+            "the East"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvragiov1roi9",
+      "accepted": [
+        {
+          "answer": "Akkadian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvragivwepdf4",
+      "accepted": [
+        {
+          "answer": "Bulgaria",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvragi9c81gzq",
+      "accepted": [
+        {
+          "answer": "Corinth",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrm5cl7100rs",
+      "accepted": [
+        {
+          "answer": "Compound-complex",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrm5cdaog3aw",
+      "accepted": [
+        {
+          "answer": "Possessive",
+          "aliases": [
+            "reflexive"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrm5cd1rm9q4",
+      "accepted": [
+        {
+          "answer": "Personification",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrm5de3xedhd",
+      "accepted": [
+        {
+          "answer": "Mesopotamian",
+          "aliases": [
+            "Sumerian"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrm5dd1eqskl",
+      "accepted": [
+        {
+          "answer": "North America",
+          "aliases": [
+            "South America"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrm5e2ogs7gv",
+      "accepted": [
+        {
+          "answer": "Hungary",
+          "aliases": [
+            "Romania"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrm5et61m7hf",
+      "accepted": [
+        {
+          "answer": "Epicurus",
+          "aliases": [
+            "Zeno"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrm5eqi67i3c",
+      "accepted": [
+        {
+          "answer": "Axum",
+          "aliases": [
+            "Kush"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrrzkxqi8n41",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrrzlhc6gn2h",
+      "accepted": [
+        {
+          "answer": "Complex",
+          "aliases": []
+        },
+        {
+          "answer": "Compound-complex",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrrzlqdtfz3j",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvrrzm3r3suxi",
+      "accepted": [
+        {
+          "answer": "Americas",
+          "aliases": [
+            "North America",
+            "South America"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrrzmxo1rnc0",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvrrznowfmh6f",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvrrznkvgro4o",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": [
+            "Manchu"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrxpanuyft8g",
+      "accepted": [
+        {
+          "answer": "Main clause",
+          "aliases": [
+            "independent"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrxpa2m7s3d3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvrxpbgqrnuvz",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvrxpbkkeialj",
+      "accepted": [
+        {
+          "answer": "Maya",
+          "aliases": [
+            "Mayan"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvrxpc8g54ge6",
+      "accepted": [
+        {
+          "answer": "United Kingdom",
+          "aliases": [
+            "UK"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvs4yk30mge75",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvs4ykgwjtphd",
+      "accepted": [
+        {
+          "answer": "Relative",
+          "aliases": []
+        },
+        {
+          "answer": "Demonstrative",
+          "aliases": []
+        },
+        {
+          "answer": "Interrogative",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvs4ylaaiautg",
+      "accepted": [
+        {
+          "answer": "Tutankhamun",
+          "aliases": [
+            "King Tut"
+          ]
+        },
+        {
+          "answer": "Ramses II",
+          "aliases": [
+            "Ramses the Great"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvs4ylbkeyji4",
+      "accepted": [
+        {
+          "answer": "France",
+          "aliases": []
+        },
+        {
+          "answer": "China",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvs4ylg6gmto0",
+      "accepted": [
+        {
+          "answer": "Iceland",
+          "aliases": []
+        },
+        {
+          "answer": "Finland",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsiudndly69k",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsiuemo0bmdv",
+      "accepted": [
+        {
+          "answer": "Dactylic",
+          "aliases": []
+        },
+        {
+          "answer": "Spondaic",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsiue6r9fdyr",
+      "accepted": [
+        {
+          "answer": "Akkadian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsiufvwklfrg",
+      "accepted": [
+        {
+          "answer": "United Kingdom",
+          "aliases": [
+            "Great Britain"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsiufnp0zv3e",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": []
+        },
+        {
+          "answer": "Song",
+          "aliases": []
+        },
+        {
+          "answer": "Yuan",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsolawqatkf4",
+      "accepted": [
+        {
+          "answer": "Compound-Complex",
+          "aliases": [
+            "Complex-Compound"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsolbarqa2dd",
+      "accepted": [
+        {
+          "answer": "North America",
+          "aliases": [
+            "South America"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsolcx1alxx0",
+      "accepted": [
+        {
+          "answer": "Kalibangan",
+          "aliases": []
+        },
+        {
+          "answer": "Dholavira",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsolc4s395jr",
+      "accepted": [
+        {
+          "answer": "Louis XVI",
+          "aliases": []
+        },
+        {
+          "answer": "Napoleon",
+          "aliases": [
+            "Bonaparte"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvsolcndaz35n",
+      "accepted": [
+        {
+          "answer": "Augustus",
+          "aliases": [
+            "Caesar Augustus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvswsmtg76a07",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvswsmjhc8dh1",
+      "accepted": [
+        {
+          "answer": "Correlative",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvswsnwjdnmc0",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvswsof7rpj6r",
+      "accepted": [
+        {
+          "answer": "United States",
+          "aliases": [
+            "United States of America"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvswso5c8kq9w",
+      "accepted": [
+        {
+          "answer": "Babylonian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvswsozwxad12",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvswso78s0e1w",
+      "accepted": [
+        {
+          "answer": "Vasco da Gama",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvswsoi9jrhld",
+      "accepted": [
+        {
+          "answer": "Basil II",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt2vbogghhsc",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt2vb9zxrzzy",
+      "accepted": [
+        {
+          "answer": "Correlative",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt2vc7q3l20y",
+      "accepted": [
+        {
+          "answer": "Eurasia",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt2vd3w2fx5y",
+      "accepted": [
+        {
+          "answer": "Borodino",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt2vdn7q3adg",
+      "accepted": [
+        {
+          "answer": "Samanid",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt9c3uoifghs",
+      "accepted": [
+        {
+          "answer": "But",
+          "aliases": []
+        },
+        {
+          "answer": "Or",
+          "aliases": []
+        },
+        {
+          "answer": "Yet",
+          "aliases": []
+        },
+        {
+          "answer": "So",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt9c48pxs4rv",
+      "accepted": [
+        {
+          "answer": "Person vs Person",
+          "aliases": []
+        },
+        {
+          "answer": "Person vs Nature",
+          "aliases": []
+        },
+        {
+          "answer": "Person vs Self",
+          "aliases": []
+        },
+        {
+          "answer": "Person vs Society",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt9c5lzjhlrm",
+      "accepted": [
+        {
+          "answer": "Olmec",
+          "aliases": []
+        },
+        {
+          "answer": "Toltec",
+          "aliases": []
+        },
+        {
+          "answer": "Zapotec",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt9c5rfd05e9",
+      "accepted": [
+        {
+          "answer": "Famine",
+          "aliases": []
+        },
+        {
+          "answer": "Weak monarchy",
+          "aliases": []
+        },
+        {
+          "answer": "Tax burden",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt9c635rgrbe",
+      "accepted": [
+        {
+          "answer": "Samanid",
+          "aliases": []
+        },
+        {
+          "answer": "Buyid",
+          "aliases": []
+        },
+        {
+          "answer": "Seljuk",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvt9c7k3t55k8",
+      "accepted": [
+        {
+          "answer": "two",
+          "aliases": []
+        },
+        {
+          "answer": "three",
+          "aliases": []
+        },
+        {
+          "answer": "five",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvth309zv6zeu",
+      "accepted": [
+        {
+          "answer": "Egyptian",
+          "aliases": []
+        },
+        {
+          "answer": "Greek",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvth30oahwpp7",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvth3046galpd",
+      "accepted": [
+        {
+          "answer": "Carthage",
+          "aliases": []
+        },
+        {
+          "answer": "Antioch",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvth31qw7ytm3",
+      "accepted": [
+        {
+          "answer": "Saint-Just",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvth32necoldf",
+      "accepted": [
+        {
+          "answer": "Sin",
+          "aliases": []
+        },
+        {
+          "answer": "Cos",
+          "aliases": []
+        },
+        {
+          "answer": "Tan",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvtp1z1cttllb",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvtp1zc9z9n0v",
+      "accepted": [
+        {
+          "answer": "Person vs Person",
+          "aliases": [
+            "Character vs Character"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvtp20o796zg5",
+      "accepted": [
+        {
+          "answer": "Alexandria",
+          "aliases": [
+            "Giza"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvtp20tzgzbdy",
+      "accepted": [
+        {
+          "answer": "Third Reich",
+          "aliases": [
+            "Empire of Japan"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvtp21w43qo68",
+      "accepted": [
+        {
+          "answer": "Stalin",
+          "aliases": [
+            "Kerensky"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvtp22zf1hy9k",
+      "accepted": [
+        {
+          "answer": "Seven",
+          "aliases": [
+            "1, 3, 5"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvtp22tssmx3e",
+      "accepted": [
+        {
+          "answer": "4",
+          "aliases": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvtvlj99g9udw",
+      "accepted": [
+        {
+          "answer": "Arctic",
+          "aliases": []
+        },
+        {
+          "answer": "Southern",
+          "aliases": [
+            "Antarctic"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvtvlj8pxrigp",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvtvlkdgbcpm5",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvu1ja4jipwrl",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvu1jalyqfynl",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvu1jb3eu0keu",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvu1jbor19koq",
+      "accepted": [
+        {
+          "answer": "Bulgaria",
+          "aliases": [
+            "Kingdom of Bulgaria"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvu1jbmpnhfqq",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvu1jck7opt7g",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": [
+            "Manchu Dynasty"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvu8vu4xcqgt3",
+      "accepted": [
+        {
+          "answer": "compound-complex",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvu8vv0g2hs60",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvu8vv9bl5oh3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvu8vwrjm6m8z",
+      "accepted": [
+        {
+          "answer": "Westphalia",
+          "aliases": [
+            "Peace of Westphalia"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvu8vyrssygf4",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvu8vym8fxmh2",
+      "accepted": [
+        {
+          "answer": "90, 30, 60",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvufzra0etlh1",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvufzsdo5xlsj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvufzszbdw1x3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvufztnnqnpfs",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvufzucrp20dh",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvufzubcmb978",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvunkz46dmwnt",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvunkzhyrnxj7",
+      "accepted": [
+        {
+          "answer": "person vs person",
+          "aliases": [
+            "character vs character"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvunl0incklas",
+      "accepted": [
+        {
+          "answer": "Indian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvunl0v8a6mgx",
+      "accepted": [
+        {
+          "answer": "France",
+          "aliases": [
+            "United Kingdom"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvunl25jegiwq",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvunl2pg8nyd1",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvunl2w35lqef",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvuv37xrvevml",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvuv37olp5r9b",
+      "accepted": [
+        {
+          "answer": "person vs person",
+          "aliases": [
+            "character vs character"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvuv38imchxtc",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvuv38ekohiy5",
+      "accepted": [
+        {
+          "answer": "Mayan",
+          "aliases": [
+            "Mayans"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvuv38iojq9l0",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvuv3axcgv34q",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvuv3ag7ekieu",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvuv3awwq745f",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvuv3a2gt8bs4",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvuv3ag5t0sw8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvv35jiq7c6ql",
+      "accepted": [
+        {
+          "answer": "Intro",
+          "aliases": [
+            "Opening"
+          ]
+        },
+        {
+          "answer": "Ending",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvv35kkvlpr2z",
+      "accepted": [
+        {
+          "answer": "North America",
+          "aliases": [
+            "Newfoundland"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvv35lhhhgz3y",
+      "accepted": [
+        {
+          "answer": "Lake Trasimene",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvv35mn4tkh77",
+      "accepted": [
+        {
+          "answer": "Legs and Hypotenuse",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvv35n5iwrbgj",
+      "accepted": [
+        {
+          "answer": "Golden Ratio",
+          "aliases": [
+            "Phi"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvvayz55z8rr7",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvaz08j2r4bz",
+      "accepted": [
+        {
+          "answer": "North America",
+          "aliases": []
+        },
+        {
+          "answer": "South America",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvvaz0dlghv8i",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvaz2l8tgzv1",
+      "accepted": [
+        {
+          "answer": "6",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvvaz3t74nasp",
+      "accepted": [
+        {
+          "answer": "19",
+          "aliases": []
+        },
+        {
+          "answer": "23",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvvhxz72pk1iq",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvvhy0nagmf6j",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvhy1u0z8adz",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvhy257fun6x",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvhy8tsv5r2d",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvhy9qe57ooe",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvq7yb8lqw7v",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "Dot"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvvq7zru3kzpj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvq7zfx35jqm",
+      "accepted": [
+        {
+          "answer": "Sumerians",
+          "aliases": [
+            "Babylonians"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvvq7zhhpmc8x",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvq81sjf49m2",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvq81h2j2vnf",
+      "accepted": [
+        {
+          "answer": "5",
+          "aliases": []
+        },
+        {
+          "answer": "10",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvvq82ck9angp",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvwn1e77f6xe",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvwn2v29w625",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvwn3yvmknxi",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvwn42xtaj1o",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvwn4pj2rnoe",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvvwn4uth7w4v",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvw506s5z3bug",
+      "accepted": [
+        {
+          "answer": "Falling action",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvw507sukg3sp",
+      "accepted": [
+        {
+          "answer": "Toltec",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvw508kicm11x",
+      "accepted": [
+        {
+          "answer": "Parallelogram",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvw509lpiwep2",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwinqz7bpsly",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwinsby02804",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwinsiu8gpte",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwinzsu3zeyd",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwio0pscd4qn",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwio0yc6flah",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwpdx751xo8f",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwpdzy894xqz",
+      "accepted": [
+        {
+          "answer": "19",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvwpdzudy374y",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwpdzdapcm07",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwzb71jznm85",
+      "accepted": [
+        {
+          "answer": "yet",
+          "aliases": []
+        },
+        {
+          "answer": "so",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvwzb87ild1jx",
+      "accepted": [
+        {
+          "answer": "Thebes",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvwzb8sazwzlp",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": []
+        },
+        {
+          "answer": "Song",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvwzba3mibavv",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvwzba5gcvwbk",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvx7074h0qh3i",
+      "accepted": [
+        {
+          "answer": "Full stop",
+          "aliases": [
+            "dot"
+          ]
+        },
+        {
+          "answer": "Interrogation point",
+          "aliases": []
+        },
+        {
+          "answer": "Exclamation mark",
+          "aliases": [
+            "bang"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvx709pv875yh",
+      "accepted": [
+        {
+          "answer": "Blue",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvx70ddd49hwd",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvx70d72b9rhe",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvx70eqm78a2d",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvxefxtt2739b",
+      "accepted": [
+        {
+          "answer": "Determiner",
+          "aliases": [
+            "Article"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxefysevxw7x",
+      "accepted": [
+        {
+          "answer": "Boer War",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxefztyxmado",
+      "accepted": [
+        {
+          "answer": "19",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxeg07b5u7n0",
+      "accepted": [
+        {
+          "answer": "Centiliter",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxeg0922l93w",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvxeg0vje7cel",
+      "accepted": [
+        {
+          "answer": "7,24,25",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxlp3dr02hg1",
+      "accepted": [
+        {
+          "answer": "Trebia",
+          "aliases": []
+        },
+        {
+          "answer": "Ticinus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxlp7giatvvo",
+      "accepted": [
+        {
+          "answer": "7",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxlp8ul0cxon",
+      "accepted": [
+        {
+          "answer": "36",
+          "aliases": []
+        },
+        {
+          "answer": "49",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxlp8axx1hjz",
+      "accepted": [
+        {
+          "answer": "16",
+          "aliases": []
+        },
+        {
+          "answer": "18",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxryiivwd9rk",
+      "accepted": [
+        {
+          "answer": "Leif Ericson",
+          "aliases": [
+            "Leif Eriksson"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxryksmbt9pv",
+      "accepted": [
+        {
+          "answer": "two",
+          "aliases": []
+        },
+        {
+          "answer": "four",
+          "aliases": []
+        },
+        {
+          "answer": "six",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxryk49w2aur",
+      "accepted": [
+        {
+          "answer": "1",
+          "aliases": []
+        },
+        {
+          "answer": "10",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxryli9350nj",
+      "accepted": [
+        {
+          "answer": "Centimeter",
+          "aliases": [
+            "cm"
+          ]
+        },
+        {
+          "answer": "Yard",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxrylnxunrl9",
+      "accepted": [
+        {
+          "answer": "Equiangular",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvxrylbqf0m0e",
+      "accepted": [
+        {
+          "answer": "Euler-Mascheroni constant",
+          "aliases": [
+            "gamma"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvy0vivxl2685",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvy0vj7f1ulpy",
+      "accepted": [
+        {
+          "answer": "Qing",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvy0vl58a9gho",
+      "accepted": [
+        {
+          "answer": "Rectangle",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvy0vlolwuw23",
+      "accepted": [
+        {
+          "answer": "19",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvy0vl81d3ioi",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvy0vlfa1cngi",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvy73bosih039",
+      "accepted": [
+        {
+          "answer": "Britain",
+          "aliases": [
+            "UK"
+          ]
+        },
+        {
+          "answer": "Great Britain",
+          "aliases": [
+            "England"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvy73dz76oa2f",
+      "accepted": [
+        {
+          "answer": "equiangular",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvy73dtfmxawd",
+      "accepted": [
+        {
+          "answer": "deg",
+          "aliases": []
+        },
+        {
+          "answer": "rad",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvy73dtz9ngbx",
+      "accepted": [
+        {
+          "answer": "sixteen",
+          "aliases": []
+        },
+        {
+          "answer": "twenty-five",
+          "aliases": []
+        },
+        {
+          "answer": "thirty-six",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvyfypeo0rrof",
+      "accepted": [
+        {
+          "answer": "Statue of Zeus at Olympia",
+          "aliases": [
+            "Statue of Zeus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvyfyphy2uggg",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvyfyr6x2pkdv",
+      "accepted": [
+        {
+          "answer": "phi",
+          "aliases": [
+            "golden ratio"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvyfyr6xwd52d",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvyfyrfjifpjj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvylq92h9p4bn",
+      "accepted": [
+        {
+          "answer": "Mexica",
+          "aliases": [
+            "Aztec Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvylq9byxqtgn",
+      "accepted": [
+        {
+          "answer": "Lake Trasimene",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvylqaqwuw41o",
+      "accepted": [
+        {
+          "answer": "7",
+          "aliases": []
+        },
+        {
+          "answer": "9",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvysk2ip5pr1y",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvysk754xl600",
+      "accepted": [
+        {
+          "answer": "1",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvz0d77gwpobw",
+      "accepted": [
+        {
+          "answer": "Rome",
+          "aliases": [
+            "Roman Empire"
+          ]
+        },
+        {
+          "answer": "Egypt",
+          "aliases": [
+            "Ancient Egypt"
+          ]
+        },
+        {
+          "answer": "Persia",
+          "aliases": [
+            "Achaemenid Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvz0d8syxc93t",
+      "accepted": [
+        {
+          "answer": "Maximilien Robespierre",
+          "aliases": []
+        },
+        {
+          "answer": "Georges Danton",
+          "aliases": []
+        },
+        {
+          "answer": "Jean-Paul Marat",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgvz0dc0hgjstj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvz0dd8o3pn60",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvz0ddtbxaevw",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvz0ddrtldu2u",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvz8968oipygs",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvz896lpjh0yy",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgvz899wqdtmn9",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw05zuo360um1",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw0ihc6xyuuru",
+      "accepted": [
+        {
+          "answer": "64",
+          "aliases": []
+        },
+        {
+          "answer": "81",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw0ihd5fm7lld",
+      "accepted": [
+        {
+          "answer": "55",
+          "aliases": []
+        },
+        {
+          "answer": "89",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw0pgk64fezbj",
+      "accepted": [
+        {
+          "answer": "Assyria",
+          "aliases": [
+            "Assyrians"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw0pgp47tyx4a",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw0pgqf3zdyav",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw0xvu6m6tkb8",
+      "accepted": [
+        {
+          "answer": "Akkadians",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw0xvyf1rrw1z",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw15h30fkncvm",
+      "accepted": [
+        {
+          "answer": "Mexica",
+          "aliases": [
+            "Aztecs"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw15h7ho64x4a",
+      "accepted": [
+        {
+          "answer": "kilometer",
+          "aliases": [
+            "km"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw15h8fu82rzt",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw15h8wsj4bke",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw1ci8ukwetq5",
+      "accepted": [
+        {
+          "answer": "Great Pyramid of Giza",
+          "aliases": [
+            "Pyramids of Giza"
+          ]
+        },
+        {
+          "answer": "Colossus of Rhodes",
+          "aliases": []
+        },
+        {
+          "answer": "Temple of Artemis",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw1cic1rxwapv",
+      "accepted": [
+        {
+          "answer": "two",
+          "aliases": []
+        },
+        {
+          "answer": "three",
+          "aliases": []
+        },
+        {
+          "answer": "five",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw1cidjwly7tr",
+      "accepted": [
+        {
+          "answer": "four",
+          "aliases": []
+        },
+        {
+          "answer": "six",
+          "aliases": []
+        },
+        {
+          "answer": "eight",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw1j4b6udnimd",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw1j4d39tji0g",
+      "accepted": [
+        {
+          "answer": "37",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw1j4etowu7t9",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw1pumxbxfhev",
+      "accepted": [
+        {
+          "answer": "Assyrians",
+          "aliases": [
+            "Assyrian Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw1pupi9aadw7",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw1puqhhgrs93",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw1y07w4y4x9v",
+      "accepted": [
+        {
+          "answer": "RGB",
+          "aliases": [
+            "red green blue"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw1y07jd9ktjm",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw24mixrzpj5w",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw2b6oprk7n0g",
+      "accepted": [
+        {
+          "answer": "17",
+          "aliases": []
+        },
+        {
+          "answer": "19",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw2b6p1zqqc0y",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw2jq42w8i4h6",
+      "accepted": [
+        {
+          "answer": "two",
+          "aliases": []
+        },
+        {
+          "answer": "three",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw2jq5yyvpxw3",
+      "accepted": [
+        {
+          "answer": "one",
+          "aliases": []
+        },
+        {
+          "answer": "eight",
+          "aliases": []
+        },
+        {
+          "answer": "twenty-seven",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw2jq75vhobon",
+      "accepted": [
+        {
+          "answer": "six",
+          "aliases": [
+            "6"
+          ]
+        },
+        {
+          "answer": "eight",
+          "aliases": [
+            "8"
+          ]
+        },
+        {
+          "answer": "twelve",
+          "aliases": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw2oue5kokm0y",
+      "accepted": [
+        {
+          "answer": "Roman Republic",
+          "aliases": []
+        },
+        {
+          "answer": "Carthaginian Empire",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw2ouhvnaoprq",
+      "accepted": [
+        {
+          "answer": "one",
+          "aliases": []
+        },
+        {
+          "answer": "two",
+          "aliases": []
+        },
+        {
+          "answer": "four",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw2ouhj0kdakq",
+      "accepted": [
+        {
+          "answer": "sixty",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw2ouiqf1had9",
+      "accepted": [
+        {
+          "answer": "one",
+          "aliases": []
+        },
+        {
+          "answer": "four",
+          "aliases": []
+        },
+        {
+          "answer": "nine",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw2undukkh9a9",
+      "accepted": [
+        {
+          "answer": "2",
+          "aliases": []
+        },
+        {
+          "answer": "6",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw2une0czjv0o",
+      "accepted": [
+        {
+          "answer": "Dodecahedron",
+          "aliases": []
+        },
+        {
+          "answer": "Icosahedron",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw394mn9su24i",
+      "accepted": [
+        {
+          "answer": "kilometer",
+          "aliases": [
+            "km"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw394mjh05nw8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw394ms6ou91x",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw3fo8jt1zrx0",
+      "accepted": [
+        {
+          "answer": "Trapezoid",
+          "aliases": [
+            "Trapezium"
+          ]
+        },
+        {
+          "answer": "Parallelogram",
+          "aliases": []
+        },
+        {
+          "answer": "Kite",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw3fo9uo8285a",
+      "accepted": [
+        {
+          "answer": "Fifteen",
+          "aliases": []
+        },
+        {
+          "answer": "Twenty",
+          "aliases": []
+        },
+        {
+          "answer": "Twenty-five",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw3l0366ryxm3",
+      "accepted": [
+        {
+          "answer": "Incan",
+          "aliases": [
+            "Inka"
+          ]
+        },
+        {
+          "answer": "Huari",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw3l06qb70v2d",
+      "accepted": [
+        {
+          "answer": "Sixteen",
+          "aliases": []
+        },
+        {
+          "answer": "Twenty-five",
+          "aliases": []
+        },
+        {
+          "answer": "Thirty-six",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw3l07hmlj758",
+      "accepted": [
+        {
+          "answer": "Fifty-three",
+          "aliases": [
+            "53"
+          ]
+        },
+        {
+          "answer": "Fifty-nine",
+          "aliases": [
+            "59"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw3l075hr0rk9",
+      "accepted": [
+        {
+          "answer": "Six",
+          "aliases": []
+        },
+        {
+          "answer": "Twenty-eight",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw3r58x3lnfyb",
+      "accepted": [
+        {
+          "answer": "Dholavira",
+          "aliases": [
+            "Dholavira site"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw3r5b7w124kj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw3r5cul3ih0e",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw3whknz6yxyb",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw3whllflewfq",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw587aicjf5nr",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw587bvntnbod",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw587bh8sn4ys",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw587eyh6yzua",
+      "accepted": [
+        {
+          "answer": "Plasma",
+          "aliases": [
+            "Ionized gas"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw5erfvkhiv6b",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5ergiau3l84",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5ergs0axsf6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5oc25wphg23",
+      "accepted": [
+        {
+          "answer": "Babylonian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw5oc42v8iwey",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5oc41hogl8p",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5oc5yzhkblj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5oc6k0ogzk8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5ocg5qcsnbr",
+      "accepted": [
+        {
+          "answer": "Platelets",
+          "aliases": [
+            "Thrombocytes"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw5ta9ry5ewbj",
+      "accepted": [
+        {
+          "answer": "Assyrian",
+          "aliases": [
+            "Neo-Assyrian"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw5tabwpd9arm",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5tabt6ohijm",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5tagxeh47ns",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5ywra2ag8js",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5ywspc63n74",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw5ywu84pi27p",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw652go5bh8av",
+      "accepted": [
+        {
+          "answer": "Assyria",
+          "aliases": [
+            "Assyrian Empire"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw652j4zy99r6",
+      "accepted": [
+        {
+          "answer": "16",
+          "aliases": []
+        },
+        {
+          "answer": "18",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw652mx2uij9x",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6b27syvwj0a",
+      "accepted": [
+        {
+          "answer": "Mexica",
+          "aliases": [
+            "Aztecs"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw6b2ao6jairw",
+      "accepted": [
+        {
+          "answer": "9",
+          "aliases": []
+        },
+        {
+          "answer": "10",
+          "aliases": []
+        },
+        {
+          "answer": "12",
+          "aliases": []
+        },
+        {
+          "answer": "14",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw6b2epv0nime",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6b2ed7q79hs",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6hy9rd56kp8",
+      "accepted": [
+        {
+          "answer": "krypton",
+          "aliases": []
+        },
+        {
+          "answer": "xenon",
+          "aliases": []
+        },
+        {
+          "answer": "radon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw6hya44kij8k",
+      "accepted": [
+        {
+          "answer": "nimbus",
+          "aliases": []
+        },
+        {
+          "answer": "altocumulus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw6nbpe7qfdn3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6nbpfu2cvlz",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6nbqd1obhx6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6nbsq16w4ih",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6nbt98wukxb",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6u4gckmd3e1",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6u4j4a031o3",
+      "accepted": [
+        {
+          "answer": "Capillaries",
+          "aliases": [
+            "capillary"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw6u4jahdwjah",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6u4jze75b7d",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw6zw2i5f6jnx",
+      "accepted": [
+        {
+          "answer": "x-axis, y-axis, z-axis",
+          "aliases": [
+            "x, y, z axes"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw6zw6asw6lzs",
+      "accepted": [
+        {
+          "answer": "cirrus, cumulus, stratus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw752yeqnb9mu",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw7532a1jb66e",
+      "accepted": [
+        {
+          "answer": "Plasma",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw79u4uwe42w6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw79u72s0cq2e",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw79u8n2ay6ek",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw79u8vnaltme",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw7fd70ipjl9d",
+      "accepted": [
+        {
+          "answer": "Green",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw7fd7o5eqnee",
+      "accepted": [
+        {
+          "answer": "Argon",
+          "aliases": [
+            "Krypton"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw7fd8z582mnq",
+      "accepted": [
+        {
+          "answer": "Capillaries",
+          "aliases": [
+            "Venules"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw7mjq8wo7o0m",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw7mju0e3whpe",
+      "accepted": [
+        {
+          "answer": "Jupiter",
+          "aliases": [
+            "Neptune"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw7rp83k4xt30",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw7rpcs9vthyb",
+      "accepted": [
+        {
+          "answer": "Gas",
+          "aliases": [
+            "Plasma"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw7rpedailuqp",
+      "accepted": [
+        {
+          "answer": "Gamma",
+          "aliases": [
+            "Ultraviolet"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw7xb1rhmj82k",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw7xb2z3752nm",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw7xb5z8i90cu",
+      "accepted": [
+        {
+          "answer": "Erythrocytes",
+          "aliases": [
+            "red cells"
+          ]
+        },
+        {
+          "answer": "Leukocytes",
+          "aliases": [
+            "white cells"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw7xb6i880a8u",
+      "accepted": [
+        {
+          "answer": "Cirrus",
+          "aliases": []
+        },
+        {
+          "answer": "Nimbus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw7xb7ihwpfyw",
+      "accepted": [
+        {
+          "answer": "Deoxyribonucleic acid",
+          "aliases": []
+        },
+        {
+          "answer": "Ribonucleic acid",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw83j6bxurwkf",
+      "accepted": [
+        {
+          "answer": "five, ten, fifteen",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw83j8stlrkll",
+      "accepted": [
+        {
+          "answer": "one, one, two",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw83jelhq2cmo",
+      "accepted": [
+        {
+          "answer": "lever, pulley",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw83jeth5jsc9",
+      "accepted": [
+        {
+          "answer": "helium, neon, argon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw83je3qw104f",
+      "accepted": [
+        {
+          "answer": "proton, neutron",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8b4hg8ku3ti",
+      "accepted": [
+        {
+          "answer": "Plasma",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8b4hrplottq",
+      "accepted": [
+        {
+          "answer": "Krypton",
+          "aliases": []
+        },
+        {
+          "answer": "Xenon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8b4h9lpkjks",
+      "accepted": [
+        {
+          "answer": "Mars",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8b4ih4ggigg",
+      "accepted": [
+        {
+          "answer": "Weak nuclear",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8huomnlvp8v",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw8hupofil34d",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw8hupjpiedok",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw8hutfv707oi",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw8hut3gwrm7k",
+      "accepted": [
+        {
+          "answer": "Nitrous oxide",
+          "aliases": [
+            "N2O"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8my0hehv31u",
+      "accepted": [
+        {
+          "answer": "CMY",
+          "aliases": [
+            "cmyk colors"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8my162l09hm",
+      "accepted": [
+        {
+          "answer": "Plasma",
+          "aliases": [
+            "bose-einstein condensate"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8my2dq2cy9c",
+      "accepted": [
+        {
+          "answer": "Krypton",
+          "aliases": [
+            "xenon"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8sdycpfo54o",
+      "accepted": [
+        {
+          "answer": "Cirrus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8sdy6slcirt",
+      "accepted": [
+        {
+          "answer": "Gas",
+          "aliases": [
+            "Plasma"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8sdzdoidflz",
+      "accepted": [
+        {
+          "answer": "Cytoplasm",
+          "aliases": [
+            "Cell membrane"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8se07l29qal",
+      "accepted": [
+        {
+          "answer": "Argon",
+          "aliases": [
+            "Krypton"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw8se15yw8035",
+      "accepted": [
+        {
+          "answer": "Ultraviolet",
+          "aliases": [
+            "Infrared"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw90963eise40",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw909eblsy7d4",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw909fg686af7",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw96d4n49ricb",
+      "accepted": [
+        {
+          "answer": "m",
+          "aliases": []
+        },
+        {
+          "answer": "cm",
+          "aliases": []
+        },
+        {
+          "answer": "mm",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw96d50f08u9m",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw96d8ixdvx9i",
+      "accepted": [
+        {
+          "answer": "small intestine",
+          "aliases": []
+        },
+        {
+          "answer": "large intestine",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw96d9f0w6hy6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9b7xli5gtls",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9b7yollw8vi",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9b7y8ak912t",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9b82x9mxql8",
+      "accepted": [
+        {
+          "answer": "capillary",
+          "aliases": [
+            "capillaries"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw9h18gz1zfbp",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9h19mi3b1wq",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9h19r2uej5w",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9m8g65ljloo",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9m8kqd9lzpz",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9ufu80bybc6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9uful6oudtf",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9ufy5apnz8n",
+      "accepted": [
+        {
+          "answer": "artery",
+          "aliases": []
+        },
+        {
+          "answer": "vein",
+          "aliases": []
+        },
+        {
+          "answer": "capillary",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgw9ufykude5sn",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgw9ufzghnfm48",
+      "accepted": [
+        {
+          "answer": "radiowaves",
+          "aliases": []
+        },
+        {
+          "answer": "microwaves",
+          "aliases": []
+        },
+        {
+          "answer": "xrays",
+          "aliases": [
+            "x-rays"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwa1be8ugs28f",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwa1bftzkbpqe",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwa1bikhu4xo8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwa1bjfy1j36n",
+      "accepted": [
+        {
+          "answer": "erythrocyte",
+          "aliases": []
+        },
+        {
+          "answer": "leukocyte",
+          "aliases": []
+        },
+        {
+          "answer": "thrombocyte",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwa7sxcr4lov8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwa7syx09ogqz",
+      "accepted": [
+        {
+          "answer": "three, one, four",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwa7t0aij7w3d",
+      "accepted": [
+        {
+          "answer": "cirrus, cumulus, stratus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwa7t072cmd4m",
+      "accepted": [
+        {
+          "answer": "A, T, C, G",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwam0ggdj4xso",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwam0kbt425yk",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwam0kdef9zvr",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwar3j3mhwbge",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwar3j3xa5cud",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwar3nob6sdid",
+      "accepted": [
+        {
+          "answer": "Nitrous oxide",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwaxsdm9vyqda",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwaxsdgjndee7",
+      "accepted": [
+        {
+          "answer": "ten",
+          "aliases": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwaxsmhica4o6",
+      "accepted": [
+        {
+          "answer": "inner core",
+          "aliases": [
+            "center"
+          ]
+        },
+        {
+          "answer": "outer core",
+          "aliases": [
+            "liquid core"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwb5dvb27vdlv",
+      "accepted": [
+        {
+          "answer": "RGB",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwb5dvsvhpoav",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwb5dyikrhz6i",
+      "accepted": [
+        {
+          "answer": "RYB",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwb5dyxdf5yvz",
+      "accepted": [
+        {
+          "answer": "Intestines",
+          "aliases": [
+            "Gut"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwb5dzai0624w",
+      "accepted": [
+        {
+          "answer": "Strong nuclear force",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwbgh258xheyp",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwbgh3n0nn6yq",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwbgh6k06slxi",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwboa8t06i7cf",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwboacvlfwcpk",
+      "accepted": [
+        {
+          "answer": "CO2",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwboac9ezf988",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwbu1e6vjppky",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwbu1k0r9iwy0",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwbu1k3ldhucz",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwc0qx4qgw94g",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwc0r1ity6s1s",
+      "accepted": [
+        {
+          "answer": "Reptiles",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwc0r1ukmnj68",
+      "accepted": [
+        {
+          "answer": "Obsidian",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwc7xf27746y6",
+      "accepted": [
+        {
+          "answer": "Square",
+          "aliases": [
+            "Rectangle"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwc7xf1h2pgic",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwc7xfvkytya8",
+      "accepted": [
+        {
+          "answer": "127",
+          "aliases": []
+        },
+        {
+          "answer": "8191",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwc7xoli00s9n",
+      "accepted": [
+        {
+          "answer": "Large central vacuole",
+          "aliases": [
+            "Vacuole"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwceespiwetic",
+      "accepted": [
+        {
+          "answer": "Sixty, Sixty, Sixty",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwceewcaf93h3",
+      "accepted": [
+        {
+          "answer": "Gravity, Strong Nuclear",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwckc8oha3apa",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwckc97mcrlhc",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwckcdta5pr66",
+      "accepted": [
+        {
+          "answer": "neutrino",
+          "aliases": [
+            "lepton"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwcwcmzoomxhb",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwcwcmd3ykag9",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwcwcqqi4j1bu",
+      "accepted": [
+        {
+          "answer": "Yellow",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwd1vd3wq18i3",
+      "accepted": [
+        {
+          "answer": "7",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwd1vex9accxe",
+      "accepted": [
+        {
+          "answer": "49",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwd1vf86kils3",
+      "accepted": [
+        {
+          "answer": "127",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwd1vnzkkc2mi",
+      "accepted": [
+        {
+          "answer": "Kelvin",
+          "aliases": []
+        },
+        {
+          "answer": "Mole",
+          "aliases": []
+        },
+        {
+          "answer": "Ampere",
+          "aliases": []
+        },
+        {
+          "answer": "Candela",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwd80wfuv8wf8",
+      "accepted": [
+        {
+          "answer": "two, three, five",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwd811vbewv8c",
+      "accepted": [
+        {
+          "answer": "solid, liquid, gas",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwdf8rwfr5hsh",
+      "accepted": [
+        {
+          "answer": "Earth",
+          "aliases": [
+            "Terra"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwdf8ujsaxtpn",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwdl7nmpzngou",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwdl7oes5nbq4",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwdt1z426he4m",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwdynxjea56d8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwdynyges76mj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwdyo06h8evjl",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwdyo0yyrrpq3",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwe55pz0mqcul",
+      "accepted": [
+        {
+          "answer": "parallelogram",
+          "aliases": [
+            "rhombus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwe55ss2e5ef1",
+      "accepted": [
+        {
+          "answer": "Yellow",
+          "aliases": [
+            "Violet"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwfo2f0wemjt8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwfo2iy8z31re",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwhhbv1qljp90",
+      "accepted": [
+        {
+          "answer": "Platelets",
+          "aliases": [
+            "Thrombocytes"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwhhbwk4xojcs",
+      "accepted": [
+        {
+          "answer": "Strange",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwhox0kpfycyt",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwhox4nhk5297",
+      "accepted": [
+        {
+          "answer": "Yellow",
+          "aliases": []
+        },
+        {
+          "answer": "Violet",
+          "aliases": []
+        },
+        {
+          "answer": "Orange",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwhwhzhqscpyn",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwhwi347ru3tm",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwhwi4cyraleu",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwi3eh2yytauh",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwib9n2is16gj",
+      "accepted": [
+        {
+          "answer": "inner core",
+          "aliases": [
+            "outer core"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwib9ng4rz8cm",
+      "accepted": [
+        {
+          "answer": "A, T, C, G",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwib9ntbbmw9f",
+      "accepted": [
+        {
+          "answer": "Charm",
+          "aliases": [
+            "Top",
+            "Bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwigpv3fg1uca",
+      "accepted": [
+        {
+          "answer": "1, 4, 9",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwigq3qv9qcwq",
+      "accepted": [
+        {
+          "answer": "CO2, CH4",
+          "aliases": [
+            "Carbon dioxide, Methane"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwio2pnfh8qbp",
+      "accepted": [
+        {
+          "answer": "one, eight, twenty-seven",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwio2s056if42",
+      "accepted": [
+        {
+          "answer": "Vacuole",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwk1mngqnoy0x",
+      "accepted": [
+        {
+          "answer": "Fragmentation",
+          "aliases": []
+        },
+        {
+          "answer": "Vegetative propagation",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwk8nvs4yny5e",
+      "accepted": [
+        {
+          "answer": "Neptune",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwk8nv3zhxlng",
+      "accepted": [
+        {
+          "answer": "Xenon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwke11ljl72jg",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwkjk6w4z7lei",
+      "accepted": [
+        {
+          "answer": "5",
+          "aliases": []
+        },
+        {
+          "answer": "8",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwkjk8x1dvtdk",
+      "accepted": [
+        {
+          "answer": "Earth",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwkjk9qfnwt38",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwkp8v0q8wh7j",
+      "accepted": [
+        {
+          "answer": "Argon",
+          "aliases": []
+        },
+        {
+          "answer": "Krypton",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwl21wch8sph8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwl7w4azds3bt",
+      "accepted": [
+        {
+          "answer": "solids, liquids, gases",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwl7w5t9zc7h6",
+      "accepted": [
+        {
+          "answer": "Mars",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwlus3rwnz4t1",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwm01xladooqf",
+      "accepted": [
+        {
+          "answer": "He, Ne, Ar",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwm5jz2qxw68h",
+      "accepted": [
+        {
+          "answer": "CO2",
+          "aliases": [
+            "Carbonic anhydride"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwm5k08m1w3fm",
+      "accepted": [
+        {
+          "answer": "Weak nuclear",
+          "aliases": [
+            "Weak force"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwmameetjr3x6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwmamfr5y56ug",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwmgepd0w7jyg",
+      "accepted": [
+        {
+          "answer": "CO2",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwmgepvlyj6vb",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwmgeqq79yo8x",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwmgeqw7mo8up",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwmrdam0i97ff",
+      "accepted": [
+        {
+          "answer": "four, six, eight",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwmrdam3m0p4h",
+      "accepted": [
+        {
+          "answer": "Group axioms",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwmwksv4s3sxi",
+      "accepted": [
+        {
+          "answer": "Metamorphic",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwmwksr21w6dk",
+      "accepted": [
+        {
+          "answer": "Inner core",
+          "aliases": []
+        },
+        {
+          "answer": "Outer core",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwmwksrq6igzp",
+      "accepted": [
+        {
+          "answer": "Electron",
+          "aliases": []
+        },
+        {
+          "answer": "Quark",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwmwkxdjs8jxg",
+      "accepted": [
+        {
+          "answer": "Othello",
+          "aliases": []
+        },
+        {
+          "answer": "King Lear",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwn7h4rd9paam",
+      "accepted": [
+        {
+          "answer": "hamlet, macbeth, othello",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwner7jbj4w1o",
+      "accepted": [
+        {
+          "answer": "Yellow",
+          "aliases": [
+            "Gold"
+          ]
+        },
+        {
+          "answer": "Violet",
+          "aliases": [
+            "Purple"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwnklhqexhvlc",
+      "accepted": [
+        {
+          "answer": "Water vapor",
+          "aliases": [
+            "Nitrous oxide"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwnrbd1tn8g0t",
+      "accepted": [
+        {
+          "answer": "Earth",
+          "aliases": [
+            "Terra"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwnrbdqgddxfb",
+      "accepted": [
+        {
+          "answer": "Nimbus",
+          "aliases": [
+            "Cumulonimbus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwnrbgr5zz0ws",
+      "accepted": [
+        {
+          "answer": "White Rabbit",
+          "aliases": [
+            "March Hare"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwnzucxmhti6b",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwnzufafkla5z",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwnzuinbq8jsi",
+      "accepted": [
+        {
+          "answer": "Othello",
+          "aliases": []
+        },
+        {
+          "answer": "King Lear",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwocbxowtppey",
+      "accepted": [
+        {
+          "answer": "eight",
+          "aliases": [
+            "8"
+          ]
+        },
+        {
+          "answer": "ten",
+          "aliases": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwpbi03rjx0oa",
+      "accepted": [
+        {
+          "answer": "Yellow",
+          "aliases": [
+            "Gold"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwpbi3o6bihqn",
+      "accepted": [
+        {
+          "answer": "Hansel and Gretel",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwpnoaqq8oea0",
+      "accepted": [
+        {
+          "answer": "a tale of two cities",
+          "aliases": [
+            "Tale of Two Cities"
+          ]
+        },
+        {
+          "answer": "bleak house",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwpt45cwh4svs",
+      "accepted": [
+        {
+          "answer": "Tinker Bell",
+          "aliases": [
+            "Tink"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwpt45bxwsozq",
+      "accepted": [
+        {
+          "answer": "Othello",
+          "aliases": [
+            "The Moor of Venice"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwq0rl8r46bn6",
+      "accepted": [
+        {
+          "answer": "Pride and Prejudice",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwq7likxx5gyz",
+      "accepted": [
+        {
+          "answer": "Stratus",
+          "aliases": []
+        },
+        {
+          "answer": "Nimbus",
+          "aliases": []
+        },
+        {
+          "answer": "Altocumulus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwq7lmeqib2ma",
+      "accepted": [
+        {
+          "answer": "Othello",
+          "aliases": []
+        },
+        {
+          "answer": "King Lear",
+          "aliases": []
+        },
+        {
+          "answer": "The Tempest",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwq7ln7gmzh7w",
+      "accepted": [
+        {
+          "answer": "Jane Bennet",
+          "aliases": []
+        },
+        {
+          "answer": "Mr. Bingley",
+          "aliases": []
+        },
+        {
+          "answer": "Mr. Wickham",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwqgbzxqdvhec",
+      "accepted": [
+        {
+          "answer": "Earth",
+          "aliases": [
+            "Terra"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwqlisnvil7l8",
+      "accepted": [
+        {
+          "answer": "7",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwqliuip4cdhr",
+      "accepted": [
+        {
+          "answer": "Microwaves",
+          "aliases": [
+            "Infrared"
+          ]
+        },
+        {
+          "answer": "Ultraviolet",
+          "aliases": [
+            "Visible light"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwqlivgw4csfc",
+      "accepted": [
+        {
+          "answer": "Mitochondria",
+          "aliases": [
+            "Ribosomes"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwqryn1e6fcn6",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwqryqmds4jqs",
+      "accepted": [
+        {
+          "answer": "Vacuole",
+          "aliases": []
+        },
+        {
+          "answer": "Mitochondria",
+          "aliases": []
+        },
+        {
+          "answer": "Cytoplasm",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwqzbaxw4sp5y",
+      "accepted": [
+        {
+          "answer": "Hamlet, King Lear",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwr6gat6v7rbx",
+      "accepted": [
+        {
+          "answer": "Strange",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwr6gcgvwzkg6",
+      "accepted": [
+        {
+          "answer": "Prisoner of Azkaban",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwrdgsl7p4tcc",
+      "accepted": [
+        {
+          "answer": "Steel",
+          "aliases": [
+            "Aluminium"
+          ]
+        },
+        {
+          "answer": "Aluminum",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwrdgthibcmg3",
+      "accepted": [
+        {
+          "answer": "Helium",
+          "aliases": []
+        },
+        {
+          "answer": "Krypton",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwrdgudi7blbk",
+      "accepted": [
+        {
+          "answer": "rRNA",
+          "aliases": [
+            "ribosomal RNA"
+          ]
+        },
+        {
+          "answer": "snRNA",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwrjii0g6wdyh",
+      "accepted": [
+        {
+          "answer": "Helium",
+          "aliases": [
+            "Krypton",
+            "Radon"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwrqmkp92nu4c",
+      "accepted": [
+        {
+          "answer": "Tau",
+          "aliases": []
+        },
+        {
+          "answer": "Neutrino",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwrqmnnmyfcdj",
+      "accepted": [
+        {
+          "answer": "A Tale of Two Cities",
+          "aliases": []
+        },
+        {
+          "answer": "A Christmas Carol",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwrvxz3yto16s",
+      "accepted": [
+        {
+          "answer": "CO2",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwrvy063hibg7",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgws1p78hdif0z",
+      "accepted": [
+        {
+          "answer": "nitrous oxide",
+          "aliases": [
+            "N2O"
+          ]
+        },
+        {
+          "answer": "ozone",
+          "aliases": [
+            "O3"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgws7f5dow2npg",
+      "accepted": [
+        {
+          "answer": "Altocumulus",
+          "aliases": []
+        },
+        {
+          "answer": "Cirrocumulus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwsf7wnf2wd51",
+      "accepted": [
+        {
+          "answer": "one, three, five",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwsf7zo94hpnf",
+      "accepted": [
+        {
+          "answer": "rRNA",
+          "aliases": [
+            "Ribosomal RNA"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwsf82ev31lf6",
+      "accepted": [
+        {
+          "answer": "Othello",
+          "aliases": []
+        },
+        {
+          "answer": "King Lear",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwsf829ncmjeb",
+      "accepted": [
+        {
+          "answer": "White Rabbit",
+          "aliases": []
+        },
+        {
+          "answer": "Cheshire Cat",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwsl7gn2z0gyi",
+      "accepted": [
+        {
+          "answer": "Plutonic",
+          "aliases": []
+        },
+        {
+          "answer": "Volcanic",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwssgohonc40b",
+      "accepted": [
+        {
+          "answer": "Gas",
+          "aliases": [
+            "Vapor"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwssgo9pm64f7",
+      "accepted": [
+        {
+          "answer": "Platelets",
+          "aliases": [
+            "Thrombocytes"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwssgpoczti7y",
+      "accepted": [
+        {
+          "answer": "Cumulus",
+          "aliases": [
+            "Cumulonimbus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwssgpv79fpu4",
+      "accepted": [
+        {
+          "answer": "Metamorphic",
+          "aliases": [
+            "Foliated"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwssgq9p8e2uk",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwssgs81jghzl",
+      "accepted": [
+        {
+          "answer": "A Tale of Two Cities",
+          "aliases": [
+            "Tale of Two Cities"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwt43mxluiz5s",
+      "accepted": [
+        {
+          "answer": "Gas",
+          "aliases": [
+            "Vapor"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwt43n8fxktds",
+      "accepted": [
+        {
+          "answer": "Mouth",
+          "aliases": [
+            "Oral cavity"
+          ]
+        },
+        {
+          "answer": "Liver",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwtgrs7foxfv4",
+      "accepted": [
+        {
+          "answer": "solids, liquids, gases",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwtwk45fbik49",
+      "accepted": [
+        {
+          "answer": "Uncle Vanya",
+          "aliases": [
+            "Vanya"
+          ]
+        },
+        {
+          "answer": "Three Sisters",
+          "aliases": [
+            "3 Sisters"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwtwk5xet2oeu",
+      "accepted": [
+        {
+          "answer": "Orlando",
+          "aliases": [
+            "The Waves"
+          ]
+        },
+        {
+          "answer": "Jacob's Room",
+          "aliases": [
+            "The Years"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwu2jxth3bpm2",
+      "accepted": [
+        {
+          "answer": "Water vapor",
+          "aliases": [
+            "H2O vapor"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwu2jxzk2ugwa",
+      "accepted": [
+        {
+          "answer": "Love waves",
+          "aliases": []
+        },
+        {
+          "answer": "Rayleigh waves",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwu8eyvyu58rw",
+      "accepted": [
+        {
+          "answer": "alice, mad hatter",
+          "aliases": []
+        },
+        {
+          "answer": "mad hatter, white rabbit",
+          "aliases": []
+        },
+        {
+          "answer": "alice, white rabbit",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwuqnijosvikz",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwuqnkmhkjl4b",
+      "accepted": [
+        {
+          "answer": "Nitrogenous base",
+          "aliases": [
+            "Nitrogen base"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwuqnnifrqtih",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwuqnnmbwgl5w",
+      "accepted": [
+        {
+          "answer": "The Bluest Eye",
+          "aliases": []
+        },
+        {
+          "answer": "Sula",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwvgvybmm63eu",
+      "accepted": [
+        {
+          "answer": "Gamma rays",
+          "aliases": []
+        },
+        {
+          "answer": "Ultraviolet",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwvgw1vwm5pxa",
+      "accepted": [
+        {
+          "answer": "Anne",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwvgw2l2w3kas",
+      "accepted": [
+        {
+          "answer": "Mansfield Park",
+          "aliases": []
+        },
+        {
+          "answer": "Sense and Sensibility",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwvo5nvbokjt0",
+      "accepted": [
+        {
+          "answer": "Ampere",
+          "aliases": [
+            "electric current unit"
+          ]
+        },
+        {
+          "answer": "Kelvin",
+          "aliases": [
+            "thermodynamic temp"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwvo5qtrjyo4j",
+      "accepted": [
+        {
+          "answer": "Rapunzel",
+          "aliases": [
+            "the girl in the tower"
+          ]
+        },
+        {
+          "answer": "Snow White",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwvw1q2gxl1nq",
+      "accepted": [
+        {
+          "answer": "Argon",
+          "aliases": []
+        },
+        {
+          "answer": "Krypton",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwvw1ron8yqiu",
+      "accepted": [
+        {
+          "answer": "Nimbus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwvw1suz1eepp",
+      "accepted": [
+        {
+          "answer": "Neutrino",
+          "aliases": []
+        },
+        {
+          "answer": "Muon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgww1n7stzmuit",
+      "accepted": [
+        {
+          "answer": "Mercury",
+          "aliases": []
+        },
+        {
+          "answer": "Earth",
+          "aliases": [
+            "Terra"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgww1nbew09dfw",
+      "accepted": [
+        {
+          "answer": "A Christmas Carol",
+          "aliases": [
+            "Christmas Carol"
+          ]
+        },
+        {
+          "answer": "David Copperfield",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgww93f16y6u6n",
+      "accepted": [
+        {
+          "answer": "Electron",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgww93h8soriws",
+      "accepted": [
+        {
+          "answer": "A Tale of Two Cities",
+          "aliases": []
+        },
+        {
+          "answer": "David Copperfield",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgww93hjock95h",
+      "accepted": [
+        {
+          "answer": "Sense and Sensibility",
+          "aliases": []
+        },
+        {
+          "answer": "Mansfield Park",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwwf9ori5a5jr",
+      "accepted": [
+        {
+          "answer": "Pound-force",
+          "aliases": [
+            "lbf"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwwf9pcydar4l",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwwf9prk8wldv",
+      "accepted": [
+        {
+          "answer": "Metallic",
+          "aliases": [
+            "metallic bonding"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwwf9tp5x1a6s",
+      "accepted": [
+        {
+          "answer": "Pride and Prejudice",
+          "aliases": [
+            "P&P"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwwmrqqjrny9b",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwwmrrohh7qap",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwwmrrbielmma",
+      "accepted": [
+        {
+          "answer": "Commensalism",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwwmruggj4jjm",
+      "accepted": [
+        {
+          "answer": "Poetry",
+          "aliases": [
+            "verse"
+          ]
+        },
+        {
+          "answer": "Drama",
+          "aliases": [
+            "plays"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwwmru378hjzx",
+      "accepted": [
+        {
+          "answer": "Daisy Buchanan",
+          "aliases": [
+            "Daisy"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwwmrvs2ch8h9",
+      "accepted": [
+        {
+          "answer": "A Tale of Two Cities",
+          "aliases": [
+            "Tale of Two Cities"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwwx50p6u3p5u",
+      "accepted": [
+        {
+          "answer": "A Midsummer Night's Dream",
+          "aliases": [
+            "The Tempest"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwx4gwzc5zor4",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwx4h0mse8j1h",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwx4h06f4nw6h",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwx4h18ilwk6w",
+      "accepted": [
+        {
+          "answer": "Ajax, Women of Trachis",
+          "aliases": [
+            "Theban plays"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwxac87nu3hb6",
+      "accepted": [
+        {
+          "answer": "Gas",
+          "aliases": [
+            "Vapor"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwxacgkvwqj9m",
+      "accepted": [
+        {
+          "answer": "The Glass Menagerie",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwxacgq9wro0t",
+      "accepted": [
+        {
+          "answer": "Homage to Catalonia",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwxobq9s5eapp",
+      "accepted": [
+        {
+          "answer": "For Whom the Bell Tolls",
+          "aliases": [
+            "The Old Man and the Sea"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwxobs144g3pv",
+      "accepted": [
+        {
+          "answer": "Finnegans Wake",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwxwifsiy1xgw",
+      "accepted": [
+        {
+          "answer": "Uranus",
+          "aliases": []
+        },
+        {
+          "answer": "Neptune",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwxwih8k0phh5",
+      "accepted": [
+        {
+          "answer": "Tau",
+          "aliases": []
+        },
+        {
+          "answer": "Neutrino",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwxwik9yl7d6l",
+      "accepted": [
+        {
+          "answer": "Orlando",
+          "aliases": []
+        },
+        {
+          "answer": "The Waves",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwy24uiqogyta",
+      "accepted": [
+        {
+          "answer": "Telemachus",
+          "aliases": []
+        },
+        {
+          "answer": "Circe",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwyeret4qm2ew",
+      "accepted": [
+        {
+          "answer": "Cumulus",
+          "aliases": [
+            "Nimbostratus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwyk2h5ync9nd",
+      "accepted": [
+        {
+          "answer": "nine",
+          "aliases": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwypdzwhgdrvc",
+      "accepted": [
+        {
+          "answer": "In the Penal Colony",
+          "aliases": [
+            "Amerika"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwyv5cw5u46zx",
+      "accepted": [
+        {
+          "answer": "Granite",
+          "aliases": [
+            "intrusive igneous"
+          ]
+        },
+        {
+          "answer": "Shale",
+          "aliases": [
+            "sedimentary rock"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwyv5d6dj2gin",
+      "accepted": [
+        {
+          "answer": "Promethium",
+          "aliases": []
+        },
+        {
+          "answer": "Samarium",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwyv5jztjen9q",
+      "accepted": [
+        {
+          "answer": "Ghosts",
+          "aliases": [
+            "Gengangere"
+          ]
+        },
+        {
+          "answer": "Peer Gynt",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwz19qgtax5tv",
+      "accepted": [
+        {
+          "answer": "Demons",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwz7g97ygd9so",
+      "accepted": [
+        {
+          "answer": "plasma",
+          "aliases": []
+        },
+        {
+          "answer": "bose-einstein condensate",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwz7gacwfzgv9",
+      "accepted": [
+        {
+          "answer": "microwave",
+          "aliases": []
+        },
+        {
+          "answer": "ultraviolet",
+          "aliases": []
+        },
+        {
+          "answer": "infrared",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzebs04ht7ol",
+      "accepted": [
+        {
+          "answer": "Gas",
+          "aliases": [
+            "Vapor"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzebseyz1ks1",
+      "accepted": [
+        {
+          "answer": "Capillaries",
+          "aliases": [
+            "Capillary"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzebs4o4nvx8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwzebvipqr2r4",
+      "accepted": [
+        {
+          "answer": "Tom Sawyer",
+          "aliases": []
+        },
+        {
+          "answer": "Widow Douglas",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzebw7p218oi",
+      "accepted": [
+        {
+          "answer": "A Streetcar Named Desire",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzebxwbz75x6",
+      "accepted": [
+        {
+          "answer": "The Baron in the Trees",
+          "aliases": []
+        },
+        {
+          "answer": "The Cloven Viscount",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzjrj549ayio",
+      "accepted": [
+        {
+          "answer": "Gamma",
+          "aliases": [
+            "Positron emission"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzjrq4tvw4a5",
+      "accepted": [
+        {
+          "answer": "The Black Cat",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzpme72591ch",
+      "accepted": [
+        {
+          "answer": "one, four, nine",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzpmipjoy10b",
+      "accepted": [
+        {
+          "answer": "O'Brien",
+          "aliases": [
+            "Big Brother"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzyh28db9w7s",
+      "accepted": [
+        {
+          "answer": "Cirrus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgwzyh2djjxi7i",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwzyh2d5f5wg7",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgwzyh6zf781x4",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgx04k6vh5zfm4",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgx04k7egtd9e1",
+      "accepted": [
+        {
+          "answer": "Argon",
+          "aliases": []
+        },
+        {
+          "answer": "Krypton",
+          "aliases": []
+        },
+        {
+          "answer": "Xenon",
+          "aliases": []
+        },
+        {
+          "answer": "Radon",
+          "aliases": []
+        },
+        {
+          "answer": "Oganesson",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx04k79tm1dip",
+      "accepted": [
+        {
+          "answer": "Neutron",
+          "aliases": []
+        },
+        {
+          "answer": "X-ray",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx04k8pjq2atn",
+      "accepted": [
+        {
+          "answer": "Strong nuclear force",
+          "aliases": []
+        },
+        {
+          "answer": "Weak nuclear force",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx04kbhiglgs7",
+      "accepted": [
+        {
+          "answer": "Molly Bloom",
+          "aliases": []
+        },
+        {
+          "answer": "Buck Mulligan",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx0abt4nn9tw6",
+      "accepted": [
+        {
+          "answer": "Infrared",
+          "aliases": []
+        },
+        {
+          "answer": "Ultraviolet",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx0abua0cz33p",
+      "accepted": [
+        {
+          "answer": "Zeroth",
+          "aliases": []
+        },
+        {
+          "answer": "First",
+          "aliases": []
+        },
+        {
+          "answer": "Second",
+          "aliases": []
+        },
+        {
+          "answer": "Third",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx0gndq1v0ur6",
+      "accepted": [
+        {
+          "answer": "The Baron in the Trees",
+          "aliases": []
+        },
+        {
+          "answer": "Cosmicomics",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx0mbt585gzvc",
+      "accepted": [
+        {
+          "answer": "Bleak House",
+          "aliases": [
+            "Hard Times"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx0rplbdqophj",
+      "accepted": [
+        {
+          "answer": "Inclined plane",
+          "aliases": [
+            "Screw"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx0rpmzmnjk3a",
+      "accepted": [
+        {
+          "answer": "Class 1",
+          "aliases": [
+            "Class 2",
+            "Class 3"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx0rpqv4iybez",
+      "accepted": [
+        {
+          "answer": "Polonius",
+          "aliases": [
+            "Horatio"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx0xmx5wn384a",
+      "accepted": [
+        {
+          "answer": "Jupiter",
+          "aliases": [
+            "Neptune"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx0xn2zha5txf",
+      "accepted": [
+        {
+          "answer": "White Rabbit",
+          "aliases": [
+            "Queen of Hearts"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx14cweuorxbm",
+      "accepted": [
+        {
+          "answer": "Humerus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx14czjd4jn0g",
+      "accepted": [
+        {
+          "answer": "Life on the Mississippi",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx14d0rc5w16c",
+      "accepted": [
+        {
+          "answer": "Absalom, Absalom!",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx1arxzy4d03s",
+      "accepted": [
+        {
+          "answer": "cumulonimbus",
+          "aliases": [
+            "nimbus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgx1asev3250uw",
+      "accepted": [
+        {
+          "answer": "The Bluest Eye",
+          "aliases": [
+            "Sula"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhty8qtarwy",
+      "accepted": [
+        {
+          "answer": "cobalt",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhu11i8xuv0",
+      "accepted": [
+        {
+          "answer": "primary waves",
+          "aliases": [
+            "compressional waves"
+          ]
+        },
+        {
+          "answer": "secondary waves",
+          "aliases": [
+            "shear waves"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhu3r1wkbw8",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgxqhu6iiosdsj",
+      "accepted": [
+        {
+          "answer": "citric acid cycle",
+          "aliases": []
+        },
+        {
+          "answer": "electron transport chain",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhu8zuim0sp",
+      "accepted": [
+        {
+          "answer": "strange",
+          "aliases": []
+        },
+        {
+          "answer": "top",
+          "aliases": [
+            "truth"
+          ]
+        },
+        {
+          "answer": "bottom",
+          "aliases": [
+            "beauty"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhv2s0ygim8",
+      "accepted": [
+        {
+          "answer": "Hamlet",
+          "aliases": []
+        },
+        {
+          "answer": "King Lear",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhv4w85fjq4",
+      "accepted": [
+        {
+          "answer": "Burmese Days",
+          "aliases": []
+        },
+        {
+          "answer": "A Clergyman's Daughter",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhv5e4ksrot",
+      "accepted": [
+        {
+          "answer": "Electra",
+          "aliases": []
+        },
+        {
+          "answer": "Hippolytus",
+          "aliases": []
+        },
+        {
+          "answer": "The Trojan Women",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhv9x9pz117",
+      "accepted": [
+        {
+          "answer": "Childhood",
+          "aliases": []
+        },
+        {
+          "answer": "The Kreutzer Sonata",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhvavrrykxo",
+      "accepted": [
+        {
+          "answer": "Inferno",
+          "aliases": [
+            "Hell"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhvlz8pgpvw",
+      "accepted": [
+        {
+          "answer": "Arctic Ocean",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhvojz7prar",
+      "accepted": [
+        {
+          "answer": "Kuwait",
+          "aliases": []
+        },
+        {
+          "answer": "Qatar",
+          "aliases": []
+        },
+        {
+          "answer": "Bahrain",
+          "aliases": []
+        },
+        {
+          "answer": "United Arab Emirates",
+          "aliases": [
+            "UAE"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhvpmvzskri",
+      "accepted": [
+        {
+          "answer": "Indonesia",
+          "aliases": []
+        },
+        {
+          "answer": "Uganda",
+          "aliases": []
+        },
+        {
+          "answer": "Somalia",
+          "aliases": []
+        },
+        {
+          "answer": "Gabon",
+          "aliases": []
+        },
+        {
+          "answer": "Congo",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhvrrmhv52e",
+      "accepted": [
+        {
+          "answer": "Hungary",
+          "aliases": []
+        },
+        {
+          "answer": "Slovakia",
+          "aliases": []
+        },
+        {
+          "answer": "Liechtenstein",
+          "aliases": []
+        },
+        {
+          "answer": "Luxembourg",
+          "aliases": []
+        },
+        {
+          "answer": "Andorra",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxqhvtzss3ito",
+      "accepted": [
+        {
+          "answer": "Grenada",
+          "aliases": []
+        },
+        {
+          "answer": "Antigua and Barbuda",
+          "aliases": []
+        },
+        {
+          "answer": "Saint Kitts and Nevis",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxwg2l1bj0kz3",
+      "accepted": [
+        {
+          "answer": "Babylonian",
+          "aliases": [
+            "Neo-Babylonian"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxwpgxtl756m3",
+      "accepted": [
+        {
+          "answer": "Cirrus",
+          "aliases": [
+            "Nimbus"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxwpgzcdpomz9",
+      "accepted": [
+        {
+          "answer": "Interphase",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxwyt5dx9fgod",
+      "accepted": [
+        {
+          "answer": "Binary fission",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxwyt60vpmgrr",
+      "accepted": [
+        {
+          "answer": "Ionosphere",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxxcdy67z0jql",
+      "accepted": [
+        {
+          "answer": "Nucleon",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgxxcdzjqxrr2q",
+      "accepted": [
+        {
+          "answer": "Interphase",
+          "aliases": []
         }
       ]
     }
