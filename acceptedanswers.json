@@ -1,7 +1,7 @@
 {
   "app": "Quiz Bank Manager Accepted Answers",
   "version": 1,
-  "publishedAt": "2026-12-10T02:35:27.217Z",
+  "publishedAt": "2026-12-10T03:13:27.909Z",
   "acceptedAnswers": [
     {
       "questionId": "mxbe3cfhahiis1e",
@@ -60446,6 +60446,345 @@
         {
           "answer": "Interphase",
           "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy5lzgx5yzbo8",
+      "accepted": [
+        {
+          "answer": "Metallic bond",
+          "aliases": [
+            "metallic"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy5qip1nuzyl5",
+      "accepted": [
+        {
+          "answer": "IV, VIII, XII",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy5qiqsvvhtyf",
+      "accepted": [
+        {
+          "answer": "Rainfall",
+          "aliases": [
+            "downpour"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy5zwj5hgx3g2",
+      "accepted": [
+        {
+          "answer": "one, eight, twenty-seven",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy5zwle3c2udh",
+      "accepted": [
+        {
+          "answer": "Respiratory",
+          "aliases": [
+            "Skeletal"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy5zwlbpfu3fm",
+      "accepted": [
+        {
+          "answer": "Diffusion",
+          "aliases": [
+            "Osmosis"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy5zwm3dz8ycu",
+      "accepted": [
+        {
+          "answer": "Rayleigh",
+          "aliases": [
+            "Love"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy5zwmg0z0kr2",
+      "accepted": [
+        {
+          "answer": "Black hole",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy5zwm2yb8atp",
+      "accepted": [
+        {
+          "answer": "Gauge bosons",
+          "aliases": [
+            "Bosons"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy68t5rqv3mmy",
+      "accepted": [
+        {
+          "answer": "III, VI, IX",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy68t5tlik85t",
+      "accepted": [
+        {
+          "answer": "Cu",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy6jyuzstzudv",
+      "accepted": [
+        {
+          "answer": "six, twelve, eighteen",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy6jyw0lzx0sy",
+      "accepted": [
+        {
+          "answer": "Hydroelectric",
+          "aliases": [
+            "water power"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy6jywt28nia7",
+      "accepted": [
+        {
+          "answer": "Diffusion",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy6jyxcjl27tq",
+      "accepted": [
+        {
+          "answer": "Black hole",
+          "aliases": [
+            "singularity"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7a5d1e5k4nr",
+      "accepted": [
+        {
+          "answer": "ten, twenty, thirty",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7idruwatqlw",
+      "accepted": [
+        {
+          "answer": "Fe",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7myzvts36nk",
+      "accepted": [
+        {
+          "answer": "inclined plane",
+          "aliases": [
+            "ramp"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7myz5rolg3n",
+      "accepted": [
+        {
+          "answer": "cirrostratus",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7mz057ieolr",
+      "accepted": [
+        {
+          "answer": "deletion",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7mz1ck7lmiv",
+      "accepted": [
+        {
+          "answer": "top",
+          "aliases": [
+            "bottom"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7s0uxf0je7s",
+      "accepted": [
+        {
+          "answer": "CO2",
+          "aliases": [
+            "carbon dioxide gas"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7s0vqe5k0p3",
+      "accepted": [
+        {
+          "answer": "Inclined plane",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7wych1yxhbf",
+      "accepted": [
+        {
+          "answer": "Ice, water, vapor",
+          "aliases": [
+            "common forms"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy7wyfstg1iks",
+      "accepted": [
+        {
+          "answer": "Quartzite, gneiss",
+          "aliases": [
+            "alternative rocks"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy8apur3o08h0",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgy8apw9b72nco",
+      "accepted": [
+        {
+          "answer": "Radiation",
+          "aliases": [
+            "Thermal radiation"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy8apwix0pog0",
+      "accepted": [
+        {
+          "answer": "Strike-slip fault",
+          "aliases": [
+            "Transform fault"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy8apwsxu2b96",
+      "accepted": [
+        {
+          "answer": "Orthorhombic",
+          "aliases": []
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy8apxlsyk77d",
+      "accepted": [
+        {
+          "answer": "Strong interaction",
+          "aliases": [
+            "Strong force"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgy8apxgs3nb3d",
+      "accepted": [
+        {
+          "answer": "Tau",
+          "aliases": [
+            "Tauon"
+          ]
+        }
+      ]
+    },
+    {
+      "questionId": "mxgzcumsgy0ul5r",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgzcunei7ca8rf",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgzdgwvx1naui2",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgzdgyelnmyzdk",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgzdgyrluespxj",
+      "accepted": []
+    },
+    {
+      "questionId": "mxgzerz4hk40nty",
+      "accepted": [
+        {
+          "answer": "2, 3",
+          "aliases": [
+            "3, 2"
+          ]
         }
       ]
     }
